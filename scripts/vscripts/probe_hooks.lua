@@ -1,0 +1,11 @@
+-- Optional per-hero hooks used by probe_config.lua step { action = "hook", name = "...", args = {...} }.
+-- Each hook receives (ctx, args) where ctx has: hero, enemy, ally, tree, vars, tracked, ability,
+-- ability_name, mode, scenario. Use ctx.track(unit) to have it removed after the scenario.
+-- Example:
+-- Hooks = {}
+-- function Hooks.my_setup(ctx, args)
+--     local wolf = ctx.vars.wolf
+--     if wolf then wolf:AttackTarget(ctx.enemy) end
+-- end
+-- return Hooks
+return {}
