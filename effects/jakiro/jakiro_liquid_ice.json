@@ -1,0 +1,811 @@
+{
+ "hero": "npc_dota_hero_jakiro",
+ "ability": "jakiro_liquid_ice",
+ "generated_at": "2026-12-27T17:47:18",
+ "source_probes": [
+  "logs\\probe_20261227_174625.json"
+ ],
+ "particle_count": 7,
+ "particles": [
+  "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+  "particles/msg_fx/msg_spell.vpcf",
+  "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+  "particles/ui/hud/aghs_status_shard_start.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf"
+ ],
+ "modes": {
+  "base": {
+   "scenarios": {
+    "default": {
+     "particles": [],
+     "particle_count": 0,
+     "occurrences": {},
+     "source_probe": "logs\\probe_20261227_174625.json"
+    }
+   },
+   "particles": []
+  },
+  "both": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/msg_fx/msg_spell.vpcf",
+      "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+      "particles/ui/hud/aghs_status_shard_start.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf"
+     ],
+     "particle_count": 7,
+     "occurrences": {
+      "particles/ui/hud/aghs_status_shard_start.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.15,
+        "ptr": "0x00000484F5682800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 1.15,
+        "ptr": "0x00000484F5682800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 1.15,
+        "ptr": "0x00000484F5682800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.66,
+        "ptr": "0x00000484F5682800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.66,
+        "ptr": "0x00000484F5682800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.66,
+        "ptr": "0x00000484F5682800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.34,
+        "ptr": "0x00000484F5682800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.34,
+        "ptr": "0x00000484F5682800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.34,
+        "ptr": "0x00000484F5682800",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.15,
+        "ptr": "0x00000484F4AB3400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.15,
+        "ptr": "0x00000484F4AB3400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.15,
+        "ptr": "0x00000484F4AB3400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.66,
+        "ptr": "0x00000484F4AB3400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.66,
+        "ptr": "0x00000484F4AB3400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.66,
+        "ptr": "0x00000484F4AB3400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.34,
+        "ptr": "0x00000484F4AB3400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.34,
+        "ptr": "0x00000484F4AB3400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.34,
+        "ptr": "0x00000484F4AB3400",
+        "num_active": 16
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.15,
+        "ptr": "0x00000484F4AB1000",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.15,
+        "ptr": "0x00000484F4AB1000",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.15,
+        "ptr": "0x00000484F4AB1000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.66,
+        "ptr": "0x00000484F4AB1000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.66,
+        "ptr": "0x00000484F4AB1000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.66,
+        "ptr": "0x00000484F4AB1000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.34,
+        "ptr": "0x00000484F4AB1000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.34,
+        "ptr": "0x00000484F4AB1000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.34,
+        "ptr": "0x00000484F4AB1000",
+        "num_active": 16
+       }
+      ],
+      "particles/msg_fx/msg_spell.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.18,
+        "ptr": "0x00000484F4AB0400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.18,
+        "ptr": "0x00000484F4AB8800",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.68,
+        "ptr": "0x00000484F4AB6400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.68,
+        "ptr": "0x00000484F4ABC400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.18,
+        "ptr": "0x00000484F4AB0400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.18,
+        "ptr": "0x00000484F4AB8800",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.68,
+        "ptr": "0x00000484F4AB6400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.68,
+        "ptr": "0x00000484F4ABC400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.18,
+        "ptr": "0x00000484F4AB0400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.18,
+        "ptr": "0x00000484F4AB8800",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.68,
+        "ptr": "0x00000484F4AB6400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.68,
+        "ptr": "0x00000484F4ABC400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.2,
+        "ptr": "0x00000484F4AB4C00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.2,
+        "ptr": "0x00000484F4AB4000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000484F4AB0400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000484F4AB8800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 1.2,
+        "ptr": "0x00000484F4AB6400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 1.2,
+        "ptr": "0x00000484F4ABC400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.2,
+        "ptr": "0x00000484F4AB4C00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.2,
+        "ptr": "0x00000484F4AB4000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000484F4AB0400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000484F4AB8800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 1.2,
+        "ptr": "0x00000484F4AB6400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 1.2,
+        "ptr": "0x00000484F4ABC400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.2,
+        "ptr": "0x00000484F4AB4C00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.2,
+        "ptr": "0x00000484F4AB4000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000484F4AB0400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000484F4AB8800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 1.2,
+        "ptr": "0x00000484F4AB6400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 1.2,
+        "ptr": "0x00000484F4ABC400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484F4ABDC00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484F4AB6400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x00000484F4AB4C00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x00000484F4AB4000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.38,
+        "ptr": "0x00000484F4AB0400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.38,
+        "ptr": "0x00000484F4AB8800",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484F4ABDC00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484F4AB6400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x00000484F4AB4C00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x00000484F4AB4000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.38,
+        "ptr": "0x00000484F4AB0400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.38,
+        "ptr": "0x00000484F4AB8800",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484F4ABDC00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484F4AB6400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x00000484F4AB4C00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x00000484F4AB4000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.38,
+        "ptr": "0x00000484F4AB0400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.38,
+        "ptr": "0x00000484F4AB8800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.79,
+        "ptr": "0x00000484F4AB9400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.79,
+        "ptr": "0x00000484F4ABAC00",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 1.28,
+        "ptr": "0x00000484F4ABDC00",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 1.28,
+        "ptr": "0x00000484F4AB6400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.79,
+        "ptr": "0x00000484F4AB9400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.79,
+        "ptr": "0x00000484F4ABAC00",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 1.28,
+        "ptr": "0x00000484F4ABDC00",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 1.28,
+        "ptr": "0x00000484F4AB6400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.79,
+        "ptr": "0x00000484F4AB9400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.79,
+        "ptr": "0x00000484F4ABAC00",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 1.28,
+        "ptr": "0x00000484F4ABDC00",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 1.28,
+        "ptr": "0x00000484F4AB6400",
+        "num_active": 3
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_acquired.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.15,
+        "ptr": "0x00000484F5687000",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 1.15,
+        "ptr": "0x00000484F5687000",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 1.15,
+        "ptr": "0x00000484F5687000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.66,
+        "ptr": "0x00000484F5687000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.66,
+        "ptr": "0x00000484F5687000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.66,
+        "ptr": "0x00000484F5687000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 2.34,
+        "ptr": "0x00000484F5687000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 2.34,
+        "ptr": "0x00000484F5687000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 2.34,
+        "ptr": "0x00000484F5687000",
+        "num_active": 4
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.15,
+        "ptr": "0x00000484F5681C00",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.15,
+        "ptr": "0x00000484F5681C00",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.15,
+        "ptr": "0x00000484F5681C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.66,
+        "ptr": "0x00000484F5681C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.66,
+        "ptr": "0x00000484F5681C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.66,
+        "ptr": "0x00000484F5681C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.34,
+        "ptr": "0x00000484F5681C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.34,
+        "ptr": "0x00000484F5681C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.34,
+        "ptr": "0x00000484F5681C00",
+        "num_active": 16
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.18,
+        "ptr": "0x00000484F4AB9400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.18,
+        "ptr": "0x00000484F4AB7C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.18,
+        "ptr": "0x00000484F4AB9400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.18,
+        "ptr": "0x00000484F4AB7C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.18,
+        "ptr": "0x00000484F4AB9400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.18,
+        "ptr": "0x00000484F4AB7C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.2,
+        "ptr": "0x00000484F4ABDC00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.2,
+        "ptr": "0x00000484F4ABB800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.2,
+        "ptr": "0x00000484F4ABDC00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.2,
+        "ptr": "0x00000484F4ABB800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.2,
+        "ptr": "0x00000484F4ABDC00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.2,
+        "ptr": "0x00000484F4ABB800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484F4ABB800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484F4ABC400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484F4ABB800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484F4ABC400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484F4ABB800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484F4ABC400",
+        "num_active": 2
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_174625.json"
+    }
+   },
+   "particles": [
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/msg_fx/msg_spell.vpcf",
+    "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+    "particles/ui/hud/aghs_status_shard_start.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf"
+   ]
+  }
+ }
+}

@@ -1,0 +1,2631 @@
+{
+ "hero": "npc_dota_hero_bristleback",
+ "ability": "bristleback_viscous_nasal_goo",
+ "generated_at": "2026-12-27T17:33:03",
+ "source_probes": [
+  "logs\\probe_20261227_173226.json"
+ ],
+ "particle_count": 22,
+ "particles": [
+  "particles/status_fx/status_effect_goo.vpcf",
+  "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+  "particles/ui/hud/aghs_status_shard_start.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+  "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo.vpcf",
+  "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_debuff.vpcf",
+  "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_debuff_drip.vpcf",
+  "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_debuff_pnt.vpcf",
+  "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_debuff_pool.vpcf",
+  "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_debuff_trails.vpcf",
+  "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_drips.vpcf",
+  "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_molten.vpcf",
+  "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_trail.vpcf",
+  "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_stack.vpcf",
+  "particles/units/heroes/hero_bristleback/bristleback_warpath.vpcf",
+  "particles/units/heroes/hero_bristleback/bristleback_warpath_dust.vpcf",
+  "particles/units/heroes/hero_bristleback/bristleback_warpath_hand_l.vpcf",
+  "particles/units/heroes/hero_bristleback/bristleback_warpath_hand_r.vpcf",
+  "particles/units/heroes/hero_bristleback/bristleback_warpath_hand_sparkle.vpcf",
+  "particles/units/heroes/hero_bristleback/bristleback_warpath_haste.vpcf"
+ ],
+ "modes": {
+  "base": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/status_fx/status_effect_goo.vpcf",
+      "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo.vpcf",
+      "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_debuff.vpcf",
+      "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_debuff_drip.vpcf",
+      "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_debuff_pnt.vpcf",
+      "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_debuff_pool.vpcf",
+      "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_debuff_trails.vpcf",
+      "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_drips.vpcf",
+      "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_molten.vpcf",
+      "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_trail.vpcf",
+      "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_stack.vpcf",
+      "particles/units/heroes/hero_bristleback/bristleback_warpath.vpcf",
+      "particles/units/heroes/hero_bristleback/bristleback_warpath_dust.vpcf",
+      "particles/units/heroes/hero_bristleback/bristleback_warpath_hand_l.vpcf",
+      "particles/units/heroes/hero_bristleback/bristleback_warpath_hand_r.vpcf",
+      "particles/units/heroes/hero_bristleback/bristleback_warpath_hand_sparkle.vpcf",
+      "particles/units/heroes/hero_bristleback/bristleback_warpath_haste.vpcf"
+     ],
+     "particle_count": 17,
+     "occurrences": {
+      "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_drips.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329F626E000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329F626E000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329F626E000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329F626E000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329F626E000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329F626E000",
+        "num_active": 8
+       }
+      ],
+      "particles/units/heroes/hero_bristleback/bristleback_warpath_hand_sparkle.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000003299EF31400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329DA19F400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000003299EF31400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329DA19F400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000003299EF31400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329DA19F400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x000003299EF31400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329DA19F400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x000003299EF31400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329DA19F400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x000003299EF31400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329DA19F400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.5,
+        "ptr": "0x000003299EF31400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.5,
+        "ptr": "0x00000329DA19F400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.5,
+        "ptr": "0x000003299EF31400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.5,
+        "ptr": "0x00000329DA19F400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.5,
+        "ptr": "0x000003299EF31400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.5,
+        "ptr": "0x00000329DA19F400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.57,
+        "ptr": "0x000003299EF31400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.57,
+        "ptr": "0x00000329DA19F400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.57,
+        "ptr": "0x000003299EF31400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.57,
+        "ptr": "0x00000329DA19F400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.57,
+        "ptr": "0x000003299EF31400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.57,
+        "ptr": "0x00000329DA19F400",
+        "num_active": 3
+       }
+      ],
+      "particles/units/heroes/hero_bristleback/bristleback_warpath_hand_l.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329DA19B800",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329DA19B800",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329DA19B800",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329DA19B800",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329DA19B800",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329DA19B800",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.5,
+        "ptr": "0x00000329DA19B800",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.5,
+        "ptr": "0x00000329DA19B800",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.5,
+        "ptr": "0x00000329DA19B800",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 2.57,
+        "ptr": "0x00000329DA19B800",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 2.57,
+        "ptr": "0x00000329DA19B800",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 2.57,
+        "ptr": "0x00000329DA19B800",
+        "num_active": 6
+       }
+      ],
+      "particles/units/heroes/hero_bristleback/bristleback_warpath_hand_r.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000003299EF30800",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000003299EF30800",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000003299EF30800",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x000003299EF30800",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x000003299EF30800",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x000003299EF30800",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.5,
+        "ptr": "0x000003299EF30800",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.5,
+        "ptr": "0x000003299EF30800",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.5,
+        "ptr": "0x000003299EF30800",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 2.57,
+        "ptr": "0x000003299EF30800",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 2.57,
+        "ptr": "0x000003299EF30800",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 2.57,
+        "ptr": "0x000003299EF30800",
+        "num_active": 6
+       }
+      ],
+      "particles/units/heroes/hero_bristleback/bristleback_warpath_dust.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329DA19AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329DA19AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329DA19AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329DA19AC00",
+        "num_active": 21
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329DA19AC00",
+        "num_active": 21
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329DA19AC00",
+        "num_active": 21
+       },
+       {
+        "at": "s2",
+        "age": 1.5,
+        "ptr": "0x00000329DA19AC00",
+        "num_active": 23
+       },
+       {
+        "at": "s2",
+        "age": 1.5,
+        "ptr": "0x00000329DA19AC00",
+        "num_active": 23
+       },
+       {
+        "at": "s2",
+        "age": 1.5,
+        "ptr": "0x00000329DA19AC00",
+        "num_active": 23
+       },
+       {
+        "at": "s3",
+        "age": 2.57,
+        "ptr": "0x00000329DA19AC00",
+        "num_active": 21
+       },
+       {
+        "at": "s3",
+        "age": 2.57,
+        "ptr": "0x00000329DA19AC00",
+        "num_active": 21
+       },
+       {
+        "at": "s3",
+        "age": 2.57,
+        "ptr": "0x00000329DA19AC00",
+        "num_active": 21
+       }
+      ],
+      "particles/units/heroes/hero_bristleback/bristleback_warpath.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329DA190400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329DA190400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329DA190400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329DA190400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329DA190400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329DA190400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.5,
+        "ptr": "0x00000329DA190400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.5,
+        "ptr": "0x00000329DA190400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.5,
+        "ptr": "0x00000329DA190400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.57,
+        "ptr": "0x00000329DA190400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.57,
+        "ptr": "0x00000329DA190400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.57,
+        "ptr": "0x00000329DA190400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_bristleback/bristleback_warpath_haste.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000003299EF32000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000003299EF32000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000003299EF32000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x000003299EF32000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x000003299EF32000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x000003299EF32000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.5,
+        "ptr": "0x000003299EF32000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.5,
+        "ptr": "0x000003299EF32000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.5,
+        "ptr": "0x000003299EF32000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.57,
+        "ptr": "0x000003299EF32000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.57,
+        "ptr": "0x000003299EF32000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.57,
+        "ptr": "0x000003299EF32000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_trail.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329F626EC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329F626EC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329F626EC00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329F626EC00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329F626EC00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329F626EC00",
+        "num_active": 5
+       }
+      ],
+      "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_molten.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329F626D400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329F626D400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329F626D400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329F626D400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329F626D400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329F626D400",
+        "num_active": 4
+       }
+      ],
+      "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329E8BC4000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329E8BC4000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329E8BC4000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8BC4000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8BC4000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8BC4000",
+        "num_active": 0
+       }
+      ],
+      "particles/status_fx/status_effect_goo.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x000003299EF33800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x000003299EF33800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x000003299EF33800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x000003299EF33800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x000003299EF33800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x000003299EF33800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.44,
+        "ptr": "0x000003299EF33800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.44,
+        "ptr": "0x000003299EF33800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.44,
+        "ptr": "0x000003299EF33800",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_debuff_trails.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x000003299EF36800",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x000003299EF36800",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x000003299EF36800",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x000003299EF36800",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x000003299EF36800",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x000003299EF36800",
+        "num_active": 32
+       },
+       {
+        "at": "s3",
+        "age": 2.44,
+        "ptr": "0x000003299EF36800",
+        "num_active": 32
+       },
+       {
+        "at": "s3",
+        "age": 2.44,
+        "ptr": "0x000003299EF36800",
+        "num_active": 32
+       },
+       {
+        "at": "s3",
+        "age": 2.44,
+        "ptr": "0x000003299EF36800",
+        "num_active": 32
+       }
+      ],
+      "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_stack.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x000003299EF32C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x000003299EF32C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x000003299EF32C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x000003299EF32C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x000003299EF32C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x000003299EF32C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.44,
+        "ptr": "0x000003299EF32C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.44,
+        "ptr": "0x000003299EF32C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.44,
+        "ptr": "0x000003299EF32C00",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_debuff_drip.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x000003299EF35000",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x000003299EF35000",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x000003299EF35000",
+        "num_active": 20
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x000003299EF35000",
+        "num_active": 34
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x000003299EF35000",
+        "num_active": 34
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x000003299EF35000",
+        "num_active": 34
+       },
+       {
+        "at": "s3",
+        "age": 2.44,
+        "ptr": "0x000003299EF35000",
+        "num_active": 34
+       },
+       {
+        "at": "s3",
+        "age": 2.44,
+        "ptr": "0x000003299EF35000",
+        "num_active": 34
+       },
+       {
+        "at": "s3",
+        "age": 2.44,
+        "ptr": "0x000003299EF35000",
+        "num_active": 34
+       }
+      ],
+      "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_debuff_pool.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x000003299EF37400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x000003299EF37400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x000003299EF37400",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x000003299EF37400",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x000003299EF37400",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x000003299EF37400",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 2.44,
+        "ptr": "0x000003299EF37400",
+        "num_active": 14
+       },
+       {
+        "at": "s3",
+        "age": 2.44,
+        "ptr": "0x000003299EF37400",
+        "num_active": 14
+       },
+       {
+        "at": "s3",
+        "age": 2.44,
+        "ptr": "0x000003299EF37400",
+        "num_active": 14
+       }
+      ],
+      "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_debuff_pnt.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x000003299EF35C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x000003299EF35C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x000003299EF35C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x000003299EF35C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x000003299EF35C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x000003299EF35C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.44,
+        "ptr": "0x000003299EF35C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.44,
+        "ptr": "0x000003299EF35C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.44,
+        "ptr": "0x000003299EF35C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_debuff.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x000003299EF34400",
+        "num_active": 11
+       },
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x000003299EF34400",
+        "num_active": 11
+       },
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x000003299EF34400",
+        "num_active": 11
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x000003299EF34400",
+        "num_active": 14
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x000003299EF34400",
+        "num_active": 14
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x000003299EF34400",
+        "num_active": 14
+       },
+       {
+        "at": "s3",
+        "age": 2.44,
+        "ptr": "0x000003299EF34400",
+        "num_active": 13
+       },
+       {
+        "at": "s3",
+        "age": 2.44,
+        "ptr": "0x000003299EF34400",
+        "num_active": 13
+       },
+       {
+        "at": "s3",
+        "age": 2.44,
+        "ptr": "0x000003299EF34400",
+        "num_active": 13
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_173226.json"
+    }
+   },
+   "particles": [
+    "particles/status_fx/status_effect_goo.vpcf",
+    "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo.vpcf",
+    "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_debuff.vpcf",
+    "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_debuff_drip.vpcf",
+    "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_debuff_pnt.vpcf",
+    "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_debuff_pool.vpcf",
+    "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_debuff_trails.vpcf",
+    "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_drips.vpcf",
+    "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_molten.vpcf",
+    "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_trail.vpcf",
+    "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_stack.vpcf",
+    "particles/units/heroes/hero_bristleback/bristleback_warpath.vpcf",
+    "particles/units/heroes/hero_bristleback/bristleback_warpath_dust.vpcf",
+    "particles/units/heroes/hero_bristleback/bristleback_warpath_hand_l.vpcf",
+    "particles/units/heroes/hero_bristleback/bristleback_warpath_hand_r.vpcf",
+    "particles/units/heroes/hero_bristleback/bristleback_warpath_hand_sparkle.vpcf",
+    "particles/units/heroes/hero_bristleback/bristleback_warpath_haste.vpcf"
+   ]
+  },
+  "both": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/status_fx/status_effect_goo.vpcf",
+      "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+      "particles/ui/hud/aghs_status_shard_start.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+      "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo.vpcf",
+      "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_debuff.vpcf",
+      "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_debuff_drip.vpcf",
+      "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_debuff_pnt.vpcf",
+      "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_debuff_pool.vpcf",
+      "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_debuff_trails.vpcf",
+      "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_drips.vpcf",
+      "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_molten.vpcf",
+      "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_trail.vpcf",
+      "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_stack.vpcf",
+      "particles/units/heroes/hero_bristleback/bristleback_warpath.vpcf",
+      "particles/units/heroes/hero_bristleback/bristleback_warpath_dust.vpcf",
+      "particles/units/heroes/hero_bristleback/bristleback_warpath_hand_l.vpcf",
+      "particles/units/heroes/hero_bristleback/bristleback_warpath_hand_r.vpcf",
+      "particles/units/heroes/hero_bristleback/bristleback_warpath_hand_sparkle.vpcf",
+      "particles/units/heroes/hero_bristleback/bristleback_warpath_haste.vpcf"
+     ],
+     "particle_count": 22,
+     "occurrences": {
+      "particles/ui/hud/aghs_status_shard_start.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.05,
+        "ptr": "0x00000329DA195800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 1.05,
+        "ptr": "0x00000329DA195800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 1.05,
+        "ptr": "0x00000329DA195800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.54,
+        "ptr": "0x00000329DA195800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.54,
+        "ptr": "0x00000329DA195800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.54,
+        "ptr": "0x00000329DA195800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329DA195800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329DA195800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329DA195800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.96,
+        "ptr": "0x00000329DA195800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.96,
+        "ptr": "0x00000329DA195800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.96,
+        "ptr": "0x00000329DA195800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_drips.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x000003299EF35C00",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x000003299EF35C00",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x000003299EF35C00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x000003299EF35C00",
+        "num_active": 28
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x000003299EF35C00",
+        "num_active": 28
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x000003299EF35C00",
+        "num_active": 28
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.05,
+        "ptr": "0x00000329DA194000",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.05,
+        "ptr": "0x00000329DA194000",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.05,
+        "ptr": "0x00000329DA194000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.54,
+        "ptr": "0x00000329DA194000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.54,
+        "ptr": "0x00000329DA194000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.54,
+        "ptr": "0x00000329DA194000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329DA194000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329DA194000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329DA194000",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.96,
+        "ptr": "0x00000329DA194000",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.96,
+        "ptr": "0x00000329DA194000",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.96,
+        "ptr": "0x00000329DA194000",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_bristleback/bristleback_warpath_hand_sparkle.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x000003299EF23000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x000003299EF21800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x000003299EF23000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x000003299EF21800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x000003299EF23000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x000003299EF21800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x000003299EF23000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x000003299EF21800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x000003299EF23000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x000003299EF21800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x000003299EF23000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x000003299EF21800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.18,
+        "ptr": "0x000003299EF23000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.18,
+        "ptr": "0x000003299EF21800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.18,
+        "ptr": "0x000003299EF23000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.18,
+        "ptr": "0x000003299EF21800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.18,
+        "ptr": "0x000003299EF23000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.18,
+        "ptr": "0x000003299EF21800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.95,
+        "ptr": "0x000003299EF23000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.95,
+        "ptr": "0x000003299EF21800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 1.95,
+        "ptr": "0x000003299EF23000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.95,
+        "ptr": "0x000003299EF21800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 1.95,
+        "ptr": "0x000003299EF23000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.95,
+        "ptr": "0x000003299EF21800",
+        "num_active": 3
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.05,
+        "ptr": "0x00000329EE7A3400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.05,
+        "ptr": "0x00000329EE7A3400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.05,
+        "ptr": "0x00000329EE7A3400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.54,
+        "ptr": "0x00000329EE7A3400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.54,
+        "ptr": "0x00000329EE7A3400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.54,
+        "ptr": "0x00000329EE7A3400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329EE7A3400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329EE7A3400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329EE7A3400",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.96,
+        "ptr": "0x00000329EE7A3400",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.96,
+        "ptr": "0x00000329EE7A3400",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.96,
+        "ptr": "0x00000329EE7A3400",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_bristleback/bristleback_warpath_hand_l.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x000003299EF20C00",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x000003299EF20C00",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x000003299EF20C00",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x000003299EF20C00",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x000003299EF20C00",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x000003299EF20C00",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.18,
+        "ptr": "0x000003299EF20C00",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.18,
+        "ptr": "0x000003299EF20C00",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.18,
+        "ptr": "0x000003299EF20C00",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 1.95,
+        "ptr": "0x000003299EF20C00",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 1.95,
+        "ptr": "0x000003299EF20C00",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 1.95,
+        "ptr": "0x000003299EF20C00",
+        "num_active": 6
+       }
+      ],
+      "particles/units/heroes/hero_bristleback/bristleback_warpath_hand_r.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x000003299EF22400",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x000003299EF22400",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x000003299EF22400",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x000003299EF22400",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x000003299EF22400",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x000003299EF22400",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.18,
+        "ptr": "0x000003299EF22400",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.18,
+        "ptr": "0x000003299EF22400",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.18,
+        "ptr": "0x000003299EF22400",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 1.95,
+        "ptr": "0x000003299EF22400",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 1.95,
+        "ptr": "0x000003299EF22400",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 1.95,
+        "ptr": "0x000003299EF22400",
+        "num_active": 6
+       }
+      ],
+      "particles/units/heroes/hero_bristleback/bristleback_warpath_dust.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329DA191C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329DA191C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329DA191C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329DA191C00",
+        "num_active": 15
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329DA191C00",
+        "num_active": 15
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329DA191C00",
+        "num_active": 15
+       },
+       {
+        "at": "s2",
+        "age": 1.18,
+        "ptr": "0x00000329DA191C00",
+        "num_active": 22
+       },
+       {
+        "at": "s2",
+        "age": 1.18,
+        "ptr": "0x00000329DA191C00",
+        "num_active": 22
+       },
+       {
+        "at": "s2",
+        "age": 1.18,
+        "ptr": "0x00000329DA191C00",
+        "num_active": 22
+       },
+       {
+        "at": "s3",
+        "age": 1.95,
+        "ptr": "0x00000329DA191C00",
+        "num_active": 22
+       },
+       {
+        "at": "s3",
+        "age": 1.95,
+        "ptr": "0x00000329DA191C00",
+        "num_active": 22
+       },
+       {
+        "at": "s3",
+        "age": 1.95,
+        "ptr": "0x00000329DA191C00",
+        "num_active": 22
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_acquired.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.05,
+        "ptr": "0x00000329DA196400",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 1.05,
+        "ptr": "0x00000329DA196400",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 1.05,
+        "ptr": "0x00000329DA196400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.54,
+        "ptr": "0x00000329DA196400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.54,
+        "ptr": "0x00000329DA196400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.54,
+        "ptr": "0x00000329DA196400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329DA196400",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329DA196400",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329DA196400",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 2.96,
+        "ptr": "0x00000329DA196400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.96,
+        "ptr": "0x00000329DA196400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.96,
+        "ptr": "0x00000329DA196400",
+        "num_active": 3
+       }
+      ],
+      "particles/units/heroes/hero_bristleback/bristleback_warpath.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x000003299EF20000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x000003299EF20000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x000003299EF20000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x000003299EF20000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x000003299EF20000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x000003299EF20000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.18,
+        "ptr": "0x000003299EF20000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.18,
+        "ptr": "0x000003299EF20000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.18,
+        "ptr": "0x000003299EF20000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.95,
+        "ptr": "0x000003299EF20000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.95,
+        "ptr": "0x000003299EF20000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.95,
+        "ptr": "0x000003299EF20000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_bristleback/bristleback_warpath_haste.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x000003299EF23C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x000003299EF23C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x000003299EF23C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x000003299EF23C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x000003299EF23C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x000003299EF23C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.18,
+        "ptr": "0x000003299EF23C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.18,
+        "ptr": "0x000003299EF23C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.18,
+        "ptr": "0x000003299EF23C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.95,
+        "ptr": "0x000003299EF23C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.95,
+        "ptr": "0x000003299EF23C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.95,
+        "ptr": "0x000003299EF23C00",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.05,
+        "ptr": "0x00000329DA194C00",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.05,
+        "ptr": "0x00000329DA194C00",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.05,
+        "ptr": "0x00000329DA194C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.54,
+        "ptr": "0x00000329DA194C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.54,
+        "ptr": "0x00000329DA194C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.54,
+        "ptr": "0x00000329DA194C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329DA194C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329DA194C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329DA194C00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.96,
+        "ptr": "0x00000329DA194C00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.96,
+        "ptr": "0x00000329DA194C00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.96,
+        "ptr": "0x00000329DA194C00",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_trail.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x000003299EF35000",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x000003299EF35000",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x000003299EF35000",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x000003299EF35000",
+        "num_active": 28
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x000003299EF35000",
+        "num_active": 28
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x000003299EF35000",
+        "num_active": 28
+       }
+      ],
+      "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_molten.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x000003299EF36800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x000003299EF36800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x000003299EF36800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x000003299EF36800",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x000003299EF36800",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x000003299EF36800",
+        "num_active": 7
+       }
+      ],
+      "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x000003299EF37400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x000003299EF37400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x000003299EF37400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x000003299EF37400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x000003299EF37400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x000003299EF37400",
+        "num_active": 0
+       }
+      ],
+      "particles/status_fx/status_effect_goo.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x000003299EF25400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x000003299EF25400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x000003299EF25400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x000003299EF25400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x000003299EF25400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x000003299EF25400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.75,
+        "ptr": "0x000003299EF25400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.75,
+        "ptr": "0x000003299EF25400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.75,
+        "ptr": "0x000003299EF25400",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_debuff_trails.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x000003299EF28400",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x000003299EF28400",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x000003299EF28400",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x000003299EF28400",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x000003299EF28400",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x000003299EF28400",
+        "num_active": 32
+       },
+       {
+        "at": "s3",
+        "age": 1.75,
+        "ptr": "0x000003299EF28400",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 1.75,
+        "ptr": "0x000003299EF28400",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 1.75,
+        "ptr": "0x000003299EF28400",
+        "num_active": 30
+       }
+      ],
+      "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_stack.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x000003299EF24800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x000003299EF24800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x000003299EF24800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x000003299EF24800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x000003299EF24800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x000003299EF24800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.75,
+        "ptr": "0x000003299EF24800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.75,
+        "ptr": "0x000003299EF24800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.75,
+        "ptr": "0x000003299EF24800",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_debuff_drip.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x000003299EF26C00",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x000003299EF26C00",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x000003299EF26C00",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x000003299EF26C00",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x000003299EF26C00",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x000003299EF26C00",
+        "num_active": 32
+       },
+       {
+        "at": "s3",
+        "age": 1.75,
+        "ptr": "0x000003299EF26C00",
+        "num_active": 39
+       },
+       {
+        "at": "s3",
+        "age": 1.75,
+        "ptr": "0x000003299EF26C00",
+        "num_active": 39
+       },
+       {
+        "at": "s3",
+        "age": 1.75,
+        "ptr": "0x000003299EF26C00",
+        "num_active": 39
+       }
+      ],
+      "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_debuff_pool.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x000003299EF29000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x000003299EF29000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x000003299EF29000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x000003299EF29000",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x000003299EF29000",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x000003299EF29000",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 1.75,
+        "ptr": "0x000003299EF29000",
+        "num_active": 14
+       },
+       {
+        "at": "s3",
+        "age": 1.75,
+        "ptr": "0x000003299EF29000",
+        "num_active": 14
+       },
+       {
+        "at": "s3",
+        "age": 1.75,
+        "ptr": "0x000003299EF29000",
+        "num_active": 14
+       }
+      ],
+      "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_debuff_pnt.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x000003299EF27800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x000003299EF27800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x000003299EF27800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x000003299EF27800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x000003299EF27800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x000003299EF27800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.75,
+        "ptr": "0x000003299EF27800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.75,
+        "ptr": "0x000003299EF27800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.75,
+        "ptr": "0x000003299EF27800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_debuff.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x000003299EF26000",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x000003299EF26000",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x000003299EF26000",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x000003299EF26000",
+        "num_active": 14
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x000003299EF26000",
+        "num_active": 14
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x000003299EF26000",
+        "num_active": 14
+       },
+       {
+        "at": "s3",
+        "age": 1.75,
+        "ptr": "0x000003299EF26000",
+        "num_active": 14
+       },
+       {
+        "at": "s3",
+        "age": 1.75,
+        "ptr": "0x000003299EF26000",
+        "num_active": 14
+       },
+       {
+        "at": "s3",
+        "age": 1.75,
+        "ptr": "0x000003299EF26000",
+        "num_active": 14
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_173226.json"
+    }
+   },
+   "particles": [
+    "particles/status_fx/status_effect_goo.vpcf",
+    "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+    "particles/ui/hud/aghs_status_shard_start.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+    "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo.vpcf",
+    "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_debuff.vpcf",
+    "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_debuff_drip.vpcf",
+    "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_debuff_pnt.vpcf",
+    "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_debuff_pool.vpcf",
+    "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_debuff_trails.vpcf",
+    "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_drips.vpcf",
+    "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_molten.vpcf",
+    "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_goo_trail.vpcf",
+    "particles/units/heroes/hero_bristleback/bristleback_viscous_nasal_stack.vpcf",
+    "particles/units/heroes/hero_bristleback/bristleback_warpath.vpcf",
+    "particles/units/heroes/hero_bristleback/bristleback_warpath_dust.vpcf",
+    "particles/units/heroes/hero_bristleback/bristleback_warpath_hand_l.vpcf",
+    "particles/units/heroes/hero_bristleback/bristleback_warpath_hand_r.vpcf",
+    "particles/units/heroes/hero_bristleback/bristleback_warpath_hand_sparkle.vpcf",
+    "particles/units/heroes/hero_bristleback/bristleback_warpath_haste.vpcf"
+   ]
+  }
+ }
+}

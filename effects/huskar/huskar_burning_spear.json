@@ -1,0 +1,3968 @@
+{
+ "hero": "npc_dota_hero_huskar",
+ "ability": "huskar_burning_spear",
+ "generated_at": "2026-12-27T17:48:49",
+ "source_probes": [
+  "logs\\probe_20261227_174809.json"
+ ],
+ "particle_count": 29,
+ "particles": [
+  "particles/generic_gameplay/damage_flash.vpcf",
+  "particles/generic_gameplay/generic_hit_blood.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+  "particles/generic_gameplay/generic_lifesteal.vpcf",
+  "particles/msg_fx/msg_block.vpcf",
+  "particles/msg_fx/msg_damage_numbers_incoming.vpcf",
+  "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+  "particles/status_fx/status_effect_life_stealer_open_wounds.vpcf",
+  "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+  "particles/ui/hud/aghs_status_shard_start.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+  "particles/ui/hud/autocasting_child.vpcf",
+  "particles/ui/hud/autocasting_child_embers.vpcf",
+  "particles/ui/hud/autocasting_square.vpcf",
+  "particles/units/heroes/hero_huskar/huskar_burning_spear.vpcf",
+  "particles/units/heroes/hero_huskar/huskar_burning_spear_debuff.vpcf",
+  "particles/units/heroes/hero_huskar/huskar_burning_spear_debuff_b.vpcf",
+  "particles/units/heroes/hero_huskar/huskar_burning_spear_debuff_c.vpcf",
+  "particles/units/heroes/hero_huskar/huskar_burning_spear_debuff_light.vpcf",
+  "particles/units/heroes/hero_huskar/huskar_burning_spear_flame.vpcf",
+  "particles/units/heroes/hero_huskar/huskar_burning_spear_glow.vpcf",
+  "particles/units/heroes/hero_huskar/huskar_burning_spear_launch.vpcf",
+  "particles/units/heroes/hero_huskar/huskar_burning_spear_launchb.vpcf",
+  "particles/units/heroes/hero_huskar/huskar_burning_spear_trail.vpcf",
+  "particles/units/heroes/hero_huskar/huskar_burning_spear_trail_b.vpcf"
+ ],
+ "modes": {
+  "base": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/generic_gameplay/damage_flash.vpcf",
+      "particles/generic_gameplay/generic_hit_blood.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+      "particles/generic_gameplay/generic_lifesteal.vpcf",
+      "particles/msg_fx/msg_block.vpcf",
+      "particles/msg_fx/msg_damage_numbers_incoming.vpcf",
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/status_fx/status_effect_life_stealer_open_wounds.vpcf",
+      "particles/ui/hud/autocasting_child.vpcf",
+      "particles/ui/hud/autocasting_child_embers.vpcf",
+      "particles/ui/hud/autocasting_square.vpcf",
+      "particles/units/heroes/hero_huskar/huskar_burning_spear.vpcf",
+      "particles/units/heroes/hero_huskar/huskar_burning_spear_debuff.vpcf",
+      "particles/units/heroes/hero_huskar/huskar_burning_spear_debuff_b.vpcf",
+      "particles/units/heroes/hero_huskar/huskar_burning_spear_debuff_c.vpcf",
+      "particles/units/heroes/hero_huskar/huskar_burning_spear_debuff_light.vpcf",
+      "particles/units/heroes/hero_huskar/huskar_burning_spear_flame.vpcf",
+      "particles/units/heroes/hero_huskar/huskar_burning_spear_glow.vpcf",
+      "particles/units/heroes/hero_huskar/huskar_burning_spear_launch.vpcf",
+      "particles/units/heroes/hero_huskar/huskar_burning_spear_launchb.vpcf",
+      "particles/units/heroes/hero_huskar/huskar_burning_spear_trail.vpcf",
+      "particles/units/heroes/hero_huskar/huskar_burning_spear_trail_b.vpcf"
+     ],
+     "particle_count": 24,
+     "occurrences": {
+      "particles/units/heroes/hero_huskar/huskar_burning_spear_launch.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.17,
+        "ptr": "0x00000484D97DB000",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.17,
+        "ptr": "0x00000484D97DB000",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.17,
+        "ptr": "0x00000484D97DB000",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000484D97DB000",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000484D97DB000",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000484D97DB000",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 0.75,
+        "ptr": "0x00000484E351D800",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 1.68,
+        "ptr": "0x00000484D97DB000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.75,
+        "ptr": "0x00000484E351D800",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 1.68,
+        "ptr": "0x00000484D97DB000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.75,
+        "ptr": "0x00000484E351D800",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 1.68,
+        "ptr": "0x00000484D97DB000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.88,
+        "ptr": "0x00000484E351F000",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 1.79,
+        "ptr": "0x00000484E351D800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.72,
+        "ptr": "0x00000484D97DB000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.88,
+        "ptr": "0x00000484E351F000",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 1.79,
+        "ptr": "0x00000484E351D800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.72,
+        "ptr": "0x00000484D97DB000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.88,
+        "ptr": "0x00000484E351F000",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 1.79,
+        "ptr": "0x00000484E351D800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.72,
+        "ptr": "0x00000484D97DB000",
+        "num_active": 0
+       }
+      ],
+      "particles/msg_fx/msg_block.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484E3519C00",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484E3519C00",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484E3519C00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000484E3519C00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000484E3519C00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000484E3519C00",
+        "num_active": 5
+       }
+      ],
+      "particles/units/heroes/hero_huskar/huskar_burning_spear_flame.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.17,
+        "ptr": "0x00000484D97DBC00",
+        "num_active": 13
+       },
+       {
+        "at": "s0",
+        "age": 0.17,
+        "ptr": "0x00000484D97DBC00",
+        "num_active": 13
+       },
+       {
+        "at": "s0",
+        "age": 0.17,
+        "ptr": "0x00000484D97DBC00",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000484D97DBC00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000484D97DBC00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000484D97DBC00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 0.75,
+        "ptr": "0x00000484E351E400",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 1.68,
+        "ptr": "0x00000484D97DBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.75,
+        "ptr": "0x00000484E351E400",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 1.68,
+        "ptr": "0x00000484D97DBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.75,
+        "ptr": "0x00000484E351E400",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 1.68,
+        "ptr": "0x00000484D97DBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.88,
+        "ptr": "0x00000484E351A800",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 1.79,
+        "ptr": "0x00000484E351E400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.72,
+        "ptr": "0x00000484D97DBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.88,
+        "ptr": "0x00000484E351A800",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 1.79,
+        "ptr": "0x00000484E351E400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.72,
+        "ptr": "0x00000484D97DBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.88,
+        "ptr": "0x00000484E351A800",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 1.79,
+        "ptr": "0x00000484E351E400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.72,
+        "ptr": "0x00000484D97DBC00",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484E351E400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484E351E400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484E351E400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.74,
+        "ptr": "0x00000484D9744400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.74,
+        "ptr": "0x00000484D9744400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.74,
+        "ptr": "0x00000484D9744400",
+        "num_active": 0
+       }
+      ],
+      "particles/status_fx/status_effect_life_stealer_open_wounds.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484E3513C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484E3513C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484E3513C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000484E3513C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000484E3513C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000484E3513C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.54,
+        "ptr": "0x00000484E3513C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.54,
+        "ptr": "0x00000484E3513C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.54,
+        "ptr": "0x00000484E3513C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000484E3513C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000484E3513C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000484E3513C00",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_huskar/huskar_burning_spear_debuff.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484E351B400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484E351B400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484E351B400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000484E351B400",
+        "num_active": 87
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000484E351B400",
+        "num_active": 87
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000484E351B400",
+        "num_active": 87
+       },
+       {
+        "at": "s2",
+        "age": 1.54,
+        "ptr": "0x00000484E351B400",
+        "num_active": 97
+       },
+       {
+        "at": "s2",
+        "age": 1.54,
+        "ptr": "0x00000484E351B400",
+        "num_active": 97
+       },
+       {
+        "at": "s2",
+        "age": 1.54,
+        "ptr": "0x00000484E351B400",
+        "num_active": 97
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000484E351B400",
+        "num_active": 96
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000484E351B400",
+        "num_active": 96
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000484E351B400",
+        "num_active": 96
+       }
+      ],
+      "particles/units/heroes/hero_huskar/huskar_burning_spear_trail.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.17,
+        "ptr": "0x00000484D97DE000",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.17,
+        "ptr": "0x00000484D97DE000",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.17,
+        "ptr": "0x00000484D97DE000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000484D97DE000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000484D97DE000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000484D97DE000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.75,
+        "ptr": "0x00000484E3512400",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.68,
+        "ptr": "0x00000484D97DE000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.75,
+        "ptr": "0x00000484E3512400",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.68,
+        "ptr": "0x00000484D97DE000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.75,
+        "ptr": "0x00000484E3512400",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.68,
+        "ptr": "0x00000484D97DE000",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.88,
+        "ptr": "0x000004849B00D800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 1.79,
+        "ptr": "0x00000484E3512400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.72,
+        "ptr": "0x00000484D97DE000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.88,
+        "ptr": "0x000004849B00D800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 1.79,
+        "ptr": "0x00000484E3512400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.72,
+        "ptr": "0x00000484D97DE000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.88,
+        "ptr": "0x000004849B00D800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 1.79,
+        "ptr": "0x00000484E3512400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.72,
+        "ptr": "0x00000484D97DE000",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_huskar/huskar_burning_spear.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.17,
+        "ptr": "0x00000484D97DA400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.17,
+        "ptr": "0x00000484D97DA400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.17,
+        "ptr": "0x00000484D97DA400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000484D97DA400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000484D97DA400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000484D97DA400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.75,
+        "ptr": "0x00000484E351CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.68,
+        "ptr": "0x00000484D97DA400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.75,
+        "ptr": "0x00000484E351CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.68,
+        "ptr": "0x00000484D97DA400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.75,
+        "ptr": "0x00000484E351CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.68,
+        "ptr": "0x00000484D97DA400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.88,
+        "ptr": "0x00000484D9742000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.79,
+        "ptr": "0x00000484E351CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.72,
+        "ptr": "0x00000484D97DA400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.88,
+        "ptr": "0x00000484D9742000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.79,
+        "ptr": "0x00000484E351CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.72,
+        "ptr": "0x00000484D97DA400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.88,
+        "ptr": "0x00000484D9742000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.79,
+        "ptr": "0x00000484E351CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.72,
+        "ptr": "0x00000484D97DA400",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/autocasting_child_embers.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000484D97D8000",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000484D97D8000",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000484D97D8000",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.96,
+        "ptr": "0x00000484D97D8000",
+        "num_active": 17
+       },
+       {
+        "at": "s1",
+        "age": 0.96,
+        "ptr": "0x00000484D97D8000",
+        "num_active": 17
+       },
+       {
+        "at": "s1",
+        "age": 0.96,
+        "ptr": "0x00000484D97D8000",
+        "num_active": 17
+       },
+       {
+        "at": "s2",
+        "age": 1.78,
+        "ptr": "0x00000484D97D8000",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": 1.78,
+        "ptr": "0x00000484D97D8000",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": 1.78,
+        "ptr": "0x00000484D97D8000",
+        "num_active": 13
+       },
+       {
+        "at": "s3",
+        "age": 2.81,
+        "ptr": "0x00000484D97D8000",
+        "num_active": 14
+       },
+       {
+        "at": "s3",
+        "age": 2.81,
+        "ptr": "0x00000484D97D8000",
+        "num_active": 14
+       },
+       {
+        "at": "s3",
+        "age": 2.81,
+        "ptr": "0x00000484D97D8000",
+        "num_active": 14
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484E351D800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484E351D800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484E351D800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.74,
+        "ptr": "0x00000484D9745000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.74,
+        "ptr": "0x00000484D9745000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.74,
+        "ptr": "0x00000484D9745000",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484E351A800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484E351A800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484E351A800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.74,
+        "ptr": "0x00000484D9743800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.74,
+        "ptr": "0x00000484D9743800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.74,
+        "ptr": "0x00000484D9743800",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_huskar/huskar_burning_spear_debuff_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484E3516C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484E3516C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484E3516C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000484E3516C00",
+        "num_active": 23
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000484E3516C00",
+        "num_active": 23
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000484E3516C00",
+        "num_active": 23
+       },
+       {
+        "at": "s2",
+        "age": 1.54,
+        "ptr": "0x00000484E3516C00",
+        "num_active": 49
+       },
+       {
+        "at": "s2",
+        "age": 1.54,
+        "ptr": "0x00000484E3516C00",
+        "num_active": 49
+       },
+       {
+        "at": "s2",
+        "age": 1.54,
+        "ptr": "0x00000484E3516C00",
+        "num_active": 49
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000484E3516C00",
+        "num_active": 77
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000484E3516C00",
+        "num_active": 77
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000484E3516C00",
+        "num_active": 77
+       }
+      ],
+      "particles/units/heroes/hero_huskar/huskar_burning_spear_debuff_light.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484E3514800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484E3514800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484E3514800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000484E3514800",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000484E3514800",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000484E3514800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.54,
+        "ptr": "0x00000484E3514800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.54,
+        "ptr": "0x00000484E3514800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.54,
+        "ptr": "0x00000484E3514800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000484E3514800",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000484E3514800",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000484E3514800",
+        "num_active": 6
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484E351CC00",
+        "num_active": 9
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484E351CC00",
+        "num_active": 9
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484E351CC00",
+        "num_active": 9
+       },
+       {
+        "at": "s3",
+        "age": 0.74,
+        "ptr": "0x00000484D9745C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.74,
+        "ptr": "0x00000484D9745C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.74,
+        "ptr": "0x00000484D9745C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_huskar/huskar_burning_spear_launchb.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.17,
+        "ptr": "0x00000484D97DD400",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.17,
+        "ptr": "0x00000484D97DD400",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.17,
+        "ptr": "0x00000484D97DD400",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000484D97DD400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000484D97DD400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000484D97DD400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.75,
+        "ptr": "0x00000484E3515400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.68,
+        "ptr": "0x00000484D97DD400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.75,
+        "ptr": "0x00000484E3515400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.68,
+        "ptr": "0x00000484D97DD400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.75,
+        "ptr": "0x00000484E3515400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.68,
+        "ptr": "0x00000484D97DD400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.88,
+        "ptr": "0x00000484E3516000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.79,
+        "ptr": "0x00000484E3515400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.72,
+        "ptr": "0x00000484D97DD400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.88,
+        "ptr": "0x00000484E3516000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.79,
+        "ptr": "0x00000484E3515400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.72,
+        "ptr": "0x00000484D97DD400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.88,
+        "ptr": "0x00000484E3516000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.79,
+        "ptr": "0x00000484E3515400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.72,
+        "ptr": "0x00000484D97DD400",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/autocasting_child.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000484D97D7400",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000484D97D7400",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000484D97D7400",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.96,
+        "ptr": "0x00000484D97D7400",
+        "num_active": 23
+       },
+       {
+        "at": "s1",
+        "age": 0.96,
+        "ptr": "0x00000484D97D7400",
+        "num_active": 23
+       },
+       {
+        "at": "s1",
+        "age": 0.96,
+        "ptr": "0x00000484D97D7400",
+        "num_active": 23
+       },
+       {
+        "at": "s2",
+        "age": 1.78,
+        "ptr": "0x00000484D97D7400",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 1.78,
+        "ptr": "0x00000484D97D7400",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 1.78,
+        "ptr": "0x00000484D97D7400",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 2.81,
+        "ptr": "0x00000484D97D7400",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 2.81,
+        "ptr": "0x00000484D97D7400",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 2.81,
+        "ptr": "0x00000484D97D7400",
+        "num_active": 24
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_incoming.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.16,
+        "ptr": "0x00000484D97D8C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.16,
+        "ptr": "0x00000484D97D8C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.16,
+        "ptr": "0x00000484D97D8C00",
+        "num_active": 2
+       }
+      ],
+      "particles/ui/hud/autocasting_square.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000484D97D6800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000484D97D6800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000484D97D6800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.96,
+        "ptr": "0x00000484D97D6800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.96,
+        "ptr": "0x00000484D97D6800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.96,
+        "ptr": "0x00000484D97D6800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.78,
+        "ptr": "0x00000484D97D6800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.78,
+        "ptr": "0x00000484D97D6800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.78,
+        "ptr": "0x00000484D97D6800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.81,
+        "ptr": "0x00000484D97D6800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.81,
+        "ptr": "0x00000484D97D6800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.81,
+        "ptr": "0x00000484D97D6800",
+        "num_active": 0
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484E351C000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.16,
+        "ptr": "0x00000484D97D9800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484E351C000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.16,
+        "ptr": "0x00000484D97D9800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484E351C000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.16,
+        "ptr": "0x00000484D97D9800",
+        "num_active": 2
+       }
+      ],
+      "particles/generic_gameplay/damage_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484E3515400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484E3515400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484E3515400",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_huskar/huskar_burning_spear_trail_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.17,
+        "ptr": "0x000004850A3C0C00",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.17,
+        "ptr": "0x00000484D97DEC00",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.17,
+        "ptr": "0x000004850A3C0C00",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.17,
+        "ptr": "0x00000484D97DEC00",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.17,
+        "ptr": "0x000004850A3C0C00",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.17,
+        "ptr": "0x00000484D97DEC00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x000004850A3C0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000484D97DEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x000004850A3C0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000484D97DEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x000004850A3C0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000484D97DEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.75,
+        "ptr": "0x000004850A3C0000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.75,
+        "ptr": "0x000004850A3EF400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.68,
+        "ptr": "0x000004850A3C0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.68,
+        "ptr": "0x00000484D97DEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.75,
+        "ptr": "0x000004850A3C0000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.75,
+        "ptr": "0x000004850A3EF400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.68,
+        "ptr": "0x000004850A3C0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.68,
+        "ptr": "0x00000484D97DEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.75,
+        "ptr": "0x000004850A3C0000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.75,
+        "ptr": "0x000004850A3EF400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.68,
+        "ptr": "0x000004850A3C0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.68,
+        "ptr": "0x00000484D97DEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.88,
+        "ptr": "0x000004849B00F000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.88,
+        "ptr": "0x000004849B00E400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.79,
+        "ptr": "0x000004850A3C0000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.79,
+        "ptr": "0x000004850A3EF400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.72,
+        "ptr": "0x000004850A3C0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.72,
+        "ptr": "0x00000484D97DEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.88,
+        "ptr": "0x000004849B00F000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.88,
+        "ptr": "0x000004849B00E400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.79,
+        "ptr": "0x000004850A3C0000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.79,
+        "ptr": "0x000004850A3EF400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.72,
+        "ptr": "0x000004850A3C0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.72,
+        "ptr": "0x00000484D97DEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.88,
+        "ptr": "0x000004849B00F000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.88,
+        "ptr": "0x000004849B00E400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.79,
+        "ptr": "0x000004850A3C0000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.79,
+        "ptr": "0x000004850A3EF400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.72,
+        "ptr": "0x000004850A3C0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.72,
+        "ptr": "0x00000484D97DEC00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_huskar/huskar_burning_spear_debuff_c.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484E3518400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484E3518400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484E3518400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000484E3518400",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000484E3518400",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000484E3518400",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.54,
+        "ptr": "0x00000484E3518400",
+        "num_active": 26
+       },
+       {
+        "at": "s2",
+        "age": 1.54,
+        "ptr": "0x00000484E3518400",
+        "num_active": 26
+       },
+       {
+        "at": "s2",
+        "age": 1.54,
+        "ptr": "0x00000484E3518400",
+        "num_active": 26
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000484E3518400",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000484E3518400",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000484E3518400",
+        "num_active": 24
+       }
+      ],
+      "particles/generic_gameplay/generic_lifesteal.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484E3516000",
+        "num_active": 48
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484E3516000",
+        "num_active": 48
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484E3516000",
+        "num_active": 48
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000484E3516000",
+        "num_active": 48
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000484E3516000",
+        "num_active": 48
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000484E3516000",
+        "num_active": 48
+       },
+       {
+        "at": "s2",
+        "age": 0.61,
+        "ptr": "0x00000484D9741400",
+        "num_active": 48
+       },
+       {
+        "at": "s2",
+        "age": 0.61,
+        "ptr": "0x00000484D9741400",
+        "num_active": 48
+       },
+       {
+        "at": "s2",
+        "age": 0.61,
+        "ptr": "0x00000484D9741400",
+        "num_active": 48
+       },
+       {
+        "at": "s3",
+        "age": 0.74,
+        "ptr": "0x00000484D9747400",
+        "num_active": 48
+       },
+       {
+        "at": "s3",
+        "age": 0.74,
+        "ptr": "0x00000484D9747400",
+        "num_active": 48
+       },
+       {
+        "at": "s3",
+        "age": 0.74,
+        "ptr": "0x00000484D9747400",
+        "num_active": 48
+       }
+      ],
+      "particles/units/heroes/hero_huskar/huskar_burning_spear_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.17,
+        "ptr": "0x00000484D97DC800",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.17,
+        "ptr": "0x00000484D97DC800",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.17,
+        "ptr": "0x00000484D97DC800",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000484D97DC800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000484D97DC800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000484D97DC800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.75,
+        "ptr": "0x00000484E351C000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.68,
+        "ptr": "0x00000484D97DC800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.75,
+        "ptr": "0x00000484E351C000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.68,
+        "ptr": "0x00000484D97DC800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.75,
+        "ptr": "0x00000484E351C000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.68,
+        "ptr": "0x00000484D97DC800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.88,
+        "ptr": "0x00000484E3519C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.79,
+        "ptr": "0x00000484E351C000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.72,
+        "ptr": "0x00000484D97DC800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.88,
+        "ptr": "0x00000484E3519C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.79,
+        "ptr": "0x00000484E351C000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.72,
+        "ptr": "0x00000484D97DC800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.88,
+        "ptr": "0x00000484E3519C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.79,
+        "ptr": "0x00000484E351C000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.72,
+        "ptr": "0x00000484D97DC800",
+        "num_active": 0
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_174809.json"
+    }
+   },
+   "particles": [
+    "particles/generic_gameplay/damage_flash.vpcf",
+    "particles/generic_gameplay/generic_hit_blood.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+    "particles/generic_gameplay/generic_lifesteal.vpcf",
+    "particles/msg_fx/msg_block.vpcf",
+    "particles/msg_fx/msg_damage_numbers_incoming.vpcf",
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/status_fx/status_effect_life_stealer_open_wounds.vpcf",
+    "particles/ui/hud/autocasting_child.vpcf",
+    "particles/ui/hud/autocasting_child_embers.vpcf",
+    "particles/ui/hud/autocasting_square.vpcf",
+    "particles/units/heroes/hero_huskar/huskar_burning_spear.vpcf",
+    "particles/units/heroes/hero_huskar/huskar_burning_spear_debuff.vpcf",
+    "particles/units/heroes/hero_huskar/huskar_burning_spear_debuff_b.vpcf",
+    "particles/units/heroes/hero_huskar/huskar_burning_spear_debuff_c.vpcf",
+    "particles/units/heroes/hero_huskar/huskar_burning_spear_debuff_light.vpcf",
+    "particles/units/heroes/hero_huskar/huskar_burning_spear_flame.vpcf",
+    "particles/units/heroes/hero_huskar/huskar_burning_spear_glow.vpcf",
+    "particles/units/heroes/hero_huskar/huskar_burning_spear_launch.vpcf",
+    "particles/units/heroes/hero_huskar/huskar_burning_spear_launchb.vpcf",
+    "particles/units/heroes/hero_huskar/huskar_burning_spear_trail.vpcf",
+    "particles/units/heroes/hero_huskar/huskar_burning_spear_trail_b.vpcf"
+   ]
+  },
+  "both": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/generic_gameplay/generic_hit_blood.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+      "particles/generic_gameplay/generic_lifesteal.vpcf",
+      "particles/msg_fx/msg_damage_numbers_incoming.vpcf",
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+      "particles/ui/hud/aghs_status_shard_start.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+      "particles/units/heroes/hero_huskar/huskar_burning_spear.vpcf",
+      "particles/units/heroes/hero_huskar/huskar_burning_spear_flame.vpcf",
+      "particles/units/heroes/hero_huskar/huskar_burning_spear_glow.vpcf",
+      "particles/units/heroes/hero_huskar/huskar_burning_spear_launch.vpcf",
+      "particles/units/heroes/hero_huskar/huskar_burning_spear_launchb.vpcf",
+      "particles/units/heroes/hero_huskar/huskar_burning_spear_trail.vpcf",
+      "particles/units/heroes/hero_huskar/huskar_burning_spear_trail_b.vpcf"
+     ],
+     "particle_count": 19,
+     "occurrences": {
+      "particles/ui/hud/aghs_status_shard_start.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.95,
+        "ptr": "0x00000484D9997000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.95,
+        "ptr": "0x00000484D9997000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.95,
+        "ptr": "0x00000484D9997000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.53,
+        "ptr": "0x00000484D9997000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.53,
+        "ptr": "0x00000484D9997000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.53,
+        "ptr": "0x00000484D9997000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.17,
+        "ptr": "0x00000484D9997000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.17,
+        "ptr": "0x00000484D9997000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.17,
+        "ptr": "0x00000484D9997000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484D9997000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484D9997000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484D9997000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_huskar/huskar_burning_spear_launch.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000484D999C400",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000484D999C400",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000484D999C400",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000484D999C400",
+        "num_active": 14
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000484D999C400",
+        "num_active": 14
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000484D999C400",
+        "num_active": 14
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484D974D400",
+        "num_active": 29
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000484D999C400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484D974D400",
+        "num_active": 29
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000484D999C400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484D974D400",
+        "num_active": 29
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000484D999C400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x00000484E2D25800",
+        "num_active": 32
+       },
+       {
+        "at": "s3",
+        "age": 1.16,
+        "ptr": "0x00000484D974D400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.09,
+        "ptr": "0x00000484D999C400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x00000484E2D25800",
+        "num_active": 32
+       },
+       {
+        "at": "s3",
+        "age": 1.16,
+        "ptr": "0x00000484D974D400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.09,
+        "ptr": "0x00000484D999C400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x00000484E2D25800",
+        "num_active": 32
+       },
+       {
+        "at": "s3",
+        "age": 1.16,
+        "ptr": "0x00000484D974D400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.09,
+        "ptr": "0x00000484D999C400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_huskar/huskar_burning_spear_flame.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000484D999D000",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000484D999D000",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000484D999D000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000484D999D000",
+        "num_active": 14
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000484D999D000",
+        "num_active": 14
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000484D999D000",
+        "num_active": 14
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484D974BC00",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000484D999D000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484D974BC00",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000484D999D000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484D974BC00",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000484D999D000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x00000484E2D27000",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 1.16,
+        "ptr": "0x00000484D974BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.09,
+        "ptr": "0x00000484D999D000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x00000484E2D27000",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 1.16,
+        "ptr": "0x00000484D974BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.09,
+        "ptr": "0x00000484D999D000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x00000484E2D27000",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 1.16,
+        "ptr": "0x00000484D974BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.09,
+        "ptr": "0x00000484D999D000",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.95,
+        "ptr": "0x00000484D9999400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.95,
+        "ptr": "0x00000484D9999400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.95,
+        "ptr": "0x00000484D9999400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.53,
+        "ptr": "0x00000484D9999400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.53,
+        "ptr": "0x00000484D9999400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.53,
+        "ptr": "0x00000484D9999400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.17,
+        "ptr": "0x00000484D9999400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.17,
+        "ptr": "0x00000484D9999400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.17,
+        "ptr": "0x00000484D9999400",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484D9999400",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484D9999400",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484D9999400",
+        "num_active": 16
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.95,
+        "ptr": "0x00000484D9998800",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.95,
+        "ptr": "0x00000484D9998800",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.95,
+        "ptr": "0x00000484D9998800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.53,
+        "ptr": "0x00000484D9998800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.53,
+        "ptr": "0x00000484D9998800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.53,
+        "ptr": "0x00000484D9998800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.17,
+        "ptr": "0x00000484D9998800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.17,
+        "ptr": "0x00000484D9998800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.17,
+        "ptr": "0x00000484D9998800",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484D9998800",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484D9998800",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484D9998800",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_huskar/huskar_burning_spear_trail.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000484D999F400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000484D999F400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000484D999F400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000484D999F400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000484D999F400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000484D999F400",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484D9740800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000484D999F400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484D9740800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000484D999F400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484D9740800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000484D999F400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x00000484F652AC00",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 1.16,
+        "ptr": "0x00000484D9740800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.09,
+        "ptr": "0x00000484D999F400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x00000484F652AC00",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 1.16,
+        "ptr": "0x00000484D9740800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.09,
+        "ptr": "0x00000484D999F400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x00000484F652AC00",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 1.16,
+        "ptr": "0x00000484D9740800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.09,
+        "ptr": "0x00000484D999F400",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_huskar/huskar_burning_spear.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000484D999A000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000484D999A000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000484D999A000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000484D999A000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000484D999A000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000484D999A000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484D9746800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000484D999A000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484D9746800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000484D999A000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484D9746800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000484D999A000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x00000484E2D23400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.16,
+        "ptr": "0x00000484D9746800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.09,
+        "ptr": "0x00000484D999A000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x00000484E2D23400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.16,
+        "ptr": "0x00000484D9746800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.09,
+        "ptr": "0x00000484D999A000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x00000484E2D23400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.16,
+        "ptr": "0x00000484D9746800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.09,
+        "ptr": "0x00000484D999A000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_huskar/huskar_burning_spear_launchb.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000484D999E800",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000484D999E800",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000484D999E800",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000484D999E800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000484D999E800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000484D999E800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484D9749800",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000484D999E800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484D9749800",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000484D999E800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484D9749800",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000484D999E800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x00000484F6528800",
+        "num_active": 32
+       },
+       {
+        "at": "s3",
+        "age": 1.16,
+        "ptr": "0x00000484D9749800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.09,
+        "ptr": "0x00000484D999E800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x00000484F6528800",
+        "num_active": 32
+       },
+       {
+        "at": "s3",
+        "age": 1.16,
+        "ptr": "0x00000484D9749800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.09,
+        "ptr": "0x00000484D999E800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x00000484F6528800",
+        "num_active": 32
+       },
+       {
+        "at": "s3",
+        "age": 1.16,
+        "ptr": "0x00000484D9749800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.09,
+        "ptr": "0x00000484D999E800",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_acquired.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.95,
+        "ptr": "0x00000484D9996400",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.95,
+        "ptr": "0x00000484D9996400",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.95,
+        "ptr": "0x00000484D9996400",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 1.53,
+        "ptr": "0x00000484D9996400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.53,
+        "ptr": "0x00000484D9996400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.53,
+        "ptr": "0x00000484D9996400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 2.17,
+        "ptr": "0x00000484D9996400",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 2.17,
+        "ptr": "0x00000484D9996400",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 2.17,
+        "ptr": "0x00000484D9996400",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484D9996400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484D9996400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484D9996400",
+        "num_active": 0
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_incoming.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000484D999AC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000484D999AC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000484D999AC00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.37,
+        "ptr": "0x00000484D9745000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.37,
+        "ptr": "0x00000484D9745000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.37,
+        "ptr": "0x00000484D9745000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.22,
+        "ptr": "0x00000484E2D22800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.22,
+        "ptr": "0x00000484E2D22800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.22,
+        "ptr": "0x00000484E2D22800",
+        "num_active": 2
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.95,
+        "ptr": "0x00000484D9997C00",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.95,
+        "ptr": "0x00000484D9997C00",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.95,
+        "ptr": "0x00000484D9997C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.53,
+        "ptr": "0x00000484D9997C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.53,
+        "ptr": "0x00000484D9997C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.53,
+        "ptr": "0x00000484D9997C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.17,
+        "ptr": "0x00000484D9997C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.17,
+        "ptr": "0x00000484D9997C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.17,
+        "ptr": "0x00000484D9997C00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484D9997C00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484D9997C00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484D9997C00",
+        "num_active": 16
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000484D999B800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000484D999B800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000484D999B800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.46,
+        "ptr": "0x00000484D974BC00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.46,
+        "ptr": "0x00000484D974BC00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.46,
+        "ptr": "0x00000484D974BC00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.1,
+        "ptr": "0x00000484E2D23400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.24,
+        "ptr": "0x00000484E2D27000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.37,
+        "ptr": "0x00000484D9748000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.1,
+        "ptr": "0x00000484E2D23400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.24,
+        "ptr": "0x00000484E2D27000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.37,
+        "ptr": "0x00000484D9748000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.1,
+        "ptr": "0x00000484E2D23400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.24,
+        "ptr": "0x00000484E2D27000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.37,
+        "ptr": "0x00000484D9748000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.15,
+        "ptr": "0x00000484F6527000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.22,
+        "ptr": "0x00000484E2D24000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.15,
+        "ptr": "0x00000484F6527000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.22,
+        "ptr": "0x00000484E2D24000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.15,
+        "ptr": "0x00000484F6527000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.22,
+        "ptr": "0x00000484E2D24000",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_huskar/huskar_burning_spear_trail_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000484F652F400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000484F652D000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000484F652F400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000484F652D000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000484F652F400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000484F652D000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000484F652F400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000484F652D000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000484F652F400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000484F652D000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000484F652F400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000484F652D000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x000004850A381C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x000004850A38F400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000484F652F400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000484F652D000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x000004850A381C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x000004850A38F400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000484F652F400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000484F652D000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x000004850A381C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x000004850A38F400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000484F652F400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000484F652D000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x00000484F652A000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x00000484F652B800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.16,
+        "ptr": "0x000004850A381C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.16,
+        "ptr": "0x000004850A38F400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.09,
+        "ptr": "0x00000484F652F400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.09,
+        "ptr": "0x00000484F652D000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x00000484F652A000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x00000484F652B800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.16,
+        "ptr": "0x000004850A381C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.16,
+        "ptr": "0x000004850A38F400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.09,
+        "ptr": "0x00000484F652F400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.09,
+        "ptr": "0x00000484F652D000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x00000484F652A000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x00000484F652B800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.16,
+        "ptr": "0x000004850A381C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.16,
+        "ptr": "0x000004850A38F400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.09,
+        "ptr": "0x00000484F652F400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.09,
+        "ptr": "0x00000484F652D000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_huskar/huskar_burning_spear_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000484D999DC00",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000484D999DC00",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000484D999DC00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000484D999DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000484D999DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000484D999DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484D9742000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000484D999DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484D9742000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000484D999DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484D9742000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000484D999DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x00000484E2D21C00",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 1.16,
+        "ptr": "0x00000484D9742000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.09,
+        "ptr": "0x00000484D999DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x00000484E2D21C00",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 1.16,
+        "ptr": "0x00000484D9742000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.09,
+        "ptr": "0x00000484D999DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x00000484E2D21C00",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 1.16,
+        "ptr": "0x00000484D9742000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.09,
+        "ptr": "0x00000484D999DC00",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000484F652A000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000484F652A000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000484F652A000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.24,
+        "ptr": "0x00000484D97DEC00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.24,
+        "ptr": "0x00000484D97DEC00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.24,
+        "ptr": "0x00000484D97DEC00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.15,
+        "ptr": "0x00000484F6523400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.15,
+        "ptr": "0x00000484F6523400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.15,
+        "ptr": "0x00000484F6523400",
+        "num_active": 2
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000484F652B800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000484F652B800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000484F652B800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.24,
+        "ptr": "0x00000484D97D9800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.24,
+        "ptr": "0x00000484D97D9800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.24,
+        "ptr": "0x00000484D97D9800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.15,
+        "ptr": "0x00000484F6524000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.15,
+        "ptr": "0x00000484F6524000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.15,
+        "ptr": "0x00000484F6524000",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000484F6528800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000484F6528800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000484F6528800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.24,
+        "ptr": "0x000004849AFC4000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.24,
+        "ptr": "0x000004849AFC4000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.24,
+        "ptr": "0x000004849AFC4000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.15,
+        "ptr": "0x00000484F6529400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.15,
+        "ptr": "0x00000484F6529400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.15,
+        "ptr": "0x00000484F6529400",
+        "num_active": 1
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000484F652AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000484F652AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000484F652AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.24,
+        "ptr": "0x00000484E2D25800",
+        "num_active": 15
+       },
+       {
+        "at": "s2",
+        "age": 0.24,
+        "ptr": "0x00000484E2D25800",
+        "num_active": 15
+       },
+       {
+        "at": "s2",
+        "age": 0.24,
+        "ptr": "0x00000484E2D25800",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 0.15,
+        "ptr": "0x00000484F6527C00",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 0.15,
+        "ptr": "0x00000484F6527C00",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 0.15,
+        "ptr": "0x00000484F6527C00",
+        "num_active": 15
+       }
+      ],
+      "particles/generic_gameplay/generic_lifesteal.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000484D9744400",
+        "num_active": 48
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000484D9744400",
+        "num_active": 48
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000484D9744400",
+        "num_active": 48
+       },
+       {
+        "at": "s2",
+        "age": 0.24,
+        "ptr": "0x00000484E2D21000",
+        "num_active": 48
+       },
+       {
+        "at": "s2",
+        "age": 0.24,
+        "ptr": "0x00000484E2D21000",
+        "num_active": 48
+       },
+       {
+        "at": "s2",
+        "age": 0.24,
+        "ptr": "0x00000484E2D21000",
+        "num_active": 48
+       },
+       {
+        "at": "s3",
+        "age": 0.15,
+        "ptr": "0x00000484F6526400",
+        "num_active": 48
+       },
+       {
+        "at": "s3",
+        "age": 0.15,
+        "ptr": "0x00000484F6526400",
+        "num_active": 48
+       },
+       {
+        "at": "s3",
+        "age": 0.15,
+        "ptr": "0x00000484F6526400",
+        "num_active": 48
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_174809.json"
+    }
+   },
+   "particles": [
+    "particles/generic_gameplay/generic_hit_blood.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+    "particles/generic_gameplay/generic_lifesteal.vpcf",
+    "particles/msg_fx/msg_damage_numbers_incoming.vpcf",
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+    "particles/ui/hud/aghs_status_shard_start.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+    "particles/units/heroes/hero_huskar/huskar_burning_spear.vpcf",
+    "particles/units/heroes/hero_huskar/huskar_burning_spear_flame.vpcf",
+    "particles/units/heroes/hero_huskar/huskar_burning_spear_glow.vpcf",
+    "particles/units/heroes/hero_huskar/huskar_burning_spear_launch.vpcf",
+    "particles/units/heroes/hero_huskar/huskar_burning_spear_launchb.vpcf",
+    "particles/units/heroes/hero_huskar/huskar_burning_spear_trail.vpcf",
+    "particles/units/heroes/hero_huskar/huskar_burning_spear_trail_b.vpcf"
+   ]
+  }
+ }
+}

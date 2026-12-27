@@ -1,0 +1,4865 @@
+{
+ "hero": "npc_dota_hero_arc_warden",
+ "ability": "arc_warden_magnetic_field",
+ "generated_at": "2026-12-27T17:29:28",
+ "source_probes": [
+  "logs\\probe_20261227_172843.json"
+ ],
+ "particle_count": 50,
+ "particles": [
+  "particles/generic_gameplay/generic_hit_blood.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+  "particles/msg_fx/msg_block.vpcf",
+  "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+  "particles/msg_fx/msg_miss.vpcf",
+  "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+  "particles/ui/hud/aghs_status_shard_start.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+  "particles/units/heroes/hero_arc_warden/arc_warden_base_attack.vpcf",
+  "particles/units/heroes/hero_arc_warden/arc_warden_base_attack_core.vpcf",
+  "particles/units/heroes/hero_arc_warden/arc_warden_base_attack_core_glow.vpcf",
+  "particles/units/heroes/hero_arc_warden/arc_warden_base_attack_core_glow_trail.vpcf",
+  "particles/units/heroes/hero_arc_warden/arc_warden_base_attack_energy.vpcf",
+  "particles/units/heroes/hero_arc_warden/arc_warden_base_attack_fire.vpcf",
+  "particles/units/heroes/hero_arc_warden/arc_warden_base_attack_flash.vpcf",
+  "particles/units/heroes/hero_arc_warden/arc_warden_base_attack_hit.vpcf",
+  "particles/units/heroes/hero_arc_warden/arc_warden_base_attack_hit_glow.vpcf",
+  "particles/units/heroes/hero_arc_warden/arc_warden_base_attack_hit_ring.vpcf",
+  "particles/units/heroes/hero_arc_warden/arc_warden_base_attack_rings.vpcf",
+  "particles/units/heroes/hero_arc_warden/arc_warden_base_attack_trail_glow.vpcf",
+  "particles/units/heroes/hero_arc_warden/arc_warden_magnetic.vpcf",
+  "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast.vpcf",
+  "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast_hit.vpcf",
+  "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast_hit_glow.vpcf",
+  "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast_hit_ring.vpcf",
+  "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast_l.vpcf",
+  "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast_l_core.vpcf",
+  "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast_r.vpcf",
+  "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast_r_core.vpcf",
+  "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cracks.vpcf",
+  "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_edgeroll.vpcf",
+  "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_elec.vpcf",
+  "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_ember.vpcf",
+  "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_energy.vpcf",
+  "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_glow.vpcf",
+  "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_ground.vpcf",
+  "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_light.vpcf",
+  "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_mist.vpcf",
+  "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_ring.vpcf",
+  "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_start.vpcf",
+  "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_start_dust_hit.vpcf",
+  "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_start_dust_hit_ring.vpcf",
+  "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_start_dust_hit_shock.vpcf",
+  "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_warp.vpcf",
+  "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_warp_b.vpcf",
+  "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_warp_sprite.vpcf"
+ ],
+ "modes": {
+  "base": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast_hit.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast_hit_glow.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast_hit_ring.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast_l.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast_l_core.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast_r.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast_r_core.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cracks.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_edgeroll.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_elec.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_ember.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_energy.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_glow.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_ground.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_light.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_mist.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_ring.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_start.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_start_dust_hit.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_start_dust_hit_ring.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_start_dust_hit_shock.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_warp.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_warp_b.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_warp_sprite.vpcf"
+     ],
+     "particle_count": 26,
+     "occurrences": {
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_mist.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC05000",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC05000",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC05000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC05000",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC05000",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC05000",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC05000",
+        "num_active": 52
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC05000",
+        "num_active": 52
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC05000",
+        "num_active": 52
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC05000",
+        "num_active": 53
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC05000",
+        "num_active": 53
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC05000",
+        "num_active": 53
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_ring.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC04400",
+        "num_active": 33
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC04400",
+        "num_active": 33
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC04400",
+        "num_active": 33
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC04400",
+        "num_active": 33
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC04400",
+        "num_active": 33
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC04400",
+        "num_active": 33
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC04400",
+        "num_active": 33
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC04400",
+        "num_active": 33
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC04400",
+        "num_active": 33
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC04400",
+        "num_active": 33
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC04400",
+        "num_active": 33
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC04400",
+        "num_active": 33
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_start.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC0BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC0BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC0BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC0BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC0BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC0BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC0BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC0BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC0BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC0BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC0BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC0BC00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC02C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC02C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC02C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC02C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC02C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC02C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC02C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC02C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC02C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC02C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC02C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC02C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast_l.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329ACE70000",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329ACE70000",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329ACE70000",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329ACE70000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329ACE70000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329ACE70000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329ACE70000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329ACE70000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329ACE70000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_ground.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC03800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC03800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC03800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC03800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC03800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC03800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC03800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC03800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC03800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC03800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC03800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC03800",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_start_dust_hit.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC0C800",
+        "num_active": 30
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC0C800",
+        "num_active": 30
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC0C800",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC0C800",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC0C800",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC0C800",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC0C800",
+        "num_active": 26
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC0C800",
+        "num_active": 26
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC0C800",
+        "num_active": 26
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC0C800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC0C800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC0C800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast_hit.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329ACE73000",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329ACE73000",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329ACE73000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329ACE73000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329ACE73000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329ACE73000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329ACE73000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329ACE73000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329ACE73000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast_hit_ring.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329ACE73C00",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329ACE73C00",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329ACE73C00",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329ACE73C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329ACE73C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329ACE73C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329ACE73C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329ACE73C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329ACE73C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC05C00",
+        "num_active": 64
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC05C00",
+        "num_active": 64
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC05C00",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC05C00",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC05C00",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC05C00",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC05C00",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC05C00",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC05C00",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC05C00",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC05C00",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC05C00",
+        "num_active": 64
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast_r_core.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329ACE72400",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329ACE72400",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329ACE72400",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329ACE72400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329ACE72400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329ACE72400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329ACE72400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329ACE72400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329ACE72400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast_hit_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329ACE74800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329ACE74800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329ACE74800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329ACE74800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329ACE74800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329ACE74800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329ACE74800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329ACE74800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329ACE74800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_start_dust_hit_shock.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC0E000",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC0E000",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC0E000",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC0E000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC0E000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC0E000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC0E000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC0E000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC0E000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC0E000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC0E000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC0E000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_warp_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC0EC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC0EC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC0EC00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC0EC00",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC0EC00",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC0EC00",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC0EC00",
+        "num_active": 38
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC0EC00",
+        "num_active": 38
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC0EC00",
+        "num_active": 38
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC0EC00",
+        "num_active": 61
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC0EC00",
+        "num_active": 61
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC0EC00",
+        "num_active": 61
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_light.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC0A400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC0A400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC0A400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC0A400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC0A400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC0A400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC0A400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC0A400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC0A400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC0A400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC0A400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC0A400",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_warp.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC09800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC09800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC09800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC09800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC09800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC09800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC09800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC09800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC09800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC09800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC09800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC09800",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast_l_core.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329ACE70C00",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329ACE70C00",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329ACE70C00",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329ACE70C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329ACE70C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329ACE70C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329ACE70C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329ACE70C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329ACE70C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_energy.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC08000",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC08000",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC08000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC08000",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC08000",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC08000",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC08000",
+        "num_active": 34
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC08000",
+        "num_active": 34
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC08000",
+        "num_active": 34
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC08000",
+        "num_active": 35
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC08000",
+        "num_active": 35
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC08000",
+        "num_active": 35
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast_r.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329ACE71800",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329ACE71800",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329ACE71800",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329ACE71800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329ACE71800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329ACE71800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329ACE71800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329ACE71800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329ACE71800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cracks.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC06800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC06800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC06800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC06800",
+        "num_active": 14
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC06800",
+        "num_active": 14
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC06800",
+        "num_active": 14
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC06800",
+        "num_active": 31
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC06800",
+        "num_active": 31
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC06800",
+        "num_active": 31
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC06800",
+        "num_active": 38
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC06800",
+        "num_active": 38
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC06800",
+        "num_active": 38
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329A3CA0800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329A3CA0800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329A3CA0800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329A3CA0800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329A3CA0800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329A3CA0800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329A3CA0800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329A3CA0800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329A3CA0800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_ember.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329ACE75400",
+        "num_active": 64
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329ACE75400",
+        "num_active": 64
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329ACE75400",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329ACE75400",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329ACE75400",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329ACE75400",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329ACE75400",
+        "num_active": 46
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329ACE75400",
+        "num_active": 46
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329ACE75400",
+        "num_active": 46
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_warp_sprite.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC0B000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC0B000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC0B000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC0B000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC0B000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC0B000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC0B000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC0B000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC0B000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC0B000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC0B000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC0B000",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_elec.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC07400",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC07400",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC07400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC07400",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC07400",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC07400",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC07400",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC07400",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC07400",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC07400",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC07400",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC07400",
+        "num_active": 10
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_start_dust_hit_ring.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC0D400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC0D400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC0D400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC0D400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC0D400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC0D400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC0D400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC0D400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC0D400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC0D400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC0D400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC0D400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_edgeroll.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC08C00",
+        "num_active": 64
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC08C00",
+        "num_active": 64
+       },
+       {
+        "at": "s0",
+        "age": 0.09,
+        "ptr": "0x00000329AAC08C00",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC08C00",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC08C00",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329AAC08C00",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC08C00",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC08C00",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.55,
+        "ptr": "0x00000329AAC08C00",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC08C00",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC08C00",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329AAC08C00",
+        "num_active": 64
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_172843.json"
+    }
+   },
+   "particles": [
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast_hit.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast_hit_glow.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast_hit_ring.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast_l.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast_l_core.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast_r.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast_r_core.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cracks.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_edgeroll.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_elec.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_ember.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_energy.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_glow.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_ground.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_light.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_mist.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_ring.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_start.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_start_dust_hit.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_start_dust_hit_ring.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_start_dust_hit_shock.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_warp.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_warp_b.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_warp_sprite.vpcf"
+   ]
+  },
+  "both": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/generic_gameplay/generic_hit_blood.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+      "particles/msg_fx/msg_block.vpcf",
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/msg_fx/msg_miss.vpcf",
+      "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+      "particles/ui/hud/aghs_status_shard_start.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_base_attack.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_base_attack_core.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_base_attack_core_glow.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_base_attack_core_glow_trail.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_base_attack_energy.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_base_attack_fire.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_base_attack_flash.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_base_attack_hit.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_base_attack_hit_glow.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_base_attack_hit_ring.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_base_attack_rings.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_base_attack_trail_glow.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast_hit.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast_hit_glow.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast_hit_ring.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast_l.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast_l_core.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast_r.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast_r_core.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cracks.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_edgeroll.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_elec.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_ember.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_energy.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_glow.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_ground.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_light.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_mist.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_ring.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_start.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_start_dust_hit.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_start_dust_hit_ring.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_start_dust_hit_shock.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_warp.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_warp_b.vpcf",
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_warp_sprite.vpcf"
+     ],
+     "particle_count": 50,
+     "occurrences": {
+      "particles/ui/hud/aghs_status_shard_start.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.0,
+        "ptr": "0x00000329ACE49000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 1.0,
+        "ptr": "0x00000329ACE49000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 1.0,
+        "ptr": "0x00000329ACE49000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329ACE49000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329ACE49000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329ACE49000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329ACE49000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329ACE49000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.99,
+        "ptr": "0x00000329ACE49000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.99,
+        "ptr": "0x00000329ACE49000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_base_attack_rings.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.68,
+        "ptr": "0x0000032A04BC4800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.68,
+        "ptr": "0x0000032A04BC4800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.68,
+        "ptr": "0x0000032A04BC4800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x0000032A04AF7C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x0000032A04AF7C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x0000032A04AF7C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.26,
+        "ptr": "0x0000032A04AF4C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x0000032A04BC7800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.26,
+        "ptr": "0x0000032A04AF4C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x0000032A04BC7800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.16,
+        "ptr": "0x0000032A04AFB800",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 0.56,
+        "ptr": "0x0000032A04BC7800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.16,
+        "ptr": "0x0000032A04AFB800",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 0.56,
+        "ptr": "0x0000032A04BC7800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_base_attack_trail_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.68,
+        "ptr": "0x0000032A04BCD800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.68,
+        "ptr": "0x0000032A04BCD800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.68,
+        "ptr": "0x0000032A04BCD800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x0000032A04AF7000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x0000032A04AF7000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x0000032A04AF7000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.26,
+        "ptr": "0x0000032A04AF7000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x0000032A04BC9C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.26,
+        "ptr": "0x0000032A04AF7000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x0000032A04BC9C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.16,
+        "ptr": "0x0000032A04AFA000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.56,
+        "ptr": "0x0000032A04BC6C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.16,
+        "ptr": "0x0000032A04AFA000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.56,
+        "ptr": "0x0000032A04BC6C00",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.5,
+        "ptr": "0x0000032A04BCB400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.5,
+        "ptr": "0x0000032A04BCB400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.5,
+        "ptr": "0x0000032A04BCB400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x0000032A04AFA000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x0000032A04AFA000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x0000032A04AFA000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.16,
+        "ptr": "0x0000032A04AF4000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x0000032A04BC6C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.16,
+        "ptr": "0x0000032A04AF4000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x0000032A04BC6C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.39,
+        "ptr": "0x0000032A04BC3C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.39,
+        "ptr": "0x0000032A04BC3C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_mist.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x0000032A04860000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x0000032A04860000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x0000032A04860000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x0000032A04860000",
+        "num_active": 17
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x0000032A04860000",
+        "num_active": 17
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x0000032A04860000",
+        "num_active": 17
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x0000032A04860000",
+        "num_active": 41
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x0000032A04860000",
+        "num_active": 41
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x0000032A04860000",
+        "num_active": 51
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x0000032A04860000",
+        "num_active": 51
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.0,
+        "ptr": "0x0000032A04BC8400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.0,
+        "ptr": "0x0000032A04BC8400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x0000032A04BC8400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x0000032A04BC8400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x0000032A04BC8400",
+        "num_active": 17
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x0000032A04BC8400",
+        "num_active": 17
+       },
+       {
+        "at": "s3",
+        "age": 2.99,
+        "ptr": "0x0000032A04BC8400",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.99,
+        "ptr": "0x0000032A04BC8400",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_ring.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329971D1C00",
+        "num_active": 33
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329971D1C00",
+        "num_active": 33
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329971D1C00",
+        "num_active": 33
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329971D1C00",
+        "num_active": 33
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329971D1C00",
+        "num_active": 33
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329971D1C00",
+        "num_active": 33
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329971D1C00",
+        "num_active": 33
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329971D1C00",
+        "num_active": 33
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_start.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329AAC0BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329AAC0BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329AAC0BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329AAC0BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329AAC0BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329AAC0BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AAC0BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AAC0BC00",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.0,
+        "ptr": "0x0000032A04BC9000",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.0,
+        "ptr": "0x0000032A04BC9000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x0000032A04BC9000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x0000032A04BC9000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x0000032A04BC9000",
+        "num_active": 17
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x0000032A04BC9000",
+        "num_active": 17
+       },
+       {
+        "at": "s3",
+        "age": 2.99,
+        "ptr": "0x0000032A04BC9000",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.99,
+        "ptr": "0x0000032A04BC9000",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_base_attack_hit_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.49,
+        "ptr": "0x0000032A04BCE400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.49,
+        "ptr": "0x0000032A04BCE400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x0000032A04AF6400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x0000032A04AF6400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x0000032A04AF7C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x0000032A04BC3C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x0000032A04AF7C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x0000032A04BC3C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.06,
+        "ptr": "0x0000032A04AF7C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.39,
+        "ptr": "0x0000032A04BC5400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.06,
+        "ptr": "0x0000032A04AF7C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.39,
+        "ptr": "0x0000032A04BC5400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x0000032A04A1E400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x0000032A04A1E400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x0000032A04A1E400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x0000032A04A1E400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x0000032A04A1E400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x0000032A04A1E400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x0000032A04A1E400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x0000032A04A1E400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast_l.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329AAC06800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329AAC06800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329AAC06800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329AAC06800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329AAC06800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329AAC06800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AAC06800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AAC06800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_ground.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x0000032A04A1F000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x0000032A04A1F000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x0000032A04A1F000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x0000032A04A1F000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x0000032A04A1F000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x0000032A04A1F000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x0000032A04A1F000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x0000032A04A1F000",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_base_attack_hit_ring.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.49,
+        "ptr": "0x0000032A04BC3C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.49,
+        "ptr": "0x0000032A04BC3C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x0000032A04AF5800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x0000032A04AF5800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x0000032A04AFA000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x0000032A04BCE400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x0000032A04AFA000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x0000032A04BCE400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.06,
+        "ptr": "0x0000032A04AFAC00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.39,
+        "ptr": "0x0000032A04BC1800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.06,
+        "ptr": "0x0000032A04AFAC00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.39,
+        "ptr": "0x0000032A04BC1800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_start_dust_hit.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329AAC04400",
+        "num_active": 30
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329AAC04400",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329AAC04400",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329AAC04400",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329AAC04400",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329AAC04400",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AAC04400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AAC04400",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_base_attack_hit.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.49,
+        "ptr": "0x0000032A04BCF000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.49,
+        "ptr": "0x0000032A04BCF000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x0000032A04AF4C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x0000032A04AF4C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x0000032A04AFAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x0000032A04BCF000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x0000032A04AFAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x0000032A04BCF000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.06,
+        "ptr": "0x0000032A04AF7000",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 0.39,
+        "ptr": "0x0000032A04BC3000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.06,
+        "ptr": "0x0000032A04AF7000",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 0.39,
+        "ptr": "0x0000032A04BC3000",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.5,
+        "ptr": "0x0000032A04BC2400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.5,
+        "ptr": "0x0000032A04BC2400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x0000032A04AF9400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x0000032A04AF9400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.16,
+        "ptr": "0x0000032A04AF5800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x0000032A04BC3000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.16,
+        "ptr": "0x0000032A04AF5800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x0000032A04BC3000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.39,
+        "ptr": "0x0000032A04BCF000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.39,
+        "ptr": "0x0000032A04BCF000",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast_hit.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329AAC0D400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329AAC0D400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329AAC0D400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329AAC0D400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329AAC0D400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329AAC0D400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AAC0D400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AAC0D400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_base_attack_energy.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.68,
+        "ptr": "0x0000032A04BC5400",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.68,
+        "ptr": "0x0000032A04BC5400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x0000032A04AF1C00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x0000032A04AF1C00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 0.26,
+        "ptr": "0x0000032A04BCA800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x0000032A04AFF400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.26,
+        "ptr": "0x0000032A04BCA800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x0000032A04AFF400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.16,
+        "ptr": "0x0000032A04BCB400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.56,
+        "ptr": "0x0000032A04AFF400",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 0.16,
+        "ptr": "0x0000032A04BCB400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.56,
+        "ptr": "0x0000032A04AFF400",
+        "num_active": 8
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast_hit_ring.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329AAC0E000",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329AAC0E000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329AAC0E000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329AAC0E000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329AAC0E000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329AAC0E000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AAC0E000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AAC0E000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329AD3BD800",
+        "num_active": 64
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329AD3BD800",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329AD3BD800",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329AD3BD800",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329AD3BD800",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329AD3BD800",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AD3BD800",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AD3BD800",
+        "num_active": 64
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.5,
+        "ptr": "0x0000032A04BCC000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.5,
+        "ptr": "0x0000032A04BCC000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x0000032A04AFAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x0000032A04AFAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.16,
+        "ptr": "0x0000032A04AF0400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x0000032A04BC5400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.16,
+        "ptr": "0x0000032A04AF0400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x0000032A04BC5400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.39,
+        "ptr": "0x0000032A04BCE400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.39,
+        "ptr": "0x0000032A04BCE400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_base_attack_fire.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.68,
+        "ptr": "0x0000032A04BC6C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.68,
+        "ptr": "0x0000032A04BC6C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x0000032A04AF2800",
+        "num_active": 9
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x0000032A04AF2800",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 0.26,
+        "ptr": "0x0000032A04AFC400",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x0000032A04BC0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.26,
+        "ptr": "0x0000032A04AFC400",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x0000032A04BC0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.16,
+        "ptr": "0x0000032A04BCA800",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 0.56,
+        "ptr": "0x0000032A04AFD000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.16,
+        "ptr": "0x0000032A04BCA800",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 0.56,
+        "ptr": "0x0000032A04AFD000",
+        "num_active": 5
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_base_attack_core.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.68,
+        "ptr": "0x0000032A04BC7800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.68,
+        "ptr": "0x0000032A04BC7800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x0000032A04AF0400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x0000032A04AF0400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.26,
+        "ptr": "0x0000032A04BCB400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x0000032A04AFE800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.26,
+        "ptr": "0x0000032A04BCB400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x0000032A04AFE800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.16,
+        "ptr": "0x0000032A04BC0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.56,
+        "ptr": "0x0000032A04AFDC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.16,
+        "ptr": "0x0000032A04BC0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.56,
+        "ptr": "0x0000032A04AFDC00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast_r_core.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329AAC08C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329AAC08C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329AAC08C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329AAC08C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329AAC08C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329AAC08C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AAC08C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AAC08C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast_hit_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329AAC09800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329AAC09800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329AAC09800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329AAC09800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329AAC09800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329AAC09800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AAC09800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AAC09800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_start_dust_hit_shock.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329AAC05C00",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329AAC05C00",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329AAC05C00",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329AAC05C00",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329AAC05C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329AAC05C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AAC05C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AAC05C00",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_acquired.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.0,
+        "ptr": "0x00000329ACE47800",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 1.0,
+        "ptr": "0x00000329ACE47800",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329ACE47800",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329ACE47800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329ACE47800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329ACE47800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.99,
+        "ptr": "0x00000329ACE47800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.99,
+        "ptr": "0x00000329ACE47800",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_base_attack_core_glow_trail.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.68,
+        "ptr": "0x0000032A04BC3000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.68,
+        "ptr": "0x0000032A04BC3000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x0000032A04AF3400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x0000032A04AF3400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.26,
+        "ptr": "0x0000032A04AF9400",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x0000032A04BC4800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.26,
+        "ptr": "0x0000032A04AF9400",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x0000032A04BC4800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.16,
+        "ptr": "0x0000032A04BCCC00",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 0.56,
+        "ptr": "0x0000032A04AF1C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.16,
+        "ptr": "0x0000032A04BCCC00",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 0.56,
+        "ptr": "0x0000032A04AF1C00",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.5,
+        "ptr": "0x0000032A04BCCC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.5,
+        "ptr": "0x0000032A04BCCC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x0000032A04AFB800",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x0000032A04AFB800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.16,
+        "ptr": "0x0000032A04AF3400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x0000032A04BC1800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.16,
+        "ptr": "0x0000032A04AF3400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x0000032A04BC1800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.39,
+        "ptr": "0x0000032A04BCD800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.39,
+        "ptr": "0x0000032A04BCD800",
+        "num_active": 4
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_warp_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329AAC03800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329AAC03800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329AAC03800",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329AAC03800",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329AAC03800",
+        "num_active": 29
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329AAC03800",
+        "num_active": 29
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AAC03800",
+        "num_active": 49
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AAC03800",
+        "num_active": 49
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_light.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329EC2BA000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329EC2BA000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329EC2BA000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329EC2BA000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329EC2BA000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329EC2BA000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329EC2BA000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329EC2BA000",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_warp.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329EC2BAC00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329EC2BAC00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329EC2BAC00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329EC2BAC00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329EC2BAC00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329EC2BAC00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329EC2BAC00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329EC2BAC00",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast_l_core.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329AAC08000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329AAC08000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329AAC08000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329AAC08000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329AAC08000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329AAC08000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AAC08000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AAC08000",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.0,
+        "ptr": "0x00000329ACE46000",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.0,
+        "ptr": "0x00000329ACE46000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329ACE46000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329ACE46000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329ACE46000",
+        "num_active": 17
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329ACE46000",
+        "num_active": 17
+       },
+       {
+        "at": "s3",
+        "age": 2.99,
+        "ptr": "0x00000329ACE46000",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.99,
+        "ptr": "0x00000329ACE46000",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_energy.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329EC2BB800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329EC2BB800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329EC2BB800",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329EC2BB800",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329EC2BB800",
+        "num_active": 37
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329EC2BB800",
+        "num_active": 37
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329EC2BB800",
+        "num_active": 37
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329EC2BB800",
+        "num_active": 37
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_base_attack_core_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.68,
+        "ptr": "0x0000032A04BC1800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.68,
+        "ptr": "0x0000032A04BC1800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x0000032A04AF1000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x0000032A04AF1000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.26,
+        "ptr": "0x0000032A04BCCC00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x0000032A04AFD000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.26,
+        "ptr": "0x0000032A04BCCC00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x0000032A04AFD000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.16,
+        "ptr": "0x0000032A04BCC000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.56,
+        "ptr": "0x0000032A04AFE800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.16,
+        "ptr": "0x0000032A04BCC000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.56,
+        "ptr": "0x0000032A04AFE800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast_r.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329AAC0EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329AAC0EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329AAC0EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329AAC0EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329AAC0EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329AAC0EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AAC0EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AAC0EC00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cracks.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329AD3B6C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329AD3B6C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329AD3B6C00",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329AD3B6C00",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329AD3B6C00",
+        "num_active": 23
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329AD3B6C00",
+        "num_active": 23
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AD3B6C00",
+        "num_active": 36
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AD3B6C00",
+        "num_active": 36
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329AAC05000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329AAC05000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329AAC05000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329AAC05000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329AAC05000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329AAC05000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AAC05000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AAC05000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_ember.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329AAC07400",
+        "num_active": 64
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329AAC07400",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329AAC07400",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329AAC07400",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329AAC07400",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329AAC07400",
+        "num_active": 60
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AAC07400",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AAC07400",
+        "num_active": 25
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_base_attack_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.68,
+        "ptr": "0x0000032A04BC9C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.68,
+        "ptr": "0x0000032A04BC9C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x0000032A04AF4000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x0000032A04AF4000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.26,
+        "ptr": "0x0000032A04AFB800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x0000032A04BCD800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.26,
+        "ptr": "0x0000032A04AFB800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x0000032A04BCD800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.16,
+        "ptr": "0x0000032A04AF4C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.56,
+        "ptr": "0x0000032A04AF8800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.16,
+        "ptr": "0x0000032A04AF4C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.56,
+        "ptr": "0x0000032A04AF8800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_base_attack.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.68,
+        "ptr": "0x0000032A04BC0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.68,
+        "ptr": "0x0000032A04BC0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x0000032A04BCA800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x0000032A04BCA800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.26,
+        "ptr": "0x0000032A04BCC000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x0000032A04AFDC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.26,
+        "ptr": "0x0000032A04BCC000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x0000032A04AFDC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.16,
+        "ptr": "0x0000032A04BC2400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.56,
+        "ptr": "0x0000032A04AF1000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.16,
+        "ptr": "0x0000032A04BC2400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.56,
+        "ptr": "0x0000032A04AF1000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_warp_sprite.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329EC2B5800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329EC2B5800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329EC2B5800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329EC2B5800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329EC2B5800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329EC2B5800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329EC2B5800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329EC2B5800",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_elec.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329EC2B8800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329EC2B8800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329EC2B8800",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329EC2B8800",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329EC2B8800",
+        "num_active": 11
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329EC2B8800",
+        "num_active": 11
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329EC2B8800",
+        "num_active": 9
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329EC2B8800",
+        "num_active": 9
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_start_dust_hit_ring.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329AAC0A400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329AAC0A400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329AAC0A400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329AAC0A400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329AAC0A400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329AAC0A400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AAC0A400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AAC0A400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_edgeroll.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329EC2BC400",
+        "num_active": 64
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329EC2BC400",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329EC2BC400",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329EC2BC400",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329EC2BC400",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329EC2BC400",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329EC2BC400",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329EC2BC400",
+        "num_active": 64
+       }
+      ],
+      "particles/msg_fx/msg_block.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x0000032A04AF8800",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x0000032A04AF8800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.16,
+        "ptr": "0x0000032A04AF6400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.16,
+        "ptr": "0x0000032A04AF6400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.39,
+        "ptr": "0x0000032A04BC9C00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.96,
+        "ptr": "0x0000032A04AF6400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.39,
+        "ptr": "0x0000032A04BC9C00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.96,
+        "ptr": "0x0000032A04AF6400",
+        "num_active": 5
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x0000032A04AFC400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x0000032A04AFC400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.16,
+        "ptr": "0x0000032A04AF2800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x0000032A04BC2400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.16,
+        "ptr": "0x0000032A04AF2800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x0000032A04BC2400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.39,
+        "ptr": "0x0000032A04BC4800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.39,
+        "ptr": "0x0000032A04BC4800",
+        "num_active": 2
+       }
+      ],
+      "particles/msg_fx/msg_miss.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.05,
+        "ptr": "0x0000032A04AF9400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.05,
+        "ptr": "0x0000032A04AF9400",
+        "num_active": 3
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_172843.json"
+    }
+   },
+   "particles": [
+    "particles/generic_gameplay/generic_hit_blood.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+    "particles/msg_fx/msg_block.vpcf",
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/msg_fx/msg_miss.vpcf",
+    "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+    "particles/ui/hud/aghs_status_shard_start.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_base_attack.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_base_attack_core.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_base_attack_core_glow.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_base_attack_core_glow_trail.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_base_attack_energy.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_base_attack_fire.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_base_attack_flash.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_base_attack_hit.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_base_attack_hit_glow.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_base_attack_hit_ring.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_base_attack_rings.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_base_attack_trail_glow.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast_hit.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast_hit_glow.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast_hit_ring.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast_l.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast_l_core.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast_r.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cast_r_core.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_cracks.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_edgeroll.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_elec.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_ember.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_energy.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_glow.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_ground.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_light.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_mist.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_ring.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_start.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_start_dust_hit.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_start_dust_hit_ring.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_start_dust_hit_shock.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_warp.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_warp_b.vpcf",
+    "particles/units/heroes/hero_arc_warden/arc_warden_magnetic_warp_sprite.vpcf"
+   ]
+  }
+ }
+}

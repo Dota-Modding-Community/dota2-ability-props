@@ -1,0 +1,4275 @@
+{
+ "hero": "npc_dota_hero_luna",
+ "ability": "luna_lucent_beam",
+ "generated_at": "2026-12-27T17:33:43",
+ "source_probes": [
+  "logs\\probe_20261227_173305.json"
+ ],
+ "particle_count": 30,
+ "particles": [
+  "particles/generic_gameplay/generic_stunned.vpcf",
+  "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+  "particles/units/heroes/hero_luna/luna_eclipse_impact_notarget.vpcf",
+  "particles/units/heroes/hero_luna/luna_lucent_beam.vpcf",
+  "particles/units/heroes/hero_luna/luna_lucent_beam_cast.vpcf",
+  "particles/units/heroes/hero_luna/luna_lucent_beam_cast_bits.vpcf",
+  "particles/units/heroes/hero_luna/luna_lucent_beam_cast_flash.vpcf",
+  "particles/units/heroes/hero_luna/luna_lucent_beam_cast_glow.vpcf",
+  "particles/units/heroes/hero_luna/luna_lucent_beam_impact.vpcf",
+  "particles/units/heroes/hero_luna/luna_lucent_beam_impact_bits.vpcf",
+  "particles/units/heroes/hero_luna/luna_lucent_beam_impact_bits_bouncy.vpcf",
+  "particles/units/heroes/hero_luna/luna_lucent_beam_impact_burst.vpcf",
+  "particles/units/heroes/hero_luna/luna_lucent_beam_impact_flare.vpcf",
+  "particles/units/heroes/hero_luna/luna_lucent_beam_impact_flash_lucent.vpcf",
+  "particles/units/heroes/hero_luna/luna_lucent_beam_impact_ground.vpcf",
+  "particles/units/heroes/hero_luna/luna_lucent_beam_impact_moonlight.vpcf",
+  "particles/units/heroes/hero_luna/luna_lucent_beam_impact_rings.vpcf",
+  "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft02.vpcf",
+  "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft03.vpcf",
+  "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft04.vpcf",
+  "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft05.vpcf",
+  "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft06.vpcf",
+  "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft07.vpcf",
+  "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft08.vpcf",
+  "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft_bits.vpcf",
+  "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shared.vpcf",
+  "particles/units/heroes/hero_luna/luna_lucent_beam_impact_smoke.vpcf",
+  "particles/units/heroes/hero_luna/luna_lucent_beam_impact_smoke_notarget.vpcf",
+  "particles/units/heroes/hero_luna/luna_lucent_beam_impact_smoke_notarget_spotlight.vpcf",
+  "particles/units/heroes/hero_luna/luna_lucent_beam_precast.vpcf"
+ ],
+ "modes": {
+  "base": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/generic_gameplay/generic_stunned.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_cast.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_cast_bits.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_cast_flash.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_cast_glow.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_bits.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_bits_bouncy.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_burst.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_flare.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_flash_lucent.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_moonlight.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_rings.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft02.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft03.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft04.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft05.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft_bits.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shared.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_smoke.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_precast.vpcf"
+     ],
+     "particle_count": 22,
+     "occurrences": {
+      "particles/units/heroes/hero_luna/luna_lucent_beam_cast_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.39,
+        "ptr": "0x0000032990F68800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.39,
+        "ptr": "0x0000032990F68800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.39,
+        "ptr": "0x0000032990F68800",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_precast.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.39,
+        "ptr": "0x0000032990F6B800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.39,
+        "ptr": "0x0000032990F6B800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.39,
+        "ptr": "0x0000032990F6B800",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_stunned.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x0000032990F6E800",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x0000032990F6DC00",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x0000032990F6E800",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x0000032990F6DC00",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x0000032990F6E800",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x0000032990F6DC00",
+        "num_active": 24
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft05.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D33C5400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D222E400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D33C5400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D222E400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D33C5400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D222E400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329D33C5400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329D222E400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329D33C5400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329D222E400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329D33C5400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329D222E400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft_bits.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299E4DF000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329AA99EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299E4DF000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329AA99EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299E4DF000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329AA99EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x000003299E4DF000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329AA99EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x000003299E4DF000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329AA99EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x000003299E4DF000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329AA99EC00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft03.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D33C3000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329DA180800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D33C3000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329DA180800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D33C3000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329DA180800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329D33C3000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329DA180800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329D33C3000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329DA180800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329D33C3000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329DA180800",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_bits_bouncy.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D33C6C00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000328EFD7F400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D33C6C00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000328EFD7F400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D33C6C00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000328EFD7F400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329D33C6C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000328EFD7F400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329D33C6C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000328EFD7F400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329D33C6C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000328EFD7F400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_flare.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D33C1800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329AA9E3C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D33C1800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329AA9E3C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D33C1800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329AA9E3C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329D33C1800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329AA9E3C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329D33C1800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329AA9E3C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329D33C1800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329AA9E3C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000328EFD7B800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329EE7C7400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000328EFD7B800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329EE7C7400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000328EFD7B800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329EE7C7400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000328EFD7B800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329EE7C7400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000328EFD7B800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329EE7C7400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000328EFD7B800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329EE7C7400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_cast_bits.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D33C9000",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000328EFD7D000",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D33C9000",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000328EFD7D000",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D33C9000",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000328EFD7D000",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329D33C9000",
+        "num_active": 14
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000328EFD7D000",
+        "num_active": 11
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329D33C9000",
+        "num_active": 14
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000328EFD7D000",
+        "num_active": 11
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329D33C9000",
+        "num_active": 14
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000328EFD7D000",
+        "num_active": 11
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shared.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000328EFD7A000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329EE7CEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000328EFD7A000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329EE7CEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000328EFD7A000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329EE7CEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000328EFD7A000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329EE7CEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000328EFD7A000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329EE7CEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000328EFD7A000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329EE7CEC00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_flash_lucent.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D33C6000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000328EFD7C400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D33C6000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000328EFD7C400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D33C6000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000328EFD7C400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329D33C6000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000328EFD7C400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329D33C6000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000328EFD7C400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329D33C6000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000328EFD7C400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000328EFD7AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x0000032990F6F400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000328EFD7AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x0000032990F6F400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000328EFD7AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x0000032990F6F400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000328EFD7AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x0000032990F6F400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000328EFD7AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x0000032990F6F400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000328EFD7AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x0000032990F6F400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_moonlight.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D33C0000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329AA9E2400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D33C0000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329AA9E2400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D33C0000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329AA9E2400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329D33C0000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329AA9E2400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329D33C0000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329AA9E2400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329D33C0000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329AA9E2400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_smoke.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299E4DE400",
+        "num_active": 27
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329AA99BC00",
+        "num_active": 26
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299E4DE400",
+        "num_active": 27
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329AA99BC00",
+        "num_active": 26
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299E4DE400",
+        "num_active": 27
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329AA99BC00",
+        "num_active": 26
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x000003299E4DE400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329AA99BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x000003299E4DE400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329AA99BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x000003299E4DE400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329AA99BC00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_cast_flash.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D33C8400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000328EFD7DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D33C8400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000328EFD7DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D33C8400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000328EFD7DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329D33C8400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000328EFD7DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329D33C8400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000328EFD7DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329D33C8400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000328EFD7DC00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_rings.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329CBFDAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329AA99A400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329CBFDAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329AA99A400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329CBFDAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329AA99A400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329CBFDAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329AA99A400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329CBFDAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329AA99A400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329CBFDAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329AA99A400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_cast.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D33C7800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000328EFD7E800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D33C7800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000328EFD7E800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D33C7800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000328EFD7E800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329D33C7800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000328EFD7E800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329D33C7800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000328EFD7E800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329D33C7800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000328EFD7E800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_burst.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D33C0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329AA9E3000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D33C0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329AA9E3000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D33C0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329AA9E3000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329D33C0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329AA9E3000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329D33C0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329AA9E3000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329D33C0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329AA9E3000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_bits.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D33C2400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329DA183800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D33C2400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329DA183800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D33C2400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329DA183800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329D33C2400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329DA183800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329D33C2400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329DA183800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329D33C2400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329DA183800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft04.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D33C4800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329DA185000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D33C4800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329DA185000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D33C4800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329DA185000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329D33C4800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329DA185000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329D33C4800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329DA185000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329D33C4800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329DA185000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft02.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D33C3C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329DA185C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D33C3C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329DA185C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D33C3C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329DA185C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329D33C3C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329DA185C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329D33C3C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329DA185C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329D33C3C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329DA185C00",
+        "num_active": 0
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_173305.json"
+    }
+   },
+   "particles": [
+    "particles/generic_gameplay/generic_stunned.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_cast.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_cast_bits.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_cast_flash.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_cast_glow.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_impact.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_impact_bits.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_impact_bits_bouncy.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_impact_burst.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_impact_flare.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_impact_flash_lucent.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_impact_moonlight.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_impact_rings.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft02.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft03.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft04.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft05.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft_bits.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shared.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_impact_smoke.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_precast.vpcf"
+   ]
+  },
+  "both": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/generic_gameplay/generic_stunned.vpcf",
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/units/heroes/hero_luna/luna_eclipse_impact_notarget.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_cast.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_cast_bits.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_cast_flash.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_cast_glow.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_bits.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_bits_bouncy.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_burst.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_flare.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_flash_lucent.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_ground.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_moonlight.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_rings.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft02.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft03.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft04.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft05.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft06.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft07.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft08.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft_bits.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shared.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_smoke.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_smoke_notarget.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_smoke_notarget_spotlight.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_precast.vpcf"
+     ],
+     "particle_count": 30,
+     "occurrences": {
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft_bits.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.52,
+        "ptr": "0x00000329D1FD5800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.52,
+        "ptr": "0x00000329D1FD5800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.52,
+        "ptr": "0x00000329D1FD5800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329A335A000",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000328EFD79400",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329D1FDC400",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329D1FD5800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329A335A000",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000328EFD79400",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329D1FDC400",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329D1FD5800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329A335A000",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000328EFD79400",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329D1FDC400",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329D1FD5800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329A335A000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000328EFD79400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.05,
+        "ptr": "0x00000329D1FDC400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x00000329D1FD5800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329A335A000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000328EFD79400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.05,
+        "ptr": "0x00000329D1FDC400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x00000329D1FD5800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329A335A000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000328EFD79400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.05,
+        "ptr": "0x00000329D1FDC400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x00000329D1FD5800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329D1FDC400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x00000329D1FD5800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329D1FDC400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x00000329D1FD5800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329D1FDC400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x00000329D1FD5800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_cast_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000329D1FD1C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000329D1FD1C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000329D1FD1C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000329D1FD1C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000329D1FD1C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000329D1FD1C00",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_smoke_notarget.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.52,
+        "ptr": "0x00000329D1FD3400",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.52,
+        "ptr": "0x00000329D1FD3400",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.52,
+        "ptr": "0x00000329D1FD3400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329D1FDF400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329D1FD3400",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329D1FDF400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329D1FD3400",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329D1FDF400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329D1FD3400",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.05,
+        "ptr": "0x00000329D1FDF400",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x00000329D1FD3400",
+        "num_active": 15
+       },
+       {
+        "at": "s2",
+        "age": 1.05,
+        "ptr": "0x00000329D1FDF400",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x00000329D1FD3400",
+        "num_active": 15
+       },
+       {
+        "at": "s2",
+        "age": 1.05,
+        "ptr": "0x00000329D1FDF400",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x00000329D1FD3400",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329D1FDF400",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x00000329D1FD3400",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329D1FDF400",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x00000329D1FD3400",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329D1FDF400",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x00000329D1FD3400",
+        "num_active": 8
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_eclipse_impact_notarget.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.52,
+        "ptr": "0x00000329E9290000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.52,
+        "ptr": "0x00000329E9290000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.52,
+        "ptr": "0x00000329E9290000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329D1FD0400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329E9290000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329D1FD0400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329E9290000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329D1FD0400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329E9290000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.05,
+        "ptr": "0x00000329D1FD0400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x00000329E9290000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.05,
+        "ptr": "0x00000329D1FD0400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x00000329E9290000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.05,
+        "ptr": "0x00000329D1FD0400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x00000329E9290000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329D1FD0400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x00000329E9290000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329D1FD0400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x00000329E9290000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329D1FD0400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x00000329E9290000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_precast.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000329D1FD6400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000329D1FD6400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000329D1FD6400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000329D1FD6400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000329D1FD6400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000329D1FD6400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_ground.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.52,
+        "ptr": "0x00000329E929CC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.52,
+        "ptr": "0x00000329E929CC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.52,
+        "ptr": "0x00000329E929CC00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329D1FDE800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329E929CC00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329D1FDE800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329E929CC00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329D1FDE800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329E929CC00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.05,
+        "ptr": "0x00000329D1FDE800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x00000329E929CC00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.05,
+        "ptr": "0x00000329D1FDE800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x00000329E929CC00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.05,
+        "ptr": "0x00000329D1FDE800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x00000329E929CC00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329D1FDE800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x00000329E929CC00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329D1FDE800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x00000329E929CC00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329D1FDE800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x00000329E929CC00",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft08.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.52,
+        "ptr": "0x00000329D1FD4C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.52,
+        "ptr": "0x00000329D1FD4C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.52,
+        "ptr": "0x00000329D1FD4C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329D1FD2800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329D1FD4C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329D1FD2800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329D1FD4C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329D1FD2800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329D1FD4C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.05,
+        "ptr": "0x00000329D1FD2800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x00000329D1FD4C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.05,
+        "ptr": "0x00000329D1FD2800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x00000329D1FD4C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.05,
+        "ptr": "0x00000329D1FD2800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x00000329D1FD4C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329D1FD2800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x00000329D1FD4C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329D1FD2800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x00000329D1FD4C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329D1FD2800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x00000329D1FD4C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft07.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.52,
+        "ptr": "0x00000329D1FDD000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.52,
+        "ptr": "0x00000329D1FDD000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.52,
+        "ptr": "0x00000329D1FDD000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329D1FDAC00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329D1FDD000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329D1FDAC00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329D1FDD000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329D1FDAC00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329D1FDD000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.05,
+        "ptr": "0x00000329D1FDAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x00000329D1FDD000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.05,
+        "ptr": "0x00000329D1FDAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x00000329D1FDD000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.05,
+        "ptr": "0x00000329D1FDAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x00000329D1FDD000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329D1FDAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x00000329D1FDD000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329D1FDAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x00000329D1FDD000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329D1FDAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x00000329D1FDD000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft06.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.52,
+        "ptr": "0x00000329D1FDDC00",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.52,
+        "ptr": "0x00000329D1FDDC00",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.52,
+        "ptr": "0x00000329D1FDDC00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329D1FD7000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329D1FDDC00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329D1FD7000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329D1FDDC00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329D1FD7000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329D1FDDC00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.05,
+        "ptr": "0x00000329D1FD7000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x00000329D1FDDC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.05,
+        "ptr": "0x00000329D1FD7000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x00000329D1FDDC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.05,
+        "ptr": "0x00000329D1FD7000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x00000329D1FDDC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329D1FD7000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x00000329D1FDDC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329D1FD7000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x00000329D1FDDC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329D1FD7000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x00000329D1FDDC00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_smoke_notarget_spotlight.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.52,
+        "ptr": "0x00000329D0D70400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.52,
+        "ptr": "0x00000329D0D70400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.52,
+        "ptr": "0x00000329D0D70400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329D1FD1000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329D0D70400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329D1FD1000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329D0D70400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329D1FD1000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329D0D70400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.05,
+        "ptr": "0x00000329D1FD1000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x00000329D0D70400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.05,
+        "ptr": "0x00000329D1FD1000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x00000329D0D70400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.05,
+        "ptr": "0x00000329D1FD1000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x00000329D0D70400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329D1FD1000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x00000329D0D70400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329D1FD1000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x00000329D0D70400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329D1FD1000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x00000329D0D70400",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_stunned.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329D1FD8800",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329D1FD9400",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329D1FD8800",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329D1FD9400",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329D1FD8800",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329D1FD9400",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329D1FD8800",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329D1FD9400",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329D1FD8800",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329D1FD9400",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329D1FD8800",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329D1FD9400",
+        "num_active": 24
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft05.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329973B5800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329E7BFD400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329973B5800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329E7BFD400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329973B5800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329E7BFD400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329973B5800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329E7BFD400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329973B5800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329E7BFD400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329973B5800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329E7BFD400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft03.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329973B1000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329E7BF2000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329973B1000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329E7BF2000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329973B1000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329E7BF2000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329973B1000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329E7BF2000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329973B1000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329E7BF2000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329973B1000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329E7BF2000",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_bits_bouncy.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329973B2800",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329E7BF2C00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329973B2800",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329E7BF2C00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329973B2800",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329E7BF2C00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329973B2800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329E7BF2C00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329973B2800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329E7BF2C00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329973B2800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329E7BF2C00",
+        "num_active": 8
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_flare.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329A335F400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329E7BF1400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329A335F400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329E7BF1400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329A335F400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329E7BF1400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329A335F400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329E7BF1400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329A335F400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329E7BF1400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329A335F400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329E7BF1400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329A3350400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000328EFD77000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329A3350400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000328EFD77000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329A3350400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000328EFD77000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329A3350400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000328EFD77000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329A3350400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000328EFD77000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329A3350400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000328EFD77000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_cast_bits.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329973BD000",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329A3357000",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329973BD000",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329A3357000",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329973BD000",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329A3357000",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329973BD000",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329A3357000",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329973BD000",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329A3357000",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329973BD000",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329A3357000",
+        "num_active": 32
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shared.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329A3354000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000328EFD70400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329A3354000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000328EFD70400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329A3354000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000328EFD70400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329A3354000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000328EFD70400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329A3354000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000328EFD70400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329A3354000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000328EFD70400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_flash_lucent.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329973B6400",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329E7BFE000",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329973B6400",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329E7BFE000",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329973B6400",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329E7BFE000",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329973B6400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329E7BFE000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329973B6400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329E7BFE000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329973B6400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329E7BFE000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329A3356400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000328EFD78800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329A3356400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000328EFD78800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329A3356400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000328EFD78800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329A3356400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000328EFD78800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329A3356400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000328EFD78800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329A3356400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000328EFD78800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_moonlight.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329A335D000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000328EFD7E800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329A335D000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000328EFD7E800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329A335D000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000328EFD7E800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329A335D000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000328EFD7E800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329A335D000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000328EFD7E800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329A335D000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000328EFD7E800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_smoke.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329A3359400",
+        "num_active": 22
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000328EFD7AC00",
+        "num_active": 22
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329A3359400",
+        "num_active": 22
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000328EFD7AC00",
+        "num_active": 22
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329A3359400",
+        "num_active": 22
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000328EFD7AC00",
+        "num_active": 22
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329A3359400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000328EFD7AC00",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329A3359400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000328EFD7AC00",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329A3359400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000328EFD7AC00",
+        "num_active": 6
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_cast_flash.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329973B3400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329A3355800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329973B3400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329A3355800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329973B3400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329A3355800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329973B3400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329A3355800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329973B3400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329A3355800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329973B3400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329A3355800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_rings.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329A3353400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000328EFD74000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329A3353400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000328EFD74000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329A3353400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000328EFD74000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329A3353400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000328EFD74000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329A3353400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000328EFD74000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329A3353400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000328EFD74000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_cast.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329973B4000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329A3357C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329973B4000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329A3357C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329973B4000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329A3357C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329973B4000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329A3357C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329973B4000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329A3357C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329973B4000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329A3357C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_burst.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329A3352800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000328EFD75800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329A3352800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000328EFD75800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329A3352800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000328EFD75800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329A3352800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000328EFD75800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329A3352800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000328EFD75800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329A3352800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000328EFD75800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_bits.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329973BC400",
+        "num_active": 50
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329E7BFC800",
+        "num_active": 54
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329973BC400",
+        "num_active": 50
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329E7BFC800",
+        "num_active": 54
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329973BC400",
+        "num_active": 50
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329E7BFC800",
+        "num_active": 54
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329973BC400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329E7BFC800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329973BC400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329E7BFC800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329973BC400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329E7BFC800",
+        "num_active": 0
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329D1FDA000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329D1FD7C00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329D1FDA000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329D1FD7C00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329D1FDA000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329D1FD7C00",
+        "num_active": 3
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft04.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329973B4C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329E7BF0800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329973B4C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329E7BF0800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329973B4C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329E7BF0800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329973B4C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329E7BF0800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329973B4C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329E7BF0800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329973B4C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329E7BF0800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft02.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329973B1C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329E7BF4400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329973B1C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329E7BF4400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329973B1C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329E7BF4400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329973B1C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329E7BF4400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329973B1C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329E7BF4400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329973B1C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.99,
+        "ptr": "0x00000329E7BF4400",
+        "num_active": 0
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_173305.json"
+    }
+   },
+   "particles": [
+    "particles/generic_gameplay/generic_stunned.vpcf",
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/units/heroes/hero_luna/luna_eclipse_impact_notarget.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_cast.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_cast_bits.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_cast_flash.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_cast_glow.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_impact.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_impact_bits.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_impact_bits_bouncy.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_impact_burst.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_impact_flare.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_impact_flash_lucent.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_impact_ground.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_impact_moonlight.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_impact_rings.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft02.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft03.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft04.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft05.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft06.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft07.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft08.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft_bits.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shared.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_impact_smoke.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_impact_smoke_notarget.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_impact_smoke_notarget_spotlight.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_precast.vpcf"
+   ]
+  }
+ }
+}

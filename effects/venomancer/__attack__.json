@@ -1,0 +1,109 @@
+{
+ "hero": "npc_dota_hero_venomancer",
+ "ability": "__attack__",
+ "generated_at": "2026-12-27T17:39:19",
+ "source_probes": [
+  "logs\\probe_20261227_173835.json"
+ ],
+ "particle_count": 2,
+ "particles": [
+  "particles/units/heroes/hero_venomancer/venomancer_noxious_plague_spread_low.vpcf",
+  "particles/units/heroes/hero_venomancer/venomancer_poison_nova_b.vpcf"
+ ],
+ "modes": {
+  "base": {
+   "scenarios": {
+    "normal_attack": {
+     "particles": [
+      "particles/units/heroes/hero_venomancer/venomancer_noxious_plague_spread_low.vpcf",
+      "particles/units/heroes/hero_venomancer/venomancer_poison_nova_b.vpcf"
+     ],
+     "particle_count": 2,
+     "occurrences": {
+      "particles/units/heroes/hero_venomancer/venomancer_noxious_plague_spread_low.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.01,
+        "ptr": "0x0000032990712000",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.01,
+        "ptr": "0x0000032990712000",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.01,
+        "ptr": "0x0000032990712000",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 0.57,
+        "ptr": "0x0000032990712000",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 0.57,
+        "ptr": "0x0000032990712000",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 0.57,
+        "ptr": "0x0000032990712000",
+        "num_active": 12
+       }
+      ],
+      "particles/units/heroes/hero_venomancer/venomancer_poison_nova_b.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.01,
+        "ptr": "0x0000032990712C00",
+        "num_active": 48
+       },
+       {
+        "at": "s1",
+        "age": 0.01,
+        "ptr": "0x0000032990712C00",
+        "num_active": 48
+       },
+       {
+        "at": "s1",
+        "age": 0.01,
+        "ptr": "0x0000032990712C00",
+        "num_active": 48
+       },
+       {
+        "at": "s2",
+        "age": 0.57,
+        "ptr": "0x0000032990712C00",
+        "num_active": 48
+       },
+       {
+        "at": "s2",
+        "age": 0.57,
+        "ptr": "0x0000032990712C00",
+        "num_active": 48
+       },
+       {
+        "at": "s2",
+        "age": 0.57,
+        "ptr": "0x0000032990712C00",
+        "num_active": 48
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_173835.json"
+    }
+   },
+   "particles": [
+    "particles/units/heroes/hero_venomancer/venomancer_noxious_plague_spread_low.vpcf",
+    "particles/units/heroes/hero_venomancer/venomancer_poison_nova_b.vpcf"
+   ]
+  }
+ }
+}

@@ -1,0 +1,860 @@
+{
+ "hero": "npc_dota_hero_grimstroke",
+ "ability": "grimstroke_soul_chain",
+ "generated_at": "2026-12-27T17:54:15",
+ "source_probes": [
+  "logs\\probe_20261227_175327.json"
+ ],
+ "particle_count": 7,
+ "particles": [
+  "particles/units/heroes/hero_grimstroke/grimstroke_cast_soulchain.vpcf",
+  "particles/units/heroes/hero_grimstroke/grimstroke_cast_soulchain_arc.vpcf",
+  "particles/units/heroes/hero_grimstroke/grimstroke_cast_soulchain_arc_energy.vpcf",
+  "particles/units/heroes/hero_grimstroke/grimstroke_cast_soulchain_arc_glow.vpcf",
+  "particles/units/heroes/hero_grimstroke/grimstroke_cast_soulchain_arc_light.vpcf",
+  "particles/units/heroes/hero_grimstroke/grimstroke_cast_soulchain_embers.vpcf",
+  "particles/units/heroes/hero_grimstroke/grimstroke_cast_soulchain_rope_spin.vpcf"
+ ],
+ "modes": {
+  "base": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/units/heroes/hero_grimstroke/grimstroke_cast_soulchain.vpcf",
+      "particles/units/heroes/hero_grimstroke/grimstroke_cast_soulchain_arc.vpcf",
+      "particles/units/heroes/hero_grimstroke/grimstroke_cast_soulchain_arc_energy.vpcf",
+      "particles/units/heroes/hero_grimstroke/grimstroke_cast_soulchain_arc_glow.vpcf",
+      "particles/units/heroes/hero_grimstroke/grimstroke_cast_soulchain_arc_light.vpcf",
+      "particles/units/heroes/hero_grimstroke/grimstroke_cast_soulchain_embers.vpcf",
+      "particles/units/heroes/hero_grimstroke/grimstroke_cast_soulchain_rope_spin.vpcf"
+     ],
+     "particle_count": 7,
+     "occurrences": {
+      "particles/units/heroes/hero_grimstroke/grimstroke_cast_soulchain_rope_spin.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000484EB307000",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000484EB307000",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000484EB307000",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.65,
+        "ptr": "0x00000484EB307000",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.65,
+        "ptr": "0x00000484EB307000",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.65,
+        "ptr": "0x00000484EB307000",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000484EB307000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000484EB307000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000484EB307000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_grimstroke/grimstroke_cast_soulchain_arc_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000484EB308800",
+        "num_active": 12
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000484EB308800",
+        "num_active": 12
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000484EB308800",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.65,
+        "ptr": "0x00000484EB308800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.65,
+        "ptr": "0x00000484EB308800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.65,
+        "ptr": "0x00000484EB308800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000484EB308800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000484EB308800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000484EB308800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_grimstroke/grimstroke_cast_soulchain_embers.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000484EB306400",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000484EB306400",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000484EB306400",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.65,
+        "ptr": "0x00000484EB306400",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.65,
+        "ptr": "0x00000484EB306400",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.65,
+        "ptr": "0x00000484EB306400",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000484EB306400",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000484EB306400",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000484EB306400",
+        "num_active": 32
+       }
+      ],
+      "particles/units/heroes/hero_grimstroke/grimstroke_cast_soulchain_arc_energy.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000484EB307C00",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000484EB307C00",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000484EB307C00",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.65,
+        "ptr": "0x00000484EB307C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.65,
+        "ptr": "0x00000484EB307C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.65,
+        "ptr": "0x00000484EB307C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000484EB307C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000484EB307C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000484EB307C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_grimstroke/grimstroke_cast_soulchain_arc_light.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000484EB304000",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000484EB304000",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000484EB304000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.65,
+        "ptr": "0x00000484EB304000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.65,
+        "ptr": "0x00000484EB304000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.65,
+        "ptr": "0x00000484EB304000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000484EB304000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000484EB304000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000484EB304000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_grimstroke/grimstroke_cast_soulchain_arc.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000484EB309400",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000484EB309400",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000484EB309400",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.65,
+        "ptr": "0x00000484EB309400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.65,
+        "ptr": "0x00000484EB309400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.65,
+        "ptr": "0x00000484EB309400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000484EB309400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000484EB309400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000484EB309400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_grimstroke/grimstroke_cast_soulchain.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000484EB30A000",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000484EB30A000",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000484EB30A000",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.65,
+        "ptr": "0x00000484EB30A000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.65,
+        "ptr": "0x00000484EB30A000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.65,
+        "ptr": "0x00000484EB30A000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000484EB30A000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000484EB30A000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000484EB30A000",
+        "num_active": 0
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_175327.json"
+    }
+   },
+   "particles": [
+    "particles/units/heroes/hero_grimstroke/grimstroke_cast_soulchain.vpcf",
+    "particles/units/heroes/hero_grimstroke/grimstroke_cast_soulchain_arc.vpcf",
+    "particles/units/heroes/hero_grimstroke/grimstroke_cast_soulchain_arc_energy.vpcf",
+    "particles/units/heroes/hero_grimstroke/grimstroke_cast_soulchain_arc_glow.vpcf",
+    "particles/units/heroes/hero_grimstroke/grimstroke_cast_soulchain_arc_light.vpcf",
+    "particles/units/heroes/hero_grimstroke/grimstroke_cast_soulchain_embers.vpcf",
+    "particles/units/heroes/hero_grimstroke/grimstroke_cast_soulchain_rope_spin.vpcf"
+   ]
+  },
+  "both": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/units/heroes/hero_grimstroke/grimstroke_cast_soulchain.vpcf",
+      "particles/units/heroes/hero_grimstroke/grimstroke_cast_soulchain_arc.vpcf",
+      "particles/units/heroes/hero_grimstroke/grimstroke_cast_soulchain_arc_energy.vpcf",
+      "particles/units/heroes/hero_grimstroke/grimstroke_cast_soulchain_arc_glow.vpcf",
+      "particles/units/heroes/hero_grimstroke/grimstroke_cast_soulchain_arc_light.vpcf",
+      "particles/units/heroes/hero_grimstroke/grimstroke_cast_soulchain_embers.vpcf",
+      "particles/units/heroes/hero_grimstroke/grimstroke_cast_soulchain_rope_spin.vpcf"
+     ],
+     "particle_count": 7,
+     "occurrences": {
+      "particles/units/heroes/hero_grimstroke/grimstroke_cast_soulchain_rope_spin.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.17,
+        "ptr": "0x00000484EB308800",
+        "num_active": 12
+       },
+       {
+        "at": "s0",
+        "age": 0.17,
+        "ptr": "0x00000484EB308800",
+        "num_active": 12
+       },
+       {
+        "at": "s0",
+        "age": 0.17,
+        "ptr": "0x00000484EB308800",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x00000484EB308800",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x00000484EB308800",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x00000484EB308800",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484EB308800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484EB308800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484EB308800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_grimstroke/grimstroke_cast_soulchain_arc_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.17,
+        "ptr": "0x00000484EB307000",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.17,
+        "ptr": "0x00000484EB307000",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.17,
+        "ptr": "0x00000484EB307000",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x00000484EB307000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x00000484EB307000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x00000484EB307000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484EB307000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484EB307000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484EB307000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_grimstroke/grimstroke_cast_soulchain_embers.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.17,
+        "ptr": "0x00000484EB301C00",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.17,
+        "ptr": "0x00000484EB301C00",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.17,
+        "ptr": "0x00000484EB301C00",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x00000484EB301C00",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x00000484EB301C00",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x00000484EB301C00",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484EB301C00",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484EB301C00",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484EB301C00",
+        "num_active": 32
+       }
+      ],
+      "particles/units/heroes/hero_grimstroke/grimstroke_cast_soulchain_arc_energy.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.17,
+        "ptr": "0x00000484EB303400",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.17,
+        "ptr": "0x00000484EB303400",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.17,
+        "ptr": "0x00000484EB303400",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x00000484EB303400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x00000484EB303400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x00000484EB303400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484EB303400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484EB303400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484EB303400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_grimstroke/grimstroke_cast_soulchain_arc_light.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.17,
+        "ptr": "0x00000484EB30D000",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.17,
+        "ptr": "0x00000484EB30D000",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.17,
+        "ptr": "0x00000484EB30D000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x00000484EB30D000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x00000484EB30D000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x00000484EB30D000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484EB30D000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484EB30D000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484EB30D000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_grimstroke/grimstroke_cast_soulchain_arc.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.17,
+        "ptr": "0x00000484EB309400",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.17,
+        "ptr": "0x00000484EB309400",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.17,
+        "ptr": "0x00000484EB309400",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x00000484EB309400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x00000484EB309400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x00000484EB309400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484EB309400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484EB309400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484EB309400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_grimstroke/grimstroke_cast_soulchain.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.17,
+        "ptr": "0x00000484EB306400",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.17,
+        "ptr": "0x00000484EB306400",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.17,
+        "ptr": "0x00000484EB306400",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x00000484EB306400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x00000484EB306400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x00000484EB306400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484EB306400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484EB306400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484EB306400",
+        "num_active": 0
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_175327.json"
+    }
+   },
+   "particles": [
+    "particles/units/heroes/hero_grimstroke/grimstroke_cast_soulchain.vpcf",
+    "particles/units/heroes/hero_grimstroke/grimstroke_cast_soulchain_arc.vpcf",
+    "particles/units/heroes/hero_grimstroke/grimstroke_cast_soulchain_arc_energy.vpcf",
+    "particles/units/heroes/hero_grimstroke/grimstroke_cast_soulchain_arc_glow.vpcf",
+    "particles/units/heroes/hero_grimstroke/grimstroke_cast_soulchain_arc_light.vpcf",
+    "particles/units/heroes/hero_grimstroke/grimstroke_cast_soulchain_embers.vpcf",
+    "particles/units/heroes/hero_grimstroke/grimstroke_cast_soulchain_rope_spin.vpcf"
+   ]
+  }
+ }
+}

@@ -1,0 +1,5075 @@
+{
+ "hero": "npc_dota_hero_tinker",
+ "ability": "tinker_keen_teleport",
+ "generated_at": "2026-12-27T17:36:17",
+ "source_probes": [
+  "logs\\probe_20261227_173521.json"
+ ],
+ "particle_count": 42,
+ "particles": [
+  "particles/items2_fx/teleport_end.vpcf",
+  "particles/items2_fx/teleport_end_counter.vpcf",
+  "particles/items2_fx/teleport_end_dust.vpcf",
+  "particles/items2_fx/teleport_end_dust_bits.vpcf",
+  "particles/items2_fx/teleport_end_e.vpcf",
+  "particles/items2_fx/teleport_end_ground_drop.vpcf",
+  "particles/items2_fx/teleport_end_ground_glow.vpcf",
+  "particles/items2_fx/teleport_end_h.vpcf",
+  "particles/items2_fx/teleport_end_i.vpcf",
+  "particles/items2_fx/teleport_end_image.vpcf",
+  "particles/items2_fx/teleport_end_image_color2.vpcf",
+  "particles/items2_fx/teleport_end_image_glow.vpcf",
+  "particles/items2_fx/teleport_end_l_glow.vpcf",
+  "particles/items2_fx/teleport_end_m.vpcf",
+  "particles/items2_fx/teleport_end_playercolor.vpcf",
+  "particles/items2_fx/teleport_end_spiral.vpcf",
+  "particles/items2_fx/teleport_end_thin_beam.vpcf",
+  "particles/items2_fx/teleport_end_volume_core.vpcf",
+  "particles/items2_fx/teleport_end_volume_magic.vpcf",
+  "particles/items2_fx/teleport_end_volume_magic_small.vpcf",
+  "particles/items2_fx/teleport_origin.vpcf",
+  "particles/items2_fx/teleport_start_c.vpcf",
+  "particles/items2_fx/teleport_start_d.vpcf",
+  "particles/items2_fx/teleport_start_h.vpcf",
+  "particles/ui_mouseactions/tower_range_indicator_alt.vpcf",
+  "particles/ui_mouseactions/tower_range_indicator_alt_edge_sharp.vpcf",
+  "particles/ui_mouseactions/tower_range_indicator_alt_ground.vpcf",
+  "particles/ui_mouseactions/tower_range_indicator_alt_line.vpcf",
+  "particles/ui_mouseactions/tower_range_indicator_alt_target.vpcf",
+  "particles/ui_mouseactions/tower_range_indicator_alt_target_crosshair.vpcf",
+  "particles/units/heroes/hero_tinker/linear_missile_trail.vpcf",
+  "particles/units/heroes/hero_tinker/tinker_linear_missile.vpcf",
+  "particles/units/heroes/hero_tinker/tinker_linear_missile_destruction.vpcf",
+  "particles/units/heroes/hero_tinker/tinker_linear_missile_destruction_sparkles.vpcf",
+  "particles/units/heroes/hero_tinker/tinker_linear_missile_launch.vpcf",
+  "particles/units/heroes/hero_tinker/tinker_machine.vpcf",
+  "particles/units/heroes/hero_tinker/tinker_machine_destroy.vpcf",
+  "particles/units/heroes/hero_tinker/tinker_machine_smoke.vpcf",
+  "particles/units/heroes/hero_tinker/tinker_machine_spawn.vpcf",
+  "particles/units/heroes/hero_tinker/tinker_machine_spawn_b.vpcf",
+  "particles/units/heroes/hero_tinker/tinker_machine_spawn_c.vpcf",
+  "particles/units/heroes/hero_tinker/tinker_machine_spawn_d.vpcf"
+ ],
+ "modes": {
+  "base": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/items2_fx/teleport_end.vpcf",
+      "particles/items2_fx/teleport_end_counter.vpcf",
+      "particles/items2_fx/teleport_end_dust.vpcf",
+      "particles/items2_fx/teleport_end_dust_bits.vpcf",
+      "particles/items2_fx/teleport_end_e.vpcf",
+      "particles/items2_fx/teleport_end_ground_drop.vpcf",
+      "particles/items2_fx/teleport_end_ground_glow.vpcf",
+      "particles/items2_fx/teleport_end_h.vpcf",
+      "particles/items2_fx/teleport_end_i.vpcf",
+      "particles/items2_fx/teleport_end_image.vpcf",
+      "particles/items2_fx/teleport_end_image_color2.vpcf",
+      "particles/items2_fx/teleport_end_image_glow.vpcf",
+      "particles/items2_fx/teleport_end_l_glow.vpcf",
+      "particles/items2_fx/teleport_end_m.vpcf",
+      "particles/items2_fx/teleport_end_playercolor.vpcf",
+      "particles/items2_fx/teleport_end_spiral.vpcf",
+      "particles/items2_fx/teleport_end_thin_beam.vpcf",
+      "particles/items2_fx/teleport_end_volume_core.vpcf",
+      "particles/items2_fx/teleport_end_volume_magic.vpcf",
+      "particles/items2_fx/teleport_end_volume_magic_small.vpcf",
+      "particles/items2_fx/teleport_origin.vpcf",
+      "particles/items2_fx/teleport_start_c.vpcf",
+      "particles/items2_fx/teleport_start_d.vpcf",
+      "particles/items2_fx/teleport_start_h.vpcf",
+      "particles/units/heroes/hero_tinker/linear_missile_trail.vpcf",
+      "particles/units/heroes/hero_tinker/tinker_linear_missile.vpcf",
+      "particles/units/heroes/hero_tinker/tinker_linear_missile_destruction.vpcf",
+      "particles/units/heroes/hero_tinker/tinker_linear_missile_destruction_sparkles.vpcf",
+      "particles/units/heroes/hero_tinker/tinker_linear_missile_launch.vpcf",
+      "particles/units/heroes/hero_tinker/tinker_machine.vpcf",
+      "particles/units/heroes/hero_tinker/tinker_machine_destroy.vpcf",
+      "particles/units/heroes/hero_tinker/tinker_machine_smoke.vpcf",
+      "particles/units/heroes/hero_tinker/tinker_machine_spawn.vpcf",
+      "particles/units/heroes/hero_tinker/tinker_machine_spawn_b.vpcf",
+      "particles/units/heroes/hero_tinker/tinker_machine_spawn_c.vpcf",
+      "particles/units/heroes/hero_tinker/tinker_machine_spawn_d.vpcf"
+     ],
+     "particle_count": 36,
+     "occurrences": {
+      "particles/items2_fx/teleport_start_d.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.2,
+        "ptr": "0x00000329D0928800",
+        "num_active": 12
+       },
+       {
+        "at": "s0",
+        "age": 0.2,
+        "ptr": "0x00000329D0928800",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.82,
+        "ptr": "0x00000329D0928800",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.82,
+        "ptr": "0x00000329D0928800",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.41,
+        "ptr": "0x00000329D0928800",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.41,
+        "ptr": "0x00000329D0928800",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 2.23,
+        "ptr": "0x00000329D0928800",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 2.23,
+        "ptr": "0x00000329D0928800",
+        "num_active": 30
+       }
+      ],
+      "particles/units/heroes/hero_tinker/linear_missile_trail.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.2,
+        "ptr": "0x00000329A9AE6C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.63,
+        "ptr": "0x00000329A9AE0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.2,
+        "ptr": "0x00000329A9AE6C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.63,
+        "ptr": "0x00000329A9AE0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.32,
+        "ptr": "0x00000329D092A000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.82,
+        "ptr": "0x00000329A9AE6C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.25,
+        "ptr": "0x00000329A9AE0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.32,
+        "ptr": "0x00000329D092A000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.82,
+        "ptr": "0x00000329A9AE6C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.25,
+        "ptr": "0x00000329A9AE0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.31,
+        "ptr": "0x00000329D0925800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329D092A000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.41,
+        "ptr": "0x00000329A9AE6C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329A9AE0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.31,
+        "ptr": "0x00000329D0925800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329D092A000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.41,
+        "ptr": "0x00000329A9AE6C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329A9AE0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.2,
+        "ptr": "0x00000329D3979800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.76,
+        "ptr": "0x00000329D397C800",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 1.13,
+        "ptr": "0x00000329D0925800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.73,
+        "ptr": "0x00000329D092A000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.2,
+        "ptr": "0x00000329D3979800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.76,
+        "ptr": "0x00000329D397C800",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 1.13,
+        "ptr": "0x00000329D0925800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.73,
+        "ptr": "0x00000329D092A000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_tinker/tinker_machine_spawn.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.63,
+        "ptr": "0x00000329A9AFEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.73,
+        "ptr": "0x00000329A27DD400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.8,
+        "ptr": "0x00000329E0E2A000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.83,
+        "ptr": "0x00000329E0E2F400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.86,
+        "ptr": "0x00000328EF22BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.95,
+        "ptr": "0x00000328EF226800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.63,
+        "ptr": "0x00000329A9AFEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.73,
+        "ptr": "0x00000329A27DD400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.8,
+        "ptr": "0x00000329E0E2A000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.83,
+        "ptr": "0x00000329E0E2F400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.86,
+        "ptr": "0x00000328EF22BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.95,
+        "ptr": "0x00000328EF226800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.25,
+        "ptr": "0x00000329A9AFEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.35,
+        "ptr": "0x00000329A27DD400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.42,
+        "ptr": "0x00000329E0E2A000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.45,
+        "ptr": "0x00000329E0E2F400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.48,
+        "ptr": "0x00000328EF22BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.57,
+        "ptr": "0x00000328EF226800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.25,
+        "ptr": "0x00000329A9AFEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.35,
+        "ptr": "0x00000329A27DD400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.42,
+        "ptr": "0x00000329E0E2A000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.45,
+        "ptr": "0x00000329E0E2F400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.48,
+        "ptr": "0x00000328EF22BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.57,
+        "ptr": "0x00000328EF226800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329A9AFEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.94,
+        "ptr": "0x00000329A27DD400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.01,
+        "ptr": "0x00000329E0E2A000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.04,
+        "ptr": "0x00000329E0E2F400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.07,
+        "ptr": "0x00000328EF22BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.16,
+        "ptr": "0x00000328EF226800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329A9AFEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.94,
+        "ptr": "0x00000329A27DD400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.01,
+        "ptr": "0x00000329E0E2A000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.04,
+        "ptr": "0x00000329E0E2F400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.07,
+        "ptr": "0x00000328EF22BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.16,
+        "ptr": "0x00000328EF226800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.66,
+        "ptr": "0x00000329A9AFEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.76,
+        "ptr": "0x00000329A27DD400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.83,
+        "ptr": "0x00000329E0E2A000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.86,
+        "ptr": "0x00000329E0E2F400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000328EF22BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.98,
+        "ptr": "0x00000328EF226800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.66,
+        "ptr": "0x00000329A9AFEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.76,
+        "ptr": "0x00000329A27DD400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.83,
+        "ptr": "0x00000329E0E2A000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.86,
+        "ptr": "0x00000329E0E2F400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000328EF22BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.98,
+        "ptr": "0x00000328EF226800",
+        "num_active": 0
+       }
+      ],
+      "particles/items2_fx/teleport_start_c.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.2,
+        "ptr": "0x00000329D092B800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.82,
+        "ptr": "0x00000329D092B800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.82,
+        "ptr": "0x00000329D092B800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.41,
+        "ptr": "0x00000329D092B800",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.41,
+        "ptr": "0x00000329D092B800",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 2.23,
+        "ptr": "0x00000329D092B800",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 2.23,
+        "ptr": "0x00000329D092B800",
+        "num_active": 15
+       }
+      ],
+      "particles/items2_fx/teleport_end_ground_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329D093A800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x00000329D093A800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x00000329D093A800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000329D093A800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000329D093A800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x00000329D093A800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x00000329D093A800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_tinker/tinker_linear_missile.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.2,
+        "ptr": "0x00000329A9AE3C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.63,
+        "ptr": "0x00000329A9AE0000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.32,
+        "ptr": "0x00000329D092AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.82,
+        "ptr": "0x00000329A9AE3C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.25,
+        "ptr": "0x00000329A9AE0000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.32,
+        "ptr": "0x00000329D092AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.82,
+        "ptr": "0x00000329A9AE3C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.25,
+        "ptr": "0x00000329A9AE0000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.31,
+        "ptr": "0x00000329D0926400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329D092AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.41,
+        "ptr": "0x00000329A9AE3C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329A9AE0000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.31,
+        "ptr": "0x00000329D0926400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329D092AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.41,
+        "ptr": "0x00000329A9AE3C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329A9AE0000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.2,
+        "ptr": "0x00000329D3978000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.76,
+        "ptr": "0x00000329D3977400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.13,
+        "ptr": "0x00000329D0926400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.73,
+        "ptr": "0x00000329D092AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.2,
+        "ptr": "0x00000329D3978000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.76,
+        "ptr": "0x00000329D3977400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.13,
+        "ptr": "0x00000329D0926400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.73,
+        "ptr": "0x00000329D092AC00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_tinker/tinker_linear_missile_launch.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.2,
+        "ptr": "0x00000329A9AE7800",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.63,
+        "ptr": "0x00000329A9AE1800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.32,
+        "ptr": "0x00000329D0929400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.82,
+        "ptr": "0x00000329A9AE7800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.25,
+        "ptr": "0x00000329A9AE1800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.32,
+        "ptr": "0x00000329D0929400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.82,
+        "ptr": "0x00000329A9AE7800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.25,
+        "ptr": "0x00000329A9AE1800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.31,
+        "ptr": "0x00000329D0923400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329D0929400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.41,
+        "ptr": "0x00000329A9AE7800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329A9AE1800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.31,
+        "ptr": "0x00000329D0923400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329D0929400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.41,
+        "ptr": "0x00000329A9AE7800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329A9AE1800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.2,
+        "ptr": "0x00000329D3976800",
+        "num_active": 9
+       },
+       {
+        "at": "s3",
+        "age": 0.76,
+        "ptr": "0x00000329D397E000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.13,
+        "ptr": "0x00000329D0923400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.73,
+        "ptr": "0x00000329D0929400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.2,
+        "ptr": "0x00000329D3976800",
+        "num_active": 9
+       },
+       {
+        "at": "s3",
+        "age": 0.76,
+        "ptr": "0x00000329D397E000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.13,
+        "ptr": "0x00000329D0923400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.73,
+        "ptr": "0x00000329D0929400",
+        "num_active": 0
+       }
+      ],
+      "particles/items2_fx/teleport_end_thin_beam.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.2,
+        "ptr": "0x00000329D0937800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.82,
+        "ptr": "0x00000329D0937800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.82,
+        "ptr": "0x00000329D0937800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.41,
+        "ptr": "0x00000329D0937800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.41,
+        "ptr": "0x00000329D0937800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.23,
+        "ptr": "0x00000329D0937800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.23,
+        "ptr": "0x00000329D0937800",
+        "num_active": 1
+       }
+      ],
+      "particles/items2_fx/teleport_end_playercolor.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.2,
+        "ptr": "0x00000329D093C000",
+        "num_active": 80
+       },
+       {
+        "at": "s1",
+        "age": 0.82,
+        "ptr": "0x00000329D093C000",
+        "num_active": 80
+       },
+       {
+        "at": "s1",
+        "age": 0.82,
+        "ptr": "0x00000329D093C000",
+        "num_active": 80
+       },
+       {
+        "at": "s2",
+        "age": 1.41,
+        "ptr": "0x00000329D093C000",
+        "num_active": 80
+       },
+       {
+        "at": "s2",
+        "age": 1.41,
+        "ptr": "0x00000329D093C000",
+        "num_active": 80
+       },
+       {
+        "at": "s3",
+        "age": 2.23,
+        "ptr": "0x00000329D093C000",
+        "num_active": 80
+       },
+       {
+        "at": "s3",
+        "age": 2.23,
+        "ptr": "0x00000329D093C000",
+        "num_active": 80
+       }
+      ],
+      "particles/items2_fx/teleport_end_counter.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.2,
+        "ptr": "0x00000329D093F000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.82,
+        "ptr": "0x00000329D093F000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.82,
+        "ptr": "0x00000329D093F000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.41,
+        "ptr": "0x00000329D093F000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.41,
+        "ptr": "0x00000329D093F000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.23,
+        "ptr": "0x00000329D093F000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.23,
+        "ptr": "0x00000329D093F000",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_tinker/tinker_machine_spawn_d.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.63,
+        "ptr": "0x00000329D0930C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.66,
+        "ptr": "0x00000329A9AF3800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.7,
+        "ptr": "0x00000329A9AF8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.73,
+        "ptr": "0x00000329ED660400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.8,
+        "ptr": "0x00000329E0E27000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.83,
+        "ptr": "0x00000329E0E2C400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.86,
+        "ptr": "0x00000328EF22E000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.95,
+        "ptr": "0x00000328EF228C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.25,
+        "ptr": "0x00000329D0930C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.28,
+        "ptr": "0x00000329A9AF3800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.32,
+        "ptr": "0x00000329A9AF8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.35,
+        "ptr": "0x00000329ED660400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.42,
+        "ptr": "0x00000329E0E27000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.45,
+        "ptr": "0x00000329E0E2C400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.48,
+        "ptr": "0x00000328EF22E000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.57,
+        "ptr": "0x00000328EF228C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.25,
+        "ptr": "0x00000329D0930C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.28,
+        "ptr": "0x00000329A9AF3800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.32,
+        "ptr": "0x00000329A9AF8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.35,
+        "ptr": "0x00000329ED660400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.42,
+        "ptr": "0x00000329E0E27000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.45,
+        "ptr": "0x00000329E0E2C400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.48,
+        "ptr": "0x00000328EF22E000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.57,
+        "ptr": "0x00000328EF228C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329D0930C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000329A9AF3800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.91,
+        "ptr": "0x00000329A9AF8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.94,
+        "ptr": "0x00000329ED660400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.01,
+        "ptr": "0x00000329E0E27000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.04,
+        "ptr": "0x00000329E0E2C400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.07,
+        "ptr": "0x00000328EF22E000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.16,
+        "ptr": "0x00000328EF228C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329D0930C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000329A9AF3800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.91,
+        "ptr": "0x00000329A9AF8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.94,
+        "ptr": "0x00000329ED660400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.01,
+        "ptr": "0x00000329E0E27000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.04,
+        "ptr": "0x00000329E0E2C400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.07,
+        "ptr": "0x00000328EF22E000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.16,
+        "ptr": "0x00000328EF228C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.66,
+        "ptr": "0x00000329D0930C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.69,
+        "ptr": "0x00000329A9AF3800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.73,
+        "ptr": "0x00000329A9AF8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.76,
+        "ptr": "0x00000329ED660400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.83,
+        "ptr": "0x00000329E0E27000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.86,
+        "ptr": "0x00000329E0E2C400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000328EF22E000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.98,
+        "ptr": "0x00000328EF228C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.66,
+        "ptr": "0x00000329D0930C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.69,
+        "ptr": "0x00000329A9AF3800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.73,
+        "ptr": "0x00000329A9AF8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.76,
+        "ptr": "0x00000329ED660400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.83,
+        "ptr": "0x00000329E0E27000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.86,
+        "ptr": "0x00000329E0E2C400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000328EF22E000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.98,
+        "ptr": "0x00000328EF228C00",
+        "num_active": 0
+       }
+      ],
+      "particles/items2_fx/teleport_origin.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.2,
+        "ptr": "0x00000329D0933C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.82,
+        "ptr": "0x00000329D0933C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.41,
+        "ptr": "0x00000329D0933C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.41,
+        "ptr": "0x00000329D0933C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.23,
+        "ptr": "0x00000329D0933C00",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.23,
+        "ptr": "0x00000329D0933C00",
+        "num_active": 3
+       }
+      ],
+      "particles/items2_fx/teleport_end_dust.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.2,
+        "ptr": "0x00000329D0939C00",
+        "num_active": 50
+       },
+       {
+        "at": "s1",
+        "age": 0.82,
+        "ptr": "0x00000329D0939C00",
+        "num_active": 50
+       },
+       {
+        "at": "s2",
+        "age": 1.41,
+        "ptr": "0x00000329D0939C00",
+        "num_active": 50
+       },
+       {
+        "at": "s2",
+        "age": 1.41,
+        "ptr": "0x00000329D0939C00",
+        "num_active": 50
+       },
+       {
+        "at": "s3",
+        "age": 2.23,
+        "ptr": "0x00000329D0939C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.23,
+        "ptr": "0x00000329D0939C00",
+        "num_active": 0
+       }
+      ],
+      "particles/items2_fx/teleport_end_dust_bits.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.2,
+        "ptr": "0x00000329D0939000",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.82,
+        "ptr": "0x00000329D0939000",
+        "num_active": 52
+       },
+       {
+        "at": "s2",
+        "age": 1.41,
+        "ptr": "0x00000329D0939000",
+        "num_active": 83
+       },
+       {
+        "at": "s2",
+        "age": 1.41,
+        "ptr": "0x00000329D0939000",
+        "num_active": 83
+       },
+       {
+        "at": "s3",
+        "age": 2.23,
+        "ptr": "0x00000329D0939000",
+        "num_active": 78
+       },
+       {
+        "at": "s3",
+        "age": 2.23,
+        "ptr": "0x00000329D0939000",
+        "num_active": 78
+       }
+      ],
+      "particles/items2_fx/teleport_end_volume_magic_small.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.2,
+        "ptr": "0x00000329D0936C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.82,
+        "ptr": "0x00000329D0936C00",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 1.41,
+        "ptr": "0x00000329D0936C00",
+        "num_active": 22
+       },
+       {
+        "at": "s2",
+        "age": 1.41,
+        "ptr": "0x00000329D0936C00",
+        "num_active": 22
+       },
+       {
+        "at": "s3",
+        "age": 2.23,
+        "ptr": "0x00000329D0936C00",
+        "num_active": 46
+       },
+       {
+        "at": "s3",
+        "age": 2.23,
+        "ptr": "0x00000329D0936C00",
+        "num_active": 46
+       }
+      ],
+      "particles/items2_fx/teleport_end_i.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.2,
+        "ptr": "0x00000329A9AE8400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.82,
+        "ptr": "0x00000329A9AE8400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.41,
+        "ptr": "0x00000329A9AE8400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.41,
+        "ptr": "0x00000329A9AE8400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.23,
+        "ptr": "0x00000329A9AE8400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.23,
+        "ptr": "0x00000329A9AE8400",
+        "num_active": 5
+       }
+      ],
+      "particles/units/heroes/hero_tinker/tinker_machine_smoke.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.63,
+        "ptr": "0x00000329A9AFD400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.66,
+        "ptr": "0x00000329A9AF5C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.7,
+        "ptr": "0x00000329A9AFB000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.73,
+        "ptr": "0x00000329A27D7400",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.8,
+        "ptr": "0x00000329E0E27C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.83,
+        "ptr": "0x00000329E0E2D000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.86,
+        "ptr": "0x00000328EF22B000",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.95,
+        "ptr": "0x00000329E0E20400",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 1.25,
+        "ptr": "0x00000329A9AFD400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.28,
+        "ptr": "0x00000329A9AF5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.32,
+        "ptr": "0x00000329A9AFB000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.35,
+        "ptr": "0x00000329A27D7400",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 1.42,
+        "ptr": "0x00000329E0E27C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 1.45,
+        "ptr": "0x00000329E0E2D000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.48,
+        "ptr": "0x00000328EF22B000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 1.57,
+        "ptr": "0x00000329E0E20400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329A9AFD400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000329A9AF5C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.91,
+        "ptr": "0x00000329A9AFB000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.94,
+        "ptr": "0x00000329A27D7400",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 2.01,
+        "ptr": "0x00000329E0E27C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 2.04,
+        "ptr": "0x00000329E0E2D000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.07,
+        "ptr": "0x00000328EF22B000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 2.16,
+        "ptr": "0x00000329E0E20400",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329A9AFD400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000329A9AF5C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.91,
+        "ptr": "0x00000329A9AFB000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.94,
+        "ptr": "0x00000329A27D7400",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 2.01,
+        "ptr": "0x00000329E0E27C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 2.04,
+        "ptr": "0x00000329E0E2D000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.07,
+        "ptr": "0x00000328EF22B000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 2.16,
+        "ptr": "0x00000329E0E20400",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 2.66,
+        "ptr": "0x00000329A9AFD400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.69,
+        "ptr": "0x00000329A9AF5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.73,
+        "ptr": "0x00000329A9AFB000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.76,
+        "ptr": "0x00000329A27D7400",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 2.83,
+        "ptr": "0x00000329E0E27C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.86,
+        "ptr": "0x00000329E0E2D000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000328EF22B000",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.98,
+        "ptr": "0x00000329E0E20400",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 2.66,
+        "ptr": "0x00000329A9AFD400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.69,
+        "ptr": "0x00000329A9AF5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.73,
+        "ptr": "0x00000329A9AFB000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.76,
+        "ptr": "0x00000329A27D7400",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 2.83,
+        "ptr": "0x00000329E0E27C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.86,
+        "ptr": "0x00000329E0E2D000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000328EF22B000",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.98,
+        "ptr": "0x00000329E0E20400",
+        "num_active": 7
+       }
+      ],
+      "particles/items2_fx/teleport_end_ground_drop.vpcf": [
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329D0938400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x00000329D0938400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000329D0938400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x00000329D0938400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x00000329D0938400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_tinker/tinker_linear_missile_destruction.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.2,
+        "ptr": "0x00000329A9AE6000",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.63,
+        "ptr": "0x00000329A9AE2400",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.32,
+        "ptr": "0x00000329D0927C00",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.82,
+        "ptr": "0x00000329A9AE6000",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 1.25,
+        "ptr": "0x00000329A9AE2400",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.31,
+        "ptr": "0x00000329D0924000",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329D0927C00",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.41,
+        "ptr": "0x00000329A9AE6000",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329A9AE2400",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 0.2,
+        "ptr": "0x00000329D3975000",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 0.13,
+        "ptr": "0x00000329D397D400",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 1.13,
+        "ptr": "0x00000329D0924000",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 1.73,
+        "ptr": "0x00000329D0927C00",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 0.2,
+        "ptr": "0x00000329D3975000",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 0.13,
+        "ptr": "0x00000329D397D400",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 1.13,
+        "ptr": "0x00000329D0924000",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 1.73,
+        "ptr": "0x00000329D0927C00",
+        "num_active": 10
+       }
+      ],
+      "particles/units/heroes/hero_tinker/tinker_machine_spawn_c.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.63,
+        "ptr": "0x00000329A9AFC800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.73,
+        "ptr": "0x00000329ED661000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.8,
+        "ptr": "0x00000329E0E28800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.83,
+        "ptr": "0x00000329E0E2DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.86,
+        "ptr": "0x00000328EF22D400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.95,
+        "ptr": "0x00000328EF228000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.25,
+        "ptr": "0x00000329A9AFC800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.35,
+        "ptr": "0x00000329ED661000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.42,
+        "ptr": "0x00000329E0E28800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.45,
+        "ptr": "0x00000329E0E2DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.48,
+        "ptr": "0x00000328EF22D400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.57,
+        "ptr": "0x00000328EF228000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329A9AFC800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.94,
+        "ptr": "0x00000329ED661000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.01,
+        "ptr": "0x00000329E0E28800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.04,
+        "ptr": "0x00000329E0E2DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.07,
+        "ptr": "0x00000328EF22D400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.16,
+        "ptr": "0x00000328EF228000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.66,
+        "ptr": "0x00000329A9AFC800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.76,
+        "ptr": "0x00000329ED661000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.83,
+        "ptr": "0x00000329E0E28800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.86,
+        "ptr": "0x00000329E0E2DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000328EF22D400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.98,
+        "ptr": "0x00000328EF228000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.66,
+        "ptr": "0x00000329A9AFC800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.76,
+        "ptr": "0x00000329ED661000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.83,
+        "ptr": "0x00000329E0E28800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.86,
+        "ptr": "0x00000329E0E2DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000328EF22D400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.98,
+        "ptr": "0x00000328EF228000",
+        "num_active": 0
+       }
+      ],
+      "particles/items2_fx/teleport_end_l_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329A9AE9C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x00000329A9AE9C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000329A9AE9C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x00000329A9AE9C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x00000329A9AE9C00",
+        "num_active": 0
+       }
+      ],
+      "particles/items2_fx/teleport_end_image_color2.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.2,
+        "ptr": "0x00000329D0935400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.82,
+        "ptr": "0x00000329D0935400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.41,
+        "ptr": "0x00000329D0935400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.23,
+        "ptr": "0x00000329D0935400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.23,
+        "ptr": "0x00000329D0935400",
+        "num_active": 1
+       }
+      ],
+      "particles/items2_fx/teleport_end_image_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.2,
+        "ptr": "0x00000329D0934800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.82,
+        "ptr": "0x00000329D0934800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.41,
+        "ptr": "0x00000329D0934800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.23,
+        "ptr": "0x00000329D0934800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.23,
+        "ptr": "0x00000329D0934800",
+        "num_active": 2
+       }
+      ],
+      "particles/items2_fx/teleport_end_volume_core.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.2,
+        "ptr": "0x00000329D093E400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.82,
+        "ptr": "0x00000329D093E400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.41,
+        "ptr": "0x00000329D093E400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.23,
+        "ptr": "0x00000329D093E400",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 2.23,
+        "ptr": "0x00000329D093E400",
+        "num_active": 6
+       }
+      ],
+      "particles/items2_fx/teleport_end_image.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.2,
+        "ptr": "0x00000329D0933000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.82,
+        "ptr": "0x00000329D0933000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.41,
+        "ptr": "0x00000329D0933000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.23,
+        "ptr": "0x00000329D0933000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.23,
+        "ptr": "0x00000329D0933000",
+        "num_active": 0
+       }
+      ],
+      "particles/items2_fx/teleport_end_spiral.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.2,
+        "ptr": "0x00000329A9AEB400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.82,
+        "ptr": "0x00000329A9AEB400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.41,
+        "ptr": "0x00000329A9AEB400",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 2.23,
+        "ptr": "0x00000329A9AEB400",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 2.23,
+        "ptr": "0x00000329A9AEB400",
+        "num_active": 15
+       }
+      ],
+      "particles/items2_fx/teleport_start_h.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.2,
+        "ptr": "0x00000329D0927000",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.82,
+        "ptr": "0x00000329D0927000",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.41,
+        "ptr": "0x00000329D0927000",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 2.23,
+        "ptr": "0x00000329D0927000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.23,
+        "ptr": "0x00000329D0927000",
+        "num_active": 0
+       }
+      ],
+      "particles/items2_fx/teleport_end_volume_magic.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.2,
+        "ptr": "0x00000329D093CC00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.82,
+        "ptr": "0x00000329D093CC00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.41,
+        "ptr": "0x00000329D093CC00",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 2.23,
+        "ptr": "0x00000329D093CC00",
+        "num_active": 49
+       },
+       {
+        "at": "s3",
+        "age": 2.23,
+        "ptr": "0x00000329D093CC00",
+        "num_active": 49
+       }
+      ],
+      "particles/units/heroes/hero_tinker/tinker_machine_spawn_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.66,
+        "ptr": "0x00000329A9AF5000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.7,
+        "ptr": "0x00000329A9AFA400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.73,
+        "ptr": "0x00000329ED661C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.8,
+        "ptr": "0x00000329E0E29400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.83,
+        "ptr": "0x00000329E0E2E800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.86,
+        "ptr": "0x00000328EF22C800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.95,
+        "ptr": "0x00000328EF227400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.28,
+        "ptr": "0x00000329A9AF5000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.32,
+        "ptr": "0x00000329A9AFA400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.35,
+        "ptr": "0x00000329ED661C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.42,
+        "ptr": "0x00000329E0E29400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.45,
+        "ptr": "0x00000329E0E2E800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.48,
+        "ptr": "0x00000328EF22C800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.57,
+        "ptr": "0x00000328EF227400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000329A9AF5000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.91,
+        "ptr": "0x00000329A9AFA400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.94,
+        "ptr": "0x00000329ED661C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.01,
+        "ptr": "0x00000329E0E29400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.04,
+        "ptr": "0x00000329E0E2E800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.07,
+        "ptr": "0x00000328EF22C800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.16,
+        "ptr": "0x00000328EF227400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.69,
+        "ptr": "0x00000329A9AF5000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.73,
+        "ptr": "0x00000329A9AFA400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.76,
+        "ptr": "0x00000329ED661C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.83,
+        "ptr": "0x00000329E0E29400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.86,
+        "ptr": "0x00000329E0E2E800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000328EF22C800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.98,
+        "ptr": "0x00000328EF227400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.69,
+        "ptr": "0x00000329A9AF5000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.73,
+        "ptr": "0x00000329A9AFA400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.76,
+        "ptr": "0x00000329ED661C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.83,
+        "ptr": "0x00000329E0E29400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.86,
+        "ptr": "0x00000329E0E2E800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000328EF22C800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.98,
+        "ptr": "0x00000328EF227400",
+        "num_active": 0
+       }
+      ],
+      "particles/items2_fx/teleport_end.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.2,
+        "ptr": "0x00000329A9AE4800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.82,
+        "ptr": "0x00000329A9AE4800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.41,
+        "ptr": "0x00000329A9AE4800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.23,
+        "ptr": "0x00000329A9AE4800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.23,
+        "ptr": "0x00000329A9AE4800",
+        "num_active": 1
+       }
+      ],
+      "particles/items2_fx/teleport_end_m.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.2,
+        "ptr": "0x00000329A9AEF000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.82,
+        "ptr": "0x00000329A9AEF000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.41,
+        "ptr": "0x00000329A9AEF000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.23,
+        "ptr": "0x00000329A9AEF000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.23,
+        "ptr": "0x00000329A9AEF000",
+        "num_active": 1
+       }
+      ],
+      "particles/items2_fx/teleport_end_e.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.2,
+        "ptr": "0x00000329A9AEC000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.82,
+        "ptr": "0x00000329A9AEC000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.41,
+        "ptr": "0x00000329A9AEC000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.23,
+        "ptr": "0x00000329A9AEC000",
+        "num_active": 17
+       },
+       {
+        "at": "s3",
+        "age": 2.23,
+        "ptr": "0x00000329A9AEC000",
+        "num_active": 17
+       }
+      ],
+      "particles/units/heroes/hero_tinker/tinker_linear_missile_destruction_sparkles.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.2,
+        "ptr": "0x00000329A9AE5400",
+        "num_active": 30
+       },
+       {
+        "at": "s0",
+        "age": 0.63,
+        "ptr": "0x00000329A9AE3000",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.32,
+        "ptr": "0x00000329D0921C00",
+        "num_active": 28
+       },
+       {
+        "at": "s1",
+        "age": 0.82,
+        "ptr": "0x00000329A9AE5400",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 1.25,
+        "ptr": "0x00000329A9AE3000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.31,
+        "ptr": "0x00000329D0922800",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329D0921C00",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 1.41,
+        "ptr": "0x00000329A9AE5400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329A9AE3000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.2,
+        "ptr": "0x00000329D3975C00",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 0.13,
+        "ptr": "0x00000329D397EC00",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 1.13,
+        "ptr": "0x00000329D0922800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.73,
+        "ptr": "0x00000329D0921C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_tinker/tinker_machine.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.73,
+        "ptr": "0x00000329A27DC800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.8,
+        "ptr": "0x00000329E0E2AC00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.86,
+        "ptr": "0x00000328EF22A400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.95,
+        "ptr": "0x00000329E0E21C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.35,
+        "ptr": "0x00000329A27DC800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.42,
+        "ptr": "0x00000329E0E2AC00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.48,
+        "ptr": "0x00000328EF22A400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.57,
+        "ptr": "0x00000329E0E21C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.94,
+        "ptr": "0x00000329A27DC800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 2.01,
+        "ptr": "0x00000329E0E2AC00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 2.07,
+        "ptr": "0x00000328EF22A400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 2.16,
+        "ptr": "0x00000329E0E21C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.76,
+        "ptr": "0x00000329A27DC800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.83,
+        "ptr": "0x00000329E0E2AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000328EF22A400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.98,
+        "ptr": "0x00000329E0E21C00",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_tinker/tinker_machine_destroy.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.76,
+        "ptr": "0x00000329A27DEC00",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.76,
+        "ptr": "0x00000329A27DEC00",
+        "num_active": 3
+       }
+      ],
+      "particles/items2_fx/teleport_end_h.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.73,
+        "ptr": "0x00000329D0931800",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 0.73,
+        "ptr": "0x00000329D0931800",
+        "num_active": 6
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_173521.json"
+    }
+   },
+   "particles": [
+    "particles/items2_fx/teleport_end.vpcf",
+    "particles/items2_fx/teleport_end_counter.vpcf",
+    "particles/items2_fx/teleport_end_dust.vpcf",
+    "particles/items2_fx/teleport_end_dust_bits.vpcf",
+    "particles/items2_fx/teleport_end_e.vpcf",
+    "particles/items2_fx/teleport_end_ground_drop.vpcf",
+    "particles/items2_fx/teleport_end_ground_glow.vpcf",
+    "particles/items2_fx/teleport_end_h.vpcf",
+    "particles/items2_fx/teleport_end_i.vpcf",
+    "particles/items2_fx/teleport_end_image.vpcf",
+    "particles/items2_fx/teleport_end_image_color2.vpcf",
+    "particles/items2_fx/teleport_end_image_glow.vpcf",
+    "particles/items2_fx/teleport_end_l_glow.vpcf",
+    "particles/items2_fx/teleport_end_m.vpcf",
+    "particles/items2_fx/teleport_end_playercolor.vpcf",
+    "particles/items2_fx/teleport_end_spiral.vpcf",
+    "particles/items2_fx/teleport_end_thin_beam.vpcf",
+    "particles/items2_fx/teleport_end_volume_core.vpcf",
+    "particles/items2_fx/teleport_end_volume_magic.vpcf",
+    "particles/items2_fx/teleport_end_volume_magic_small.vpcf",
+    "particles/items2_fx/teleport_origin.vpcf",
+    "particles/items2_fx/teleport_start_c.vpcf",
+    "particles/items2_fx/teleport_start_d.vpcf",
+    "particles/items2_fx/teleport_start_h.vpcf",
+    "particles/units/heroes/hero_tinker/linear_missile_trail.vpcf",
+    "particles/units/heroes/hero_tinker/tinker_linear_missile.vpcf",
+    "particles/units/heroes/hero_tinker/tinker_linear_missile_destruction.vpcf",
+    "particles/units/heroes/hero_tinker/tinker_linear_missile_destruction_sparkles.vpcf",
+    "particles/units/heroes/hero_tinker/tinker_linear_missile_launch.vpcf",
+    "particles/units/heroes/hero_tinker/tinker_machine.vpcf",
+    "particles/units/heroes/hero_tinker/tinker_machine_destroy.vpcf",
+    "particles/units/heroes/hero_tinker/tinker_machine_smoke.vpcf",
+    "particles/units/heroes/hero_tinker/tinker_machine_spawn.vpcf",
+    "particles/units/heroes/hero_tinker/tinker_machine_spawn_b.vpcf",
+    "particles/units/heroes/hero_tinker/tinker_machine_spawn_c.vpcf",
+    "particles/units/heroes/hero_tinker/tinker_machine_spawn_d.vpcf"
+   ]
+  },
+  "both": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/items2_fx/teleport_end.vpcf",
+      "particles/items2_fx/teleport_end_counter.vpcf",
+      "particles/items2_fx/teleport_end_dust.vpcf",
+      "particles/items2_fx/teleport_end_dust_bits.vpcf",
+      "particles/items2_fx/teleport_end_e.vpcf",
+      "particles/items2_fx/teleport_end_ground_drop.vpcf",
+      "particles/items2_fx/teleport_end_ground_glow.vpcf",
+      "particles/items2_fx/teleport_end_h.vpcf",
+      "particles/items2_fx/teleport_end_i.vpcf",
+      "particles/items2_fx/teleport_end_image.vpcf",
+      "particles/items2_fx/teleport_end_image_color2.vpcf",
+      "particles/items2_fx/teleport_end_image_glow.vpcf",
+      "particles/items2_fx/teleport_end_l_glow.vpcf",
+      "particles/items2_fx/teleport_end_m.vpcf",
+      "particles/items2_fx/teleport_end_playercolor.vpcf",
+      "particles/items2_fx/teleport_end_spiral.vpcf",
+      "particles/items2_fx/teleport_end_thin_beam.vpcf",
+      "particles/items2_fx/teleport_end_volume_core.vpcf",
+      "particles/items2_fx/teleport_end_volume_magic.vpcf",
+      "particles/items2_fx/teleport_end_volume_magic_small.vpcf",
+      "particles/items2_fx/teleport_origin.vpcf",
+      "particles/items2_fx/teleport_start_c.vpcf",
+      "particles/items2_fx/teleport_start_d.vpcf",
+      "particles/items2_fx/teleport_start_h.vpcf",
+      "particles/ui_mouseactions/tower_range_indicator_alt.vpcf",
+      "particles/ui_mouseactions/tower_range_indicator_alt_edge_sharp.vpcf",
+      "particles/ui_mouseactions/tower_range_indicator_alt_ground.vpcf",
+      "particles/ui_mouseactions/tower_range_indicator_alt_line.vpcf",
+      "particles/ui_mouseactions/tower_range_indicator_alt_target.vpcf",
+      "particles/ui_mouseactions/tower_range_indicator_alt_target_crosshair.vpcf"
+     ],
+     "particle_count": 30,
+     "occurrences": {
+      "particles/items2_fx/teleport_start_d.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000328EF715800",
+        "num_active": 21
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000328EF715800",
+        "num_active": 21
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000328EF715800",
+        "num_active": 21
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000328EF715800",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000328EF715800",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000328EF715800",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000328EF715800",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000328EF715800",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000328EF715800",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000328EF715800",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000328EF715800",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000328EF715800",
+        "num_active": 30
+       }
+      ],
+      "particles/items2_fx/teleport_start_c.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000328EF713400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000328EF713400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000328EF713400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000328EF713400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000328EF713400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000328EF713400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000328EF713400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000328EF713400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000328EF713400",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000328EF713400",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000328EF713400",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000328EF713400",
+        "num_active": 16
+       }
+      ],
+      "particles/items2_fx/teleport_end_ground_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329ED700C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329ED700C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329ED700C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x00000329ED700C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x00000329ED700C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x00000329ED700C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000329ED700C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000329ED700C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000329ED700C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x00000329ED700C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x00000329ED700C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x00000329ED700C00",
+        "num_active": 0
+       }
+      ],
+      "particles/items2_fx/teleport_end_thin_beam.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000329ED701800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000329ED701800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000329ED701800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000329ED701800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000329ED701800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000329ED701800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000329ED701800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000329ED701800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000329ED701800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000329ED701800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000329ED701800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000329ED701800",
+        "num_active": 1
+       }
+      ],
+      "particles/items2_fx/teleport_end_playercolor.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000329ED704800",
+        "num_active": 80
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000329ED704800",
+        "num_active": 80
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000329ED704800",
+        "num_active": 80
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000329ED704800",
+        "num_active": 80
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000329ED704800",
+        "num_active": 80
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000329ED704800",
+        "num_active": 80
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000329ED704800",
+        "num_active": 80
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000329ED704800",
+        "num_active": 80
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000329ED704800",
+        "num_active": 80
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000329ED704800",
+        "num_active": 80
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000329ED704800",
+        "num_active": 80
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000329ED704800",
+        "num_active": 80
+       }
+      ],
+      "particles/items2_fx/teleport_end_counter.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000329ED706000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000329ED706000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000329ED706000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000329ED706000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000329ED706000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000329ED706000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000329ED706000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000329ED706000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000329ED706000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000329ED706000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000329ED706000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000329ED706000",
+        "num_active": 1
+       }
+      ],
+      "particles/items2_fx/teleport_origin.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000328EF710400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000328EF710400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000328EF710400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000328EF710400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000328EF710400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000328EF710400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000328EF710400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000328EF710400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000328EF710400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000328EF710400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000328EF710400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000328EF710400",
+        "num_active": 3
+       }
+      ],
+      "particles/items2_fx/teleport_end_dust.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000329ED703000",
+        "num_active": 50
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000329ED703000",
+        "num_active": 50
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000329ED703000",
+        "num_active": 50
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000329ED703000",
+        "num_active": 50
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000329ED703000",
+        "num_active": 50
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000329ED703000",
+        "num_active": 50
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000329ED703000",
+        "num_active": 43
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000329ED703000",
+        "num_active": 43
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000329ED703000",
+        "num_active": 43
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000329ED703000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000329ED703000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000329ED703000",
+        "num_active": 0
+       }
+      ],
+      "particles/items2_fx/teleport_end_dust_bits.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000329ED702400",
+        "num_active": 22
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000329ED702400",
+        "num_active": 22
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000329ED702400",
+        "num_active": 22
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000329ED702400",
+        "num_active": 57
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000329ED702400",
+        "num_active": 57
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000329ED702400",
+        "num_active": 57
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000329ED702400",
+        "num_active": 84
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000329ED702400",
+        "num_active": 84
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000329ED702400",
+        "num_active": 84
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000329ED702400",
+        "num_active": 79
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000329ED702400",
+        "num_active": 79
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000329ED702400",
+        "num_active": 79
+       }
+      ],
+      "particles/items2_fx/teleport_end_volume_magic_small.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000329ED706C00",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000329ED706C00",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000329ED706C00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000329ED706C00",
+        "num_active": 11
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000329ED706C00",
+        "num_active": 11
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000329ED706C00",
+        "num_active": 11
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000329ED706C00",
+        "num_active": 27
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000329ED706C00",
+        "num_active": 27
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000329ED706C00",
+        "num_active": 27
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000329ED706C00",
+        "num_active": 58
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000329ED706C00",
+        "num_active": 58
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000329ED706C00",
+        "num_active": 58
+       }
+      ],
+      "particles/items2_fx/teleport_end_i.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000329A9AEF000",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000329A9AEF000",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000329A9AEF000",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000329A9AEF000",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000329A9AEF000",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000329A9AEF000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000329A9AEF000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000329A9AEF000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000329A9AEF000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000329A9AEF000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000329A9AEF000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000329A9AEF000",
+        "num_active": 5
+       }
+      ],
+      "particles/items2_fx/teleport_end_ground_drop.vpcf": [
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329ED703C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329ED703C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329ED703C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x00000329ED703C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x00000329ED703C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x00000329ED703C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000329ED703C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000329ED703C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000329ED703C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x00000329ED703C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x00000329ED703C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x00000329ED703C00",
+        "num_active": 0
+       }
+      ],
+      "particles/items2_fx/teleport_end_l_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329A9AECC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329A9AECC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329A9AECC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x00000329A9AECC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x00000329A9AECC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x00000329A9AECC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000329A9AECC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000329A9AECC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000329A9AECC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x00000329A9AECC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x00000329A9AECC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x00000329A9AECC00",
+        "num_active": 0
+       }
+      ],
+      "particles/items2_fx/teleport_end_image_color2.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000328EF717C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000328EF717C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000328EF717C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000328EF717C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000328EF717C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000328EF717C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000328EF717C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000328EF717C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000328EF717C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000328EF717C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000328EF717C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000328EF717C00",
+        "num_active": 1
+       }
+      ],
+      "particles/items2_fx/teleport_end_image_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000328EF711000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000328EF711000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000328EF711000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000328EF711000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000328EF711000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000328EF711000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000328EF711000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000328EF711000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000328EF711000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000328EF711000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000328EF711000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000328EF711000",
+        "num_active": 2
+       }
+      ],
+      "particles/items2_fx/teleport_end_volume_core.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000329ED708400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000329ED708400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000329ED708400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000329ED708400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000329ED708400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000329ED708400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000329ED708400",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000329ED708400",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000329ED708400",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000329ED708400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000329ED708400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000329ED708400",
+        "num_active": 5
+       }
+      ],
+      "particles/items2_fx/teleport_end_image.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000328EF718800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000328EF718800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000328EF718800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000328EF718800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000328EF718800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000328EF718800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000328EF718800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000328EF718800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000328EF718800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000328EF718800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000328EF718800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000328EF718800",
+        "num_active": 0
+       }
+      ],
+      "particles/items2_fx/teleport_end_spiral.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000329A9AEA800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000329A9AEA800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000329A9AEA800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000329A9AEA800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000329A9AEA800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000329A9AEA800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000329A9AEA800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000329A9AEA800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000329A9AEA800",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000329A9AEA800",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000329A9AEA800",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000329A9AEA800",
+        "num_active": 16
+       }
+      ],
+      "particles/items2_fx/teleport_start_h.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000328EF716400",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000328EF716400",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000328EF716400",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000328EF716400",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000328EF716400",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000328EF716400",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000328EF716400",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000328EF716400",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000328EF716400",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000328EF716400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000328EF716400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000328EF716400",
+        "num_active": 0
+       }
+      ],
+      "particles/items2_fx/teleport_end_volume_magic.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000329ED707800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000329ED707800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000329ED707800",
+        "num_active": 9
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000329ED707800",
+        "num_active": 9
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000329ED707800",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000329ED707800",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000329ED707800",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000329ED707800",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000329ED707800",
+        "num_active": 62
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000329ED707800",
+        "num_active": 62
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000329ED707800",
+        "num_active": 62
+       }
+      ],
+      "particles/items2_fx/teleport_end.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000329A9AE1800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000329A9AE1800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000329A9AE1800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000329A9AE1800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000329A9AE1800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000329A9AE1800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000329A9AE1800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000329A9AE1800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000329A9AE1800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000329A9AE1800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000329A9AE1800",
+        "num_active": 1
+       }
+      ],
+      "particles/items2_fx/teleport_end_m.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000329A9AE6C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000329A9AE6C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000329A9AE6C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000329A9AE6C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000329A9AE6C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000329A9AE6C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000329A9AE6C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000329A9AE6C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000329A9AE6C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000329A9AE6C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000329A9AE6C00",
+        "num_active": 1
+       }
+      ],
+      "particles/items2_fx/teleport_end_e.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000329A9AE4800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000329A9AE4800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000329A9AE4800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000329A9AE4800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000329A9AE4800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000329A9AE4800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000329A9AE4800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.58,
+        "ptr": "0x00000329A9AE4800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000329A9AE4800",
+        "num_active": 23
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000329A9AE4800",
+        "num_active": 23
+       },
+       {
+        "at": "s3",
+        "age": 2.46,
+        "ptr": "0x00000329A9AE4800",
+        "num_active": 23
+       }
+      ],
+      "particles/items2_fx/teleport_end_h.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.08,
+        "ptr": "0x00000329ED700000",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 0.08,
+        "ptr": "0x00000329ED700000",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 0.08,
+        "ptr": "0x00000329ED700000",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 0.96,
+        "ptr": "0x00000329ED700000",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 0.96,
+        "ptr": "0x00000329ED700000",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 0.96,
+        "ptr": "0x00000329ED700000",
+        "num_active": 6
+       }
+      ],
+      "particles/ui_mouseactions/tower_range_indicator_alt_target_crosshair.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.06,
+        "ptr": "0x00000328EF719400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.06,
+        "ptr": "0x00000328EF71C400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.06,
+        "ptr": "0x00000328EF719400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.06,
+        "ptr": "0x00000328EF71C400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.06,
+        "ptr": "0x00000328EF719400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.06,
+        "ptr": "0x00000328EF71C400",
+        "num_active": 1
+       }
+      ],
+      "particles/ui_mouseactions/tower_range_indicator_alt_ground.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.06,
+        "ptr": "0x00000328EF71DC00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.06,
+        "ptr": "0x00000328EF714000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.06,
+        "ptr": "0x00000328EF71DC00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.06,
+        "ptr": "0x00000328EF714000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.06,
+        "ptr": "0x00000328EF71DC00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.06,
+        "ptr": "0x00000328EF714000",
+        "num_active": 1
+       }
+      ],
+      "particles/ui_mouseactions/tower_range_indicator_alt.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.06,
+        "ptr": "0x00000328EF71E800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.06,
+        "ptr": "0x00000328EF714C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.06,
+        "ptr": "0x00000328EF71E800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.06,
+        "ptr": "0x00000328EF714C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.06,
+        "ptr": "0x00000328EF71E800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.06,
+        "ptr": "0x00000328EF714C00",
+        "num_active": 0
+       }
+      ],
+      "particles/ui_mouseactions/tower_range_indicator_alt_target.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.06,
+        "ptr": "0x00000328EF71A000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.06,
+        "ptr": "0x00000328EF71F400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.06,
+        "ptr": "0x00000328EF71A000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.06,
+        "ptr": "0x00000328EF71F400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.06,
+        "ptr": "0x00000328EF71A000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.06,
+        "ptr": "0x00000328EF71F400",
+        "num_active": 1
+       }
+      ],
+      "particles/ui_mouseactions/tower_range_indicator_alt_edge_sharp.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.06,
+        "ptr": "0x00000328EF71D000",
+        "num_active": 23
+       },
+       {
+        "at": "s3",
+        "age": 0.06,
+        "ptr": "0x00000328EF712800",
+        "num_active": 23
+       },
+       {
+        "at": "s3",
+        "age": 0.06,
+        "ptr": "0x00000328EF71D000",
+        "num_active": 23
+       },
+       {
+        "at": "s3",
+        "age": 0.06,
+        "ptr": "0x00000328EF712800",
+        "num_active": 23
+       },
+       {
+        "at": "s3",
+        "age": 0.06,
+        "ptr": "0x00000328EF71D000",
+        "num_active": 23
+       },
+       {
+        "at": "s3",
+        "age": 0.06,
+        "ptr": "0x00000328EF712800",
+        "num_active": 23
+       }
+      ],
+      "particles/ui_mouseactions/tower_range_indicator_alt_line.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.06,
+        "ptr": "0x00000328EF71B800",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 0.06,
+        "ptr": "0x00000328EF71AC00",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 0.06,
+        "ptr": "0x00000328EF71B800",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 0.06,
+        "ptr": "0x00000328EF71AC00",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 0.06,
+        "ptr": "0x00000328EF71B800",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 0.06,
+        "ptr": "0x00000328EF71AC00",
+        "num_active": 20
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_173521.json"
+    }
+   },
+   "particles": [
+    "particles/items2_fx/teleport_end.vpcf",
+    "particles/items2_fx/teleport_end_counter.vpcf",
+    "particles/items2_fx/teleport_end_dust.vpcf",
+    "particles/items2_fx/teleport_end_dust_bits.vpcf",
+    "particles/items2_fx/teleport_end_e.vpcf",
+    "particles/items2_fx/teleport_end_ground_drop.vpcf",
+    "particles/items2_fx/teleport_end_ground_glow.vpcf",
+    "particles/items2_fx/teleport_end_h.vpcf",
+    "particles/items2_fx/teleport_end_i.vpcf",
+    "particles/items2_fx/teleport_end_image.vpcf",
+    "particles/items2_fx/teleport_end_image_color2.vpcf",
+    "particles/items2_fx/teleport_end_image_glow.vpcf",
+    "particles/items2_fx/teleport_end_l_glow.vpcf",
+    "particles/items2_fx/teleport_end_m.vpcf",
+    "particles/items2_fx/teleport_end_playercolor.vpcf",
+    "particles/items2_fx/teleport_end_spiral.vpcf",
+    "particles/items2_fx/teleport_end_thin_beam.vpcf",
+    "particles/items2_fx/teleport_end_volume_core.vpcf",
+    "particles/items2_fx/teleport_end_volume_magic.vpcf",
+    "particles/items2_fx/teleport_end_volume_magic_small.vpcf",
+    "particles/items2_fx/teleport_origin.vpcf",
+    "particles/items2_fx/teleport_start_c.vpcf",
+    "particles/items2_fx/teleport_start_d.vpcf",
+    "particles/items2_fx/teleport_start_h.vpcf",
+    "particles/ui_mouseactions/tower_range_indicator_alt.vpcf",
+    "particles/ui_mouseactions/tower_range_indicator_alt_edge_sharp.vpcf",
+    "particles/ui_mouseactions/tower_range_indicator_alt_ground.vpcf",
+    "particles/ui_mouseactions/tower_range_indicator_alt_line.vpcf",
+    "particles/ui_mouseactions/tower_range_indicator_alt_target.vpcf",
+    "particles/ui_mouseactions/tower_range_indicator_alt_target_crosshair.vpcf"
+   ]
+  }
+ }
+}

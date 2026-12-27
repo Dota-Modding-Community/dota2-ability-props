@@ -1,0 +1,3083 @@
+{
+ "hero": "npc_dota_hero_slark",
+ "ability": "slark_shadow_dance",
+ "generated_at": "2026-12-27T17:57:20",
+ "source_probes": [
+  "logs\\probe_20261227_175631.json"
+ ],
+ "particle_count": 18,
+ "particles": [
+  "particles/status_fx/status_effect_slark_shadow_dance.vpcf",
+  "particles/units/heroes/hero_slark/slark_regen.vpcf",
+  "particles/units/heroes/hero_slark/slark_regen_ember.vpcf",
+  "particles/units/heroes/hero_slark/slark_regen_screen_effect.vpcf",
+  "particles/units/heroes/hero_slark/slark_regen_screen_effect_flames.vpcf",
+  "particles/units/heroes/hero_slark/slark_shadow_dance.vpcf",
+  "particles/units/heroes/hero_slark/slark_shadow_dance_body.vpcf",
+  "particles/units/heroes/hero_slark/slark_shadow_dance_body_pyro.vpcf",
+  "particles/units/heroes/hero_slark/slark_shadow_dance_eye_flek.vpcf",
+  "particles/units/heroes/hero_slark/slark_shadow_dance_eye_points.vpcf",
+  "particles/units/heroes/hero_slark/slark_shadow_dance_eye_pointsl.vpcf",
+  "particles/units/heroes/hero_slark/slark_shadow_dance_eyel.vpcf",
+  "particles/units/heroes/hero_slark/slark_shadow_dance_eyer.vpcf",
+  "particles/units/heroes/hero_slark/slark_shadow_dance_outer_smoke.vpcf",
+  "particles/units/heroes/hero_slark/slark_shadow_dance_poof.vpcf",
+  "particles/units/heroes/hero_slark/slark_shadow_dance_start.vpcf",
+  "particles/units/heroes/hero_slark/slark_shadow_dance_trail.vpcf",
+  "particles/units/heroes/hero_slark/slark_shadow_dance_trail_pnt.vpcf"
+ ],
+ "modes": {
+  "base": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/status_fx/status_effect_slark_shadow_dance.vpcf",
+      "particles/units/heroes/hero_slark/slark_regen.vpcf",
+      "particles/units/heroes/hero_slark/slark_regen_ember.vpcf",
+      "particles/units/heroes/hero_slark/slark_regen_screen_effect.vpcf",
+      "particles/units/heroes/hero_slark/slark_regen_screen_effect_flames.vpcf",
+      "particles/units/heroes/hero_slark/slark_shadow_dance.vpcf",
+      "particles/units/heroes/hero_slark/slark_shadow_dance_body.vpcf",
+      "particles/units/heroes/hero_slark/slark_shadow_dance_body_pyro.vpcf",
+      "particles/units/heroes/hero_slark/slark_shadow_dance_eye_flek.vpcf",
+      "particles/units/heroes/hero_slark/slark_shadow_dance_eye_points.vpcf",
+      "particles/units/heroes/hero_slark/slark_shadow_dance_eye_pointsl.vpcf",
+      "particles/units/heroes/hero_slark/slark_shadow_dance_eyel.vpcf",
+      "particles/units/heroes/hero_slark/slark_shadow_dance_eyer.vpcf",
+      "particles/units/heroes/hero_slark/slark_shadow_dance_outer_smoke.vpcf",
+      "particles/units/heroes/hero_slark/slark_shadow_dance_poof.vpcf",
+      "particles/units/heroes/hero_slark/slark_shadow_dance_start.vpcf",
+      "particles/units/heroes/hero_slark/slark_shadow_dance_trail.vpcf",
+      "particles/units/heroes/hero_slark/slark_shadow_dance_trail_pnt.vpcf"
+     ],
+     "particle_count": 18,
+     "occurrences": {
+      "particles/units/heroes/hero_slark/slark_shadow_dance_body.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7A9000",
+        "num_active": 11
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7A9000",
+        "num_active": 11
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7A9000",
+        "num_active": 11
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7A9000",
+        "num_active": 28
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7A9000",
+        "num_active": 28
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7A9000",
+        "num_active": 28
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7A9000",
+        "num_active": 45
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7A9000",
+        "num_active": 45
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7A9000",
+        "num_active": 45
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7A9000",
+        "num_active": 55
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7A9000",
+        "num_active": 55
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7A9000",
+        "num_active": 55
+       }
+      ],
+      "particles/status_fx/status_effect_slark_shadow_dance.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7A6000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7A6000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7A6000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7A6000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7A6000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7A6000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7A6000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7A6000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7A6000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7A6000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7A6000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7A6000",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_shadow_dance_start.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7A3C00",
+        "num_active": 50
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7A3C00",
+        "num_active": 50
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7A3C00",
+        "num_active": 50
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7A3C00",
+        "num_active": 50
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7A3C00",
+        "num_active": 50
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7A3C00",
+        "num_active": 50
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7A3C00",
+        "num_active": 50
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7A3C00",
+        "num_active": 50
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7A3C00",
+        "num_active": 50
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7A3C00",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7A3C00",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7A3C00",
+        "num_active": 25
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_shadow_dance_eye_flek.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7A7800",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7AC000",
+        "num_active": 11
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7A7800",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7AC000",
+        "num_active": 11
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7A7800",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7AC000",
+        "num_active": 11
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7A7800",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7AC000",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7A7800",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7AC000",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7A7800",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7AC000",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7A7800",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7AC000",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7A7800",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7AC000",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7A7800",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7AC000",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7A7800",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7AC000",
+        "num_active": 13
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7A7800",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7AC000",
+        "num_active": 13
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7A7800",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7AC000",
+        "num_active": 13
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_shadow_dance_eye_points.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7A6C00",
+        "num_active": 12
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7A6C00",
+        "num_active": 12
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7A6C00",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7A6C00",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7A6C00",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7A6C00",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7A6C00",
+        "num_active": 11
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7A6C00",
+        "num_active": 11
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7A6C00",
+        "num_active": 11
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7A6C00",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7A6C00",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7A6C00",
+        "num_active": 12
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_shadow_dance_eye_pointsl.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7A2400",
+        "num_active": 11
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7A2400",
+        "num_active": 11
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7A2400",
+        "num_active": 11
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7A2400",
+        "num_active": 11
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7A2400",
+        "num_active": 11
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7A2400",
+        "num_active": 11
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7A2400",
+        "num_active": 11
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7A2400",
+        "num_active": 11
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7A2400",
+        "num_active": 11
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7A2400",
+        "num_active": 11
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7A2400",
+        "num_active": 11
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7A2400",
+        "num_active": 11
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_shadow_dance_trail_pnt.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7ACC00",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7ACC00",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7ACC00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7ACC00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7ACC00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7ACC00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7ACC00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7ACC00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7ACC00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7ACC00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7ACC00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7ACC00",
+        "num_active": 5
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_shadow_dance_outer_smoke.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7A4800",
+        "num_active": 11
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7A4800",
+        "num_active": 11
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7A4800",
+        "num_active": 11
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7A4800",
+        "num_active": 28
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7A4800",
+        "num_active": 28
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7A4800",
+        "num_active": 28
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7A4800",
+        "num_active": 45
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7A4800",
+        "num_active": 45
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7A4800",
+        "num_active": 45
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7A4800",
+        "num_active": 69
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7A4800",
+        "num_active": 69
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7A4800",
+        "num_active": 69
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_shadow_dance_eyel.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7AB400",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7AB400",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7AB400",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7AB400",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7AB400",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7AB400",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7AB400",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7AB400",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7AB400",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7AB400",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7AB400",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7AB400",
+        "num_active": 10
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_shadow_dance_poof.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7A8400",
+        "num_active": 9
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7A8400",
+        "num_active": 9
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7A8400",
+        "num_active": 9
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7A8400",
+        "num_active": 23
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7A8400",
+        "num_active": 23
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7A8400",
+        "num_active": 23
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7A8400",
+        "num_active": 37
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7A8400",
+        "num_active": 37
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7A8400",
+        "num_active": 37
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7A8400",
+        "num_active": 55
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7A8400",
+        "num_active": 55
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7A8400",
+        "num_active": 55
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_shadow_dance_trail.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7A9C00",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7A0C00",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7A5400",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7A9C00",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7A0C00",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7A5400",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7A9C00",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7A0C00",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7A5400",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7A9C00",
+        "num_active": 15
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7A0C00",
+        "num_active": 15
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7A5400",
+        "num_active": 15
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7A9C00",
+        "num_active": 15
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7A0C00",
+        "num_active": 15
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7A5400",
+        "num_active": 15
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7A9C00",
+        "num_active": 15
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7A0C00",
+        "num_active": 15
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7A5400",
+        "num_active": 15
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7A9C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7A0C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7A5400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7A9C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7A0C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7A5400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7A9C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7A0C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7A5400",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7A9C00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7A0C00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7A5400",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7A9C00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7A0C00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7A5400",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7A9C00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7A0C00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7A5400",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_shadow_dance_eyer.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7AA800",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7AA800",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7AA800",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7AA800",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7AA800",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7AA800",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7AA800",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7AA800",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7AA800",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7AA800",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7AA800",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7AA800",
+        "num_active": 10
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_shadow_dance_body_pyro.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7A3000",
+        "num_active": 43
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7A3000",
+        "num_active": 43
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7A3000",
+        "num_active": 43
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7A3000",
+        "num_active": 60
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7A3000",
+        "num_active": 60
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7A3000",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7A3000",
+        "num_active": 77
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7A3000",
+        "num_active": 77
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7A3000",
+        "num_active": 77
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7A3000",
+        "num_active": 56
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7A3000",
+        "num_active": 56
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7A3000",
+        "num_active": 56
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_shadow_dance.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7AF000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7AF000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED7AF000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7AF000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7AF000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484ED7AF000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7AF000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7AF000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000484ED7AF000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7AF000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7AF000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.39,
+        "ptr": "0x00000484ED7AF000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_regen_ember.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x00000484A073CC00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x00000484A073CC00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x00000484A073CC00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.84,
+        "ptr": "0x00000484A073CC00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 0.84,
+        "ptr": "0x00000484A073CC00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 0.84,
+        "ptr": "0x00000484A073CC00",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 1.72,
+        "ptr": "0x00000484A073CC00",
+        "num_active": 17
+       },
+       {
+        "at": "s3",
+        "age": 1.72,
+        "ptr": "0x00000484A073CC00",
+        "num_active": 17
+       },
+       {
+        "at": "s3",
+        "age": 1.72,
+        "ptr": "0x00000484A073CC00",
+        "num_active": 17
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_regen_screen_effect.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x00000484A073A800",
+        "num_active": 50
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x00000484A073A800",
+        "num_active": 50
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x00000484A073A800",
+        "num_active": 50
+       },
+       {
+        "at": "s2",
+        "age": 0.84,
+        "ptr": "0x00000484A073A800",
+        "num_active": 50
+       },
+       {
+        "at": "s2",
+        "age": 0.84,
+        "ptr": "0x00000484A073A800",
+        "num_active": 50
+       },
+       {
+        "at": "s2",
+        "age": 0.84,
+        "ptr": "0x00000484A073A800",
+        "num_active": 50
+       },
+       {
+        "at": "s3",
+        "age": 1.72,
+        "ptr": "0x00000484A073A800",
+        "num_active": 50
+       },
+       {
+        "at": "s3",
+        "age": 1.72,
+        "ptr": "0x00000484A073A800",
+        "num_active": 50
+       },
+       {
+        "at": "s3",
+        "age": 1.72,
+        "ptr": "0x00000484A073A800",
+        "num_active": 50
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_regen.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x00000484A073D800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x00000484A073D800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x00000484A073D800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.84,
+        "ptr": "0x00000484A073D800",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 0.84,
+        "ptr": "0x00000484A073D800",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 0.84,
+        "ptr": "0x00000484A073D800",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 1.72,
+        "ptr": "0x00000484A073D800",
+        "num_active": 11
+       },
+       {
+        "at": "s3",
+        "age": 1.72,
+        "ptr": "0x00000484A073D800",
+        "num_active": 11
+       },
+       {
+        "at": "s3",
+        "age": 1.72,
+        "ptr": "0x00000484A073D800",
+        "num_active": 11
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_regen_screen_effect_flames.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x00000484A073C000",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x00000484A073C000",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x00000484A073C000",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 0.84,
+        "ptr": "0x00000484A073C000",
+        "num_active": 35
+       },
+       {
+        "at": "s2",
+        "age": 0.84,
+        "ptr": "0x00000484A073C000",
+        "num_active": 35
+       },
+       {
+        "at": "s2",
+        "age": 0.84,
+        "ptr": "0x00000484A073C000",
+        "num_active": 35
+       },
+       {
+        "at": "s3",
+        "age": 1.72,
+        "ptr": "0x00000484A073C000",
+        "num_active": 47
+       },
+       {
+        "at": "s3",
+        "age": 1.72,
+        "ptr": "0x00000484A073C000",
+        "num_active": 47
+       },
+       {
+        "at": "s3",
+        "age": 1.72,
+        "ptr": "0x00000484A073C000",
+        "num_active": 47
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_175631.json"
+    }
+   },
+   "particles": [
+    "particles/status_fx/status_effect_slark_shadow_dance.vpcf",
+    "particles/units/heroes/hero_slark/slark_regen.vpcf",
+    "particles/units/heroes/hero_slark/slark_regen_ember.vpcf",
+    "particles/units/heroes/hero_slark/slark_regen_screen_effect.vpcf",
+    "particles/units/heroes/hero_slark/slark_regen_screen_effect_flames.vpcf",
+    "particles/units/heroes/hero_slark/slark_shadow_dance.vpcf",
+    "particles/units/heroes/hero_slark/slark_shadow_dance_body.vpcf",
+    "particles/units/heroes/hero_slark/slark_shadow_dance_body_pyro.vpcf",
+    "particles/units/heroes/hero_slark/slark_shadow_dance_eye_flek.vpcf",
+    "particles/units/heroes/hero_slark/slark_shadow_dance_eye_points.vpcf",
+    "particles/units/heroes/hero_slark/slark_shadow_dance_eye_pointsl.vpcf",
+    "particles/units/heroes/hero_slark/slark_shadow_dance_eyel.vpcf",
+    "particles/units/heroes/hero_slark/slark_shadow_dance_eyer.vpcf",
+    "particles/units/heroes/hero_slark/slark_shadow_dance_outer_smoke.vpcf",
+    "particles/units/heroes/hero_slark/slark_shadow_dance_poof.vpcf",
+    "particles/units/heroes/hero_slark/slark_shadow_dance_start.vpcf",
+    "particles/units/heroes/hero_slark/slark_shadow_dance_trail.vpcf",
+    "particles/units/heroes/hero_slark/slark_shadow_dance_trail_pnt.vpcf"
+   ]
+  },
+  "both": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/status_fx/status_effect_slark_shadow_dance.vpcf",
+      "particles/units/heroes/hero_slark/slark_regen.vpcf",
+      "particles/units/heroes/hero_slark/slark_regen_ember.vpcf",
+      "particles/units/heroes/hero_slark/slark_regen_screen_effect.vpcf",
+      "particles/units/heroes/hero_slark/slark_regen_screen_effect_flames.vpcf",
+      "particles/units/heroes/hero_slark/slark_shadow_dance.vpcf",
+      "particles/units/heroes/hero_slark/slark_shadow_dance_body.vpcf",
+      "particles/units/heroes/hero_slark/slark_shadow_dance_body_pyro.vpcf",
+      "particles/units/heroes/hero_slark/slark_shadow_dance_eye_flek.vpcf",
+      "particles/units/heroes/hero_slark/slark_shadow_dance_eye_points.vpcf",
+      "particles/units/heroes/hero_slark/slark_shadow_dance_eye_pointsl.vpcf",
+      "particles/units/heroes/hero_slark/slark_shadow_dance_eyel.vpcf",
+      "particles/units/heroes/hero_slark/slark_shadow_dance_eyer.vpcf",
+      "particles/units/heroes/hero_slark/slark_shadow_dance_outer_smoke.vpcf",
+      "particles/units/heroes/hero_slark/slark_shadow_dance_poof.vpcf",
+      "particles/units/heroes/hero_slark/slark_shadow_dance_start.vpcf",
+      "particles/units/heroes/hero_slark/slark_shadow_dance_trail.vpcf",
+      "particles/units/heroes/hero_slark/slark_shadow_dance_trail_pnt.vpcf"
+     ],
+     "particle_count": 18,
+     "occurrences": {
+      "particles/units/heroes/hero_slark/slark_shadow_dance_body.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484D3857800",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484D3857800",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484D3857800",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484D3857800",
+        "num_active": 27
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484D3857800",
+        "num_active": 27
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484D3857800",
+        "num_active": 27
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484D3857800",
+        "num_active": 47
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484D3857800",
+        "num_active": 47
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484D3857800",
+        "num_active": 47
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484D3857800",
+        "num_active": 54
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484D3857800",
+        "num_active": 54
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484D3857800",
+        "num_active": 54
+       }
+      ],
+      "particles/status_fx/status_effect_slark_shadow_dance.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484A0737800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484A0737800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484A0737800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484A0737800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484A0737800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484A0737800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484A0737800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484A0737800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484A0737800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484A0737800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484A0737800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484A0737800",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_shadow_dance_start.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484A0736C00",
+        "num_active": 50
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484A0736C00",
+        "num_active": 50
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484A0736C00",
+        "num_active": 50
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484A0736C00",
+        "num_active": 50
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484A0736C00",
+        "num_active": 50
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484A0736C00",
+        "num_active": 50
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484A0736C00",
+        "num_active": 50
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484A0736C00",
+        "num_active": 50
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484A0736C00",
+        "num_active": 50
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484A0736C00",
+        "num_active": 23
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484A0736C00",
+        "num_active": 23
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484A0736C00",
+        "num_active": 23
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_shadow_dance_eye_flek.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484A0739000",
+        "num_active": 9
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484A073CC00",
+        "num_active": 9
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484A0739000",
+        "num_active": 9
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484A073CC00",
+        "num_active": 9
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484A0739000",
+        "num_active": 9
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484A073CC00",
+        "num_active": 9
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484A0739000",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484A073CC00",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484A0739000",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484A073CC00",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484A0739000",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484A073CC00",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484A0739000",
+        "num_active": 14
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484A073CC00",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484A0739000",
+        "num_active": 14
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484A073CC00",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484A0739000",
+        "num_active": 14
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484A073CC00",
+        "num_active": 13
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484A0739000",
+        "num_active": 13
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484A073CC00",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484A0739000",
+        "num_active": 13
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484A073CC00",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484A0739000",
+        "num_active": 13
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484A073CC00",
+        "num_active": 12
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_shadow_dance_eye_points.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484A0733000",
+        "num_active": 11
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484A0733000",
+        "num_active": 11
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484A0733000",
+        "num_active": 11
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484A0733000",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484A0733000",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484A0733000",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484A0733000",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484A0733000",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484A0733000",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484A0733000",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484A0733000",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484A0733000",
+        "num_active": 12
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_shadow_dance_eye_pointsl.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484A073A800",
+        "num_active": 11
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484A073A800",
+        "num_active": 11
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484A073A800",
+        "num_active": 11
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484A073A800",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484A073A800",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484A073A800",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484A073A800",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484A073A800",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484A073A800",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484A073A800",
+        "num_active": 11
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484A073A800",
+        "num_active": 11
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484A073A800",
+        "num_active": 11
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_shadow_dance_trail_pnt.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484D3853000",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484D3853000",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484D3853000",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484D3853000",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484D3853000",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484D3853000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484D3853000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484D3853000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484D3853000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484D3853000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484D3853000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484D3853000",
+        "num_active": 5
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_shadow_dance_outer_smoke.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484D3856C00",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484D3856C00",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484D3856C00",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484D3856C00",
+        "num_active": 27
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484D3856C00",
+        "num_active": 27
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484D3856C00",
+        "num_active": 27
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484D3856C00",
+        "num_active": 47
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484D3856C00",
+        "num_active": 47
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484D3856C00",
+        "num_active": 47
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484D3856C00",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484D3856C00",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484D3856C00",
+        "num_active": 72
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_shadow_dance_eyel.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484A0734800",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484A0734800",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484A0734800",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484A0734800",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484A0734800",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484A0734800",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484A0734800",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484A0734800",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484A0734800",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484A0734800",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484A0734800",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484A0734800",
+        "num_active": 10
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_shadow_dance_poof.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484D3850000",
+        "num_active": 9
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484D3850000",
+        "num_active": 9
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484D3850000",
+        "num_active": 9
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484D3850000",
+        "num_active": 22
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484D3850000",
+        "num_active": 22
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484D3850000",
+        "num_active": 22
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484D3850000",
+        "num_active": 39
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484D3850000",
+        "num_active": 39
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484D3850000",
+        "num_active": 39
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484D3850000",
+        "num_active": 52
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484D3850000",
+        "num_active": 52
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484D3850000",
+        "num_active": 52
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_shadow_dance_trail.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484D3850C00",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484D3855400",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484D3852400",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484D3850C00",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484D3855400",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484D3852400",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484D3850C00",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484D3855400",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484D3852400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484D3850C00",
+        "num_active": 14
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484D3855400",
+        "num_active": 14
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484D3852400",
+        "num_active": 14
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484D3850C00",
+        "num_active": 14
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484D3855400",
+        "num_active": 14
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484D3852400",
+        "num_active": 14
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484D3850C00",
+        "num_active": 14
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484D3855400",
+        "num_active": 14
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484D3852400",
+        "num_active": 14
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484D3850C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484D3855400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484D3852400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484D3850C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484D3855400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484D3852400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484D3850C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484D3855400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484D3852400",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484D3850C00",
+        "num_active": 17
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484D3855400",
+        "num_active": 17
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484D3852400",
+        "num_active": 17
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484D3850C00",
+        "num_active": 17
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484D3855400",
+        "num_active": 17
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484D3852400",
+        "num_active": 17
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484D3850C00",
+        "num_active": 17
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484D3855400",
+        "num_active": 17
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484D3852400",
+        "num_active": 17
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_shadow_dance_eyer.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484A073C000",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484A073C000",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484A073C000",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484A073C000",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484A073C000",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484A073C000",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484A073C000",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484A073C000",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484A073C000",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484A073C000",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484A073C000",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484A073C000",
+        "num_active": 10
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_shadow_dance_body_pyro.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484D3853C00",
+        "num_active": 42
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484D3853C00",
+        "num_active": 42
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484D3853C00",
+        "num_active": 42
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484D3853C00",
+        "num_active": 59
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484D3853C00",
+        "num_active": 59
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484D3853C00",
+        "num_active": 59
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484D3853C00",
+        "num_active": 79
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484D3853C00",
+        "num_active": 79
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484D3853C00",
+        "num_active": 79
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484D3853C00",
+        "num_active": 59
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484D3853C00",
+        "num_active": 59
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484D3853C00",
+        "num_active": 59
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_shadow_dance.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484D3856000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484D3856000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000484D3856000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484D3856000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484D3856000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484D3856000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484D3856000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484D3856000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.6,
+        "ptr": "0x00000484D3856000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484D3856000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484D3856000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000484D3856000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_regen_ember.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484ED7A7800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484ED7A7800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484ED7A7800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.97,
+        "ptr": "0x00000484ED7A7800",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 0.97,
+        "ptr": "0x00000484ED7A7800",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 0.97,
+        "ptr": "0x00000484ED7A7800",
+        "num_active": 9
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000484ED7A7800",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000484ED7A7800",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000484ED7A7800",
+        "num_active": 15
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_regen_screen_effect.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484ED7AF000",
+        "num_active": 50
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484ED7AF000",
+        "num_active": 50
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484ED7AF000",
+        "num_active": 50
+       },
+       {
+        "at": "s2",
+        "age": 0.97,
+        "ptr": "0x00000484ED7AF000",
+        "num_active": 50
+       },
+       {
+        "at": "s2",
+        "age": 0.97,
+        "ptr": "0x00000484ED7AF000",
+        "num_active": 50
+       },
+       {
+        "at": "s2",
+        "age": 0.97,
+        "ptr": "0x00000484ED7AF000",
+        "num_active": 50
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000484ED7AF000",
+        "num_active": 50
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000484ED7AF000",
+        "num_active": 50
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000484ED7AF000",
+        "num_active": 50
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_regen.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A0739C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A0739C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A0739C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.97,
+        "ptr": "0x00000484A0739C00",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 0.97,
+        "ptr": "0x00000484A0739C00",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 0.97,
+        "ptr": "0x00000484A0739C00",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000484A0739C00",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000484A0739C00",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000484A0739C00",
+        "num_active": 12
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_regen_screen_effect_flames.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484ED7AA800",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484ED7AA800",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484ED7AA800",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 0.97,
+        "ptr": "0x00000484ED7AA800",
+        "num_active": 39
+       },
+       {
+        "at": "s2",
+        "age": 0.97,
+        "ptr": "0x00000484ED7AA800",
+        "num_active": 39
+       },
+       {
+        "at": "s2",
+        "age": 0.97,
+        "ptr": "0x00000484ED7AA800",
+        "num_active": 39
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000484ED7AA800",
+        "num_active": 49
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000484ED7AA800",
+        "num_active": 49
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000484ED7AA800",
+        "num_active": 49
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_175631.json"
+    }
+   },
+   "particles": [
+    "particles/status_fx/status_effect_slark_shadow_dance.vpcf",
+    "particles/units/heroes/hero_slark/slark_regen.vpcf",
+    "particles/units/heroes/hero_slark/slark_regen_ember.vpcf",
+    "particles/units/heroes/hero_slark/slark_regen_screen_effect.vpcf",
+    "particles/units/heroes/hero_slark/slark_regen_screen_effect_flames.vpcf",
+    "particles/units/heroes/hero_slark/slark_shadow_dance.vpcf",
+    "particles/units/heroes/hero_slark/slark_shadow_dance_body.vpcf",
+    "particles/units/heroes/hero_slark/slark_shadow_dance_body_pyro.vpcf",
+    "particles/units/heroes/hero_slark/slark_shadow_dance_eye_flek.vpcf",
+    "particles/units/heroes/hero_slark/slark_shadow_dance_eye_points.vpcf",
+    "particles/units/heroes/hero_slark/slark_shadow_dance_eye_pointsl.vpcf",
+    "particles/units/heroes/hero_slark/slark_shadow_dance_eyel.vpcf",
+    "particles/units/heroes/hero_slark/slark_shadow_dance_eyer.vpcf",
+    "particles/units/heroes/hero_slark/slark_shadow_dance_outer_smoke.vpcf",
+    "particles/units/heroes/hero_slark/slark_shadow_dance_poof.vpcf",
+    "particles/units/heroes/hero_slark/slark_shadow_dance_start.vpcf",
+    "particles/units/heroes/hero_slark/slark_shadow_dance_trail.vpcf",
+    "particles/units/heroes/hero_slark/slark_shadow_dance_trail_pnt.vpcf"
+   ]
+  }
+ }
+}

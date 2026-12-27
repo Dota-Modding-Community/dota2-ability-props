@@ -1,0 +1,8445 @@
+{
+ "hero": "npc_dota_hero_necrolyte",
+ "ability": "necrolyte_reapers_scythe",
+ "generated_at": "2026-12-27T17:37:00",
+ "source_probes": [
+  "logs\\probe_20261227_173619.json"
+ ],
+ "particle_count": 30,
+ "particles": [
+  "particles/generic_gameplay/generic_stunned.vpcf",
+  "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+  "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+  "particles/ui/hud/aghs_status_shard_start.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+  "particles/units/heroes/hero_necrolyte/necrolyte_scythe.vpcf",
+  "particles/units/heroes/hero_necrolyte/necrolyte_scythe_b.vpcf",
+  "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chain_debris.vpcf",
+  "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chain_para.vpcf",
+  "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chain_para2.vpcf",
+  "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chain_para2_glow.vpcf",
+  "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chain_para_glow.vpcf",
+  "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chain_para_glowb.vpcf",
+  "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chain_sparks.vpcf",
+  "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chaina.vpcf",
+  "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chaina_glow.vpcf",
+  "particles/units/heroes/hero_necrolyte/necrolyte_scythe_e.vpcf",
+  "particles/units/heroes/hero_necrolyte/necrolyte_scythe_flare.vpcf",
+  "particles/units/heroes/hero_necrolyte/necrolyte_scythe_mist.vpcf",
+  "particles/units/heroes/hero_necrolyte/necrolyte_scythe_mist_detail.vpcf",
+  "particles/units/heroes/hero_necrolyte/necrolyte_scythe_model.vpcf",
+  "particles/units/heroes/hero_necrolyte/necrolyte_scythe_rope.vpcf",
+  "particles/units/heroes/hero_necrolyte/necrolyte_scythe_sparks.vpcf",
+  "particles/units/heroes/hero_necrolyte/necrolyte_scythe_spiral.vpcf",
+  "particles/units/heroes/hero_necrolyte/necrolyte_scythe_start.vpcf",
+  "particles/units/heroes/hero_necrolyte/necrolyte_scythe_swirl_burst.vpcf",
+  "particles/units/heroes/hero_necrolyte/necrolyte_scythe_traila.vpcf",
+  "particles/units/heroes/hero_necrolyte/necrolyte_scythe_trailb.vpcf"
+ ],
+ "modes": {
+  "base": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/generic_gameplay/generic_stunned.vpcf",
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe.vpcf",
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_b.vpcf",
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chain_debris.vpcf",
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chain_para.vpcf",
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chain_para2.vpcf",
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chain_para2_glow.vpcf",
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chain_para_glow.vpcf",
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chain_para_glowb.vpcf",
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chain_sparks.vpcf",
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chaina.vpcf",
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chaina_glow.vpcf",
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_e.vpcf",
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_flare.vpcf",
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_mist.vpcf",
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_mist_detail.vpcf",
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_model.vpcf",
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_rope.vpcf",
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_sparks.vpcf",
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_spiral.vpcf",
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_start.vpcf",
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_swirl_burst.vpcf",
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_traila.vpcf",
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_trailb.vpcf"
+     ],
+     "particle_count": 25,
+     "occurrences": {
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000329CE6BB400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000329CE6B9C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329CE6B4800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329CE6BF000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.47,
+        "ptr": "0x00000329CE6BE400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.47,
+        "ptr": "0x00000329CE6B9000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000329CE6BB400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000329CE6B9C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329CE6B4800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329CE6BF000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.47,
+        "ptr": "0x00000329CE6BE400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.47,
+        "ptr": "0x00000329CE6B9000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000329CE6BB400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000329CE6B9C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329CE6B4800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329CE6BF000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.47,
+        "ptr": "0x00000329CE6BE400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.47,
+        "ptr": "0x00000329CE6B9000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.1,
+        "ptr": "0x00000329972EE000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.1,
+        "ptr": "0x00000329972ED400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329972EC800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329972EBC00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329972EB000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329972EA400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.1,
+        "ptr": "0x00000329972EE000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.1,
+        "ptr": "0x00000329972ED400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329972EC800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329972EBC00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329972EB000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329972EA400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.1,
+        "ptr": "0x00000329972EE000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.1,
+        "ptr": "0x00000329972ED400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329972EC800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329972EBC00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329972EB000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329972EA400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.06,
+        "ptr": "0x00000329972ED400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.06,
+        "ptr": "0x00000329972EC800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.22,
+        "ptr": "0x00000329972EBC00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.22,
+        "ptr": "0x00000329972EB000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.43,
+        "ptr": "0x00000329972EA400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.43,
+        "ptr": "0x00000329972EEC00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.06,
+        "ptr": "0x00000329972ED400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.06,
+        "ptr": "0x00000329972EC800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.22,
+        "ptr": "0x00000329972EBC00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.22,
+        "ptr": "0x00000329972EB000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.43,
+        "ptr": "0x00000329972EA400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.43,
+        "ptr": "0x00000329972EEC00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.06,
+        "ptr": "0x00000329972ED400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.06,
+        "ptr": "0x00000329972EC800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.22,
+        "ptr": "0x00000329972EBC00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.22,
+        "ptr": "0x00000329972EB000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.43,
+        "ptr": "0x00000329972EA400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.43,
+        "ptr": "0x00000329972EEC00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.17,
+        "ptr": "0x00000329CE6B4800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.17,
+        "ptr": "0x00000329CE6BF000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.3,
+        "ptr": "0x00000329972EBC00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.4,
+        "ptr": "0x00000329972EB000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.4,
+        "ptr": "0x00000329972EA400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.17,
+        "ptr": "0x00000329CE6B4800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.17,
+        "ptr": "0x00000329CE6BF000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.3,
+        "ptr": "0x00000329972EBC00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.4,
+        "ptr": "0x00000329972EB000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.4,
+        "ptr": "0x00000329972EA400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.17,
+        "ptr": "0x00000329CE6B4800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.17,
+        "ptr": "0x00000329CE6BF000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.3,
+        "ptr": "0x00000329972EBC00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.4,
+        "ptr": "0x00000329972EB000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.4,
+        "ptr": "0x00000329972EA400",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chain_para2_glow.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.46,
+        "ptr": "0x00000329970DB000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329970D2C00",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970A9800",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970A1400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329CE66BC00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.46,
+        "ptr": "0x00000329970DB000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329970D2C00",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970A9800",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970A1400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329CE66BC00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.46,
+        "ptr": "0x00000329970DB000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329970D2C00",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970A9800",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970A1400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329CE66BC00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970DB000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970D2C00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000329970A9800",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.04,
+        "ptr": "0x00000329970A1400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329CE66BC00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970DB000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970D2C00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000329970A9800",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.04,
+        "ptr": "0x00000329970A1400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329CE66BC00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970DB000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970D2C00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000329970A9800",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.04,
+        "ptr": "0x00000329970A1400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329CE66BC00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.76,
+        "ptr": "0x00000329970DB000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970D2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970A9800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.78,
+        "ptr": "0x00000329970A1400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE66BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.76,
+        "ptr": "0x00000329970DB000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970D2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970A9800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.78,
+        "ptr": "0x00000329970A1400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE66BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.76,
+        "ptr": "0x00000329970DB000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970D2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970A9800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.78,
+        "ptr": "0x00000329970A1400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE66BC00",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_stunned.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329CE6BD800",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329CE6BD800",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329CE6BD800",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329CE6BD800",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329CE6BD800",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329CE6BD800",
+        "num_active": 24
+       }
+      ],
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chain_para.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329970D6800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329970AD400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970A5000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.49,
+        "ptr": "0x00000329B4B85400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329CE6B2400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329970D6800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329970AD400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970A5000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.49,
+        "ptr": "0x00000329B4B85400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329CE6B2400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329970D6800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329970AD400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970A5000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.49,
+        "ptr": "0x00000329B4B85400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329CE6B2400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970D6800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000329970AD400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.04,
+        "ptr": "0x00000329970A5000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.05,
+        "ptr": "0x00000329B4B85400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329CE6B2400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970D6800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000329970AD400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.04,
+        "ptr": "0x00000329970A5000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.05,
+        "ptr": "0x00000329B4B85400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329CE6B2400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970D6800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000329970AD400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.04,
+        "ptr": "0x00000329970A5000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.05,
+        "ptr": "0x00000329B4B85400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329CE6B2400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.76,
+        "ptr": "0x00000329970D6800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970AD400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.78,
+        "ptr": "0x00000329970A5000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.79,
+        "ptr": "0x00000329B4B85400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6B2400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.76,
+        "ptr": "0x00000329970D6800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970AD400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.78,
+        "ptr": "0x00000329970A5000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.79,
+        "ptr": "0x00000329B4B85400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6B2400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.76,
+        "ptr": "0x00000329970D6800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970AD400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.78,
+        "ptr": "0x00000329970A5000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.79,
+        "ptr": "0x00000329B4B85400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6B2400",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chain_para_glowb.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.46,
+        "ptr": "0x00000329970DC800",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.46,
+        "ptr": "0x00000329970D9800",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329970D4400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329970D1400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970AB000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970A8000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970A2C00",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329B4B80C00",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x000003299138A000",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329CE6B9000",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.46,
+        "ptr": "0x00000329970DC800",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.46,
+        "ptr": "0x00000329970D9800",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329970D4400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329970D1400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970AB000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970A8000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970A2C00",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329B4B80C00",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x000003299138A000",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329CE6B9000",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.46,
+        "ptr": "0x00000329970DC800",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.46,
+        "ptr": "0x00000329970D9800",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329970D4400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329970D1400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970AB000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970A8000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970A2C00",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329B4B80C00",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x000003299138A000",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329CE6B9000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970DC800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970D9800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970D4400",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970D1400",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000329970AB000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000329970A8000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.04,
+        "ptr": "0x00000329970A2C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.04,
+        "ptr": "0x00000329B4B80C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x000003299138A000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329CE6B9000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970DC800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970D9800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970D4400",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970D1400",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000329970AB000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000329970A8000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.04,
+        "ptr": "0x00000329970A2C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.04,
+        "ptr": "0x00000329B4B80C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x000003299138A000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329CE6B9000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970DC800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970D9800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970D4400",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970D1400",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000329970AB000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000329970A8000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.04,
+        "ptr": "0x00000329970A2C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.04,
+        "ptr": "0x00000329B4B80C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x000003299138A000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329CE6B9000",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 1.76,
+        "ptr": "0x00000329970DC800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.76,
+        "ptr": "0x00000329970D9800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970D4400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970D1400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970AB000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970A8000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.78,
+        "ptr": "0x00000329970A2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.78,
+        "ptr": "0x00000329B4B80C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x000003299138A000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6B9000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.76,
+        "ptr": "0x00000329970DC800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.76,
+        "ptr": "0x00000329970D9800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970D4400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970D1400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970AB000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970A8000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.78,
+        "ptr": "0x00000329970A2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.78,
+        "ptr": "0x00000329B4B80C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x000003299138A000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6B9000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.76,
+        "ptr": "0x00000329970DC800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.76,
+        "ptr": "0x00000329970D9800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970D4400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970D1400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970AB000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970A8000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.78,
+        "ptr": "0x00000329970A2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.78,
+        "ptr": "0x00000329B4B80C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x000003299138A000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6B9000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chaina_glow.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.46,
+        "ptr": "0x00000329970DA400",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329970D2000",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970A8C00",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970A0800",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329CE6BE400",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 0.46,
+        "ptr": "0x00000329970DA400",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329970D2000",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970A8C00",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970A0800",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329CE6BE400",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 0.46,
+        "ptr": "0x00000329970DA400",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329970D2000",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970A8C00",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970A0800",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329CE6BE400",
+        "num_active": 100
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970DA400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970D2000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000329970A8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.04,
+        "ptr": "0x00000329970A0800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329CE6BE400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970DA400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970D2000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000329970A8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.04,
+        "ptr": "0x00000329970A0800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329CE6BE400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970DA400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970D2000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000329970A8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.04,
+        "ptr": "0x00000329970A0800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329CE6BE400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.76,
+        "ptr": "0x00000329970DA400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970D2000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970A8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.78,
+        "ptr": "0x00000329970A0800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6BE400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.76,
+        "ptr": "0x00000329970DA400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970D2000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970A8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.78,
+        "ptr": "0x00000329970A0800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6BE400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.76,
+        "ptr": "0x00000329970DA400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970D2000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970A8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.78,
+        "ptr": "0x00000329970A0800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6BE400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_mist.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329970DEC00",
+        "num_active": 50
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329970DEC00",
+        "num_active": 50
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329970DEC00",
+        "num_active": 50
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329970DEC00",
+        "num_active": 62
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329970DEC00",
+        "num_active": 62
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329970DEC00",
+        "num_active": 62
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329970DEC00",
+        "num_active": 41
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329970DEC00",
+        "num_active": 41
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329970DEC00",
+        "num_active": 41
+       }
+      ],
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_mist_detail.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329972E0800",
+        "num_active": 90
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329972E0800",
+        "num_active": 90
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329972E0800",
+        "num_active": 90
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329972E0800",
+        "num_active": 126
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329972E0800",
+        "num_active": 126
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329972E0800",
+        "num_active": 126
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329972E0800",
+        "num_active": 66
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329972E0800",
+        "num_active": 66
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329972E0800",
+        "num_active": 66
+       }
+      ],
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chain_para2.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.46,
+        "ptr": "0x00000329970D7400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329970AE000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970A5C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329B4B80000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329CE6BC000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.46,
+        "ptr": "0x00000329970D7400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329970AE000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970A5C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329B4B80000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329CE6BC000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.46,
+        "ptr": "0x00000329970D7400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329970AE000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970A5C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329B4B80000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329CE6BC000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970D7400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970AE000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000329970A5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.04,
+        "ptr": "0x00000329B4B80000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329CE6BC000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970D7400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970AE000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000329970A5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.04,
+        "ptr": "0x00000329B4B80000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329CE6BC000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970D7400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970AE000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000329970A5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.04,
+        "ptr": "0x00000329B4B80000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329CE6BC000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.76,
+        "ptr": "0x00000329970D7400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970AE000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970A5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.78,
+        "ptr": "0x00000329B4B80000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6BC000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.76,
+        "ptr": "0x00000329970D7400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970AE000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970A5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.78,
+        "ptr": "0x00000329B4B80000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6BC000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.76,
+        "ptr": "0x00000329970D7400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970AE000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970A5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.78,
+        "ptr": "0x00000329B4B80000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6BC000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chain_sparks.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.46,
+        "ptr": "0x00000329970DD400",
+        "num_active": 29
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329970D5000",
+        "num_active": 27
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970ABC00",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970A3800",
+        "num_active": 22
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329B4B83000",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.46,
+        "ptr": "0x00000329970DD400",
+        "num_active": 29
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329970D5000",
+        "num_active": 27
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970ABC00",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970A3800",
+        "num_active": 22
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329B4B83000",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.46,
+        "ptr": "0x00000329970DD400",
+        "num_active": 29
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329970D5000",
+        "num_active": 27
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970ABC00",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970A3800",
+        "num_active": 22
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329B4B83000",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970DD400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970D5000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000329970ABC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.04,
+        "ptr": "0x00000329970A3800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329B4B83000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970DD400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970D5000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000329970ABC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.04,
+        "ptr": "0x00000329970A3800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329B4B83000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970DD400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970D5000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000329970ABC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.04,
+        "ptr": "0x00000329970A3800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329B4B83000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.76,
+        "ptr": "0x00000329970DD400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970D5000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970ABC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.78,
+        "ptr": "0x00000329970A3800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329B4B83000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.76,
+        "ptr": "0x00000329970DD400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970D5000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970ABC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.78,
+        "ptr": "0x00000329970A3800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329B4B83000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.76,
+        "ptr": "0x00000329970DD400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970D5000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970ABC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.78,
+        "ptr": "0x00000329970A3800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329B4B83000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chaina.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.46,
+        "ptr": "0x00000329970D8000",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329970AEC00",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970A6800",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329B4B81800",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329CE6BA800",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.46,
+        "ptr": "0x00000329970D8000",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329970AEC00",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970A6800",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329B4B81800",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329CE6BA800",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.46,
+        "ptr": "0x00000329970D8000",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329970AEC00",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970A6800",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329B4B81800",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329CE6BA800",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970D8000",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970AEC00",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000329970A6800",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 1.04,
+        "ptr": "0x00000329B4B81800",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329CE6BA800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970D8000",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970AEC00",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000329970A6800",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 1.04,
+        "ptr": "0x00000329B4B81800",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329CE6BA800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970D8000",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970AEC00",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000329970A6800",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 1.04,
+        "ptr": "0x00000329B4B81800",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329CE6BA800",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 1.76,
+        "ptr": "0x00000329970D8000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970AEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970A6800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.78,
+        "ptr": "0x00000329B4B81800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6BA800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.76,
+        "ptr": "0x00000329970D8000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970AEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970A6800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.78,
+        "ptr": "0x00000329B4B81800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6BA800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.76,
+        "ptr": "0x00000329970D8000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970AEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970A6800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.78,
+        "ptr": "0x00000329B4B81800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6BA800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329CE6BCC00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329CE6BCC00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329CE6BCC00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329CE6BCC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329CE6BCC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329CE6BCC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6BCC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6BCC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6BCC00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_start.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329972E1400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329972E1400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329972E1400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329972E1400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329972E1400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329972E1400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329972E1400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329972E1400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329972E1400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_spiral.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329972E3800",
+        "num_active": 300
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329972E3800",
+        "num_active": 300
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329972E3800",
+        "num_active": 300
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329972E3800",
+        "num_active": 71
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329972E3800",
+        "num_active": 71
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329972E3800",
+        "num_active": 71
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329972E3800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329972E3800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329972E3800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_swirl_burst.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329972E8000",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329972E8000",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329972E8000",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329972E8000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329972E8000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329972E8000",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329972E8000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329972E8000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329972E8000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chain_para_glow.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.46,
+        "ptr": "0x00000329970DBC00",
+        "num_active": 22
+       },
+       {
+        "at": "s1",
+        "age": 0.46,
+        "ptr": "0x00000329970D8C00",
+        "num_active": 22
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329970D3800",
+        "num_active": 23
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329970D0800",
+        "num_active": 23
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970AA400",
+        "num_active": 23
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970A7400",
+        "num_active": 23
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970A2000",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329B4B82400",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329971DF400",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329CE6B1800",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.46,
+        "ptr": "0x00000329970DBC00",
+        "num_active": 22
+       },
+       {
+        "at": "s1",
+        "age": 0.46,
+        "ptr": "0x00000329970D8C00",
+        "num_active": 22
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329970D3800",
+        "num_active": 23
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329970D0800",
+        "num_active": 23
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970AA400",
+        "num_active": 23
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970A7400",
+        "num_active": 23
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970A2000",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329B4B82400",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329971DF400",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329CE6B1800",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.46,
+        "ptr": "0x00000329970DBC00",
+        "num_active": 22
+       },
+       {
+        "at": "s1",
+        "age": 0.46,
+        "ptr": "0x00000329970D8C00",
+        "num_active": 22
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329970D3800",
+        "num_active": 23
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329970D0800",
+        "num_active": 23
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970AA400",
+        "num_active": 23
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970A7400",
+        "num_active": 23
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970A2000",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329B4B82400",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329971DF400",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329CE6B1800",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970DBC00",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970D8C00",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970D3800",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970D0800",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000329970AA400",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000329970A7400",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.04,
+        "ptr": "0x00000329970A2000",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.04,
+        "ptr": "0x00000329B4B82400",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329971DF400",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329CE6B1800",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970DBC00",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970D8C00",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970D3800",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970D0800",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000329970AA400",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000329970A7400",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.04,
+        "ptr": "0x00000329970A2000",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.04,
+        "ptr": "0x00000329B4B82400",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329971DF400",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329CE6B1800",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970DBC00",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970D8C00",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970D3800",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970D0800",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000329970AA400",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000329970A7400",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.04,
+        "ptr": "0x00000329970A2000",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.04,
+        "ptr": "0x00000329B4B82400",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329971DF400",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329CE6B1800",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 1.76,
+        "ptr": "0x00000329970DBC00",
+        "num_active": 18
+       },
+       {
+        "at": "s3",
+        "age": 1.76,
+        "ptr": "0x00000329970D8C00",
+        "num_active": 18
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970D3800",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970D0800",
+        "num_active": 17
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970AA400",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970A7400",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 1.78,
+        "ptr": "0x00000329970A2000",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 1.78,
+        "ptr": "0x00000329B4B82400",
+        "num_active": 18
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329971DF400",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6B1800",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 1.76,
+        "ptr": "0x00000329970DBC00",
+        "num_active": 18
+       },
+       {
+        "at": "s3",
+        "age": 1.76,
+        "ptr": "0x00000329970D8C00",
+        "num_active": 18
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970D3800",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970D0800",
+        "num_active": 17
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970AA400",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970A7400",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 1.78,
+        "ptr": "0x00000329970A2000",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 1.78,
+        "ptr": "0x00000329B4B82400",
+        "num_active": 18
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329971DF400",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6B1800",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 1.76,
+        "ptr": "0x00000329970DBC00",
+        "num_active": 18
+       },
+       {
+        "at": "s3",
+        "age": 1.76,
+        "ptr": "0x00000329970D8C00",
+        "num_active": 18
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970D3800",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970D0800",
+        "num_active": 17
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970AA400",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970A7400",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 1.78,
+        "ptr": "0x00000329970A2000",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 1.78,
+        "ptr": "0x00000329B4B82400",
+        "num_active": 18
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329971DF400",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6B1800",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chain_debris.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.46,
+        "ptr": "0x00000329970DE000",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329970D5C00",
+        "num_active": 27
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970AC800",
+        "num_active": 26
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970A4400",
+        "num_active": 29
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329B4B83C00",
+        "num_active": 23
+       },
+       {
+        "at": "s1",
+        "age": 0.46,
+        "ptr": "0x00000329970DE000",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329970D5C00",
+        "num_active": 27
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970AC800",
+        "num_active": 26
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970A4400",
+        "num_active": 29
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329B4B83C00",
+        "num_active": 23
+       },
+       {
+        "at": "s1",
+        "age": 0.46,
+        "ptr": "0x00000329970DE000",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329970D5C00",
+        "num_active": 27
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970AC800",
+        "num_active": 26
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329970A4400",
+        "num_active": 29
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329B4B83C00",
+        "num_active": 23
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970DE000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970D5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000329970AC800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.04,
+        "ptr": "0x00000329970A4400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329B4B83C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970DE000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970D5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000329970AC800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.04,
+        "ptr": "0x00000329970A4400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329B4B83C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970DE000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329970D5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000329970AC800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.04,
+        "ptr": "0x00000329970A4400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.06,
+        "ptr": "0x00000329B4B83C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.76,
+        "ptr": "0x00000329970DE000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970D5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970AC800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.78,
+        "ptr": "0x00000329970A4400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329B4B83C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.76,
+        "ptr": "0x00000329970DE000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970D5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970AC800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.78,
+        "ptr": "0x00000329970A4400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329B4B83C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.76,
+        "ptr": "0x00000329970DE000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970D5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329970AC800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.78,
+        "ptr": "0x00000329970A4400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329B4B83C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_model.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.21,
+        "ptr": "0x00000329972E2000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.21,
+        "ptr": "0x00000329972E2000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.21,
+        "ptr": "0x00000329972E2000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.95,
+        "ptr": "0x00000329972E2000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.95,
+        "ptr": "0x00000329972E2000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.95,
+        "ptr": "0x00000329972E2000",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_trailb.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000329972E9800",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000329972E9800",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000329972E9800",
+        "num_active": 9
+       },
+       {
+        "at": "s3",
+        "age": 1.25,
+        "ptr": "0x00000329972E9800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.25,
+        "ptr": "0x00000329972E9800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.25,
+        "ptr": "0x00000329972E9800",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_traila.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000329972E8C00",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000329972E8C00",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000329972E8C00",
+        "num_active": 9
+       },
+       {
+        "at": "s3",
+        "age": 1.25,
+        "ptr": "0x00000329972E8C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.25,
+        "ptr": "0x00000329972E8C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.25,
+        "ptr": "0x00000329972E8C00",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_e.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.3,
+        "ptr": "0x00000329972E5C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.3,
+        "ptr": "0x00000329972E5C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.3,
+        "ptr": "0x00000329972E5C00",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_rope.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.3,
+        "ptr": "0x00000329972E4400",
+        "num_active": 100
+       },
+       {
+        "at": "s3",
+        "age": 0.3,
+        "ptr": "0x00000329972E4400",
+        "num_active": 100
+       },
+       {
+        "at": "s3",
+        "age": 0.3,
+        "ptr": "0x00000329972E4400",
+        "num_active": 100
+       }
+      ],
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_sparks.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000329972E7400",
+        "num_active": 128
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000329972E7400",
+        "num_active": 128
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000329972E7400",
+        "num_active": 128
+       }
+      ],
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_b.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.3,
+        "ptr": "0x00000329972E6800",
+        "num_active": 100
+       },
+       {
+        "at": "s3",
+        "age": 0.3,
+        "ptr": "0x00000329972E6800",
+        "num_active": 100
+       },
+       {
+        "at": "s3",
+        "age": 0.3,
+        "ptr": "0x00000329972E6800",
+        "num_active": 100
+       }
+      ],
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_flare.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.3,
+        "ptr": "0x00000329972E5000",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 0.3,
+        "ptr": "0x00000329972E5000",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 0.3,
+        "ptr": "0x00000329972E5000",
+        "num_active": 10
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_173619.json"
+    }
+   },
+   "particles": [
+    "particles/generic_gameplay/generic_stunned.vpcf",
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/units/heroes/hero_necrolyte/necrolyte_scythe.vpcf",
+    "particles/units/heroes/hero_necrolyte/necrolyte_scythe_b.vpcf",
+    "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chain_debris.vpcf",
+    "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chain_para.vpcf",
+    "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chain_para2.vpcf",
+    "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chain_para2_glow.vpcf",
+    "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chain_para_glow.vpcf",
+    "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chain_para_glowb.vpcf",
+    "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chain_sparks.vpcf",
+    "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chaina.vpcf",
+    "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chaina_glow.vpcf",
+    "particles/units/heroes/hero_necrolyte/necrolyte_scythe_e.vpcf",
+    "particles/units/heroes/hero_necrolyte/necrolyte_scythe_flare.vpcf",
+    "particles/units/heroes/hero_necrolyte/necrolyte_scythe_mist.vpcf",
+    "particles/units/heroes/hero_necrolyte/necrolyte_scythe_mist_detail.vpcf",
+    "particles/units/heroes/hero_necrolyte/necrolyte_scythe_model.vpcf",
+    "particles/units/heroes/hero_necrolyte/necrolyte_scythe_rope.vpcf",
+    "particles/units/heroes/hero_necrolyte/necrolyte_scythe_sparks.vpcf",
+    "particles/units/heroes/hero_necrolyte/necrolyte_scythe_spiral.vpcf",
+    "particles/units/heroes/hero_necrolyte/necrolyte_scythe_start.vpcf",
+    "particles/units/heroes/hero_necrolyte/necrolyte_scythe_swirl_burst.vpcf",
+    "particles/units/heroes/hero_necrolyte/necrolyte_scythe_traila.vpcf",
+    "particles/units/heroes/hero_necrolyte/necrolyte_scythe_trailb.vpcf"
+   ]
+  },
+  "both": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/generic_gameplay/generic_stunned.vpcf",
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+      "particles/ui/hud/aghs_status_shard_start.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe.vpcf",
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_b.vpcf",
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chain_debris.vpcf",
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chain_para.vpcf",
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chain_para2.vpcf",
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chain_para2_glow.vpcf",
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chain_para_glow.vpcf",
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chain_para_glowb.vpcf",
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chain_sparks.vpcf",
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chaina.vpcf",
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chaina_glow.vpcf",
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_e.vpcf",
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_flare.vpcf",
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_mist.vpcf",
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_mist_detail.vpcf",
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_model.vpcf",
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_rope.vpcf",
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_sparks.vpcf",
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_spiral.vpcf",
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_start.vpcf",
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_swirl_burst.vpcf",
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_traila.vpcf",
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_trailb.vpcf"
+     ],
+     "particle_count": 30,
+     "occurrences": {
+      "particles/ui/hud/aghs_status_shard_start.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.03,
+        "ptr": "0x000003299731B000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 1.03,
+        "ptr": "0x000003299731B000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 1.03,
+        "ptr": "0x000003299731B000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.49,
+        "ptr": "0x000003299731B000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.49,
+        "ptr": "0x000003299731B000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.49,
+        "ptr": "0x000003299731B000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.11,
+        "ptr": "0x000003299731B000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.11,
+        "ptr": "0x000003299731B000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.11,
+        "ptr": "0x000003299731B000",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.03,
+        "ptr": "0x00000329971DF400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.03,
+        "ptr": "0x00000329971DF400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.03,
+        "ptr": "0x00000329971DF400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.49,
+        "ptr": "0x00000329971DF400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.49,
+        "ptr": "0x00000329971DF400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.49,
+        "ptr": "0x00000329971DF400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.11,
+        "ptr": "0x00000329971DF400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.11,
+        "ptr": "0x00000329971DF400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.11,
+        "ptr": "0x00000329971DF400",
+        "num_active": 16
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.03,
+        "ptr": "0x00000329970F9000",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.03,
+        "ptr": "0x00000329970F9000",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.03,
+        "ptr": "0x00000329970F9000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.49,
+        "ptr": "0x00000329970F9000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.49,
+        "ptr": "0x00000329970F9000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.49,
+        "ptr": "0x00000329970F9000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.11,
+        "ptr": "0x00000329970F9000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.11,
+        "ptr": "0x00000329970F9000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.11,
+        "ptr": "0x00000329970F9000",
+        "num_active": 16
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_acquired.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.03,
+        "ptr": "0x0000032997319800",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 1.03,
+        "ptr": "0x0000032997319800",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 1.03,
+        "ptr": "0x0000032997319800",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.49,
+        "ptr": "0x0000032997319800",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.49,
+        "ptr": "0x0000032997319800",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.49,
+        "ptr": "0x0000032997319800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 2.11,
+        "ptr": "0x0000032997319800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 2.11,
+        "ptr": "0x0000032997319800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 2.11,
+        "ptr": "0x0000032997319800",
+        "num_active": 8
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.03,
+        "ptr": "0x000003299731A400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.03,
+        "ptr": "0x000003299731A400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.03,
+        "ptr": "0x000003299731A400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.49,
+        "ptr": "0x000003299731A400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.49,
+        "ptr": "0x000003299731A400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.49,
+        "ptr": "0x000003299731A400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.11,
+        "ptr": "0x000003299731A400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.11,
+        "ptr": "0x000003299731A400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.11,
+        "ptr": "0x000003299731A400",
+        "num_active": 16
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000329970FF000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000329970F5400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329970F8400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329970F2400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.47,
+        "ptr": "0x00000329970F0C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.47,
+        "ptr": "0x00000329970F6C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000329970FF000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000329970F5400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329970F8400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329970F2400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.47,
+        "ptr": "0x00000329970F0C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.47,
+        "ptr": "0x00000329970F6C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000329970FF000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000329970F5400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329970F8400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329970F2400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.47,
+        "ptr": "0x00000329970F0C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.47,
+        "ptr": "0x00000329970F6C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000329B4B71C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000329B4B71000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x00000329970F6C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x00000329970F3C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329970FF000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329970F5400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000329B4B71C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000329B4B71000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x00000329970F6C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x00000329970F3C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329970FF000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329970F5400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000329B4B71C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000329B4B71000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x00000329970F6C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x00000329970F3C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329970FF000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329970F5400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000329970F3C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000329970F8400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.31,
+        "ptr": "0x00000329970F2400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.31,
+        "ptr": "0x00000329970FF000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000329970F3C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000329970F8400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.31,
+        "ptr": "0x00000329970F2400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.31,
+        "ptr": "0x00000329970FF000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000329970F3C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000329970F8400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.31,
+        "ptr": "0x00000329970F2400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.31,
+        "ptr": "0x00000329970FF000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.04,
+        "ptr": "0x00000329970F6C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.04,
+        "ptr": "0x00000329970F0C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.24,
+        "ptr": "0x00000329970F2400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.24,
+        "ptr": "0x00000329970FF000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.34,
+        "ptr": "0x00000329970F3C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000329970F8400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000329B4B71C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.04,
+        "ptr": "0x00000329970F6C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.04,
+        "ptr": "0x00000329970F0C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.24,
+        "ptr": "0x00000329970F2400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.24,
+        "ptr": "0x00000329970FF000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.34,
+        "ptr": "0x00000329970F3C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000329970F8400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000329B4B71C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.04,
+        "ptr": "0x00000329970F6C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.04,
+        "ptr": "0x00000329970F0C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.24,
+        "ptr": "0x00000329970F2400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.24,
+        "ptr": "0x00000329970FF000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.34,
+        "ptr": "0x00000329970F3C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000329970F8400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000329B4B71C00",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chain_para2_glow.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.25,
+        "ptr": "0x00000329972E9800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000329CE6BCC00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329B4B80000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x0000032991383400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329970F4800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.25,
+        "ptr": "0x00000329972E9800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000329CE6BCC00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329B4B80000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x0000032991383400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329970F4800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.25,
+        "ptr": "0x00000329972E9800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000329CE6BCC00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329B4B80000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x0000032991383400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329970F4800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329972E9800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329CE6BCC00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x00000329B4B80000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.89,
+        "ptr": "0x0000032991383400",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329970F4800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329972E9800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329CE6BCC00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x00000329B4B80000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.89,
+        "ptr": "0x0000032991383400",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329970F4800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329972E9800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329CE6BCC00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x00000329B4B80000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.89,
+        "ptr": "0x0000032991383400",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329970F4800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329972E9800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6BCC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.81,
+        "ptr": "0x00000329B4B80000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.82,
+        "ptr": "0x0000032991383400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x00000329970F4800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329972E9800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6BCC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.81,
+        "ptr": "0x00000329B4B80000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.82,
+        "ptr": "0x0000032991383400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x00000329970F4800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329972E9800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6BCC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.81,
+        "ptr": "0x00000329B4B80000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.82,
+        "ptr": "0x0000032991383400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x00000329970F4800",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_stunned.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329970F0C00",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329970F0C00",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329970F0C00",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329970F0C00",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329970F0C00",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329970F0C00",
+        "num_active": 24
+       }
+      ],
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chain_para.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000329CE6BC000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000329B4B86000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329F627D000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x00000329E1CA4800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329970FE400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000329CE6BC000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000329B4B86000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329F627D000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x00000329E1CA4800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329970FE400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000329CE6BC000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000329B4B86000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329F627D000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x00000329E1CA4800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329970FE400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329CE6BC000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x00000329B4B86000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.89,
+        "ptr": "0x00000329F627D000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.9,
+        "ptr": "0x00000329E1CA4800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329970FE400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329CE6BC000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x00000329B4B86000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.89,
+        "ptr": "0x00000329F627D000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.9,
+        "ptr": "0x00000329E1CA4800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329970FE400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329CE6BC000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x00000329B4B86000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.89,
+        "ptr": "0x00000329F627D000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.9,
+        "ptr": "0x00000329E1CA4800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329970FE400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6BC000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.81,
+        "ptr": "0x00000329B4B86000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.82,
+        "ptr": "0x00000329F627D000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.83,
+        "ptr": "0x00000329E1CA4800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x00000329970FE400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6BC000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.81,
+        "ptr": "0x00000329B4B86000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.82,
+        "ptr": "0x00000329F627D000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.83,
+        "ptr": "0x00000329E1CA4800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x00000329970FE400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6BC000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.81,
+        "ptr": "0x00000329B4B86000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.82,
+        "ptr": "0x00000329F627D000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.83,
+        "ptr": "0x00000329E1CA4800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x00000329970FE400",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chain_para_glowb.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.25,
+        "ptr": "0x00000329972E2C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.25,
+        "ptr": "0x00000329CE6B3000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000329CE6B2400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000329CE6B4800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329B4B83C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329B4B8D800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x00000329F627E800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x000003299138A000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329970F7800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329970FC000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.25,
+        "ptr": "0x00000329972E2C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.25,
+        "ptr": "0x00000329CE6B3000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000329CE6B2400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000329CE6B4800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329B4B83C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329B4B8D800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x00000329F627E800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x000003299138A000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329970F7800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329970FC000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.25,
+        "ptr": "0x00000329972E2C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.25,
+        "ptr": "0x00000329CE6B3000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000329CE6B2400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000329CE6B4800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329B4B83C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329B4B8D800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x00000329F627E800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x000003299138A000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329970F7800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329970FC000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329972E2C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329CE6B3000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329CE6B2400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329CE6B4800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x00000329B4B83C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x00000329B4B8D800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.89,
+        "ptr": "0x00000329F627E800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.89,
+        "ptr": "0x000003299138A000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329970F7800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329970FC000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329972E2C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329CE6B3000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329CE6B2400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329CE6B4800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x00000329B4B83C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x00000329B4B8D800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.89,
+        "ptr": "0x00000329F627E800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.89,
+        "ptr": "0x000003299138A000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329970F7800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329970FC000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329972E2C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329CE6B3000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329CE6B2400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329CE6B4800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x00000329B4B83C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x00000329B4B8D800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.89,
+        "ptr": "0x00000329F627E800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.89,
+        "ptr": "0x000003299138A000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329970F7800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329970FC000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329972E2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6B3000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6B2400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6B4800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.81,
+        "ptr": "0x00000329B4B83C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.81,
+        "ptr": "0x00000329B4B8D800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.82,
+        "ptr": "0x00000329F627E800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.82,
+        "ptr": "0x000003299138A000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x00000329970F7800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x00000329970FC000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329972E2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6B3000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6B2400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6B4800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.81,
+        "ptr": "0x00000329B4B83C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.81,
+        "ptr": "0x00000329B4B8D800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.82,
+        "ptr": "0x00000329F627E800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.82,
+        "ptr": "0x000003299138A000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x00000329970F7800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x00000329970FC000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329972E2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6B3000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6B2400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6B4800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.81,
+        "ptr": "0x00000329B4B83C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.81,
+        "ptr": "0x00000329B4B8D800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.82,
+        "ptr": "0x00000329F627E800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.82,
+        "ptr": "0x000003299138A000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x00000329970F7800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x00000329970FC000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chaina_glow.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.25,
+        "ptr": "0x00000329CE6BE400",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000329CE6BF000",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329B4B8E400",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x000003299138B800",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329970F1800",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 0.25,
+        "ptr": "0x00000329CE6BE400",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000329CE6BF000",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329B4B8E400",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x000003299138B800",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329970F1800",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 0.25,
+        "ptr": "0x00000329CE6BE400",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000329CE6BF000",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329B4B8E400",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x000003299138B800",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329970F1800",
+        "num_active": 100
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329CE6BE400",
+        "num_active": 23
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329CE6BF000",
+        "num_active": 28
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x00000329B4B8E400",
+        "num_active": 23
+       },
+       {
+        "at": "s2",
+        "age": 0.89,
+        "ptr": "0x000003299138B800",
+        "num_active": 17
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329970F1800",
+        "num_active": 22
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329CE6BE400",
+        "num_active": 23
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329CE6BF000",
+        "num_active": 28
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x00000329B4B8E400",
+        "num_active": 23
+       },
+       {
+        "at": "s2",
+        "age": 0.89,
+        "ptr": "0x000003299138B800",
+        "num_active": 17
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329970F1800",
+        "num_active": 22
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329CE6BE400",
+        "num_active": 23
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329CE6BF000",
+        "num_active": 28
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x00000329B4B8E400",
+        "num_active": 23
+       },
+       {
+        "at": "s2",
+        "age": 0.89,
+        "ptr": "0x000003299138B800",
+        "num_active": 17
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329970F1800",
+        "num_active": 22
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6BE400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6BF000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.81,
+        "ptr": "0x00000329B4B8E400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.82,
+        "ptr": "0x000003299138B800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x00000329970F1800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6BE400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6BF000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.81,
+        "ptr": "0x00000329B4B8E400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.82,
+        "ptr": "0x000003299138B800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x00000329970F1800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6BE400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6BF000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.81,
+        "ptr": "0x00000329B4B8E400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.82,
+        "ptr": "0x000003299138B800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x00000329970F1800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_mist.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329972EEC00",
+        "num_active": 43
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329972EEC00",
+        "num_active": 43
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329972EEC00",
+        "num_active": 43
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329972EEC00",
+        "num_active": 62
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329972EEC00",
+        "num_active": 62
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329972EEC00",
+        "num_active": 62
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x00000329972EEC00",
+        "num_active": 33
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x00000329972EEC00",
+        "num_active": 33
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x00000329972EEC00",
+        "num_active": 33
+       }
+      ],
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_mist_detail.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329972EC800",
+        "num_active": 73
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329972EC800",
+        "num_active": 73
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329972EC800",
+        "num_active": 73
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329972EC800",
+        "num_active": 122
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329972EC800",
+        "num_active": 122
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329972EC800",
+        "num_active": 122
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x00000329972EC800",
+        "num_active": 57
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x00000329972EC800",
+        "num_active": 57
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x00000329972EC800",
+        "num_active": 57
+       }
+      ],
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chain_para2.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.25,
+        "ptr": "0x00000329CE6B9000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000329B4B86C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329F627C400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x00000329E1CA3000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329970FD800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.25,
+        "ptr": "0x00000329CE6B9000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000329B4B86C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329F627C400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x00000329E1CA3000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329970FD800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.25,
+        "ptr": "0x00000329CE6B9000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000329B4B86C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329F627C400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x00000329E1CA3000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329970FD800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329CE6B9000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329B4B86C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x00000329F627C400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.89,
+        "ptr": "0x00000329E1CA3000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329970FD800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329CE6B9000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329B4B86C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x00000329F627C400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.89,
+        "ptr": "0x00000329E1CA3000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329970FD800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329CE6B9000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329B4B86C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x00000329F627C400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.89,
+        "ptr": "0x00000329E1CA3000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329970FD800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6B9000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329B4B86C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.81,
+        "ptr": "0x00000329F627C400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.82,
+        "ptr": "0x00000329E1CA3000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x00000329970FD800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6B9000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329B4B86C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.81,
+        "ptr": "0x00000329F627C400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.82,
+        "ptr": "0x00000329E1CA3000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x00000329970FD800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6B9000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329B4B86C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.81,
+        "ptr": "0x00000329F627C400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.82,
+        "ptr": "0x00000329E1CA3000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x00000329970FD800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chain_sparks.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.25,
+        "ptr": "0x00000329972EBC00",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000329CE6BA800",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329B4B83000",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x00000329F627DC00",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329E1CA2400",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.25,
+        "ptr": "0x00000329972EBC00",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000329CE6BA800",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329B4B83000",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x00000329F627DC00",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329E1CA2400",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.25,
+        "ptr": "0x00000329972EBC00",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000329CE6BA800",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329B4B83000",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x00000329F627DC00",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329E1CA2400",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329972EBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329CE6BA800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x00000329B4B83000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.89,
+        "ptr": "0x00000329F627DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329E1CA2400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329972EBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329CE6BA800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x00000329B4B83000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.89,
+        "ptr": "0x00000329F627DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329E1CA2400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329972EBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329CE6BA800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x00000329B4B83000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.89,
+        "ptr": "0x00000329F627DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329E1CA2400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329972EBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6BA800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.81,
+        "ptr": "0x00000329B4B83000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.82,
+        "ptr": "0x00000329F627DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x00000329E1CA2400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329972EBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6BA800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.81,
+        "ptr": "0x00000329B4B83000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.82,
+        "ptr": "0x00000329F627DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x00000329E1CA2400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329972EBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6BA800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.81,
+        "ptr": "0x00000329B4B83000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.82,
+        "ptr": "0x00000329F627DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x00000329E1CA2400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chaina.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.25,
+        "ptr": "0x00000329CE6B1800",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000329B4B84800",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329B4B8CC00",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x000003299138AC00",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329970FCC00",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.25,
+        "ptr": "0x00000329CE6B1800",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000329B4B84800",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329B4B8CC00",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x000003299138AC00",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329970FCC00",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.25,
+        "ptr": "0x00000329CE6B1800",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000329B4B84800",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329B4B8CC00",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x000003299138AC00",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329970FCC00",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329CE6B1800",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329B4B84800",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x00000329B4B8CC00",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.89,
+        "ptr": "0x000003299138AC00",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329970FCC00",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329CE6B1800",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329B4B84800",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x00000329B4B8CC00",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.89,
+        "ptr": "0x000003299138AC00",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329970FCC00",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329CE6B1800",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329B4B84800",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x00000329B4B8CC00",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.89,
+        "ptr": "0x000003299138AC00",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329970FCC00",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6B1800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329B4B84800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.81,
+        "ptr": "0x00000329B4B8CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.82,
+        "ptr": "0x000003299138AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x00000329970FCC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6B1800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329B4B84800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.81,
+        "ptr": "0x00000329B4B8CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.82,
+        "ptr": "0x000003299138AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x00000329970FCC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6B1800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329B4B84800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.81,
+        "ptr": "0x00000329B4B8CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.82,
+        "ptr": "0x000003299138AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x00000329970FCC00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329970FA800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329970FA800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329970FA800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329970FA800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329970FA800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329970FA800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x00000329970FA800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x00000329970FA800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x00000329970FA800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_start.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329972E6800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329972E6800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329972E6800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329972E6800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329972E6800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329972E6800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x00000329972E6800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x00000329972E6800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x00000329972E6800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_spiral.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329972E5C00",
+        "num_active": 219
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329972E5C00",
+        "num_active": 219
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329972E5C00",
+        "num_active": 219
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329972E5C00",
+        "num_active": 182
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329972E5C00",
+        "num_active": 182
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329972E5C00",
+        "num_active": 182
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x00000329972E5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x00000329972E5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x00000329972E5C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_swirl_burst.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x0000032997317400",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x0000032997317400",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x0000032997317400",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x0000032997317400",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x0000032997317400",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x0000032997317400",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x0000032997317400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x0000032997317400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x0000032997317400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chain_para_glow.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.25,
+        "ptr": "0x00000329972E7400",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.25,
+        "ptr": "0x00000329CE6BD800",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000329CE6BB400",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000329B4B80C00",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329B4B81800",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329B4B8C000",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x0000032991384000",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x0000032991382800",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329970F9C00",
+        "num_active": 14
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329970FB400",
+        "num_active": 14
+       },
+       {
+        "at": "s1",
+        "age": 0.25,
+        "ptr": "0x00000329972E7400",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.25,
+        "ptr": "0x00000329CE6BD800",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000329CE6BB400",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000329B4B80C00",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329B4B81800",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329B4B8C000",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x0000032991384000",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x0000032991382800",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329970F9C00",
+        "num_active": 14
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329970FB400",
+        "num_active": 14
+       },
+       {
+        "at": "s1",
+        "age": 0.25,
+        "ptr": "0x00000329972E7400",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.25,
+        "ptr": "0x00000329CE6BD800",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000329CE6BB400",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000329B4B80C00",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329B4B81800",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329B4B8C000",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x0000032991384000",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x0000032991382800",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329970F9C00",
+        "num_active": 14
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329970FB400",
+        "num_active": 14
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329972E7400",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329CE6BD800",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329CE6BB400",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329B4B80C00",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x00000329B4B81800",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x00000329B4B8C000",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 0.89,
+        "ptr": "0x0000032991384000",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 0.89,
+        "ptr": "0x0000032991382800",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329970F9C00",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329970FB400",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329972E7400",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329CE6BD800",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329CE6BB400",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329B4B80C00",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x00000329B4B81800",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x00000329B4B8C000",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 0.89,
+        "ptr": "0x0000032991384000",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 0.89,
+        "ptr": "0x0000032991382800",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329970F9C00",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329970FB400",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329972E7400",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329CE6BD800",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329CE6BB400",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329B4B80C00",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x00000329B4B81800",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x00000329B4B8C000",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 0.89,
+        "ptr": "0x0000032991384000",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 0.89,
+        "ptr": "0x0000032991382800",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329970F9C00",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329970FB400",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329972E7400",
+        "num_active": 19
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6BD800",
+        "num_active": 19
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6BB400",
+        "num_active": 18
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329B4B80C00",
+        "num_active": 14
+       },
+       {
+        "at": "s3",
+        "age": 1.81,
+        "ptr": "0x00000329B4B81800",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 1.81,
+        "ptr": "0x00000329B4B8C000",
+        "num_active": 17
+       },
+       {
+        "at": "s3",
+        "age": 1.82,
+        "ptr": "0x0000032991384000",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 1.82,
+        "ptr": "0x0000032991382800",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x00000329970F9C00",
+        "num_active": 14
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x00000329970FB400",
+        "num_active": 14
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329972E7400",
+        "num_active": 19
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6BD800",
+        "num_active": 19
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6BB400",
+        "num_active": 18
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329B4B80C00",
+        "num_active": 14
+       },
+       {
+        "at": "s3",
+        "age": 1.81,
+        "ptr": "0x00000329B4B81800",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 1.81,
+        "ptr": "0x00000329B4B8C000",
+        "num_active": 17
+       },
+       {
+        "at": "s3",
+        "age": 1.82,
+        "ptr": "0x0000032991384000",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 1.82,
+        "ptr": "0x0000032991382800",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x00000329970F9C00",
+        "num_active": 14
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x00000329970FB400",
+        "num_active": 14
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329972E7400",
+        "num_active": 19
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6BD800",
+        "num_active": 19
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6BB400",
+        "num_active": 18
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329B4B80C00",
+        "num_active": 14
+       },
+       {
+        "at": "s3",
+        "age": 1.81,
+        "ptr": "0x00000329B4B81800",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 1.81,
+        "ptr": "0x00000329B4B8C000",
+        "num_active": 17
+       },
+       {
+        "at": "s3",
+        "age": 1.82,
+        "ptr": "0x0000032991384000",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 1.82,
+        "ptr": "0x0000032991382800",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x00000329970F9C00",
+        "num_active": 14
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x00000329970FB400",
+        "num_active": 14
+       }
+      ],
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chain_debris.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.25,
+        "ptr": "0x00000329972E0800",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000329CE6B9C00",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329B4B87800",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x00000329F627F400",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329E1CA5400",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.25,
+        "ptr": "0x00000329972E0800",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000329CE6B9C00",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329B4B87800",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x00000329F627F400",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329E1CA5400",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.25,
+        "ptr": "0x00000329972E0800",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000329CE6B9C00",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329B4B87800",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x00000329F627F400",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.29,
+        "ptr": "0x00000329E1CA5400",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329972E0800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329CE6B9C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x00000329B4B87800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.89,
+        "ptr": "0x00000329F627F400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329E1CA5400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329972E0800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329CE6B9C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x00000329B4B87800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.89,
+        "ptr": "0x00000329F627F400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329E1CA5400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329972E0800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329CE6B9C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x00000329B4B87800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.89,
+        "ptr": "0x00000329F627F400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x00000329E1CA5400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329972E0800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6B9C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.81,
+        "ptr": "0x00000329B4B87800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.82,
+        "ptr": "0x00000329F627F400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x00000329E1CA5400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329972E0800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6B9C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.81,
+        "ptr": "0x00000329B4B87800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.82,
+        "ptr": "0x00000329F627F400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x00000329E1CA5400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329972E0800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.8,
+        "ptr": "0x00000329CE6B9C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.81,
+        "ptr": "0x00000329B4B87800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.82,
+        "ptr": "0x00000329F627F400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.84,
+        "ptr": "0x00000329E1CA5400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_model.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.06,
+        "ptr": "0x00000329972E4400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.06,
+        "ptr": "0x00000329972E4400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.06,
+        "ptr": "0x00000329972E4400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.99,
+        "ptr": "0x00000329972E4400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.99,
+        "ptr": "0x00000329972E4400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.99,
+        "ptr": "0x00000329972E4400",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_trailb.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.36,
+        "ptr": "0x00000329B4B70400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 0.36,
+        "ptr": "0x00000329B4B70400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 0.36,
+        "ptr": "0x00000329B4B70400",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 1.29,
+        "ptr": "0x00000329B4B70400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.29,
+        "ptr": "0x00000329B4B70400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.29,
+        "ptr": "0x00000329B4B70400",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_traila.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.36,
+        "ptr": "0x0000032997316800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 0.36,
+        "ptr": "0x0000032997316800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 0.36,
+        "ptr": "0x0000032997316800",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 1.29,
+        "ptr": "0x0000032997316800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.29,
+        "ptr": "0x0000032997316800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.29,
+        "ptr": "0x0000032997316800",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_e.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.34,
+        "ptr": "0x000003299731D400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.34,
+        "ptr": "0x000003299731D400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.34,
+        "ptr": "0x000003299731D400",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_rope.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.34,
+        "ptr": "0x00000329972E3800",
+        "num_active": 100
+       },
+       {
+        "at": "s3",
+        "age": 0.34,
+        "ptr": "0x00000329972E3800",
+        "num_active": 100
+       },
+       {
+        "at": "s3",
+        "age": 0.34,
+        "ptr": "0x00000329972E3800",
+        "num_active": 100
+       }
+      ],
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_sparks.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.49,
+        "ptr": "0x0000032997318000",
+        "num_active": 128
+       },
+       {
+        "at": "s3",
+        "age": 0.49,
+        "ptr": "0x0000032997318000",
+        "num_active": 128
+       },
+       {
+        "at": "s3",
+        "age": 0.49,
+        "ptr": "0x0000032997318000",
+        "num_active": 128
+       }
+      ],
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_b.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.34,
+        "ptr": "0x0000032997315C00",
+        "num_active": 100
+       },
+       {
+        "at": "s3",
+        "age": 0.34,
+        "ptr": "0x0000032997315C00",
+        "num_active": 100
+       },
+       {
+        "at": "s3",
+        "age": 0.34,
+        "ptr": "0x0000032997315C00",
+        "num_active": 100
+       }
+      ],
+      "particles/units/heroes/hero_necrolyte/necrolyte_scythe_flare.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.34,
+        "ptr": "0x00000329972E2000",
+        "num_active": 11
+       },
+       {
+        "at": "s3",
+        "age": 0.34,
+        "ptr": "0x00000329972E2000",
+        "num_active": 11
+       },
+       {
+        "at": "s3",
+        "age": 0.34,
+        "ptr": "0x00000329972E2000",
+        "num_active": 11
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_173619.json"
+    }
+   },
+   "particles": [
+    "particles/generic_gameplay/generic_stunned.vpcf",
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+    "particles/ui/hud/aghs_status_shard_start.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+    "particles/units/heroes/hero_necrolyte/necrolyte_scythe.vpcf",
+    "particles/units/heroes/hero_necrolyte/necrolyte_scythe_b.vpcf",
+    "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chain_debris.vpcf",
+    "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chain_para.vpcf",
+    "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chain_para2.vpcf",
+    "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chain_para2_glow.vpcf",
+    "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chain_para_glow.vpcf",
+    "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chain_para_glowb.vpcf",
+    "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chain_sparks.vpcf",
+    "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chaina.vpcf",
+    "particles/units/heroes/hero_necrolyte/necrolyte_scythe_chaina_glow.vpcf",
+    "particles/units/heroes/hero_necrolyte/necrolyte_scythe_e.vpcf",
+    "particles/units/heroes/hero_necrolyte/necrolyte_scythe_flare.vpcf",
+    "particles/units/heroes/hero_necrolyte/necrolyte_scythe_mist.vpcf",
+    "particles/units/heroes/hero_necrolyte/necrolyte_scythe_mist_detail.vpcf",
+    "particles/units/heroes/hero_necrolyte/necrolyte_scythe_model.vpcf",
+    "particles/units/heroes/hero_necrolyte/necrolyte_scythe_rope.vpcf",
+    "particles/units/heroes/hero_necrolyte/necrolyte_scythe_sparks.vpcf",
+    "particles/units/heroes/hero_necrolyte/necrolyte_scythe_spiral.vpcf",
+    "particles/units/heroes/hero_necrolyte/necrolyte_scythe_start.vpcf",
+    "particles/units/heroes/hero_necrolyte/necrolyte_scythe_swirl_burst.vpcf",
+    "particles/units/heroes/hero_necrolyte/necrolyte_scythe_traila.vpcf",
+    "particles/units/heroes/hero_necrolyte/necrolyte_scythe_trailb.vpcf"
+   ]
+  }
+ }
+}

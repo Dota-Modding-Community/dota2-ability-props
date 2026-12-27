@@ -1,0 +1,740 @@
+{
+ "hero": "npc_dota_hero_medusa",
+ "ability": "__attack__",
+ "generated_at": "2026-12-27T17:58:06",
+ "source_probes": [
+  "logs\\probe_20261227_175722.json"
+ ],
+ "particle_count": 13,
+ "particles": [
+  "particles/generic_gameplay/damage_flash.vpcf",
+  "particles/generic_gameplay/generic_hit_blood.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+  "particles/msg_fx/msg_block.vpcf",
+  "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+  "particles/units/heroes/hero_medusa/medusa_base_attack.vpcf",
+  "particles/units/heroes/hero_medusa/medusa_base_attack_glow.vpcf",
+  "particles/units/heroes/hero_medusa/medusa_base_attack_impact.vpcf",
+  "particles/units/heroes/hero_medusa/medusa_base_attack_impact2.vpcf",
+  "particles/units/heroes/hero_medusa/medusa_base_attack_trail.vpcf",
+  "particles/units/heroes/hero_medusa/medusa_base_attack_trail2.vpcf"
+ ],
+ "modes": {
+  "base": {
+   "scenarios": {
+    "normal_attack": {
+     "particles": [
+      "particles/generic_gameplay/damage_flash.vpcf",
+      "particles/generic_gameplay/generic_hit_blood.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+      "particles/msg_fx/msg_block.vpcf",
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_base_attack.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_base_attack_glow.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_base_attack_impact.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_base_attack_impact2.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_base_attack_trail.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_base_attack_trail2.vpcf"
+     ],
+     "particle_count": 13,
+     "occurrences": {
+      "particles/units/heroes/hero_medusa/medusa_base_attack_impact.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000484DB01DC00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000484DB01DC00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000484DB01DC00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484DB01DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484DB01DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484DB01DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.43,
+        "ptr": "0x00000484DB015800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.43,
+        "ptr": "0x00000484DB015800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.43,
+        "ptr": "0x00000484DB015800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.6,
+        "ptr": "0x000004850DAE9000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.6,
+        "ptr": "0x000004850DAE9000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.6,
+        "ptr": "0x000004850DAE9000",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000483F6A00800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000483F6A00800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000483F6A00800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000484DB01AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000484DB01AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000484DB01AC00",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000483F6A01400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000483F6A01400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000483F6A01400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000484DB01A000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000484DB01A000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000484DB01A000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_base_attack_trail.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000483F6A0E000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000483F6A0E000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000483F6A0E000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000483F6A0E000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000483F6A0E000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000483F6A0E000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000484DB014C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000484DB014C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000484DB014C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000004850DAEA800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000004850DAEA800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000004850DAEA800",
+        "num_active": 1
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000483F6A02000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000483F6A02000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000483F6A02000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000484DB01B800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000484DB01B800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000484DB01B800",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_base_attack_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000484DB017C00",
+        "num_active": 12
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000484DB017C00",
+        "num_active": 12
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000484DB017C00",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000484DB017C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000484DB017C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000484DB017C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000484D8BB2800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000484D8BB2800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000484D8BB2800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000004850DAE7800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000004850DAE7800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000004850DAE7800",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000483F6A02C00",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000483F6A02C00",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000483F6A02C00",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000484DB01F400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000484DB01F400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000484DB01F400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_base_attack_trail2.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000483F6A0EC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000483F6A0EC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000483F6A0EC00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000483F6A0EC00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000483F6A0EC00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000483F6A0EC00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000484DB017000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000484DB017000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000484DB017000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000004850DAE9C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000004850DAE9C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000004850DAE9C00",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_base_attack_impact2.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000484DB01C400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000484DB01C400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000484DB01C400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484DB01C400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484DB01C400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484DB01C400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.43,
+        "ptr": "0x00000484D8BB1000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.43,
+        "ptr": "0x00000484D8BB1000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.43,
+        "ptr": "0x00000484D8BB1000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.6,
+        "ptr": "0x000004850DAE6C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.6,
+        "ptr": "0x000004850DAE6C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.6,
+        "ptr": "0x000004850DAE6C00",
+        "num_active": 0
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000483F6A0C800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000483F6A0C800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000483F6A0C800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000484DB019400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000484DB019400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000484DB019400",
+        "num_active": 2
+       }
+      ],
+      "particles/generic_gameplay/damage_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484DB015800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484DB015800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484DB015800",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_base_attack.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000483F6A0D400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000483F6A0D400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000483F6A0D400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000483F6A0D400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000483F6A0D400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000483F6A0D400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000484DB016400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000484DB016400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000484DB016400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x00000484D8BB4000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x00000484D8BB4000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x00000484D8BB4000",
+        "num_active": 0
+       }
+      ],
+      "particles/msg_fx/msg_block.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000484DB018800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000484DB018800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000484DB018800",
+        "num_active": 5
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_175722.json"
+    }
+   },
+   "particles": [
+    "particles/generic_gameplay/damage_flash.vpcf",
+    "particles/generic_gameplay/generic_hit_blood.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+    "particles/msg_fx/msg_block.vpcf",
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_base_attack.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_base_attack_glow.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_base_attack_impact.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_base_attack_impact2.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_base_attack_trail.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_base_attack_trail2.vpcf"
+   ]
+  }
+ }
+}

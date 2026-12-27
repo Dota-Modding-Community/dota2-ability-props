@@ -1,0 +1,5931 @@
+{
+ "hero": "npc_dota_hero_sand_king",
+ "ability": "sandking_burrowstrike",
+ "generated_at": "2026-12-27T17:25:41",
+ "source_probes": [
+  "logs\\probe_20261227_172457.json"
+ ],
+ "particle_count": 42,
+ "particles": [
+  "particles/generic_gameplay/generic_hit_blood.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+  "particles/generic_gameplay/generic_stunned.vpcf",
+  "particles/items2_fx/orb_of_venom.vpcf",
+  "particles/items2_fx/orb_of_venom_b.vpcf",
+  "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+  "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+  "particles/ui/hud/aghs_status_shard_start.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+  "particles/units/heroes/hero_sandking/sandking_burrowstrike_cracks_background.vpcf",
+  "particles/units/heroes/hero_sandking/sandking_burrowstrike_cracks_center.vpcf",
+  "particles/units/heroes/hero_sandking/sandking_burrowstrike_debris_low.vpcf",
+  "particles/units/heroes/hero_sandking/sandking_burrowstrike_dust.vpcf",
+  "particles/units/heroes/hero_sandking/sandking_burrowstrike_eruption_dirt_mid.vpcf",
+  "particles/units/heroes/hero_sandking/sandking_burrowstrike_eruption_dust_low.vpcf",
+  "particles/units/heroes/hero_sandking/sandking_burrowstrike_eruption_low.vpcf",
+  "particles/units/heroes/hero_sandking/sandking_burrowstrike_eruption_ripple_b.vpcf",
+  "particles/units/heroes/hero_sandking/sandking_burrowstrike_eruption_ripple_low.vpcf",
+  "particles/units/heroes/hero_sandking/sandking_burrowstrike_low.vpcf",
+  "particles/units/heroes/hero_sandking/sandking_caustic_finale_debuff.vpcf",
+  "particles/units/heroes/hero_sandking/sandking_caustic_finale_debuff_glow.vpcf",
+  "particles/units/heroes/hero_sandking/sandking_epicenter_low.vpcf",
+  "particles/units/heroes/hero_sandking/sandking_epicenter_pulse_low.vpcf",
+  "particles/units/heroes/hero_sandking/sandking_epicenter_ring_low.vpcf",
+  "particles/units/heroes/hero_sandking/sandking_epicenter_wave_1_low.vpcf",
+  "particles/units/heroes/hero_sandking/sandking_epicenter_wave_dust_mid.vpcf",
+  "particles/units/heroes/hero_sandking/sandking_sandstorm_burrowstrike_field_explosion.vpcf",
+  "particles/units/heroes/hero_sandking/sandking_sandstorm_burrowstrike_field_explosion_base.vpcf",
+  "particles/units/heroes/hero_sandking/sandking_sandstorm_burrowstrike_field_explosion_debris.vpcf",
+  "particles/units/heroes/hero_sandking/sandking_sandstorm_burrowstrike_field_explosion_displace_b.vpcf",
+  "particles/units/heroes/hero_sandking/sandking_sandstorm_burrowstrike_field_explosion_dust.vpcf",
+  "particles/units/heroes/hero_sandking/sandking_sandstorm_burrowstrike_field_explosion_spikes.vpcf",
+  "particles/units/heroes/hero_sandking/sandking_scorpion_strike_aoe.vpcf",
+  "particles/units/heroes/hero_sandking/sandking_scorpion_strike_aoe_aoe_shockwave.vpcf",
+  "particles/units/heroes/hero_sandking/sandking_scorpion_strike_aoe_blast.vpcf",
+  "particles/units/heroes/hero_sandking/sandking_scorpion_strike_aoe_debris_large.vpcf",
+  "particles/units/heroes/hero_sandking/sandking_scorpion_strike_aoe_shock.vpcf",
+  "particles/units/heroes/hero_sandking/sandking_scorpion_strike_aoe_shock_b.vpcf"
+ ],
+ "modes": {
+  "base": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/generic_gameplay/generic_stunned.vpcf",
+      "particles/items2_fx/orb_of_venom.vpcf",
+      "particles/items2_fx/orb_of_venom_b.vpcf",
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/units/heroes/hero_sandking/sandking_burrowstrike_cracks_background.vpcf",
+      "particles/units/heroes/hero_sandking/sandking_burrowstrike_cracks_center.vpcf",
+      "particles/units/heroes/hero_sandking/sandking_burrowstrike_debris_low.vpcf",
+      "particles/units/heroes/hero_sandking/sandking_burrowstrike_dust.vpcf",
+      "particles/units/heroes/hero_sandking/sandking_burrowstrike_eruption_dirt_mid.vpcf",
+      "particles/units/heroes/hero_sandking/sandking_burrowstrike_eruption_dust_low.vpcf",
+      "particles/units/heroes/hero_sandking/sandking_burrowstrike_eruption_low.vpcf",
+      "particles/units/heroes/hero_sandking/sandking_burrowstrike_eruption_ripple_b.vpcf",
+      "particles/units/heroes/hero_sandking/sandking_burrowstrike_eruption_ripple_low.vpcf",
+      "particles/units/heroes/hero_sandking/sandking_burrowstrike_low.vpcf",
+      "particles/units/heroes/hero_sandking/sandking_caustic_finale_debuff.vpcf",
+      "particles/units/heroes/hero_sandking/sandking_caustic_finale_debuff_glow.vpcf"
+     ],
+     "particle_count": 16,
+     "occurrences": {
+      "particles/units/heroes/hero_sandking/sandking_burrowstrike_dust.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329F2791C00",
+        "num_active": 25
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329F2791C00",
+        "num_active": 25
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329F2791C00",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329F2791C00",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329F2791C00",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329F2791C00",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329F2791C00",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329F2791C00",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329F2791C00",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 2.92,
+        "ptr": "0x00000329F2791C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.92,
+        "ptr": "0x00000329F2791C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.92,
+        "ptr": "0x00000329F2791C00",
+        "num_active": 0
+       }
+      ],
+      "particles/items2_fx/orb_of_venom.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329E8BF4C00",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329AC95DC00",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329E8BF4C00",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329AC95DC00",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329E8BF4C00",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329AC95DC00",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329E8BF4C00",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329AC95DC00",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329E8BF4C00",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329AC95DC00",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329E8BF4C00",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329AC95DC00",
+        "num_active": 20
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329E8BF4C00",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329AC95DC00",
+        "num_active": 33
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329E8BF4C00",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329AC95DC00",
+        "num_active": 33
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329E8BF4C00",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329AC95DC00",
+        "num_active": 33
+       },
+       {
+        "at": "s3",
+        "age": 2.92,
+        "ptr": "0x00000329E8BF4C00",
+        "num_active": 33
+       },
+       {
+        "at": "s3",
+        "age": 2.92,
+        "ptr": "0x00000329AC95DC00",
+        "num_active": 29
+       },
+       {
+        "at": "s3",
+        "age": 2.92,
+        "ptr": "0x00000329E8BF4C00",
+        "num_active": 33
+       },
+       {
+        "at": "s3",
+        "age": 2.92,
+        "ptr": "0x00000329AC95DC00",
+        "num_active": 29
+       },
+       {
+        "at": "s3",
+        "age": 2.92,
+        "ptr": "0x00000329E8BF4C00",
+        "num_active": 33
+       },
+       {
+        "at": "s3",
+        "age": 2.92,
+        "ptr": "0x00000329AC95DC00",
+        "num_active": 29
+       }
+      ],
+      "particles/generic_gameplay/generic_stunned.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329EFBA5C00",
+        "num_active": 24
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329AC95C400",
+        "num_active": 24
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329EFBA5C00",
+        "num_active": 24
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329AC95C400",
+        "num_active": 24
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329EFBA5C00",
+        "num_active": 24
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329AC95C400",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329EFBA5C00",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329AC95C400",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329EFBA5C00",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329AC95C400",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329EFBA5C00",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329AC95C400",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329EFBA5C00",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329AC95C400",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329EFBA5C00",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329AC95C400",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329EFBA5C00",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329AC95C400",
+        "num_active": 24
+       }
+      ],
+      "particles/units/heroes/hero_sandking/sandking_burrowstrike_eruption_ripple_low.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329F2796400",
+        "num_active": 64
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329F2796400",
+        "num_active": 64
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329F2796400",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329F2796400",
+        "num_active": 42
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329F2796400",
+        "num_active": 42
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329F2796400",
+        "num_active": 42
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329F2796400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329F2796400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329F2796400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.92,
+        "ptr": "0x00000329F2796400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.92,
+        "ptr": "0x00000329F2796400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.92,
+        "ptr": "0x00000329F2796400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_sandking/sandking_burrowstrike_cracks_center.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329F2791000",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329F2791000",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329F2791000",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329F2791000",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329F2791000",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329F2791000",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329F2791000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329F2791000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329F2791000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.92,
+        "ptr": "0x00000329F2791000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.92,
+        "ptr": "0x00000329F2791000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.92,
+        "ptr": "0x00000329F2791000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_sandking/sandking_burrowstrike_low.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x0000032997750000",
+        "num_active": 9
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x0000032997750000",
+        "num_active": 9
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x0000032997750000",
+        "num_active": 9
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x0000032997750000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x0000032997750000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x0000032997750000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x0000032997750000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x0000032997750000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x0000032997750000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.92,
+        "ptr": "0x0000032997750000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.92,
+        "ptr": "0x0000032997750000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.92,
+        "ptr": "0x0000032997750000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_sandking/sandking_burrowstrike_eruption_ripple_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329F2794000",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329F2794000",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329F2794000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329F2794000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329F2794000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329F2794000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329F2794000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329F2794000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329F2794000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.92,
+        "ptr": "0x00000329F2794000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.92,
+        "ptr": "0x00000329F2794000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.92,
+        "ptr": "0x00000329F2794000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_sandking/sandking_burrowstrike_eruption_low.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329F2793400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329F2793400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329F2793400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329F2793400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329F2793400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329F2793400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329F2793400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329F2793400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329F2793400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.92,
+        "ptr": "0x00000329F2793400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.92,
+        "ptr": "0x00000329F2793400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.92,
+        "ptr": "0x00000329F2793400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_sandking/sandking_caustic_finale_debuff.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329F2798800",
+        "num_active": 21
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329F2797000",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329F2798800",
+        "num_active": 21
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329F2797000",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329F2798800",
+        "num_active": 21
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329F2797000",
+        "num_active": 20
+       }
+      ],
+      "particles/items2_fx/orb_of_venom_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x0000032997758400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329AC95D000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x0000032997758400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329AC95D000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x0000032997758400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329AC95D000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x0000032997758400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329AC95D000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x0000032997758400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329AC95D000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x0000032997758400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329AC95D000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x0000032997758400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329AC95D000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x0000032997758400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329AC95D000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x0000032997758400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329AC95D000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.92,
+        "ptr": "0x0000032997758400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.92,
+        "ptr": "0x00000329AC95D000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.92,
+        "ptr": "0x0000032997758400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.92,
+        "ptr": "0x00000329AC95D000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.92,
+        "ptr": "0x0000032997758400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.92,
+        "ptr": "0x00000329AC95D000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_sandking/sandking_burrowstrike_debris_low.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329F2792800",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329F2792800",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329F2792800",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329F2792800",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329F2792800",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329F2792800",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329F2792800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329F2792800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329F2792800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 2.92,
+        "ptr": "0x00000329F2792800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.92,
+        "ptr": "0x00000329F2792800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.92,
+        "ptr": "0x00000329F2792800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_sandking/sandking_burrowstrike_eruption_dust_low.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329F2795800",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329F2795800",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329F2795800",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329F2795800",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329F2795800",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329F2795800",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329F2795800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329F2795800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329F2795800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.92,
+        "ptr": "0x00000329F2795800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.92,
+        "ptr": "0x00000329F2795800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.92,
+        "ptr": "0x00000329F2795800",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_sandking/sandking_burrowstrike_eruption_dirt_mid.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329F2794C00",
+        "num_active": 64
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329F2794C00",
+        "num_active": 64
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329F2794C00",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329F2794C00",
+        "num_active": 63
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329F2794C00",
+        "num_active": 63
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329F2794C00",
+        "num_active": 63
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329F2794C00",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329F2794C00",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329F2794C00",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 2.92,
+        "ptr": "0x00000329F2794C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.92,
+        "ptr": "0x00000329F2794C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.92,
+        "ptr": "0x00000329F2794C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_sandking/sandking_caustic_finale_debuff_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329F2799400",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329F2797C00",
+        "num_active": 12
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329F2799400",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329F2797C00",
+        "num_active": 12
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329F2799400",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329F2797C00",
+        "num_active": 12
+       }
+      ],
+      "particles/units/heroes/hero_sandking/sandking_burrowstrike_cracks_background.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329F2790400",
+        "num_active": 26
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329F2790400",
+        "num_active": 26
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329F2790400",
+        "num_active": 26
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329F2790400",
+        "num_active": 26
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329F2790400",
+        "num_active": 26
+       },
+       {
+        "at": "s1",
+        "age": 1.02,
+        "ptr": "0x00000329F2790400",
+        "num_active": 26
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329F2790400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329F2790400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.84,
+        "ptr": "0x00000329F2790400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.92,
+        "ptr": "0x00000329F2790400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.92,
+        "ptr": "0x00000329F2790400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.92,
+        "ptr": "0x00000329F2790400",
+        "num_active": 0
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.49,
+        "ptr": "0x00000329F279AC00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.49,
+        "ptr": "0x00000329F279A000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.49,
+        "ptr": "0x00000329F279AC00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.49,
+        "ptr": "0x00000329F279A000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.49,
+        "ptr": "0x00000329F279AC00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.49,
+        "ptr": "0x00000329F279A000",
+        "num_active": 3
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_172457.json"
+    }
+   },
+   "particles": [
+    "particles/generic_gameplay/generic_stunned.vpcf",
+    "particles/items2_fx/orb_of_venom.vpcf",
+    "particles/items2_fx/orb_of_venom_b.vpcf",
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/units/heroes/hero_sandking/sandking_burrowstrike_cracks_background.vpcf",
+    "particles/units/heroes/hero_sandking/sandking_burrowstrike_cracks_center.vpcf",
+    "particles/units/heroes/hero_sandking/sandking_burrowstrike_debris_low.vpcf",
+    "particles/units/heroes/hero_sandking/sandking_burrowstrike_dust.vpcf",
+    "particles/units/heroes/hero_sandking/sandking_burrowstrike_eruption_dirt_mid.vpcf",
+    "particles/units/heroes/hero_sandking/sandking_burrowstrike_eruption_dust_low.vpcf",
+    "particles/units/heroes/hero_sandking/sandking_burrowstrike_eruption_low.vpcf",
+    "particles/units/heroes/hero_sandking/sandking_burrowstrike_eruption_ripple_b.vpcf",
+    "particles/units/heroes/hero_sandking/sandking_burrowstrike_eruption_ripple_low.vpcf",
+    "particles/units/heroes/hero_sandking/sandking_burrowstrike_low.vpcf",
+    "particles/units/heroes/hero_sandking/sandking_caustic_finale_debuff.vpcf",
+    "particles/units/heroes/hero_sandking/sandking_caustic_finale_debuff_glow.vpcf"
+   ]
+  },
+  "both": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/generic_gameplay/generic_hit_blood.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+      "particles/generic_gameplay/generic_stunned.vpcf",
+      "particles/items2_fx/orb_of_venom.vpcf",
+      "particles/items2_fx/orb_of_venom_b.vpcf",
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+      "particles/ui/hud/aghs_status_shard_start.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+      "particles/units/heroes/hero_sandking/sandking_burrowstrike_cracks_background.vpcf",
+      "particles/units/heroes/hero_sandking/sandking_burrowstrike_cracks_center.vpcf",
+      "particles/units/heroes/hero_sandking/sandking_burrowstrike_debris_low.vpcf",
+      "particles/units/heroes/hero_sandking/sandking_burrowstrike_dust.vpcf",
+      "particles/units/heroes/hero_sandking/sandking_burrowstrike_eruption_dirt_mid.vpcf",
+      "particles/units/heroes/hero_sandking/sandking_burrowstrike_eruption_dust_low.vpcf",
+      "particles/units/heroes/hero_sandking/sandking_burrowstrike_eruption_low.vpcf",
+      "particles/units/heroes/hero_sandking/sandking_burrowstrike_eruption_ripple_b.vpcf",
+      "particles/units/heroes/hero_sandking/sandking_burrowstrike_eruption_ripple_low.vpcf",
+      "particles/units/heroes/hero_sandking/sandking_burrowstrike_low.vpcf",
+      "particles/units/heroes/hero_sandking/sandking_caustic_finale_debuff.vpcf",
+      "particles/units/heroes/hero_sandking/sandking_caustic_finale_debuff_glow.vpcf",
+      "particles/units/heroes/hero_sandking/sandking_epicenter_low.vpcf",
+      "particles/units/heroes/hero_sandking/sandking_epicenter_pulse_low.vpcf",
+      "particles/units/heroes/hero_sandking/sandking_epicenter_ring_low.vpcf",
+      "particles/units/heroes/hero_sandking/sandking_epicenter_wave_1_low.vpcf",
+      "particles/units/heroes/hero_sandking/sandking_epicenter_wave_dust_mid.vpcf",
+      "particles/units/heroes/hero_sandking/sandking_sandstorm_burrowstrike_field_explosion.vpcf",
+      "particles/units/heroes/hero_sandking/sandking_sandstorm_burrowstrike_field_explosion_base.vpcf",
+      "particles/units/heroes/hero_sandking/sandking_sandstorm_burrowstrike_field_explosion_debris.vpcf",
+      "particles/units/heroes/hero_sandking/sandking_sandstorm_burrowstrike_field_explosion_displace_b.vpcf",
+      "particles/units/heroes/hero_sandking/sandking_sandstorm_burrowstrike_field_explosion_dust.vpcf",
+      "particles/units/heroes/hero_sandking/sandking_sandstorm_burrowstrike_field_explosion_spikes.vpcf",
+      "particles/units/heroes/hero_sandking/sandking_scorpion_strike_aoe.vpcf",
+      "particles/units/heroes/hero_sandking/sandking_scorpion_strike_aoe_aoe_shockwave.vpcf",
+      "particles/units/heroes/hero_sandking/sandking_scorpion_strike_aoe_blast.vpcf",
+      "particles/units/heroes/hero_sandking/sandking_scorpion_strike_aoe_debris_large.vpcf",
+      "particles/units/heroes/hero_sandking/sandking_scorpion_strike_aoe_shock.vpcf",
+      "particles/units/heroes/hero_sandking/sandking_scorpion_strike_aoe_shock_b.vpcf"
+     ],
+     "particle_count": 42,
+     "occurrences": {
+      "particles/ui/hud/aghs_status_shard_start.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.99,
+        "ptr": "0x00000329F27EE000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.99,
+        "ptr": "0x00000329F27EE000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.99,
+        "ptr": "0x00000329F27EE000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329F27EE000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329F27EE000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329F27EE000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329F27EE000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329F27EE000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329F27EE000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 3.0,
+        "ptr": "0x00000329F27EE000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 3.0,
+        "ptr": "0x00000329F27EE000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 3.0,
+        "ptr": "0x00000329F27EE000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_sandking/sandking_burrowstrike_dust.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329F287C800",
+        "num_active": 25
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329F287C800",
+        "num_active": 25
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329F287C800",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.84,
+        "ptr": "0x00000329F287C800",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.84,
+        "ptr": "0x00000329F287C800",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.84,
+        "ptr": "0x00000329F287C800",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329F287C800",
+        "num_active": 19
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329F287C800",
+        "num_active": 19
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329F287C800",
+        "num_active": 19
+       },
+       {
+        "at": "s3",
+        "age": 2.34,
+        "ptr": "0x00000329F287C800",
+        "num_active": 9
+       },
+       {
+        "at": "s3",
+        "age": 2.34,
+        "ptr": "0x00000329F287C800",
+        "num_active": 9
+       },
+       {
+        "at": "s3",
+        "age": 2.34,
+        "ptr": "0x00000329F287C800",
+        "num_active": 9
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.99,
+        "ptr": "0x00000329EFBAC800",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.99,
+        "ptr": "0x00000329EFBAC800",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.99,
+        "ptr": "0x00000329EFBAC800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329EFBAC800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329EFBAC800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329EFBAC800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329EFBAC800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329EFBAC800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329EFBAC800",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 3.0,
+        "ptr": "0x00000329EFBAC800",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 3.0,
+        "ptr": "0x00000329EFBAC800",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 3.0,
+        "ptr": "0x00000329EFBAC800",
+        "num_active": 16
+       }
+      ],
+      "particles/items2_fx/orb_of_venom.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329F2877400",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329F2877400",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329F2877400",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.84,
+        "ptr": "0x00000329F2877400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.84,
+        "ptr": "0x00000329F2877400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.84,
+        "ptr": "0x00000329F2877400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329AC2E0800",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329EFE0E400",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329F2877400",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329AC2E0800",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329EFE0E400",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329F2877400",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329AC2E0800",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329EFE0E400",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329F2877400",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 1.47,
+        "ptr": "0x00000329AC2E0800",
+        "num_active": 26
+       },
+       {
+        "at": "s3",
+        "age": 1.47,
+        "ptr": "0x00000329EFE0E400",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 2.34,
+        "ptr": "0x00000329F2877400",
+        "num_active": 29
+       },
+       {
+        "at": "s3",
+        "age": 1.47,
+        "ptr": "0x00000329AC2E0800",
+        "num_active": 26
+       },
+       {
+        "at": "s3",
+        "age": 1.47,
+        "ptr": "0x00000329EFE0E400",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 2.34,
+        "ptr": "0x00000329F2877400",
+        "num_active": 29
+       },
+       {
+        "at": "s3",
+        "age": 1.47,
+        "ptr": "0x00000329AC2E0800",
+        "num_active": 26
+       },
+       {
+        "at": "s3",
+        "age": 1.47,
+        "ptr": "0x00000329EFE0E400",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 2.34,
+        "ptr": "0x00000329F2877400",
+        "num_active": 29
+       }
+      ],
+      "particles/generic_gameplay/generic_stunned.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329F2878C00",
+        "num_active": 24
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329F2878000",
+        "num_active": 24
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329F2878C00",
+        "num_active": 24
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329F2878000",
+        "num_active": 24
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329F2878C00",
+        "num_active": 24
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329F2878000",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.84,
+        "ptr": "0x00000329F2878C00",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.84,
+        "ptr": "0x00000329F2878000",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.84,
+        "ptr": "0x00000329F2878C00",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.84,
+        "ptr": "0x00000329F2878000",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.84,
+        "ptr": "0x00000329F2878C00",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.84,
+        "ptr": "0x00000329F2878000",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329F2878C00",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329F2878000",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329F2878C00",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329F2878000",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329F2878C00",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329F2878000",
+        "num_active": 24
+       }
+      ],
+      "particles/units/heroes/hero_sandking/sandking_epicenter_low.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000329F27D0000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000329F2875C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.75,
+        "ptr": "0x00000329F27D9C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.99,
+        "ptr": "0x00000329B22CC400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000329F27D0000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000329F2875C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.75,
+        "ptr": "0x00000329F27D9C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.99,
+        "ptr": "0x00000329B22CC400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000329F27D0000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000329F2875C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.75,
+        "ptr": "0x00000329F27D9C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.99,
+        "ptr": "0x00000329B22CC400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329F283CC00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329F27DC000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.77,
+        "ptr": "0x00000329F27D0000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.0,
+        "ptr": "0x00000329F2875C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329F27D9C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329B22CC400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329F283CC00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329F27DC000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.77,
+        "ptr": "0x00000329F27D0000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.0,
+        "ptr": "0x00000329F2875C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329F27D9C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329B22CC400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329F283CC00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329F27DC000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.77,
+        "ptr": "0x00000329F27D0000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.0,
+        "ptr": "0x00000329F2875C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329F27D9C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329B22CC400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.19,
+        "ptr": "0x00000329AC2EB000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A83A9000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.96,
+        "ptr": "0x00000329F283CC00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329F27DC000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329F27D0000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.69,
+        "ptr": "0x00000329F2875C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.96,
+        "ptr": "0x00000329F27D9C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.19,
+        "ptr": "0x00000329AC2EB000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A83A9000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.96,
+        "ptr": "0x00000329F283CC00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329F27DC000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329F27D0000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.69,
+        "ptr": "0x00000329F2875C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.96,
+        "ptr": "0x00000329F27D9C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.19,
+        "ptr": "0x00000329AC2EB000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A83A9000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.96,
+        "ptr": "0x00000329F283CC00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329F27DC000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329F27D0000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.69,
+        "ptr": "0x00000329F2875C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.96,
+        "ptr": "0x00000329F27D9C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x00000329F27D0C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.0,
+        "ptr": "0x00000329AC2EB000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.27,
+        "ptr": "0x00000329A83A9000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329F283CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x00000329F27D0C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.0,
+        "ptr": "0x00000329AC2EB000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.27,
+        "ptr": "0x00000329A83A9000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329F283CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x00000329F27D0C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.0,
+        "ptr": "0x00000329AC2EB000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.27,
+        "ptr": "0x00000329A83A9000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329F283CC00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_sandking/sandking_epicenter_wave_1_low.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000329F27ED400",
+        "num_active": 50
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000329F2876800",
+        "num_active": 50
+       },
+       {
+        "at": "s0",
+        "age": 0.75,
+        "ptr": "0x00000329F27D4800",
+        "num_active": 50
+       },
+       {
+        "at": "s0",
+        "age": 0.99,
+        "ptr": "0x00000329F2872C00",
+        "num_active": 50
+       },
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000329F27ED400",
+        "num_active": 50
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000329F2876800",
+        "num_active": 50
+       },
+       {
+        "at": "s0",
+        "age": 0.75,
+        "ptr": "0x00000329F27D4800",
+        "num_active": 50
+       },
+       {
+        "at": "s0",
+        "age": 0.99,
+        "ptr": "0x00000329F2872C00",
+        "num_active": 50
+       },
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000329F27ED400",
+        "num_active": 50
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000329F2876800",
+        "num_active": 50
+       },
+       {
+        "at": "s0",
+        "age": 0.75,
+        "ptr": "0x00000329F27D4800",
+        "num_active": 50
+       },
+       {
+        "at": "s0",
+        "age": 0.99,
+        "ptr": "0x00000329F2872C00",
+        "num_active": 50
+       },
+       {
+        "at": "s1",
+        "age": 0.77,
+        "ptr": "0x00000329F27ED400",
+        "num_active": 50
+       },
+       {
+        "at": "s1",
+        "age": 1.0,
+        "ptr": "0x00000329F2876800",
+        "num_active": 50
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329F27D4800",
+        "num_active": 35
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329F2872C00",
+        "num_active": 21
+       },
+       {
+        "at": "s1",
+        "age": 0.77,
+        "ptr": "0x00000329F27ED400",
+        "num_active": 50
+       },
+       {
+        "at": "s1",
+        "age": 1.0,
+        "ptr": "0x00000329F2876800",
+        "num_active": 50
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329F27D4800",
+        "num_active": 35
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329F2872C00",
+        "num_active": 21
+       },
+       {
+        "at": "s1",
+        "age": 0.77,
+        "ptr": "0x00000329F27ED400",
+        "num_active": 50
+       },
+       {
+        "at": "s1",
+        "age": 1.0,
+        "ptr": "0x00000329F2876800",
+        "num_active": 50
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329F27D4800",
+        "num_active": 35
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329F2872C00",
+        "num_active": 21
+       },
+       {
+        "at": "s2",
+        "age": 0.19,
+        "ptr": "0x00000329F2872C00",
+        "num_active": 50
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A83AC000",
+        "num_active": 50
+       },
+       {
+        "at": "s2",
+        "age": 0.69,
+        "ptr": "0x00000329F27DCC00",
+        "num_active": 50
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329F27ED400",
+        "num_active": 27
+       },
+       {
+        "at": "s2",
+        "age": 1.69,
+        "ptr": "0x00000329F2876800",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 1.96,
+        "ptr": "0x00000329F27D4800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.19,
+        "ptr": "0x00000329F2872C00",
+        "num_active": 50
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A83AC000",
+        "num_active": 50
+       },
+       {
+        "at": "s2",
+        "age": 0.69,
+        "ptr": "0x00000329F27DCC00",
+        "num_active": 50
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329F27ED400",
+        "num_active": 27
+       },
+       {
+        "at": "s2",
+        "age": 1.69,
+        "ptr": "0x00000329F2876800",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 1.96,
+        "ptr": "0x00000329F27D4800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.19,
+        "ptr": "0x00000329F2872C00",
+        "num_active": 50
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A83AC000",
+        "num_active": 50
+       },
+       {
+        "at": "s2",
+        "age": 0.69,
+        "ptr": "0x00000329F27DCC00",
+        "num_active": 50
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329F27ED400",
+        "num_active": 27
+       },
+       {
+        "at": "s2",
+        "age": 1.69,
+        "ptr": "0x00000329F2876800",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 1.96,
+        "ptr": "0x00000329F27D4800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.0,
+        "ptr": "0x00000329F2872C00",
+        "num_active": 50
+       },
+       {
+        "at": "s3",
+        "age": 1.27,
+        "ptr": "0x00000329A83AC000",
+        "num_active": 34
+       },
+       {
+        "at": "s3",
+        "age": 1.5,
+        "ptr": "0x00000329F27DCC00",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 1.0,
+        "ptr": "0x00000329F2872C00",
+        "num_active": 50
+       },
+       {
+        "at": "s3",
+        "age": 1.27,
+        "ptr": "0x00000329A83AC000",
+        "num_active": 34
+       },
+       {
+        "at": "s3",
+        "age": 1.5,
+        "ptr": "0x00000329F27DCC00",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 1.0,
+        "ptr": "0x00000329F2872C00",
+        "num_active": 50
+       },
+       {
+        "at": "s3",
+        "age": 1.27,
+        "ptr": "0x00000329A83AC000",
+        "num_active": 34
+       },
+       {
+        "at": "s3",
+        "age": 1.5,
+        "ptr": "0x00000329F27DCC00",
+        "num_active": 30
+       }
+      ],
+      "particles/units/heroes/hero_sandking/sandking_burrowstrike_eruption_ripple_low.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329AC341400",
+        "num_active": 64
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329AC341400",
+        "num_active": 64
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329AC341400",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.84,
+        "ptr": "0x00000329AC341400",
+        "num_active": 58
+       },
+       {
+        "at": "s1",
+        "age": 0.84,
+        "ptr": "0x00000329AC341400",
+        "num_active": 58
+       },
+       {
+        "at": "s1",
+        "age": 0.84,
+        "ptr": "0x00000329AC341400",
+        "num_active": 58
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329AC341400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329AC341400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329AC341400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.34,
+        "ptr": "0x00000329AC341400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.34,
+        "ptr": "0x00000329AC341400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.34,
+        "ptr": "0x00000329AC341400",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.99,
+        "ptr": "0x00000329EFBAE000",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.99,
+        "ptr": "0x00000329EFBAE000",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.99,
+        "ptr": "0x00000329EFBAE000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329EFBAE000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329EFBAE000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329EFBAE000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329EFBAE000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329EFBAE000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329EFBAE000",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 3.0,
+        "ptr": "0x00000329EFBAE000",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 3.0,
+        "ptr": "0x00000329EFBAE000",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 3.0,
+        "ptr": "0x00000329EFBAE000",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_sandking/sandking_burrowstrike_cracks_center.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329F287BC00",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329F287BC00",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329F287BC00",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.84,
+        "ptr": "0x00000329F287BC00",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.84,
+        "ptr": "0x00000329F287BC00",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.84,
+        "ptr": "0x00000329F287BC00",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329F287BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329F287BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329F287BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.34,
+        "ptr": "0x00000329F287BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.34,
+        "ptr": "0x00000329F287BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.34,
+        "ptr": "0x00000329F287BC00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_sandking/sandking_epicenter_ring_low.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000329F27DB400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000329F27EBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.99,
+        "ptr": "0x00000329F2871400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000329F27DB400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000329F27EBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.99,
+        "ptr": "0x00000329F2871400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000329F27DB400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000329F27EBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.99,
+        "ptr": "0x00000329F2871400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329EFBAA400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329F2873800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.77,
+        "ptr": "0x00000329F27DB400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.0,
+        "ptr": "0x00000329F27EBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329F2871400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329EFBAA400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329F2873800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.77,
+        "ptr": "0x00000329F27DB400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.0,
+        "ptr": "0x00000329F27EBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329F2871400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329EFBAA400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329F2873800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.77,
+        "ptr": "0x00000329F27DB400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.0,
+        "ptr": "0x00000329F27EBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329F2871400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.19,
+        "ptr": "0x00000329F27D8400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A83AA800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.96,
+        "ptr": "0x00000329EFBAA400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329F2873800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329F27DB400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.69,
+        "ptr": "0x00000329F27EBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.19,
+        "ptr": "0x00000329F27D8400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A83AA800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.96,
+        "ptr": "0x00000329EFBAA400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329F2873800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329F27DB400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.69,
+        "ptr": "0x00000329F27EBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.19,
+        "ptr": "0x00000329F27D8400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A83AA800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.96,
+        "ptr": "0x00000329EFBAA400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329F2873800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329F27DB400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.69,
+        "ptr": "0x00000329F27EBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.77,
+        "ptr": "0x00000329F27E2000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.0,
+        "ptr": "0x00000329F27D8400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.27,
+        "ptr": "0x00000329A83AA800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329EFBAA400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.77,
+        "ptr": "0x00000329F27E2000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.0,
+        "ptr": "0x00000329F27D8400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.27,
+        "ptr": "0x00000329A83AA800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329EFBAA400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.77,
+        "ptr": "0x00000329F27E2000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.0,
+        "ptr": "0x00000329F27D8400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.27,
+        "ptr": "0x00000329A83AA800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000329EFBAA400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_sandking/sandking_burrowstrike_low.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329F287A400",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329F287A400",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329F287A400",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.84,
+        "ptr": "0x00000329F287A400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.84,
+        "ptr": "0x00000329F287A400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.84,
+        "ptr": "0x00000329F287A400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329F287A400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329F287A400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329F287A400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.34,
+        "ptr": "0x00000329F287A400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.34,
+        "ptr": "0x00000329F287A400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.34,
+        "ptr": "0x00000329F287A400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_sandking/sandking_burrowstrike_eruption_ripple_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329F287EC00",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329F287EC00",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329F287EC00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.84,
+        "ptr": "0x00000329F287EC00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.84,
+        "ptr": "0x00000329F287EC00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.84,
+        "ptr": "0x00000329F287EC00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329F287EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329F287EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329F287EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.34,
+        "ptr": "0x00000329F287EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.34,
+        "ptr": "0x00000329F287EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.34,
+        "ptr": "0x00000329F287EC00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_sandking/sandking_burrowstrike_eruption_low.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329F287E000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329F287E000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329F287E000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.84,
+        "ptr": "0x00000329F287E000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.84,
+        "ptr": "0x00000329F287E000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.84,
+        "ptr": "0x00000329F287E000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329F287E000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329F287E000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329F287E000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.34,
+        "ptr": "0x00000329F287E000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.34,
+        "ptr": "0x00000329F287E000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.34,
+        "ptr": "0x00000329F287E000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_sandking/sandking_caustic_finale_debuff.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329AC342000",
+        "num_active": 24
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329AC342000",
+        "num_active": 24
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329AC342000",
+        "num_active": 24
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_acquired.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.99,
+        "ptr": "0x00000329F27D3000",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.99,
+        "ptr": "0x00000329F27D3000",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.99,
+        "ptr": "0x00000329F27D3000",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329F27D3000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329F27D3000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329F27D3000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329F27D3000",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329F27D3000",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329F27D3000",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 3.0,
+        "ptr": "0x00000329F27D3000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 3.0,
+        "ptr": "0x00000329F27D3000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 3.0,
+        "ptr": "0x00000329F27D3000",
+        "num_active": 1
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.99,
+        "ptr": "0x00000329F27EEC00",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.99,
+        "ptr": "0x00000329F27EEC00",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.99,
+        "ptr": "0x00000329F27EEC00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329F27EEC00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329F27EEC00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329F27EEC00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329F27EEC00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329F27EEC00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329F27EEC00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 3.0,
+        "ptr": "0x00000329F27EEC00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 3.0,
+        "ptr": "0x00000329F27EEC00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 3.0,
+        "ptr": "0x00000329F27EEC00",
+        "num_active": 16
+       }
+      ],
+      "particles/items2_fx/orb_of_venom_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329F2879800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329F2879800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329F2879800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.84,
+        "ptr": "0x00000329F2879800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.84,
+        "ptr": "0x00000329F2879800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.84,
+        "ptr": "0x00000329F2879800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329AC2E1400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329EFE0F000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329F2879800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329AC2E1400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329EFE0F000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329F2879800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329AC2E1400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329EFE0F000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329F2879800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.47,
+        "ptr": "0x00000329AC2E1400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.47,
+        "ptr": "0x00000329EFE0F000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.34,
+        "ptr": "0x00000329F2879800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.47,
+        "ptr": "0x00000329AC2E1400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.47,
+        "ptr": "0x00000329EFE0F000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.34,
+        "ptr": "0x00000329F2879800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.47,
+        "ptr": "0x00000329AC2E1400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.47,
+        "ptr": "0x00000329EFE0F000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.34,
+        "ptr": "0x00000329F2879800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_sandking/sandking_burrowstrike_debris_low.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329F287D400",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329F287D400",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329F287D400",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.84,
+        "ptr": "0x00000329F287D400",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.84,
+        "ptr": "0x00000329F287D400",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.84,
+        "ptr": "0x00000329F287D400",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329F287D400",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329F287D400",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329F287D400",
+        "num_active": 18
+       },
+       {
+        "at": "s3",
+        "age": 2.34,
+        "ptr": "0x00000329F287D400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.34,
+        "ptr": "0x00000329F287D400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.34,
+        "ptr": "0x00000329F287D400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_sandking/sandking_burrowstrike_eruption_dust_low.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329AC34EC00",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329AC34EC00",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329AC34EC00",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.84,
+        "ptr": "0x00000329AC34EC00",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.84,
+        "ptr": "0x00000329AC34EC00",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.84,
+        "ptr": "0x00000329AC34EC00",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329AC34EC00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329AC34EC00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329AC34EC00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.34,
+        "ptr": "0x00000329AC34EC00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.34,
+        "ptr": "0x00000329AC34EC00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.34,
+        "ptr": "0x00000329AC34EC00",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_sandking/sandking_burrowstrike_eruption_dirt_mid.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329EFBAEC00",
+        "num_active": 64
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329EFBAEC00",
+        "num_active": 64
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329EFBAEC00",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.84,
+        "ptr": "0x00000329EFBAEC00",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.84,
+        "ptr": "0x00000329EFBAEC00",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.84,
+        "ptr": "0x00000329EFBAEC00",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329EFBAEC00",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329EFBAEC00",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329EFBAEC00",
+        "num_active": 32
+       },
+       {
+        "at": "s3",
+        "age": 2.34,
+        "ptr": "0x00000329EFBAEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.34,
+        "ptr": "0x00000329EFBAEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.34,
+        "ptr": "0x00000329EFBAEC00",
+        "num_active": 0
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x0000032997758400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000329F27D3C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000329E8BF1000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.29,
+        "ptr": "0x00000329F27D8400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.29,
+        "ptr": "0x00000329CBB81000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000329F2875000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000329F2874400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x0000032997758400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000329F27D3C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000329E8BF1000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.29,
+        "ptr": "0x00000329F27D8400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.29,
+        "ptr": "0x00000329CBB81000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000329F2875000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000329F2874400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x0000032997758400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000329F27D3C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000329E8BF1000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.29,
+        "ptr": "0x00000329F27D8400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.29,
+        "ptr": "0x00000329CBB81000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000329F2875000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000329F2874400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.07,
+        "ptr": "0x00000329E8BF1000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.07,
+        "ptr": "0x00000329E8BF0400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329F2837800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329CBB81000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.3,
+        "ptr": "0x00000329F27D8400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.3,
+        "ptr": "0x00000329F2875000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.3,
+        "ptr": "0x00000329F2874400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.3,
+        "ptr": "0x00000329F2838400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.07,
+        "ptr": "0x00000329E8BF1000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.07,
+        "ptr": "0x00000329E8BF0400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329F2837800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329CBB81000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.3,
+        "ptr": "0x00000329F27D8400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.3,
+        "ptr": "0x00000329F2875000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.3,
+        "ptr": "0x00000329F2874400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.3,
+        "ptr": "0x00000329F2838400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.07,
+        "ptr": "0x00000329E8BF1000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.07,
+        "ptr": "0x00000329E8BF0400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329F2837800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329CBB81000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.3,
+        "ptr": "0x00000329F27D8400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.3,
+        "ptr": "0x00000329F2875000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.3,
+        "ptr": "0x00000329F2874400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.3,
+        "ptr": "0x00000329F2838400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.19,
+        "ptr": "0x00000329A83AF000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.19,
+        "ptr": "0x00000329A83AE400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.26,
+        "ptr": "0x00000329A83AD800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.26,
+        "ptr": "0x00000329A83ACC00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A83A8400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A83A7800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x00000329A83A6C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x00000329A83A6000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.19,
+        "ptr": "0x00000329A83AF000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.19,
+        "ptr": "0x00000329A83AE400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.26,
+        "ptr": "0x00000329A83AD800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.26,
+        "ptr": "0x00000329A83ACC00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A83A8400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A83A7800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x00000329A83A6C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x00000329A83A6000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.19,
+        "ptr": "0x00000329A83AF000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.19,
+        "ptr": "0x00000329A83AE400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.26,
+        "ptr": "0x00000329A83AD800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.26,
+        "ptr": "0x00000329A83ACC00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A83A8400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A83A7800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x00000329A83A6C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x00000329A83A6000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x00000329F27D0000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x00000329B22CC400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x00000329E8BF1000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.3,
+        "ptr": "0x00000329E8BF0400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.3,
+        "ptr": "0x00000329CBB81000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x00000329F27D0000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x00000329B22CC400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x00000329E8BF1000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.3,
+        "ptr": "0x00000329E8BF0400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.3,
+        "ptr": "0x00000329CBB81000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x00000329F27D0000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x00000329B22CC400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x00000329E8BF1000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.3,
+        "ptr": "0x00000329E8BF0400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.3,
+        "ptr": "0x00000329CBB81000",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_sandking/sandking_epicenter_pulse_low.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000329F27D0C00",
+        "num_active": 43
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000329F27E0800",
+        "num_active": 31
+       },
+       {
+        "at": "s0",
+        "age": 0.75,
+        "ptr": "0x00000329F27D1800",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.99,
+        "ptr": "0x00000329F2870800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000329F27D0C00",
+        "num_active": 43
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000329F27E0800",
+        "num_active": 31
+       },
+       {
+        "at": "s0",
+        "age": 0.75,
+        "ptr": "0x00000329F27D1800",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.99,
+        "ptr": "0x00000329F2870800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000329F27D0C00",
+        "num_active": 43
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000329F27E0800",
+        "num_active": 31
+       },
+       {
+        "at": "s0",
+        "age": 0.75,
+        "ptr": "0x00000329F27D1800",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.99,
+        "ptr": "0x00000329F2870800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.77,
+        "ptr": "0x00000329F27D0C00",
+        "num_active": 14
+       },
+       {
+        "at": "s1",
+        "age": 1.0,
+        "ptr": "0x00000329F27E0800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329F27D1800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329F2870800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.77,
+        "ptr": "0x00000329F27D0C00",
+        "num_active": 14
+       },
+       {
+        "at": "s1",
+        "age": 1.0,
+        "ptr": "0x00000329F27E0800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329F27D1800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329F2870800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.77,
+        "ptr": "0x00000329F27D0C00",
+        "num_active": 14
+       },
+       {
+        "at": "s1",
+        "age": 1.0,
+        "ptr": "0x00000329F27E0800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329F27D1800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329F2870800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.19,
+        "ptr": "0x00000329AC2EBC00",
+        "num_active": 45
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A83A9C00",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 0.69,
+        "ptr": "0x00000329F27D7800",
+        "num_active": 21
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329F27D0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.69,
+        "ptr": "0x00000329F27E0800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.96,
+        "ptr": "0x00000329F27D1800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.19,
+        "ptr": "0x00000329AC2EBC00",
+        "num_active": 45
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A83A9C00",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 0.69,
+        "ptr": "0x00000329F27D7800",
+        "num_active": 21
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329F27D0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.69,
+        "ptr": "0x00000329F27E0800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.96,
+        "ptr": "0x00000329F27D1800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.19,
+        "ptr": "0x00000329AC2EBC00",
+        "num_active": 45
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A83A9C00",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 0.69,
+        "ptr": "0x00000329F27D7800",
+        "num_active": 21
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329F27D0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.69,
+        "ptr": "0x00000329F27E0800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.96,
+        "ptr": "0x00000329F27D1800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x00000329F27D9C00",
+        "num_active": 45
+       },
+       {
+        "at": "s3",
+        "age": 0.77,
+        "ptr": "0x00000329F2838400",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 1.0,
+        "ptr": "0x00000329AC2EBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.27,
+        "ptr": "0x00000329A83A9C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.5,
+        "ptr": "0x00000329F27D7800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x00000329F27D9C00",
+        "num_active": 45
+       },
+       {
+        "at": "s3",
+        "age": 0.77,
+        "ptr": "0x00000329F2838400",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 1.0,
+        "ptr": "0x00000329AC2EBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.27,
+        "ptr": "0x00000329A83A9C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.5,
+        "ptr": "0x00000329F27D7800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x00000329F27D9C00",
+        "num_active": 45
+       },
+       {
+        "at": "s3",
+        "age": 0.77,
+        "ptr": "0x00000329F2838400",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 1.0,
+        "ptr": "0x00000329AC2EBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.27,
+        "ptr": "0x00000329A83A9C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.5,
+        "ptr": "0x00000329F27D7800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_sandking/sandking_caustic_finale_debuff_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329E8BF0400",
+        "num_active": 13
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329E8BF0400",
+        "num_active": 13
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329E8BF0400",
+        "num_active": 13
+       }
+      ],
+      "particles/units/heroes/hero_sandking/sandking_burrowstrike_cracks_background.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329F287B000",
+        "num_active": 27
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329F287B000",
+        "num_active": 27
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329F287B000",
+        "num_active": 27
+       },
+       {
+        "at": "s1",
+        "age": 0.84,
+        "ptr": "0x00000329F287B000",
+        "num_active": 27
+       },
+       {
+        "at": "s1",
+        "age": 0.84,
+        "ptr": "0x00000329F287B000",
+        "num_active": 27
+       },
+       {
+        "at": "s1",
+        "age": 0.84,
+        "ptr": "0x00000329F287B000",
+        "num_active": 27
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329F287B000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329F287B000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329F287B000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.34,
+        "ptr": "0x00000329F287B000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.34,
+        "ptr": "0x00000329F287B000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.34,
+        "ptr": "0x00000329F287B000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_sandking/sandking_epicenter_wave_dust_mid.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000329F27EC800",
+        "num_active": 40
+       },
+       {
+        "at": "s0",
+        "age": 0.75,
+        "ptr": "0x00000329F27D6000",
+        "num_active": 40
+       },
+       {
+        "at": "s0",
+        "age": 0.99,
+        "ptr": "0x00000329F2872000",
+        "num_active": 28
+       },
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000329F27EC800",
+        "num_active": 40
+       },
+       {
+        "at": "s0",
+        "age": 0.75,
+        "ptr": "0x00000329F27D6000",
+        "num_active": 40
+       },
+       {
+        "at": "s0",
+        "age": 0.99,
+        "ptr": "0x00000329F2872000",
+        "num_active": 28
+       },
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000329F27EC800",
+        "num_active": 40
+       },
+       {
+        "at": "s0",
+        "age": 0.75,
+        "ptr": "0x00000329F27D6000",
+        "num_active": 40
+       },
+       {
+        "at": "s0",
+        "age": 0.99,
+        "ptr": "0x00000329F2872000",
+        "num_active": 28
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329F283B400",
+        "num_active": 40
+       },
+       {
+        "at": "s1",
+        "age": 0.77,
+        "ptr": "0x00000329F27EC800",
+        "num_active": 39
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329F27D6000",
+        "num_active": 11
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329F2872000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329F283B400",
+        "num_active": 40
+       },
+       {
+        "at": "s1",
+        "age": 0.77,
+        "ptr": "0x00000329F27EC800",
+        "num_active": 39
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329F27D6000",
+        "num_active": 11
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329F2872000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329F283B400",
+        "num_active": 40
+       },
+       {
+        "at": "s1",
+        "age": 0.77,
+        "ptr": "0x00000329F27EC800",
+        "num_active": 39
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329F27D6000",
+        "num_active": 11
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329F2872000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.19,
+        "ptr": "0x00000329F2871400",
+        "num_active": 40
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A83AB400",
+        "num_active": 40
+       },
+       {
+        "at": "s2",
+        "age": 0.69,
+        "ptr": "0x00000329F27DE400",
+        "num_active": 40
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329F283B400",
+        "num_active": 17
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329F27EC800",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.96,
+        "ptr": "0x00000329F27D6000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.19,
+        "ptr": "0x00000329F2871400",
+        "num_active": 40
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A83AB400",
+        "num_active": 40
+       },
+       {
+        "at": "s2",
+        "age": 0.69,
+        "ptr": "0x00000329F27DE400",
+        "num_active": 40
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329F283B400",
+        "num_active": 17
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329F27EC800",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.96,
+        "ptr": "0x00000329F27D6000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.19,
+        "ptr": "0x00000329F2871400",
+        "num_active": 40
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A83AB400",
+        "num_active": 40
+       },
+       {
+        "at": "s2",
+        "age": 0.69,
+        "ptr": "0x00000329F27DE400",
+        "num_active": 40
+       },
+       {
+        "at": "s2",
+        "age": 1.19,
+        "ptr": "0x00000329F283B400",
+        "num_active": 17
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329F27EC800",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.96,
+        "ptr": "0x00000329F27D6000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.77,
+        "ptr": "0x00000329F27E2C00",
+        "num_active": 39
+       },
+       {
+        "at": "s3",
+        "age": 1.0,
+        "ptr": "0x00000329F2871400",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 1.27,
+        "ptr": "0x00000329A83AB400",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 1.5,
+        "ptr": "0x00000329F27DE400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.77,
+        "ptr": "0x00000329F27E2C00",
+        "num_active": 39
+       },
+       {
+        "at": "s3",
+        "age": 1.0,
+        "ptr": "0x00000329F2871400",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 1.27,
+        "ptr": "0x00000329A83AB400",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 1.5,
+        "ptr": "0x00000329F27DE400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.77,
+        "ptr": "0x00000329F27E2C00",
+        "num_active": 39
+       },
+       {
+        "at": "s3",
+        "age": 1.0,
+        "ptr": "0x00000329F2871400",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 1.27,
+        "ptr": "0x00000329A83AB400",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 1.5,
+        "ptr": "0x00000329F27DE400",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329EFE07800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329EFE07800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329EFE07800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_sandking/sandking_scorpion_strike_aoe_blast.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329AC2E7400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.69,
+        "ptr": "0x00000329EFE03000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329AC2E7400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.69,
+        "ptr": "0x00000329EFE03000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329AC2E7400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.69,
+        "ptr": "0x00000329EFE03000",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329EFE08400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329EFE08400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329EFE08400",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329EFE06C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329EFE06C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329EFE06C00",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_sandking/sandking_sandstorm_burrowstrike_field_explosion_dust.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329AC2E5000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.69,
+        "ptr": "0x00000329EFE00C00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329AC2E5000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.69,
+        "ptr": "0x00000329EFE00C00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329AC2E5000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.69,
+        "ptr": "0x00000329EFE00C00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 1.47,
+        "ptr": "0x00000329AC2E5000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.5,
+        "ptr": "0x00000329EFE00C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.47,
+        "ptr": "0x00000329AC2E5000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.5,
+        "ptr": "0x00000329EFE00C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.47,
+        "ptr": "0x00000329AC2E5000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.5,
+        "ptr": "0x00000329EFE00C00",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_sandking/sandking_sandstorm_burrowstrike_field_explosion_debris.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329AC2E4400",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 0.69,
+        "ptr": "0x00000329EFE00000",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329AC2E4400",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 0.69,
+        "ptr": "0x00000329EFE00000",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329AC2E4400",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 0.69,
+        "ptr": "0x00000329EFE00000",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 1.47,
+        "ptr": "0x00000329AC2E4400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.5,
+        "ptr": "0x00000329EFE00000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.47,
+        "ptr": "0x00000329AC2E4400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.5,
+        "ptr": "0x00000329EFE00000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.47,
+        "ptr": "0x00000329AC2E4400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.5,
+        "ptr": "0x00000329EFE00000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_sandking/sandking_sandstorm_burrowstrike_field_explosion.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329AC2E2000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.69,
+        "ptr": "0x00000329F27D5400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329AC2E2000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.69,
+        "ptr": "0x00000329F27D5400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329AC2E2000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.69,
+        "ptr": "0x00000329F27D5400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.47,
+        "ptr": "0x00000329AC2E2000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.5,
+        "ptr": "0x00000329F27D5400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.47,
+        "ptr": "0x00000329AC2E2000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.5,
+        "ptr": "0x00000329F27D5400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.47,
+        "ptr": "0x00000329AC2E2000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.5,
+        "ptr": "0x00000329F27D5400",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329EFE09000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329EFE09000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329EFE09000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_sandking/sandking_scorpion_strike_aoe_shock_b.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329AC2E8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.69,
+        "ptr": "0x00000329EFE04800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329AC2E8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.69,
+        "ptr": "0x00000329EFE04800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329AC2E8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.69,
+        "ptr": "0x00000329EFE04800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_sandking/sandking_sandstorm_burrowstrike_field_explosion_displace_b.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329AC2E2C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.69,
+        "ptr": "0x00000329F27D9000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329AC2E2C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.69,
+        "ptr": "0x00000329F27D9000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329AC2E2C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.69,
+        "ptr": "0x00000329F27D9000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.47,
+        "ptr": "0x00000329AC2E2C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.5,
+        "ptr": "0x00000329F27D9000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.47,
+        "ptr": "0x00000329AC2E2C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.5,
+        "ptr": "0x00000329F27D9000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.47,
+        "ptr": "0x00000329AC2E2C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.5,
+        "ptr": "0x00000329F27D9000",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_sandking/sandking_sandstorm_burrowstrike_field_explosion_base.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329AC2E5C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.69,
+        "ptr": "0x00000329EFE01800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329AC2E5C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.69,
+        "ptr": "0x00000329EFE01800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329AC2E5C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.69,
+        "ptr": "0x00000329EFE01800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.47,
+        "ptr": "0x00000329AC2E5C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.5,
+        "ptr": "0x00000329EFE01800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.47,
+        "ptr": "0x00000329AC2E5C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.5,
+        "ptr": "0x00000329EFE01800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.47,
+        "ptr": "0x00000329AC2E5C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.5,
+        "ptr": "0x00000329EFE01800",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_sandking/sandking_scorpion_strike_aoe.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329AC2E6800",
+        "num_active": 126
+       },
+       {
+        "at": "s2",
+        "age": 0.69,
+        "ptr": "0x00000329EFE02400",
+        "num_active": 105
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329AC2E6800",
+        "num_active": 126
+       },
+       {
+        "at": "s2",
+        "age": 0.69,
+        "ptr": "0x00000329EFE02400",
+        "num_active": 105
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329AC2E6800",
+        "num_active": 126
+       },
+       {
+        "at": "s2",
+        "age": 0.69,
+        "ptr": "0x00000329EFE02400",
+        "num_active": 105
+       }
+      ],
+      "particles/units/heroes/hero_sandking/sandking_scorpion_strike_aoe_aoe_shockwave.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329AC2EA400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.69,
+        "ptr": "0x00000329EFE06000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329AC2EA400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.69,
+        "ptr": "0x00000329EFE06000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329AC2EA400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.69,
+        "ptr": "0x00000329EFE06000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_sandking/sandking_scorpion_strike_aoe_shock.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329AC2E8000",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.69,
+        "ptr": "0x00000329EFE03C00",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329AC2E8000",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.69,
+        "ptr": "0x00000329EFE03C00",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329AC2E8000",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.69,
+        "ptr": "0x00000329EFE03C00",
+        "num_active": 7
+       }
+      ],
+      "particles/units/heroes/hero_sandking/sandking_scorpion_strike_aoe_debris_large.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329AC2E9800",
+        "num_active": 47
+       },
+       {
+        "at": "s2",
+        "age": 0.69,
+        "ptr": "0x00000329EFE05400",
+        "num_active": 42
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329AC2E9800",
+        "num_active": 47
+       },
+       {
+        "at": "s2",
+        "age": 0.69,
+        "ptr": "0x00000329EFE05400",
+        "num_active": 42
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329AC2E9800",
+        "num_active": 47
+       },
+       {
+        "at": "s2",
+        "age": 0.69,
+        "ptr": "0x00000329EFE05400",
+        "num_active": 42
+       }
+      ],
+      "particles/units/heroes/hero_sandking/sandking_sandstorm_burrowstrike_field_explosion_spikes.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329AC2E3800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.69,
+        "ptr": "0x0000032997758400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329AC2E3800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.69,
+        "ptr": "0x0000032997758400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329AC2E3800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.69,
+        "ptr": "0x0000032997758400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.47,
+        "ptr": "0x00000329AC2E3800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.5,
+        "ptr": "0x0000032997758400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.47,
+        "ptr": "0x00000329AC2E3800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.5,
+        "ptr": "0x0000032997758400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.47,
+        "ptr": "0x00000329AC2E3800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.5,
+        "ptr": "0x0000032997758400",
+        "num_active": 1
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_172457.json"
+    }
+   },
+   "particles": [
+    "particles/generic_gameplay/generic_hit_blood.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+    "particles/generic_gameplay/generic_stunned.vpcf",
+    "particles/items2_fx/orb_of_venom.vpcf",
+    "particles/items2_fx/orb_of_venom_b.vpcf",
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+    "particles/ui/hud/aghs_status_shard_start.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+    "particles/units/heroes/hero_sandking/sandking_burrowstrike_cracks_background.vpcf",
+    "particles/units/heroes/hero_sandking/sandking_burrowstrike_cracks_center.vpcf",
+    "particles/units/heroes/hero_sandking/sandking_burrowstrike_debris_low.vpcf",
+    "particles/units/heroes/hero_sandking/sandking_burrowstrike_dust.vpcf",
+    "particles/units/heroes/hero_sandking/sandking_burrowstrike_eruption_dirt_mid.vpcf",
+    "particles/units/heroes/hero_sandking/sandking_burrowstrike_eruption_dust_low.vpcf",
+    "particles/units/heroes/hero_sandking/sandking_burrowstrike_eruption_low.vpcf",
+    "particles/units/heroes/hero_sandking/sandking_burrowstrike_eruption_ripple_b.vpcf",
+    "particles/units/heroes/hero_sandking/sandking_burrowstrike_eruption_ripple_low.vpcf",
+    "particles/units/heroes/hero_sandking/sandking_burrowstrike_low.vpcf",
+    "particles/units/heroes/hero_sandking/sandking_caustic_finale_debuff.vpcf",
+    "particles/units/heroes/hero_sandking/sandking_caustic_finale_debuff_glow.vpcf",
+    "particles/units/heroes/hero_sandking/sandking_epicenter_low.vpcf",
+    "particles/units/heroes/hero_sandking/sandking_epicenter_pulse_low.vpcf",
+    "particles/units/heroes/hero_sandking/sandking_epicenter_ring_low.vpcf",
+    "particles/units/heroes/hero_sandking/sandking_epicenter_wave_1_low.vpcf",
+    "particles/units/heroes/hero_sandking/sandking_epicenter_wave_dust_mid.vpcf",
+    "particles/units/heroes/hero_sandking/sandking_sandstorm_burrowstrike_field_explosion.vpcf",
+    "particles/units/heroes/hero_sandking/sandking_sandstorm_burrowstrike_field_explosion_base.vpcf",
+    "particles/units/heroes/hero_sandking/sandking_sandstorm_burrowstrike_field_explosion_debris.vpcf",
+    "particles/units/heroes/hero_sandking/sandking_sandstorm_burrowstrike_field_explosion_displace_b.vpcf",
+    "particles/units/heroes/hero_sandking/sandking_sandstorm_burrowstrike_field_explosion_dust.vpcf",
+    "particles/units/heroes/hero_sandking/sandking_sandstorm_burrowstrike_field_explosion_spikes.vpcf",
+    "particles/units/heroes/hero_sandking/sandking_scorpion_strike_aoe.vpcf",
+    "particles/units/heroes/hero_sandking/sandking_scorpion_strike_aoe_aoe_shockwave.vpcf",
+    "particles/units/heroes/hero_sandking/sandking_scorpion_strike_aoe_blast.vpcf",
+    "particles/units/heroes/hero_sandking/sandking_scorpion_strike_aoe_debris_large.vpcf",
+    "particles/units/heroes/hero_sandking/sandking_scorpion_strike_aoe_shock.vpcf",
+    "particles/units/heroes/hero_sandking/sandking_scorpion_strike_aoe_shock_b.vpcf"
+   ]
+  }
+ }
+}

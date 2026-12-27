@@ -1,0 +1,1555 @@
+{
+ "hero": "npc_dota_hero_ursa",
+ "ability": "__attack__",
+ "generated_at": "2026-12-27T17:51:53",
+ "source_probes": [
+  "logs\\probe_20261227_175117.json"
+ ],
+ "particle_count": 14,
+ "particles": [
+  "particles/generic_gameplay/damage_flash.vpcf",
+  "particles/generic_gameplay/generic_hit_blood.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+  "particles/msg_fx/msg_block.vpcf",
+  "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+  "particles/units/heroes/hero_ursa/ursa_fury_swipes.vpcf",
+  "particles/units/heroes/hero_ursa/ursa_fury_swipes_debuff.vpcf",
+  "particles/units/heroes/hero_ursa/ursa_fury_swipes_debuff_b.vpcf",
+  "particles/units/heroes/hero_ursa/ursa_fury_swipes_debuff_c.vpcf",
+  "particles/units/heroes/hero_ursa/ursa_fury_swipes_glow.vpcf",
+  "particles/units/heroes/hero_ursa/ursa_fury_swipes_glow_b.vpcf",
+  "particles/units/heroes/hero_ursa/ursa_fury_swipes_light.vpcf"
+ ],
+ "modes": {
+  "base": {
+   "scenarios": {
+    "normal_attack": {
+     "particles": [
+      "particles/generic_gameplay/damage_flash.vpcf",
+      "particles/generic_gameplay/generic_hit_blood.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+      "particles/msg_fx/msg_block.vpcf",
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/units/heroes/hero_ursa/ursa_fury_swipes.vpcf",
+      "particles/units/heroes/hero_ursa/ursa_fury_swipes_debuff.vpcf",
+      "particles/units/heroes/hero_ursa/ursa_fury_swipes_debuff_b.vpcf",
+      "particles/units/heroes/hero_ursa/ursa_fury_swipes_debuff_c.vpcf",
+      "particles/units/heroes/hero_ursa/ursa_fury_swipes_glow.vpcf",
+      "particles/units/heroes/hero_ursa/ursa_fury_swipes_glow_b.vpcf",
+      "particles/units/heroes/hero_ursa/ursa_fury_swipes_light.vpcf"
+     ],
+     "particle_count": 14,
+     "occurrences": {
+      "particles/msg_fx/msg_block.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.29,
+        "ptr": "0x00000484ED195800",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.29,
+        "ptr": "0x00000484ED195800",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.29,
+        "ptr": "0x00000484ED195800",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x00000484D7ABCC00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484ED195800",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x00000484D7ABCC00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484ED195800",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x00000484D7ABCC00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484ED195800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.05,
+        "ptr": "0x0000048495F41400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.32,
+        "ptr": "0x00000484ED197000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.62,
+        "ptr": "0x00000484ED199400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.85,
+        "ptr": "0x00000484D7ABCC00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.05,
+        "ptr": "0x0000048495F41400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.32,
+        "ptr": "0x00000484ED197000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.62,
+        "ptr": "0x00000484ED199400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.85,
+        "ptr": "0x00000484D7ABCC00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.05,
+        "ptr": "0x0000048495F41400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.32,
+        "ptr": "0x00000484ED197000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.62,
+        "ptr": "0x00000484ED199400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.85,
+        "ptr": "0x00000484D7ABCC00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.55,
+        "ptr": "0x000004849F4CF400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.85,
+        "ptr": "0x0000048495F41400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.55,
+        "ptr": "0x000004849F4CF400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.85,
+        "ptr": "0x0000048495F41400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.55,
+        "ptr": "0x000004849F4CF400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.85,
+        "ptr": "0x0000048495F41400",
+        "num_active": 5
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x0000048495F41400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.29,
+        "ptr": "0x00000484ED197000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x0000048495F41400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.29,
+        "ptr": "0x00000484ED197000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x0000048495F41400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.29,
+        "ptr": "0x00000484ED197000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x00000484D7ABB400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x0000048495F41400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x00000484D7ABB400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x0000048495F41400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x00000484D7ABB400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x0000048495F41400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.05,
+        "ptr": "0x00000484B30EF400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.32,
+        "ptr": "0x00000484ED196400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.62,
+        "ptr": "0x00000484ED19D000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.05,
+        "ptr": "0x00000484B30EF400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.32,
+        "ptr": "0x00000484ED196400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.62,
+        "ptr": "0x00000484ED19D000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.05,
+        "ptr": "0x00000484B30EF400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.32,
+        "ptr": "0x00000484ED196400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.62,
+        "ptr": "0x00000484ED19D000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000484ED194C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.55,
+        "ptr": "0x000004849F4CDC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000484ED194C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.55,
+        "ptr": "0x000004849F4CDC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000484ED194C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.55,
+        "ptr": "0x000004849F4CDC00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_ursa/ursa_fury_swipes_debuff_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.29,
+        "ptr": "0x00000484ED19AC00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.29,
+        "ptr": "0x00000484ED19AC00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.29,
+        "ptr": "0x00000484ED19AC00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484ED19AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484ED19AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484ED19AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.45,
+        "ptr": "0x00000484ED19AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.45,
+        "ptr": "0x00000484ED19AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.45,
+        "ptr": "0x00000484ED19AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.25,
+        "ptr": "0x00000484ED19AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.25,
+        "ptr": "0x00000484ED19AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.25,
+        "ptr": "0x00000484ED19AC00",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000004849F4CD000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.29,
+        "ptr": "0x00000484ED197C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000004849F4CD000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.29,
+        "ptr": "0x00000484ED197C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000004849F4CD000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.29,
+        "ptr": "0x00000484ED197C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x00000484D88E1000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x000004849F4CD000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x00000484D88E1000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x000004849F4CD000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x00000484D88E1000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x000004849F4CD000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.05,
+        "ptr": "0x00000484B30EE800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.32,
+        "ptr": "0x00000484ED197C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.62,
+        "ptr": "0x00000484ED19E800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.05,
+        "ptr": "0x00000484B30EE800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.32,
+        "ptr": "0x00000484ED197C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.62,
+        "ptr": "0x00000484ED19E800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.05,
+        "ptr": "0x00000484B30EE800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.32,
+        "ptr": "0x00000484ED197C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.62,
+        "ptr": "0x00000484ED19E800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000484ED194000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.55,
+        "ptr": "0x00000484F2379800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000484ED194000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.55,
+        "ptr": "0x00000484F2379800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000484ED194000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.55,
+        "ptr": "0x00000484F2379800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_ursa/ursa_fury_swipes_glow_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484B30EE800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.29,
+        "ptr": "0x00000484ED19DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484B30EE800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.29,
+        "ptr": "0x00000484ED19DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484B30EE800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.29,
+        "ptr": "0x00000484ED19DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x00000484ED198800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x00000484ED198800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x00000484ED198800",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.05,
+        "ptr": "0x00000484D88E1000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.05,
+        "ptr": "0x00000484D88E1000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.05,
+        "ptr": "0x00000484D88E1000",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_ursa/ursa_fury_swipes_debuff_c.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.29,
+        "ptr": "0x00000484ED19B800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.29,
+        "ptr": "0x00000484ED19B800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.29,
+        "ptr": "0x00000484ED19B800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484ED19B800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484ED19B800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484ED19B800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.45,
+        "ptr": "0x00000484ED19B800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.45,
+        "ptr": "0x00000484ED19B800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.45,
+        "ptr": "0x00000484ED19B800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.25,
+        "ptr": "0x00000484ED19B800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.25,
+        "ptr": "0x00000484ED19B800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.25,
+        "ptr": "0x00000484ED19B800",
+        "num_active": 1
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484DE8EC400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.29,
+        "ptr": "0x00000484ED196400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484DE8EC400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.29,
+        "ptr": "0x00000484ED196400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484DE8EC400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.29,
+        "ptr": "0x00000484ED196400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x00000484D7ABC000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484DE8EC400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x00000484D7ABC000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484DE8EC400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x00000484D7ABC000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484DE8EC400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.05,
+        "ptr": "0x00000484DE8EC400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.32,
+        "ptr": "0x00000484ED195800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.62,
+        "ptr": "0x00000484ED19C400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.05,
+        "ptr": "0x00000484DE8EC400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.32,
+        "ptr": "0x00000484ED195800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.62,
+        "ptr": "0x00000484ED19C400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.05,
+        "ptr": "0x00000484DE8EC400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.32,
+        "ptr": "0x00000484ED195800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.62,
+        "ptr": "0x00000484ED19C400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000484ED193400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.55,
+        "ptr": "0x000004849F4CD000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000484ED193400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.55,
+        "ptr": "0x000004849F4CD000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000484ED193400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.55,
+        "ptr": "0x000004849F4CD000",
+        "num_active": 1
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000004849F4CDC00",
+        "num_active": 11
+       },
+       {
+        "at": "s0",
+        "age": 0.29,
+        "ptr": "0x00000484ED198800",
+        "num_active": 15
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000004849F4CDC00",
+        "num_active": 11
+       },
+       {
+        "at": "s0",
+        "age": 0.29,
+        "ptr": "0x00000484ED198800",
+        "num_active": 15
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000004849F4CDC00",
+        "num_active": 11
+       },
+       {
+        "at": "s0",
+        "age": 0.29,
+        "ptr": "0x00000484ED198800",
+        "num_active": 15
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x00000484D88E0400",
+        "num_active": 22
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x000004849F4CDC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x00000484D88E0400",
+        "num_active": 22
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x000004849F4CDC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x00000484D88E0400",
+        "num_active": 22
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x000004849F4CDC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.05,
+        "ptr": "0x000004849F4CE800",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 0.32,
+        "ptr": "0x00000484ED198800",
+        "num_active": 21
+       },
+       {
+        "at": "s2",
+        "age": 0.62,
+        "ptr": "0x00000484ED19DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.05,
+        "ptr": "0x000004849F4CE800",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 0.32,
+        "ptr": "0x00000484ED198800",
+        "num_active": 21
+       },
+       {
+        "at": "s2",
+        "age": 0.62,
+        "ptr": "0x00000484ED19DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.05,
+        "ptr": "0x000004849F4CE800",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 0.32,
+        "ptr": "0x00000484ED198800",
+        "num_active": 21
+       },
+       {
+        "at": "s2",
+        "age": 0.62,
+        "ptr": "0x00000484ED19DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000484ED199400",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 0.55,
+        "ptr": "0x00000484F2376800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000484ED199400",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 0.55,
+        "ptr": "0x00000484F2376800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000484ED199400",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 0.55,
+        "ptr": "0x00000484F2376800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_ursa/ursa_fury_swipes.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000004849F4CE800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.29,
+        "ptr": "0x00000484ED19C400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000004849F4CE800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.29,
+        "ptr": "0x00000484ED19C400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000004849F4CE800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.29,
+        "ptr": "0x00000484ED19C400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x00000484F2379800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x00000484F2379800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x00000484F2379800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.05,
+        "ptr": "0x00000484D7ABB400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.05,
+        "ptr": "0x00000484D7ABB400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.05,
+        "ptr": "0x00000484D7ABB400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_ursa/ursa_fury_swipes_debuff.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.29,
+        "ptr": "0x00000484ED19A000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.29,
+        "ptr": "0x00000484ED19A000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.29,
+        "ptr": "0x00000484ED19A000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484ED19A000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484ED19A000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484ED19A000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.45,
+        "ptr": "0x00000484ED19A000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.45,
+        "ptr": "0x00000484ED19A000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.45,
+        "ptr": "0x00000484ED19A000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.25,
+        "ptr": "0x00000484ED19A000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.25,
+        "ptr": "0x00000484ED19A000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.25,
+        "ptr": "0x00000484ED19A000",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_ursa/ursa_fury_swipes_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484B30EF400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.29,
+        "ptr": "0x00000484ED19D000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484B30EF400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.29,
+        "ptr": "0x00000484ED19D000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484B30EF400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.29,
+        "ptr": "0x00000484ED19D000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x00000484ED196400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x00000484ED196400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x00000484ED196400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.05,
+        "ptr": "0x00000484D88E0400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.05,
+        "ptr": "0x00000484D88E0400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.05,
+        "ptr": "0x00000484D88E0400",
+        "num_active": 2
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000004849F4CF400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.29,
+        "ptr": "0x00000484ED199400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000004849F4CF400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.29,
+        "ptr": "0x00000484ED199400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000004849F4CF400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.29,
+        "ptr": "0x00000484ED199400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x00000484F2376800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x00000484F2376800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x00000484F2376800",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.05,
+        "ptr": "0x00000484D7ABC000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.32,
+        "ptr": "0x00000484F2376800",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.05,
+        "ptr": "0x00000484D7ABC000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.32,
+        "ptr": "0x00000484F2376800",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.05,
+        "ptr": "0x00000484D7ABC000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.32,
+        "ptr": "0x00000484F2376800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000484ED192800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000484ED192800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000484ED192800",
+        "num_active": 3
+       }
+      ],
+      "particles/units/heroes/hero_ursa/ursa_fury_swipes_light.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484D7ABC000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.29,
+        "ptr": "0x00000484ED19E800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484D7ABC000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.29,
+        "ptr": "0x00000484ED19E800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484D7ABC000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.29,
+        "ptr": "0x00000484ED19E800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x00000484ED197C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x00000484ED197C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x00000484ED197C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.05,
+        "ptr": "0x00000484ED19F400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.05,
+        "ptr": "0x00000484ED19F400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.05,
+        "ptr": "0x00000484ED19F400",
+        "num_active": 1
+       }
+      ],
+      "particles/generic_gameplay/damage_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484D7ABB400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484D7ABB400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484D7ABB400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.05,
+        "ptr": "0x00000484EA6E0000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.05,
+        "ptr": "0x00000484EA6E0000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.05,
+        "ptr": "0x00000484EA6E0000",
+        "num_active": 1
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_175117.json"
+    }
+   },
+   "particles": [
+    "particles/generic_gameplay/damage_flash.vpcf",
+    "particles/generic_gameplay/generic_hit_blood.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+    "particles/msg_fx/msg_block.vpcf",
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/units/heroes/hero_ursa/ursa_fury_swipes.vpcf",
+    "particles/units/heroes/hero_ursa/ursa_fury_swipes_debuff.vpcf",
+    "particles/units/heroes/hero_ursa/ursa_fury_swipes_debuff_b.vpcf",
+    "particles/units/heroes/hero_ursa/ursa_fury_swipes_debuff_c.vpcf",
+    "particles/units/heroes/hero_ursa/ursa_fury_swipes_glow.vpcf",
+    "particles/units/heroes/hero_ursa/ursa_fury_swipes_glow_b.vpcf",
+    "particles/units/heroes/hero_ursa/ursa_fury_swipes_light.vpcf"
+   ]
+  }
+ }
+}

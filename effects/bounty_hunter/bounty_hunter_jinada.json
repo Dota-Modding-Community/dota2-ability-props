@@ -1,0 +1,2071 @@
+{
+ "hero": "npc_dota_hero_bounty_hunter",
+ "ability": "bounty_hunter_jinada",
+ "generated_at": "2026-12-27T17:48:07",
+ "source_probes": [
+  "logs\\probe_20261227_174719.json"
+ ],
+ "particle_count": 12,
+ "particles": [
+  "particles/generic_gameplay/damage_flash.vpcf",
+  "particles/generic_gameplay/generic_hit_blood.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+  "particles/msg_fx/msg_block.vpcf",
+  "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+  "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpurse.vpcf",
+  "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpursea.vpcf",
+  "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpursea0.vpcf",
+  "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpursea0a.vpcf",
+  "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpursea3.vpcf"
+ ],
+ "modes": {
+  "base": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/generic_gameplay/damage_flash.vpcf",
+      "particles/generic_gameplay/generic_hit_blood.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+      "particles/msg_fx/msg_block.vpcf",
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpurse.vpcf",
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpursea.vpcf",
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpursea0.vpcf",
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpursea0a.vpcf",
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpursea3.vpcf"
+     ],
+     "particle_count": 12,
+     "occurrences": {
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000484CD88D800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000484CD88D800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000484CD88D800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000484CD88CC00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000484CD88D800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000484CD88CC00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000484CD88D800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000484CD88CC00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000484CD88D800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.07,
+        "ptr": "0x000004850B149C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.07,
+        "ptr": "0x000004850B149C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.07,
+        "ptr": "0x000004850B149C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.5,
+        "ptr": "0x00000484DFBF6800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.5,
+        "ptr": "0x00000484DFBF6800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.5,
+        "ptr": "0x00000484DFBF6800",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000484CD88E400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000484CD88E400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000484CD88E400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000484CD88B400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000484CD88E400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000484CD88B400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000484CD88E400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000484CD88B400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000484CD88E400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.07,
+        "ptr": "0x000004850B148400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.07,
+        "ptr": "0x000004850B148400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.07,
+        "ptr": "0x000004850B148400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.5,
+        "ptr": "0x00000484DFBF5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.5,
+        "ptr": "0x00000484DFBF5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.5,
+        "ptr": "0x00000484DFBF5C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpursea.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000484CD881800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000484CD881800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000484CD881800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x000004850B146C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000484CD881800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x000004850B146C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000484CD881800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x000004850B146C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000484CD881800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.07,
+        "ptr": "0x00000484DFBFB000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.84,
+        "ptr": "0x000004850B146C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000484CD881800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.07,
+        "ptr": "0x00000484DFBFB000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.84,
+        "ptr": "0x000004850B146C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000484CD881800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.07,
+        "ptr": "0x00000484DFBFB000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.84,
+        "ptr": "0x000004850B146C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000484CD881800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.5,
+        "ptr": "0x00000484A5AFE800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.17,
+        "ptr": "0x00000484DFBFB000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.5,
+        "ptr": "0x00000484A5AFE800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.17,
+        "ptr": "0x00000484DFBFB000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.5,
+        "ptr": "0x00000484A5AFE800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.17,
+        "ptr": "0x00000484DFBFB000",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000484CD88A800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000484CD88A800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000484CD88A800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000484CD889000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000484CD88A800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000484CD889000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000484CD88A800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000484CD889000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000484CD88A800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.07,
+        "ptr": "0x000004850B149000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.07,
+        "ptr": "0x000004850B149000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.07,
+        "ptr": "0x000004850B149000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.5,
+        "ptr": "0x00000484DFBF7400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.5,
+        "ptr": "0x00000484DFBF7400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.5,
+        "ptr": "0x00000484DFBF7400",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpursea3.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000484CD883000",
+        "num_active": 64
+       },
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000484CD883000",
+        "num_active": 64
+       },
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000484CD883000",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x000004850B14B400",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000484CD883000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x000004850B14B400",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000484CD883000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x000004850B14B400",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000484CD883000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.07,
+        "ptr": "0x00000484DFBF8C00",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 0.84,
+        "ptr": "0x000004850B14B400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000484CD883000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.07,
+        "ptr": "0x00000484DFBF8C00",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 0.84,
+        "ptr": "0x000004850B14B400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000484CD883000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.07,
+        "ptr": "0x00000484DFBF8C00",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 0.84,
+        "ptr": "0x000004850B14B400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000484CD883000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.5,
+        "ptr": "0x00000484CD88F000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.17,
+        "ptr": "0x00000484DFBF8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.5,
+        "ptr": "0x00000484CD88F000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.17,
+        "ptr": "0x00000484DFBF8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.5,
+        "ptr": "0x00000484CD88F000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.17,
+        "ptr": "0x00000484DFBF8C00",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000484CD88F000",
+        "num_active": 18
+       },
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000484CD88F000",
+        "num_active": 18
+       },
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000484CD88F000",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000484CD880C00",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000484CD88F000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000484CD880C00",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000484CD88F000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000484CD880C00",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000484CD88F000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.07,
+        "ptr": "0x00000484DFBFC800",
+        "num_active": 19
+       },
+       {
+        "at": "s2",
+        "age": 0.07,
+        "ptr": "0x00000484DFBFC800",
+        "num_active": 19
+       },
+       {
+        "at": "s2",
+        "age": 0.07,
+        "ptr": "0x00000484DFBFC800",
+        "num_active": 19
+       },
+       {
+        "at": "s3",
+        "age": 0.5,
+        "ptr": "0x00000484DFBF5000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.5,
+        "ptr": "0x00000484DFBF5000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.5,
+        "ptr": "0x00000484DFBF5000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpursea0a.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000484CD88C000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000484CD88C000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000484CD88C000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x000004850B14CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000484CD88C000",
+        "num_active": 9
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x000004850B14CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000484CD88C000",
+        "num_active": 9
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x000004850B14CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000484CD88C000",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 0.07,
+        "ptr": "0x00000484DFBF9800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.84,
+        "ptr": "0x000004850B14CC00",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000484CD88C000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.07,
+        "ptr": "0x00000484DFBF9800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.84,
+        "ptr": "0x000004850B14CC00",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000484CD88C000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.07,
+        "ptr": "0x00000484DFBF9800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.84,
+        "ptr": "0x000004850B14CC00",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000484CD88C000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.5,
+        "ptr": "0x00000484CD88A800",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 1.17,
+        "ptr": "0x00000484DFBF9800",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 0.5,
+        "ptr": "0x00000484CD88A800",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 1.17,
+        "ptr": "0x00000484DFBF9800",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 0.5,
+        "ptr": "0x00000484CD88A800",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 1.17,
+        "ptr": "0x00000484DFBF9800",
+        "num_active": 7
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000484CD88B400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000484CD88B400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000484CD88B400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x000004850B149C00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x000004850B149C00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x000004850B149C00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.07,
+        "ptr": "0x00000484DFBF3800",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.07,
+        "ptr": "0x00000484DFBF3800",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.07,
+        "ptr": "0x00000484DFBF3800",
+        "num_active": 3
+       }
+      ],
+      "particles/generic_gameplay/damage_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000484CD880C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000484CD880C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000484CD880C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x000004850B148400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x000004850B148400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x000004850B148400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.07,
+        "ptr": "0x00000484DFBF8000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.07,
+        "ptr": "0x00000484DFBF8000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.07,
+        "ptr": "0x00000484DFBF8000",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpurse.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000484CD880000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000484CD880000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000484CD880000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x000004850B14A800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000484CD880000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x000004850B14A800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000484CD880000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x000004850B14A800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000484CD880000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.07,
+        "ptr": "0x00000484DFBF4400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.84,
+        "ptr": "0x000004850B14A800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000484CD880000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.07,
+        "ptr": "0x00000484DFBF4400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.84,
+        "ptr": "0x000004850B14A800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000484CD880000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.07,
+        "ptr": "0x00000484DFBF4400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.84,
+        "ptr": "0x000004850B14A800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000484CD880000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.5,
+        "ptr": "0x00000484DFBF8000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.17,
+        "ptr": "0x00000484DFBF4400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.5,
+        "ptr": "0x00000484DFBF8000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.17,
+        "ptr": "0x00000484DFBF4400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.5,
+        "ptr": "0x00000484DFBF8000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.17,
+        "ptr": "0x00000484DFBF4400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpursea0.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000484CD882400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000484CD882400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000484CD882400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x000004850B14C000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000484CD882400",
+        "num_active": 9
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x000004850B14C000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000484CD882400",
+        "num_active": 9
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x000004850B14C000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000484CD882400",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 0.07,
+        "ptr": "0x00000484DFBFA400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.84,
+        "ptr": "0x000004850B14C000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000484CD882400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.07,
+        "ptr": "0x00000484DFBFA400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.84,
+        "ptr": "0x000004850B14C000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000484CD882400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.07,
+        "ptr": "0x00000484DFBFA400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.84,
+        "ptr": "0x000004850B14C000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000484CD882400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.5,
+        "ptr": "0x00000484D4E9F400",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 1.17,
+        "ptr": "0x00000484DFBFA400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.5,
+        "ptr": "0x00000484D4E9F400",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 1.17,
+        "ptr": "0x00000484DFBFA400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.5,
+        "ptr": "0x00000484D4E9F400",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 1.17,
+        "ptr": "0x00000484DFBFA400",
+        "num_active": 3
+       }
+      ],
+      "particles/msg_fx/msg_block.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.07,
+        "ptr": "0x000004850B147800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.07,
+        "ptr": "0x000004850B147800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.07,
+        "ptr": "0x000004850B147800",
+        "num_active": 5
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_174719.json"
+    }
+   },
+   "particles": [
+    "particles/generic_gameplay/damage_flash.vpcf",
+    "particles/generic_gameplay/generic_hit_blood.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+    "particles/msg_fx/msg_block.vpcf",
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpurse.vpcf",
+    "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpursea.vpcf",
+    "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpursea0.vpcf",
+    "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpursea0a.vpcf",
+    "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpursea3.vpcf"
+   ]
+  },
+  "both": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/generic_gameplay/generic_hit_blood.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+      "particles/msg_fx/msg_block.vpcf",
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpurse.vpcf",
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpursea.vpcf",
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpursea0.vpcf",
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpursea0a.vpcf",
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpursea3.vpcf"
+     ],
+     "particle_count": 11,
+     "occurrences": {
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC96000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC96000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC96000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000484DAC95400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000484DAC95400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000484DAC95400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.49,
+        "ptr": "0x00000484DAC93000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.49,
+        "ptr": "0x00000484DAC93000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.49,
+        "ptr": "0x00000484DAC93000",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC97800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC97800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC97800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000484DAC94800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000484DAC94800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000484DAC94800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.49,
+        "ptr": "0x00000484DAC94800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.49,
+        "ptr": "0x00000484DAC94800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.49,
+        "ptr": "0x00000484DAC94800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpursea.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC9B400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC9B400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC9B400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000484DAC96C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484DAC9B400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000484DAC96C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484DAC9B400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000484DAC96C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484DAC9B400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.49,
+        "ptr": "0x00000484DAB0AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.26,
+        "ptr": "0x00000484DAC96C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.49,
+        "ptr": "0x00000484DAB0AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.26,
+        "ptr": "0x00000484DAC96C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.49,
+        "ptr": "0x00000484DAB0AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.26,
+        "ptr": "0x00000484DAC96C00",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC96C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC96C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC96C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000484DAC93C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000484DAC93C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000484DAC93C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.49,
+        "ptr": "0x00000484DAC93C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.49,
+        "ptr": "0x00000484DAC93C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.49,
+        "ptr": "0x00000484DAC93C00",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpursea3.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC99C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC99C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC99C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000484DAC96000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484DAC99C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000484DAC96000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484DAC99C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000484DAC96000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484DAC99C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.49,
+        "ptr": "0x00000484DAB0B800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.26,
+        "ptr": "0x00000484DAC96000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.49,
+        "ptr": "0x00000484DAB0B800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.26,
+        "ptr": "0x00000484DAC96000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.49,
+        "ptr": "0x00000484DAB0B800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.26,
+        "ptr": "0x00000484DAC96000",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC98400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC98400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC98400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000484DAC93000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000484DAC93000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000484DAC93000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.49,
+        "ptr": "0x00000484DAC95400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.49,
+        "ptr": "0x00000484DAC95400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.49,
+        "ptr": "0x00000484DAC95400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpursea0a.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC9C000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC9C000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC9C000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000484DAC97800",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484DAC9C000",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000484DAC97800",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484DAC9C000",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000484DAC97800",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484DAC9C000",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 0.49,
+        "ptr": "0x00000484DAB0D000",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 1.26,
+        "ptr": "0x00000484DAC97800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.49,
+        "ptr": "0x00000484DAB0D000",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 1.26,
+        "ptr": "0x00000484DAC97800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.49,
+        "ptr": "0x00000484DAB0D000",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 1.26,
+        "ptr": "0x00000484DAC97800",
+        "num_active": 5
+       }
+      ],
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpurse.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC9A800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC9A800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC9A800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000484DAC9F000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484DAC9A800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000484DAC9F000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484DAC9A800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000484DAC9F000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484DAC9A800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.49,
+        "ptr": "0x00000484DAC99000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.26,
+        "ptr": "0x00000484DAC9F000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.49,
+        "ptr": "0x00000484DAC99000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.26,
+        "ptr": "0x00000484DAC9F000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.49,
+        "ptr": "0x00000484DAC99000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.26,
+        "ptr": "0x00000484DAC9F000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpursea0.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC9CC00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC9CC00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC9CC00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000484DAC98400",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484DAC9CC00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000484DAC98400",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484DAC9CC00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000484DAC98400",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484DAC9CC00",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.49,
+        "ptr": "0x00000484DAB0C400",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 1.26,
+        "ptr": "0x00000484DAC98400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.49,
+        "ptr": "0x00000484DAB0C400",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 1.26,
+        "ptr": "0x00000484DAC98400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.49,
+        "ptr": "0x00000484DAB0C400",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 1.26,
+        "ptr": "0x00000484DAC98400",
+        "num_active": 1
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000484DAC9E400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000484DAC9E400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000484DAC9E400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.49,
+        "ptr": "0x00000484DAC9E400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.49,
+        "ptr": "0x00000484DAC9E400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.49,
+        "ptr": "0x00000484DAC9E400",
+        "num_active": 3
+       }
+      ],
+      "particles/msg_fx/msg_block.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.49,
+        "ptr": "0x00000484DAC92400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.49,
+        "ptr": "0x00000484DAC92400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.49,
+        "ptr": "0x00000484DAC92400",
+        "num_active": 5
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_174719.json"
+    }
+   },
+   "particles": [
+    "particles/generic_gameplay/generic_hit_blood.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+    "particles/msg_fx/msg_block.vpcf",
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpurse.vpcf",
+    "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpursea.vpcf",
+    "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpursea0.vpcf",
+    "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpursea0a.vpcf",
+    "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpursea3.vpcf"
+   ]
+  }
+ }
+}

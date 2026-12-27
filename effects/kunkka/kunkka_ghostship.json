@@ -1,0 +1,8524 @@
+{
+ "hero": "npc_dota_hero_kunkka",
+ "ability": "kunkka_ghostship",
+ "generated_at": "2026-12-27T17:38:33",
+ "source_probes": [
+  "logs\\probe_20261227_173744.json"
+ ],
+ "particle_count": 49,
+ "particles": [
+  "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+  "particles/status_fx/status_effect_rum.vpcf",
+  "particles/units/heroes/hero_kunkka/cannonball_explosion.vpcf",
+  "particles/units/heroes/hero_kunkka/cannonball_explosion_a.vpcf",
+  "particles/units/heroes/hero_kunkka/cannonball_explosion_b.vpcf",
+  "particles/units/heroes/hero_kunkka/cannonball_explosion_c.vpcf",
+  "particles/units/heroes/hero_kunkka/cannonball_explosion_d.vpcf",
+  "particles/units/heroes/hero_kunkka/cannonball_explosion_e.vpcf",
+  "particles/units/heroes/hero_kunkka/cannonball_explosion_f.vpcf",
+  "particles/units/heroes/hero_kunkka/cannonball_explosion_g.vpcf",
+  "particles/units/heroes/hero_kunkka/cannonball_explosion_h.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_admirals_rum.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_admirals_rum_bubbles.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_admirals_rum_bubbles_pop.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_admirals_rum_burst.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_admirals_rum_ground.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_admirals_rum_ground_b.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_admirals_rum_splash.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_boat_boards.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_boat_splash_a.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_boat_splash_b.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_boat_splash_end_b.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_boat_splash_end_c.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_boat_splash_end_d.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_boat_splash_end_gurgle.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_boat_wave_1.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_boat_wave_2.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_cannonball.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_cannonball_ammunition.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_cannonball_glow.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_cannonball_magic.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_ghost_ship.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_ghost_ship_cannons.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_ghost_ship_model.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_air.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_b.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_bubbles.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_glow.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_puddle.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_ring_small.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_ripple.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_ripple_alt.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_splash.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_splash_ring.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_wake.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_wake_center.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_warp.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_x.vpcf"
+ ],
+ "modes": {
+  "base": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/status_fx/status_effect_rum.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_admirals_rum.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_admirals_rum_bubbles.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_admirals_rum_bubbles_pop.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_admirals_rum_burst.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_admirals_rum_ground.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_admirals_rum_ground_b.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_admirals_rum_splash.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_boat_boards.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_boat_splash_a.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_boat_splash_b.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_boat_splash_end_b.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_boat_splash_end_c.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_boat_splash_end_d.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_boat_splash_end_gurgle.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_boat_wave_1.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_boat_wave_2.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_ghost_ship.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_ghost_ship_model.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_air.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_b.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_bubbles.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_glow.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_puddle.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_ring_small.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_ripple.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_ripple_alt.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_splash.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_splash_ring.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_wake.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_wake_center.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_warp.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_x.vpcf"
+     ],
+     "particle_count": 34,
+     "occurrences": {
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000003299EAEEC00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000003299EAEB000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000003299EAEEC00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000003299EAEB000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000003299EAEEC00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000003299EAEB000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299EAEEC00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299EAEB000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299EAEEC00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299EAEB000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299EAEEC00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299EAEB000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299EAEEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299EAEB000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299EAEEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299EAEB000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299EAEEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299EAEB000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x000003299EAEEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x000003299EAEB000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x000003299EAEEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x000003299EAEB000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x000003299EAEEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x000003299EAEB000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_ghost_ship_model.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000329D0381C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000329D0381C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000329D0381C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D0381C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D0381C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D0381C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329D0381C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329D0381C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329D0381C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000329D0381C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000329D0381C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000329D0381C00",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000003299EAE0800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000003299EAE0800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000003299EAE0800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299EAE0800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299EAE0800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299EAE0800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299EAE0800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299EAE0800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299EAE0800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x000003299EAE0800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x000003299EAE0800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x000003299EAE0800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_boat_wave_2.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000329D038C400",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000329D038C400",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000329D038C400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D038C400",
+        "num_active": 125
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D038C400",
+        "num_active": 125
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D038C400",
+        "num_active": 125
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329D038C400",
+        "num_active": 177
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329D038C400",
+        "num_active": 177
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329D038C400",
+        "num_active": 177
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000329D038C400",
+        "num_active": 175
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000329D038C400",
+        "num_active": 175
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000329D038C400",
+        "num_active": 175
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_splash_ring.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000003299EAEBC00",
+        "num_active": 24
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000003299EAEBC00",
+        "num_active": 24
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000003299EAEBC00",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299EAEBC00",
+        "num_active": 45
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299EAEBC00",
+        "num_active": 45
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299EAEBC00",
+        "num_active": 45
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299EAEBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299EAEBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299EAEBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x000003299EAEBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x000003299EAEBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x000003299EAEBC00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_boat_boards.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000329D038A000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000329D038A000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000329D038A000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D038A000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D038A000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D038A000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329D038A000",
+        "num_active": 34
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329D038A000",
+        "num_active": 34
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329D038A000",
+        "num_active": 34
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000329D038A000",
+        "num_active": 45
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000329D038A000",
+        "num_active": 45
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000329D038A000",
+        "num_active": 45
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_wake.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000003299EAE1400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000003299EAE1400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000003299EAE1400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299EAE1400",
+        "num_active": 60
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299EAE1400",
+        "num_active": 60
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299EAE1400",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299EAE1400",
+        "num_active": 120
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299EAE1400",
+        "num_active": 120
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299EAE1400",
+        "num_active": 120
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x000003299EAE1400",
+        "num_active": 120
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x000003299EAE1400",
+        "num_active": 120
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x000003299EAE1400",
+        "num_active": 120
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000003299EAE3800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000003299EAE3800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000003299EAE3800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299EAE3800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299EAE3800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299EAE3800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299EAE3800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299EAE3800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299EAE3800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x000003299EAE3800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x000003299EAE3800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x000003299EAE3800",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_warp.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000003299EAEA400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000003299EAEA400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000003299EAEA400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299EAEA400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299EAEA400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299EAEA400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299EAEA400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299EAEA400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299EAEA400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x000003299EAEA400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x000003299EAEA400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x000003299EAEA400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_boat_wave_1.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000329D038AC00",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000329D038AC00",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000329D038AC00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D038AC00",
+        "num_active": 125
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D038AC00",
+        "num_active": 125
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D038AC00",
+        "num_active": 125
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329D038AC00",
+        "num_active": 177
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329D038AC00",
+        "num_active": 177
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329D038AC00",
+        "num_active": 177
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000329D038AC00",
+        "num_active": 174
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000329D038AC00",
+        "num_active": 174
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000329D038AC00",
+        "num_active": 174
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_splash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000003299EAE8C00",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000003299EAE8C00",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000003299EAE8C00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299EAE8C00",
+        "num_active": 50
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299EAE8C00",
+        "num_active": 50
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299EAE8C00",
+        "num_active": 50
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299EAE8C00",
+        "num_active": 43
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299EAE8C00",
+        "num_active": 43
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299EAE8C00",
+        "num_active": 43
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x000003299EAE8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x000003299EAE8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x000003299EAE8C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_wake_center.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000003299EAE2C00",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000003299EAE2C00",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000003299EAE2C00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299EAE2C00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299EAE2C00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299EAE2C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299EAE2C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299EAE2C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299EAE2C00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x000003299EAE2C00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x000003299EAE2C00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x000003299EAE2C00",
+        "num_active": 5
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_boat_splash_end_d.vpcf": [
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329D0381000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329D0381000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329D0381000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x00000329D0381000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x00000329D0381000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x00000329D0381000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000329D0381000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000329D0381000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000329D0381000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x00000329D0381000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x00000329D0381000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x00000329D0381000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_puddle.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000003299EAE2000",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000003299EAE2000",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000003299EAE2000",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299EAE2000",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299EAE2000",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299EAE2000",
+        "num_active": 20
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299EAE2000",
+        "num_active": 20
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299EAE2000",
+        "num_active": 20
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299EAE2000",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x000003299EAE2000",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x000003299EAE2000",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x000003299EAE2000",
+        "num_active": 20
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_ripple.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000003299EAEC800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000003299EAEC800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000003299EAEC800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299EAEC800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299EAEC800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299EAEC800",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299EAEC800",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299EAEC800",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299EAEC800",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x000003299EAEC800",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x000003299EAEC800",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x000003299EAEC800",
+        "num_active": 10
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_air.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000003299EAE8000",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000003299EAE8000",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000003299EAE8000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299EAE8000",
+        "num_active": 88
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299EAE8000",
+        "num_active": 88
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299EAE8000",
+        "num_active": 88
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299EAE8000",
+        "num_active": 112
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299EAE8000",
+        "num_active": 112
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299EAE8000",
+        "num_active": 112
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x000003299EAE8000",
+        "num_active": 107
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x000003299EAE8000",
+        "num_active": 107
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x000003299EAE8000",
+        "num_active": 107
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_bubbles.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000003299EAED400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000003299EAED400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000003299EAED400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299EAED400",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299EAED400",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299EAED400",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299EAED400",
+        "num_active": 51
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299EAED400",
+        "num_active": 51
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299EAED400",
+        "num_active": 51
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x000003299EAED400",
+        "num_active": 48
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x000003299EAED400",
+        "num_active": 48
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x000003299EAED400",
+        "num_active": 48
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_boat_splash_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000329D0380400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000329D0380400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000329D0380400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D0380400",
+        "num_active": 36
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D0380400",
+        "num_active": 36
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D0380400",
+        "num_active": 36
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329D0380400",
+        "num_active": 73
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329D0380400",
+        "num_active": 73
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329D0380400",
+        "num_active": 73
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000329D0380400",
+        "num_active": 120
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000329D0380400",
+        "num_active": 120
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000329D0380400",
+        "num_active": 120
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_boat_splash_end_c.vpcf": [
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329D0382800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329D0382800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329D0382800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x00000329D0382800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x00000329D0382800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x00000329D0382800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000329D0382800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000329D0382800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000329D0382800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x00000329D0382800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x00000329D0382800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x00000329D0382800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_ripple_alt.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000003299EAEE000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000003299EAEE000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000003299EAEE000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299EAEE000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299EAEE000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299EAEE000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299EAEE000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299EAEE000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299EAEE000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x000003299EAEE000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x000003299EAEE000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x000003299EAEE000",
+        "num_active": 5
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_boat_splash_a.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000329D0384C00",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000329D0384C00",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000329D0384C00",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D0384C00",
+        "num_active": 201
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D0384C00",
+        "num_active": 201
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D0384C00",
+        "num_active": 201
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329D0384C00",
+        "num_active": 247
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329D0384C00",
+        "num_active": 247
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329D0384C00",
+        "num_active": 247
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000329D0384C00",
+        "num_active": 248
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000329D0384C00",
+        "num_active": 248
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000329D0384C00",
+        "num_active": 248
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_x.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000003299EAE9800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000003299EAE9800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000003299EAE9800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299EAE9800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299EAE9800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x000003299EAE9800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299EAE9800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299EAE9800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299EAE9800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x000003299EAE9800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x000003299EAE9800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x000003299EAE9800",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_boat_splash_end_gurgle.vpcf": [
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329D038D000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329D038D000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329D038D000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x00000329D038D000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x00000329D038D000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x00000329D038D000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000329D038D000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000329D038D000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000329D038D000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x00000329D038D000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x00000329D038D000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x00000329D038D000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_ghost_ship.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000329D0385800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000329D0385800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000329D0385800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D0385800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D0385800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000329D0385800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329D0385800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329D0385800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329D0385800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000329D0385800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000329D0385800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000329D0385800",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_boat_splash_end_b.vpcf": [
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329D0386400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329D0386400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329D0386400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x00000329D0386400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x00000329D0386400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x00000329D0386400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000329D0386400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000329D0386400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000329D0386400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x00000329D0386400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x00000329D0386400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x00000329D0386400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_ring_small.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x000003299EAE6800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x000003299EAE6800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x000003299EAE6800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.82,
+        "ptr": "0x000003299EAE6800",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 0.82,
+        "ptr": "0x000003299EAE6800",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 0.82,
+        "ptr": "0x000003299EAE6800",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 1.65,
+        "ptr": "0x000003299EAE6800",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 1.65,
+        "ptr": "0x000003299EAE6800",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 1.65,
+        "ptr": "0x000003299EAE6800",
+        "num_active": 12
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_admirals_rum_splash.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.05,
+        "ptr": "0x00000329E1337C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.05,
+        "ptr": "0x00000329E1337C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.05,
+        "ptr": "0x00000329E1337C00",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_admirals_rum.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.05,
+        "ptr": "0x00000329E1333400",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.05,
+        "ptr": "0x00000329E1333400",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.05,
+        "ptr": "0x00000329E1333400",
+        "num_active": 4
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_admirals_rum_bubbles_pop.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.05,
+        "ptr": "0x00000329E1339400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.05,
+        "ptr": "0x00000329E1339400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.05,
+        "ptr": "0x00000329E1339400",
+        "num_active": 0
+       }
+      ],
+      "particles/status_fx/status_effect_rum.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.05,
+        "ptr": "0x00000329E1330400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.05,
+        "ptr": "0x00000329E1330400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.05,
+        "ptr": "0x00000329E1330400",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_admirals_rum_burst.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.05,
+        "ptr": "0x00000329E1338800",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 0.05,
+        "ptr": "0x00000329E1338800",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 0.05,
+        "ptr": "0x00000329E1338800",
+        "num_active": 7
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_admirals_rum_bubbles.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.05,
+        "ptr": "0x00000329E133A000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.05,
+        "ptr": "0x00000329E133A000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.05,
+        "ptr": "0x00000329E133A000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_admirals_rum_ground_b.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.05,
+        "ptr": "0x00000329E133AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.05,
+        "ptr": "0x00000329E133AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.05,
+        "ptr": "0x00000329E133AC00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_admirals_rum_ground.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.05,
+        "ptr": "0x00000329E1334000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.05,
+        "ptr": "0x00000329E1334000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.05,
+        "ptr": "0x00000329E1334000",
+        "num_active": 2
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_173744.json"
+    }
+   },
+   "particles": [
+    "particles/status_fx/status_effect_rum.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_admirals_rum.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_admirals_rum_bubbles.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_admirals_rum_bubbles_pop.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_admirals_rum_burst.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_admirals_rum_ground.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_admirals_rum_ground_b.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_admirals_rum_splash.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_boat_boards.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_boat_splash_a.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_boat_splash_b.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_boat_splash_end_b.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_boat_splash_end_c.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_boat_splash_end_d.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_boat_splash_end_gurgle.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_boat_wave_1.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_boat_wave_2.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_ghost_ship.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_ghost_ship_model.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_air.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_b.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_bubbles.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_glow.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_puddle.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_ring_small.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_ripple.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_ripple_alt.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_splash.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_splash_ring.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_wake.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_wake_center.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_warp.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_x.vpcf"
+   ]
+  },
+  "both": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/status_fx/status_effect_rum.vpcf",
+      "particles/units/heroes/hero_kunkka/cannonball_explosion.vpcf",
+      "particles/units/heroes/hero_kunkka/cannonball_explosion_a.vpcf",
+      "particles/units/heroes/hero_kunkka/cannonball_explosion_b.vpcf",
+      "particles/units/heroes/hero_kunkka/cannonball_explosion_c.vpcf",
+      "particles/units/heroes/hero_kunkka/cannonball_explosion_d.vpcf",
+      "particles/units/heroes/hero_kunkka/cannonball_explosion_e.vpcf",
+      "particles/units/heroes/hero_kunkka/cannonball_explosion_f.vpcf",
+      "particles/units/heroes/hero_kunkka/cannonball_explosion_g.vpcf",
+      "particles/units/heroes/hero_kunkka/cannonball_explosion_h.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_admirals_rum.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_admirals_rum_bubbles.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_admirals_rum_bubbles_pop.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_admirals_rum_burst.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_admirals_rum_ground.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_admirals_rum_ground_b.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_admirals_rum_splash.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_boat_boards.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_boat_splash_a.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_boat_splash_b.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_boat_splash_end_b.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_boat_splash_end_c.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_boat_splash_end_d.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_boat_splash_end_gurgle.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_boat_wave_1.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_boat_wave_2.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_cannonball.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_cannonball_ammunition.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_cannonball_glow.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_cannonball_magic.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_ghost_ship_cannons.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_ghost_ship_model.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_air.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_b.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_bubbles.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_glow.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_puddle.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_ring_small.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_ripple.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_ripple_alt.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_splash.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_splash_ring.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_wake.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_wake_center.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_warp.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_x.vpcf"
+     ],
+     "particle_count": 48,
+     "occurrences": {
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329EFC62C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329AB599800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329EFC62C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329AB599800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329EFC62C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329AB599800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329EFC62C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329AB599800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329EFC62C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329AB599800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329EFC62C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329AB599800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000329EFC62C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000329AB599800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000329EFC62C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000329AB599800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000329EFC62C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000329AB599800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329EFC62C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329AB599800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329EFC62C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329AB599800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329EFC62C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329AB599800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_ghost_ship_model.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329E1337000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329E1337000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329E1337000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329E1337000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329E1337000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329E1337000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000329E1337000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000329E1337000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000329E1337000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E1337000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E1337000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E1337000",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329E1337C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329E1337C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329E1337C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329E1337C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329E1337C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329E1337C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000329E1337C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000329E1337C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000329E1337C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E1337C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E1337C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E1337C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_boat_wave_2.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x0000032A077C8800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x0000032A077C8800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x0000032A077C8800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x0000032A077C8800",
+        "num_active": 119
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x0000032A077C8800",
+        "num_active": 119
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x0000032A077C8800",
+        "num_active": 119
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x0000032A077C8800",
+        "num_active": 176
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x0000032A077C8800",
+        "num_active": 176
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x0000032A077C8800",
+        "num_active": 176
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x0000032A077C8800",
+        "num_active": 182
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x0000032A077C8800",
+        "num_active": 182
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x0000032A077C8800",
+        "num_active": 182
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_splash_ring.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329E133AC00",
+        "num_active": 24
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329E133AC00",
+        "num_active": 24
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329E133AC00",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329E133AC00",
+        "num_active": 45
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329E133AC00",
+        "num_active": 45
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329E133AC00",
+        "num_active": 45
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000329E133AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000329E133AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000329E133AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E133AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E133AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E133AC00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_boat_boards.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x0000032A077C0400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x0000032A077C0400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x0000032A077C0400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x0000032A077C0400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x0000032A077C0400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x0000032A077C0400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x0000032A077C0400",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x0000032A077C0400",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x0000032A077C0400",
+        "num_active": 32
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x0000032A077C0400",
+        "num_active": 46
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x0000032A077C0400",
+        "num_active": 46
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x0000032A077C0400",
+        "num_active": 46
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_wake.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329E133A000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329E133A000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329E133A000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329E133A000",
+        "num_active": 57
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329E133A000",
+        "num_active": 57
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329E133A000",
+        "num_active": 57
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000329E133A000",
+        "num_active": 120
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000329E133A000",
+        "num_active": 120
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000329E133A000",
+        "num_active": 120
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E133A000",
+        "num_active": 117
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E133A000",
+        "num_active": 117
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E133A000",
+        "num_active": 117
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329AB598000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329AB598000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329AB598000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329AB598000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329AB598000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329AB598000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000329AB598000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000329AB598000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000329AB598000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329AB598000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329AB598000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329AB598000",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_warp.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329EFC61400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329EFC61400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329EFC61400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329EFC61400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329EFC61400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329EFC61400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000329EFC61400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000329EFC61400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000329EFC61400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329EFC61400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329EFC61400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329EFC61400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_boat_wave_1.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x0000032A077C5800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x0000032A077C5800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x0000032A077C5800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x0000032A077C5800",
+        "num_active": 119
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x0000032A077C5800",
+        "num_active": 119
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x0000032A077C5800",
+        "num_active": 119
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x0000032A077C5800",
+        "num_active": 178
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x0000032A077C5800",
+        "num_active": 178
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x0000032A077C5800",
+        "num_active": 178
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x0000032A077C5800",
+        "num_active": 174
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x0000032A077C5800",
+        "num_active": 174
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_splash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329E1339400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329E1339400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329E1339400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329E1339400",
+        "num_active": 50
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329E1339400",
+        "num_active": 50
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329E1339400",
+        "num_active": 50
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000329E1339400",
+        "num_active": 35
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000329E1339400",
+        "num_active": 35
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000329E1339400",
+        "num_active": 35
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E1339400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E1339400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_wake_center.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329AB598C00",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329AB598C00",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329AB598C00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329AB598C00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329AB598C00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329AB598C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000329AB598C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000329AB598C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000329AB598C00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329AB598C00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329AB598C00",
+        "num_active": 5
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_boat_splash_end_d.vpcf": [
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x0000032A077C1000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x0000032A077C1000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x0000032A077C1000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x0000032A077C1000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x0000032A077C1000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x0000032A077C1000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x0000032A077C1000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x0000032A077C1000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x0000032A077C1000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x0000032A077C1000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x0000032A077C1000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_puddle.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329E1338800",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329E1338800",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329E1338800",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329E1338800",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329E1338800",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329E1338800",
+        "num_active": 20
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000329E1338800",
+        "num_active": 20
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000329E1338800",
+        "num_active": 20
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000329E1338800",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E1338800",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E1338800",
+        "num_active": 20
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_ripple.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329E1334000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329E1334000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329E1334000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329E1334000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329E1334000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329E1334000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000329E1334000",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000329E1334000",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000329E1334000",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E1334000",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E1334000",
+        "num_active": 10
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_air.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329E1335800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329E1335800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329E1335800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329E1335800",
+        "num_active": 85
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329E1335800",
+        "num_active": 85
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329E1335800",
+        "num_active": 85
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000329E1335800",
+        "num_active": 112
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000329E1335800",
+        "num_active": 112
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000329E1335800",
+        "num_active": 112
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E1335800",
+        "num_active": 123
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E1335800",
+        "num_active": 123
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_bubbles.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329AB59D400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329AB59D400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329AB59D400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329AB59D400",
+        "num_active": 28
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329AB59D400",
+        "num_active": 28
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329AB59D400",
+        "num_active": 28
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000329AB59D400",
+        "num_active": 50
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000329AB59D400",
+        "num_active": 50
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329AB59D400",
+        "num_active": 40
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329AB59D400",
+        "num_active": 40
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_boat_splash_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x0000032A077CD000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x0000032A077CD000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x0000032A077CD000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x0000032A077CD000",
+        "num_active": 34
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x0000032A077CD000",
+        "num_active": 34
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x0000032A077CD000",
+        "num_active": 34
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x0000032A077CD000",
+        "num_active": 76
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x0000032A077CD000",
+        "num_active": 76
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x0000032A077CD000",
+        "num_active": 120
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x0000032A077CD000",
+        "num_active": 120
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_boat_splash_end_c.vpcf": [
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x0000032A077C6400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x0000032A077C6400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x0000032A077C6400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x0000032A077C6400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x0000032A077C6400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x0000032A077C6400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x0000032A077C6400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x0000032A077C6400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x0000032A077C6400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x0000032A077C6400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_ripple_alt.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329AB59BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329AB59BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329AB59BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329AB59BC00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329AB59BC00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329AB59BC00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000329AB59BC00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000329AB59BC00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329AB59BC00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329AB59BC00",
+        "num_active": 5
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_boat_splash_a.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x0000032A077C9400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x0000032A077C9400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x0000032A077C9400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x0000032A077C9400",
+        "num_active": 202
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x0000032A077C9400",
+        "num_active": 202
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x0000032A077C9400",
+        "num_active": 202
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x0000032A077C9400",
+        "num_active": 252
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x0000032A077C9400",
+        "num_active": 252
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x0000032A077C9400",
+        "num_active": 249
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x0000032A077C9400",
+        "num_active": 249
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_x.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329E1336400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329E1336400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329E1336400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329E1336400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329E1336400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329E1336400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000329E1336400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x00000329E1336400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E1336400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E1336400",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_boat_splash_end_gurgle.vpcf": [
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x0000032A077C3400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x0000032A077C3400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x0000032A077C3400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x0000032A077C3400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x0000032A077C3400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x0000032A077C3400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x0000032A077C3400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x0000032A077C3400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x0000032A077C3400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x0000032A077C3400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_ghost_ship_cannons.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x0000032A077CF400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x0000032A077CF400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x0000032A077CF400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x0000032A077CF400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x0000032A077CF400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x0000032A077CF400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x0000032A077CF400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.27,
+        "ptr": "0x0000032A077CF400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x0000032A077CF400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x0000032A077CF400",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_boat_splash_end_b.vpcf": [
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x0000032A077CC400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x0000032A077CC400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x0000032A077CC400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x0000032A077CC400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x0000032A077CC400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x0000032A077CC400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x0000032A077CC400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x0000032A077CC400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x0000032A077CC400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x0000032A077CC400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_ring_small.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.17,
+        "ptr": "0x00000329E1334C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.17,
+        "ptr": "0x00000329E1334C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.17,
+        "ptr": "0x00000329E1334C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329E1334C00",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329E1334C00",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000329E1334C00",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 1.81,
+        "ptr": "0x00000329E1334C00",
+        "num_active": 13
+       },
+       {
+        "at": "s3",
+        "age": 1.81,
+        "ptr": "0x00000329E1334C00",
+        "num_active": 13
+       },
+       {
+        "at": "s3",
+        "age": 1.81,
+        "ptr": "0x00000329E1334C00",
+        "num_active": 13
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/cannonball_explosion.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A9AB3C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF129C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF120000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF116400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFBBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFB2000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF97C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329D038A000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x0000032A077A6000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A8FB9800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A9AB3C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF129C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF120000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF116400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFBBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFB2000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF97C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329D038A000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x0000032A077A6000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A8FB9800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A9AB3C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF129C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF120000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF116400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFBBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFB2000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF97C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329D038A000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x0000032A077A6000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A8FB9800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06798C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BFE400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BF4800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BEAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BE1000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06537000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0652C800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06522C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000003299F2C8000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x00000329D038D000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06798C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BFE400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BF4800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BEAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BE1000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06537000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0652C800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06522C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000003299F2C8000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x00000329D038D000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06798C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BFE400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BF4800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BEAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BE1000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06537000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0652C800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06522C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000003299F2C8000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x00000329D038D000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/cannonball_explosion_h.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A9AB4800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF12A800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF120C00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF117000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFBC800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFB2C00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF98800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299E977C00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x0000032A077A7800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A8FB8000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A9AB4800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF12A800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF120C00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF117000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFBC800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFB2C00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF98800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299E977C00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x0000032A077A7800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A8FB8000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A9AB4800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF12A800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF120C00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF117000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFBC800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFB2C00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF98800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299E977C00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x0000032A077A7800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A8FB8000",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06799800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BFF000",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BF5400",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BEB800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BE1C00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06537C00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0652D400",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06523800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000003299F2C8C00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x00000329D038B800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06799800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BFF000",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BF5400",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BEB800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BE1C00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06537C00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0652D400",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06523800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000003299F2C8C00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x00000329D038B800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06799800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BFF000",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BF5400",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BEB800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BE1C00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06537C00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0652D400",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06523800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000003299F2C8C00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x00000329D038B800",
+        "num_active": 4
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/cannonball_explosion_f.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A9AB6C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF12CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF123000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF119400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFBEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFB5000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF9AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF91000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299EAE1400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x0000032A077AF000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A9AB6C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF12CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF123000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF119400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFBEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFB5000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF9AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF91000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299EAE1400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x0000032A077AF000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A9AB6C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF12CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF123000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF119400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFBEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFB5000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF9AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF91000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299EAE1400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x0000032A077AF000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0679BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06792000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BF7800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BEDC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BE4000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0653A000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06530400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06525C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000003299F2CB000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000003299F2C1400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0679BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06792000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BF7800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BEDC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BE4000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0653A000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06530400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06525C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000003299F2CB000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000003299F2C1400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0679BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06792000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BF7800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BEDC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BE4000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0653A000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06530400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06525C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000003299F2CB000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000003299F2C1400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/cannonball_explosion_c.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A9AB9000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF12F000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF125400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF11B800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF111C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFB7400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF9D000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF93400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329CBB84000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x0000032A077A5400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A9AB9000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF12F000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF125400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF11B800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF111C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFB7400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF9D000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF93400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329CBB84000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x0000032A077A5400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A9AB9000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF12F000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF125400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF11B800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF111C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFB7400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF9D000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF93400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329CBB84000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x0000032A077A5400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0679E000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06794400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BF9C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BF0000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BE6400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0653C400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06532800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06528000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000003299F2CD400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000003299F2C3800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0679E000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06794400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BF9C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BF0000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BE6400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0653C400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06532800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06528000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000003299F2CD400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000003299F2C3800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0679E000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06794400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BF9C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BF0000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BE6400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0653C400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06532800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06528000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000003299F2CD400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000003299F2C3800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_cannonball_glow.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A9AB2400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF128400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF11E800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF114C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFBA400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFB0800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF96400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329D0382800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x0000032A077A0C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A8FBB000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A9AB2400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF128400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF11E800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF114C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFBA400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFB0800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF96400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329D0382800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x0000032A077A0C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A8FBB000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A9AB2400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF128400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF11E800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF114C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFBA400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFB0800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF96400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329D0382800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x0000032A077A0C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A8FBB000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06797400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BFCC00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BF3000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BE9400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0653F400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06535800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0652B000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06521400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000003299F2C6800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x00000329D038AC00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06797400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BFCC00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BF3000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BE9400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0653F400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06535800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0652B000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06521400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000003299F2C6800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x00000329D038AC00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06797400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BFCC00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BF3000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BE9400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0653F400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06535800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0652B000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06521400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000003299F2C6800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x00000329D038AC00",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/cannonball_explosion_e.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A9AB8400",
+        "num_active": 35
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF12E400",
+        "num_active": 39
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF124800",
+        "num_active": 40
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF11AC00",
+        "num_active": 36
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF111000",
+        "num_active": 45
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFB6800",
+        "num_active": 39
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF9C400",
+        "num_active": 39
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF92800",
+        "num_active": 44
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329CBB8B800",
+        "num_active": 36
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x0000032A077A4800",
+        "num_active": 33
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A9AB8400",
+        "num_active": 35
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF12E400",
+        "num_active": 39
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF124800",
+        "num_active": 40
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF11AC00",
+        "num_active": 36
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF111000",
+        "num_active": 45
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFB6800",
+        "num_active": 39
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF9C400",
+        "num_active": 39
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF92800",
+        "num_active": 44
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329CBB8B800",
+        "num_active": 36
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x0000032A077A4800",
+        "num_active": 33
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A9AB8400",
+        "num_active": 35
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF12E400",
+        "num_active": 39
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF124800",
+        "num_active": 40
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF11AC00",
+        "num_active": 36
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF111000",
+        "num_active": 45
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFB6800",
+        "num_active": 39
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF9C400",
+        "num_active": 39
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF92800",
+        "num_active": 44
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329CBB8B800",
+        "num_active": 36
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x0000032A077A4800",
+        "num_active": 33
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0679D400",
+        "num_active": 22
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06793800",
+        "num_active": 19
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BF9000",
+        "num_active": 21
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BEF400",
+        "num_active": 23
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BE5800",
+        "num_active": 23
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0653B800",
+        "num_active": 28
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06531C00",
+        "num_active": 28
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06527400",
+        "num_active": 27
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000003299F2CC800",
+        "num_active": 27
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000003299F2C2C00",
+        "num_active": 27
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0679D400",
+        "num_active": 22
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06793800",
+        "num_active": 19
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BF9000",
+        "num_active": 21
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BEF400",
+        "num_active": 23
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BE5800",
+        "num_active": 23
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0653B800",
+        "num_active": 28
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06531C00",
+        "num_active": 28
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06527400",
+        "num_active": 27
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000003299F2CC800",
+        "num_active": 27
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000003299F2C2C00",
+        "num_active": 27
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0679D400",
+        "num_active": 22
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06793800",
+        "num_active": 19
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BF9000",
+        "num_active": 21
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BEF400",
+        "num_active": 23
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BE5800",
+        "num_active": 23
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0653B800",
+        "num_active": 28
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06531C00",
+        "num_active": 28
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06527400",
+        "num_active": 27
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000003299F2CC800",
+        "num_active": 27
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000003299F2C2C00",
+        "num_active": 27
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/cannonball_explosion_g.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A9AB6000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF12C000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF122400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF118800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFBE000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFB4400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF9A000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF90400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299EAE2000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A8FB2000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A9AB6000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF12C000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF122400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF118800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFBE000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFB4400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF9A000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF90400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299EAE2000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A8FB2000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A9AB6000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF12C000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF122400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF118800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFBE000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFB4400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF9A000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF90400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299EAE2000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A8FB2000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0679B000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06791400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BF6C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BED000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BE3400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06539400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0652EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06525000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000003299F2CA400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000003299F2C0800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0679B000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06791400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BF6C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BED000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BE3400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06539400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0652EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06525000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000003299F2CA400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000003299F2C0800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_cannonball.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A9AB0C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF126C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF11D000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF113400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFB8C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF9E800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF94C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329D0381C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x0000032A077A3C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A8FB6800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A9AB0C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF126C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF11D000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF113400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFB8C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF9E800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF94C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329D0381C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x0000032A077A3C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A8FB6800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A9AB0C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF126C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF11D000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF113400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFB8C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF9E800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF94C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329D0381C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x0000032A077A3C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A8FB6800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06795C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BFB400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BF1800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BE7C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0653DC00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06534000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06529800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000003299F2CEC00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000003299F2C5000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x00000329D0384C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06795C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BFB400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BF1800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BE7C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0653DC00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06534000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06529800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000003299F2CEC00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000003299F2C5000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x00000329D0384C00",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/cannonball_explosion_d.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A9AB9C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A9AB0000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF126000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF11C400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF112800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFB8000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF9DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF94000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329D367C800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x0000032A077A2400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A9AB9C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A9AB0000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF126000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF11C400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF112800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFB8000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF9DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF94000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329D367C800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x0000032A077A2400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A9AB9C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A9AB0000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF126000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF11C400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0679EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06795000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BFA800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BF0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BE7000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0653D000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06533400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06528C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000003299F2CE000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000003299F2C4400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0679EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06795000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BFA800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BF0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BE7000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0653D000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06533400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06528C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000003299F2CE000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000003299F2C4400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_cannonball_magic.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A9AB3000",
+        "num_active": 23
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF129000",
+        "num_active": 22
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF11F400",
+        "num_active": 23
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF115800",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFBB000",
+        "num_active": 22
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFB1400",
+        "num_active": 22
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF97000",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329D0381000",
+        "num_active": 22
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x0000032A077A1800",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A8FB8C00",
+        "num_active": 23
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A9AB3000",
+        "num_active": 23
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF129000",
+        "num_active": 22
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF11F400",
+        "num_active": 23
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF115800",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFBB000",
+        "num_active": 22
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFB1400",
+        "num_active": 22
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF97000",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329D0381000",
+        "num_active": 22
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x0000032A077A1800",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A8FB8C00",
+        "num_active": 23
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06798000",
+        "num_active": 11
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BFD800",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BF3C00",
+        "num_active": 11
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BEA000",
+        "num_active": 11
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BE0400",
+        "num_active": 9
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06536400",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0652BC00",
+        "num_active": 9
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06522000",
+        "num_active": 11
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000003299F2C7400",
+        "num_active": 9
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x00000329D038C400",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06798000",
+        "num_active": 11
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BFD800",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BF3C00",
+        "num_active": 11
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BEA000",
+        "num_active": 11
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BE0400",
+        "num_active": 9
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06536400",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0652BC00",
+        "num_active": 9
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06522000",
+        "num_active": 11
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000003299F2C7400",
+        "num_active": 9
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x00000329D038C400",
+        "num_active": 8
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_cannonball_ammunition.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A9AB1800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF127800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF11DC00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF114000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFB9800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF9F400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF95800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329D0383400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x0000032A077A0000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A8FB7400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A9AB1800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF127800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF11DC00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF114000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFB9800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF9F400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF95800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329D0383400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x0000032A077A0000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A8FB7400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06796800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BFC000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BF2400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BE8800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0653E800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06534C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0652A400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06520800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000003299F2C5C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x00000329D0380400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06796800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BFC000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BF2400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BE8800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0653E800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06534C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0652A400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06520800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000003299F2C5C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x00000329D0380400",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/cannonball_explosion_a.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A9AB7800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF12D800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF123C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF11A000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF110400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFB5C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF9B800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF91C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329CBB82800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x0000032A077A3000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A9AB7800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF12D800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF123C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF11A000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF110400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFB5C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF9B800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF91C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329CBB82800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x0000032A077A3000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0679C800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06792C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BF8400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BEE800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BE4C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0653AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06531000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06526800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000003299F2CBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000003299F2C2000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0679C800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06792C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BF8400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BEE800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BE4C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0653AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06531000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06526800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000003299F2CBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000003299F2C2000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/cannonball_explosion_b.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A9AB5400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF12B400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF121800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF117C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFBD400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFB3800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF99400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329ED89EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x0000032A077A6C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A8FB5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A9AB5400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF12B400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF121800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000328EF117C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFBD400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FFB3800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x000003299FF99400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329ED89EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x0000032A077A6C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000329A8FB5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0679A400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06790800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BF6000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BEC400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BE2800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06538800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0652E000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06524400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000003299F2C9800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032923CE0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0679A400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06790800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BF6000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BEC400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A04BE2800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06538800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A0652E000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032A06524400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x000003299F2C9800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x0000032923CE0C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_admirals_rum_splash.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.04,
+        "ptr": "0x00000329ACA0E000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.2,
+        "ptr": "0x00000329ACA03800",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 0.04,
+        "ptr": "0x00000329ACA0E000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.2,
+        "ptr": "0x00000329ACA03800",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 0.04,
+        "ptr": "0x00000329ACA0E000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.2,
+        "ptr": "0x00000329ACA03800",
+        "num_active": 6
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_admirals_rum.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.04,
+        "ptr": "0x00000329ACA09800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.2,
+        "ptr": "0x00000329ACA08C00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.04,
+        "ptr": "0x00000329ACA09800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.2,
+        "ptr": "0x00000329ACA08C00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.04,
+        "ptr": "0x00000329ACA09800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.2,
+        "ptr": "0x00000329ACA08C00",
+        "num_active": 4
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_admirals_rum_bubbles_pop.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.04,
+        "ptr": "0x00000329ACA0C800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.2,
+        "ptr": "0x00000329ACA02C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.04,
+        "ptr": "0x00000329ACA0C800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.2,
+        "ptr": "0x00000329ACA02C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.04,
+        "ptr": "0x00000329ACA0C800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.2,
+        "ptr": "0x00000329ACA02C00",
+        "num_active": 0
+       }
+      ],
+      "particles/status_fx/status_effect_rum.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.04,
+        "ptr": "0x00000329ACA05C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.2,
+        "ptr": "0x00000329ACA08000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.04,
+        "ptr": "0x00000329ACA05C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.2,
+        "ptr": "0x00000329ACA08000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.04,
+        "ptr": "0x00000329ACA05C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.2,
+        "ptr": "0x00000329ACA08000",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_admirals_rum_burst.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.04,
+        "ptr": "0x00000329ACA0D400",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 0.2,
+        "ptr": "0x00000329ACA04400",
+        "num_active": 27
+       },
+       {
+        "at": "s3",
+        "age": 0.04,
+        "ptr": "0x00000329ACA0D400",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 0.2,
+        "ptr": "0x00000329ACA04400",
+        "num_active": 27
+       },
+       {
+        "at": "s3",
+        "age": 0.04,
+        "ptr": "0x00000329ACA0D400",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 0.2,
+        "ptr": "0x00000329ACA04400",
+        "num_active": 27
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_admirals_rum_bubbles.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.04,
+        "ptr": "0x00000329ACA0BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.2,
+        "ptr": "0x00000329ACA01400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.04,
+        "ptr": "0x00000329ACA0BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.2,
+        "ptr": "0x00000329ACA01400",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_admirals_rum_ground_b.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.04,
+        "ptr": "0x00000329ACA0B000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.2,
+        "ptr": "0x00000329ACA02000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.04,
+        "ptr": "0x00000329ACA0B000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.2,
+        "ptr": "0x00000329ACA02000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_admirals_rum_ground.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.04,
+        "ptr": "0x00000329ACA0A400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.2,
+        "ptr": "0x00000329ACA00800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.04,
+        "ptr": "0x00000329ACA0A400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.2,
+        "ptr": "0x00000329ACA00800",
+        "num_active": 2
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.11,
+        "ptr": "0x00000329ACA06800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.14,
+        "ptr": "0x00000329ACA05000",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.11,
+        "ptr": "0x00000329ACA06800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.14,
+        "ptr": "0x00000329ACA05000",
+        "num_active": 3
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_173744.json"
+    }
+   },
+   "particles": [
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/status_fx/status_effect_rum.vpcf",
+    "particles/units/heroes/hero_kunkka/cannonball_explosion.vpcf",
+    "particles/units/heroes/hero_kunkka/cannonball_explosion_a.vpcf",
+    "particles/units/heroes/hero_kunkka/cannonball_explosion_b.vpcf",
+    "particles/units/heroes/hero_kunkka/cannonball_explosion_c.vpcf",
+    "particles/units/heroes/hero_kunkka/cannonball_explosion_d.vpcf",
+    "particles/units/heroes/hero_kunkka/cannonball_explosion_e.vpcf",
+    "particles/units/heroes/hero_kunkka/cannonball_explosion_f.vpcf",
+    "particles/units/heroes/hero_kunkka/cannonball_explosion_g.vpcf",
+    "particles/units/heroes/hero_kunkka/cannonball_explosion_h.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_admirals_rum.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_admirals_rum_bubbles.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_admirals_rum_bubbles_pop.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_admirals_rum_burst.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_admirals_rum_ground.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_admirals_rum_ground_b.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_admirals_rum_splash.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_boat_boards.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_boat_splash_a.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_boat_splash_b.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_boat_splash_end_b.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_boat_splash_end_c.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_boat_splash_end_d.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_boat_splash_end_gurgle.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_boat_wave_1.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_boat_wave_2.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_cannonball.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_cannonball_ammunition.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_cannonball_glow.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_cannonball_magic.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_ghost_ship_cannons.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_ghost_ship_model.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_air.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_b.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_bubbles.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_glow.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_puddle.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_ring_small.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_ripple.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_ripple_alt.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_splash.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_splash_ring.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_wake.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_wake_center.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_warp.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_ghostship_marker_x.vpcf"
+   ]
+  }
+ }
+}

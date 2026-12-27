@@ -1,0 +1,2958 @@
+{
+ "hero": "npc_dota_hero_tidehunter",
+ "ability": "tidehunter_gush",
+ "generated_at": "2026-12-27T17:28:42",
+ "source_probes": [
+  "logs\\probe_20261227_172753.json"
+ ],
+ "particle_count": 33,
+ "particles": [
+  "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+  "particles/status_fx/status_effect_gush.vpcf",
+  "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+  "particles/ui/hud/aghs_status_shard_start.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+  "particles/units/heroes/hero_tidehunter/tidehunter_gush_b_mid.vpcf",
+  "particles/units/heroes/hero_tidehunter/tidehunter_gush_d_low.vpcf",
+  "particles/units/heroes/hero_tidehunter/tidehunter_gush_g_low.vpcf",
+  "particles/units/heroes/hero_tidehunter/tidehunter_gush_i_low.vpcf",
+  "particles/units/heroes/hero_tidehunter/tidehunter_gush_low.vpcf",
+  "particles/units/heroes/hero_tidehunter/tidehunter_gush_slow_c_low.vpcf",
+  "particles/units/heroes/hero_tidehunter/tidehunter_gush_slow_low.vpcf",
+  "particles/units/heroes/hero_tidehunter/tidehunter_gush_splash_low.vpcf",
+  "particles/units/heroes/hero_tidehunter/tidehunter_gush_splash_pool.vpcf",
+  "particles/units/heroes/hero_tidehunter/tidehunter_gush_splash_water3_low.vpcf",
+  "particles/units/heroes/hero_tidehunter/tidehunter_gush_splash_water3c_low.vpcf",
+  "particles/units/heroes/hero_tidehunter/tidehunter_gush_splash_water5.vpcf",
+  "particles/units/heroes/hero_tidehunter/tidehunter_gush_splash_water7_low.vpcf",
+  "particles/units/heroes/hero_tidehunter/tidehunter_gush_splash_wave.vpcf",
+  "particles/units/heroes/hero_tidehunter/tidehunter_gush_upgrade.vpcf",
+  "particles/units/heroes/hero_tidehunter/tidehunter_gush_upgrade_b.vpcf",
+  "particles/units/heroes/hero_tidehunter/tidehunter_gush_upgrade_d.vpcf",
+  "particles/units/heroes/hero_tidehunter/tidehunter_gush_upgrade_e.vpcf",
+  "particles/units/heroes/hero_tidehunter/tidehunter_gush_upgrade_edge.vpcf",
+  "particles/units/heroes/hero_tidehunter/tidehunter_gush_upgrade_end.vpcf",
+  "particles/units/heroes/hero_tidehunter/tidehunter_gush_upgrade_l.vpcf",
+  "particles/units/heroes/hero_tidehunter/tidehunter_gush_upgrade_parent.vpcf",
+  "particles/units/heroes/hero_tidehunter/tidehunter_gush_upgrade_puddle.vpcf",
+  "particles/units/heroes/hero_tidehunter/tidehunter_gush_upgrade_r.vpcf",
+  "particles/units/heroes/hero_tidehunter/tidehunter_gush_upgrade_rings.vpcf",
+  "particles/units/heroes/hero_tidehunter/tidehunter_gush_upgrade_spray.vpcf"
+ ],
+ "modes": {
+  "base": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/status_fx/status_effect_gush.vpcf",
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_b_mid.vpcf",
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_d_low.vpcf",
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_g_low.vpcf",
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_i_low.vpcf",
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_low.vpcf",
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_slow_c_low.vpcf",
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_slow_low.vpcf",
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_splash_low.vpcf",
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_splash_pool.vpcf",
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_splash_water3_low.vpcf",
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_splash_water3c_low.vpcf",
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_splash_water5.vpcf",
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_splash_water7_low.vpcf",
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_splash_wave.vpcf"
+     ],
+     "particle_count": 16,
+     "occurrences": {
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_b_mid.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D09C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D09C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D09C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x00000329E1D09C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x00000329E1D09C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x00000329E1D09C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329E1D09C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329E1D09C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329E1D09C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.6,
+        "ptr": "0x00000329E1D09C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.6,
+        "ptr": "0x00000329E1D09C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.6,
+        "ptr": "0x00000329E1D09C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_splash_water3c_low.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000329E1D0E400",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000329E1D0E400",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000329E1D0E400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329E1D0E400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329E1D0E400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329E1D0E400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329E1D0E400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329E1D0E400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329E1D0E400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329E1D0E400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329E1D0E400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329E1D0E400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_slow_low.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000329F5356000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000329F5356000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000329F5356000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329F5356000",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329F5356000",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329F5356000",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329F5356000",
+        "num_active": 11
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329F5356000",
+        "num_active": 11
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329F5356000",
+        "num_active": 11
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329F5356000",
+        "num_active": 11
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329F5356000",
+        "num_active": 11
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329F5356000",
+        "num_active": 11
+       }
+      ],
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_splash_wave.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000329E1D0C000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000329E1D0C000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000329E1D0C000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329E1D0C000",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329E1D0C000",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329E1D0C000",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329E1D0C000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329E1D0C000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329E1D0C000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329E1D0C000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329E1D0C000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329E1D0C000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_splash_pool.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000329E1D0B400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000329E1D0B400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000329E1D0B400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329E1D0B400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329E1D0B400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329E1D0B400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329E1D0B400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329E1D0B400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329E1D0B400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329E1D0B400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329E1D0B400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329E1D0B400",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_splash_water7_low.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000329E1D0F000",
+        "num_active": 12
+       },
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000329E1D0F000",
+        "num_active": 12
+       },
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000329E1D0F000",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329E1D0F000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329E1D0F000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329E1D0F000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329E1D0F000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329E1D0F000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329E1D0F000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329E1D0F000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329E1D0F000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329E1D0F000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_d_low.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D06C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D06C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D06C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x00000329E1D06C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x00000329E1D06C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x00000329E1D06C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329E1D06C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329E1D06C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329E1D06C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.6,
+        "ptr": "0x00000329E1D06C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.6,
+        "ptr": "0x00000329E1D06C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.6,
+        "ptr": "0x00000329E1D06C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_g_low.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D06000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D06000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D06000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x00000329E1D06000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x00000329E1D06000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x00000329E1D06000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329E1D06000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329E1D06000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329E1D06000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.6,
+        "ptr": "0x00000329E1D06000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.6,
+        "ptr": "0x00000329E1D06000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.6,
+        "ptr": "0x00000329E1D06000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_i_low.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D09000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D09000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D09000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x00000329E1D09000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x00000329E1D09000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x00000329E1D09000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329E1D09000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329E1D09000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329E1D09000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.6,
+        "ptr": "0x00000329E1D09000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.6,
+        "ptr": "0x00000329E1D09000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.6,
+        "ptr": "0x00000329E1D09000",
+        "num_active": 0
+       }
+      ],
+      "particles/status_fx/status_effect_gush.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x0000032A04F54800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x0000032A04F54800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x0000032A04F54800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x0000032A04F54800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x0000032A04F54800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x0000032A04F54800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x0000032A04F54800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x0000032A04F54800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x0000032A04F54800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x0000032A04F54800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x0000032A04F54800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x0000032A04F54800",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_slow_c_low.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x0000032A04F55400",
+        "num_active": 11
+       },
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x0000032A04F55400",
+        "num_active": 11
+       },
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x0000032A04F55400",
+        "num_active": 11
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x0000032A04F55400",
+        "num_active": 57
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x0000032A04F55400",
+        "num_active": 57
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x0000032A04F55400",
+        "num_active": 57
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x0000032A04F55400",
+        "num_active": 58
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x0000032A04F55400",
+        "num_active": 58
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x0000032A04F55400",
+        "num_active": 58
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x0000032A04F55400",
+        "num_active": 52
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x0000032A04F55400",
+        "num_active": 52
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x0000032A04F55400",
+        "num_active": 52
+       }
+      ],
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_splash_low.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000329E1D0A800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000329E1D0A800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000329E1D0A800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329E1D0A800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329E1D0A800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329E1D0A800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329E1D0A800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329E1D0A800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329E1D0A800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329E1D0A800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329E1D0A800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329E1D0A800",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_splash_water5.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000329E1D0CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000329E1D0CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000329E1D0CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329E1D0CC00",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329E1D0CC00",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329E1D0CC00",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329E1D0CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329E1D0CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329E1D0CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329E1D0CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329E1D0CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329E1D0CC00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_splash_water3_low.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000329E1D0D800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000329E1D0D800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000329E1D0D800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329E1D0D800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329E1D0D800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329E1D0D800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329E1D0D800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329E1D0D800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329E1D0D800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329E1D0D800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329E1D0D800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329E1D0D800",
+        "num_active": 0
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000329E1D08400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000329E1D08400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.06,
+        "ptr": "0x00000329E1D08400",
+        "num_active": 3
+       }
+      ],
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_low.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D07800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D07800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D07800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x00000329E1D07800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x00000329E1D07800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x00000329E1D07800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329E1D07800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329E1D07800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.53,
+        "ptr": "0x00000329E1D07800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.6,
+        "ptr": "0x00000329E1D07800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.6,
+        "ptr": "0x00000329E1D07800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.6,
+        "ptr": "0x00000329E1D07800",
+        "num_active": 0
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_172753.json"
+    }
+   },
+   "particles": [
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/status_fx/status_effect_gush.vpcf",
+    "particles/units/heroes/hero_tidehunter/tidehunter_gush_b_mid.vpcf",
+    "particles/units/heroes/hero_tidehunter/tidehunter_gush_d_low.vpcf",
+    "particles/units/heroes/hero_tidehunter/tidehunter_gush_g_low.vpcf",
+    "particles/units/heroes/hero_tidehunter/tidehunter_gush_i_low.vpcf",
+    "particles/units/heroes/hero_tidehunter/tidehunter_gush_low.vpcf",
+    "particles/units/heroes/hero_tidehunter/tidehunter_gush_slow_c_low.vpcf",
+    "particles/units/heroes/hero_tidehunter/tidehunter_gush_slow_low.vpcf",
+    "particles/units/heroes/hero_tidehunter/tidehunter_gush_splash_low.vpcf",
+    "particles/units/heroes/hero_tidehunter/tidehunter_gush_splash_pool.vpcf",
+    "particles/units/heroes/hero_tidehunter/tidehunter_gush_splash_water3_low.vpcf",
+    "particles/units/heroes/hero_tidehunter/tidehunter_gush_splash_water3c_low.vpcf",
+    "particles/units/heroes/hero_tidehunter/tidehunter_gush_splash_water5.vpcf",
+    "particles/units/heroes/hero_tidehunter/tidehunter_gush_splash_water7_low.vpcf",
+    "particles/units/heroes/hero_tidehunter/tidehunter_gush_splash_wave.vpcf"
+   ]
+  },
+  "both": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/status_fx/status_effect_gush.vpcf",
+      "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+      "particles/ui/hud/aghs_status_shard_start.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_slow_c_low.vpcf",
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_slow_low.vpcf",
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_upgrade.vpcf",
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_upgrade_b.vpcf",
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_upgrade_d.vpcf",
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_upgrade_e.vpcf",
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_upgrade_edge.vpcf",
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_upgrade_end.vpcf",
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_upgrade_l.vpcf",
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_upgrade_parent.vpcf",
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_upgrade_puddle.vpcf",
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_upgrade_r.vpcf",
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_upgrade_rings.vpcf",
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_upgrade_spray.vpcf"
+     ],
+     "particle_count": 21,
+     "occurrences": {
+      "particles/ui/hud/aghs_status_shard_start.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.03,
+        "ptr": "0x00000329E1D56400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 1.03,
+        "ptr": "0x00000329E1D56400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 1.03,
+        "ptr": "0x00000329E1D56400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329E1D56400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329E1D56400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329E1D56400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.12,
+        "ptr": "0x00000329E1D56400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.12,
+        "ptr": "0x00000329E1D56400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.12,
+        "ptr": "0x00000329E1D56400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000329E1D56400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000329E1D56400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000329E1D56400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_slow_low.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329D3800400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D5DC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329D3800400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D5DC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329D3800400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D5DC00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329D3800400",
+        "num_active": 14
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329E1D5DC00",
+        "num_active": 14
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329D3800400",
+        "num_active": 14
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329E1D5DC00",
+        "num_active": 14
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329D3800400",
+        "num_active": 14
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329E1D5DC00",
+        "num_active": 14
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329D3800400",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E1D5DC00",
+        "num_active": 11
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329D3800400",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E1D5DC00",
+        "num_active": 11
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329D3800400",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E1D5DC00",
+        "num_active": 11
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329D3800400",
+        "num_active": 13
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329E1D5DC00",
+        "num_active": 13
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329D3800400",
+        "num_active": 13
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329E1D5DC00",
+        "num_active": 13
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329D3800400",
+        "num_active": 13
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329E1D5DC00",
+        "num_active": 13
+       }
+      ],
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_upgrade_parent.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D8D000",
+        "num_active": 15
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D8D000",
+        "num_active": 15
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D8D000",
+        "num_active": 15
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329E1D8D000",
+        "num_active": 15
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329E1D8D000",
+        "num_active": 15
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329E1D8D000",
+        "num_active": 15
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E1D8D000",
+        "num_active": 15
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E1D8D000",
+        "num_active": 15
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E1D8D000",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329E1D8D000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329E1D8D000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329E1D8D000",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.03,
+        "ptr": "0x00000329E1D57C00",
+        "num_active": 17
+       },
+       {
+        "at": "s0",
+        "age": 1.03,
+        "ptr": "0x00000329E1D57C00",
+        "num_active": 17
+       },
+       {
+        "at": "s0",
+        "age": 1.03,
+        "ptr": "0x00000329E1D57C00",
+        "num_active": 17
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329E1D57C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329E1D57C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329E1D57C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.12,
+        "ptr": "0x00000329E1D57C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.12,
+        "ptr": "0x00000329E1D57C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.12,
+        "ptr": "0x00000329E1D57C00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000329E1D57C00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000329E1D57C00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000329E1D57C00",
+        "num_active": 16
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.03,
+        "ptr": "0x00000329E1D58800",
+        "num_active": 17
+       },
+       {
+        "at": "s0",
+        "age": 1.03,
+        "ptr": "0x00000329E1D58800",
+        "num_active": 17
+       },
+       {
+        "at": "s0",
+        "age": 1.03,
+        "ptr": "0x00000329E1D58800",
+        "num_active": 17
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329E1D58800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329E1D58800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329E1D58800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.12,
+        "ptr": "0x00000329E1D58800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.12,
+        "ptr": "0x00000329E1D58800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.12,
+        "ptr": "0x00000329E1D58800",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000329E1D58800",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000329E1D58800",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000329E1D58800",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_upgrade_e.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D8B800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D8B800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D8B800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329E1D8B800",
+        "num_active": 19
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329E1D8B800",
+        "num_active": 19
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329E1D8B800",
+        "num_active": 19
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E1D8B800",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E1D8B800",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E1D8B800",
+        "num_active": 18
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329E1D8B800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329E1D8B800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329E1D8B800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_upgrade_puddle.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329F324D000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329F324D000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329F324D000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329F324D000",
+        "num_active": 9
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329F324D000",
+        "num_active": 9
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329F324D000",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329F324D000",
+        "num_active": 20
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329F324D000",
+        "num_active": 20
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329F324D000",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329F324D000",
+        "num_active": 9
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329F324D000",
+        "num_active": 9
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329F324D000",
+        "num_active": 9
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_acquired.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.03,
+        "ptr": "0x00000329E1D55800",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 1.03,
+        "ptr": "0x00000329E1D55800",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 1.03,
+        "ptr": "0x00000329E1D55800",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329E1D55800",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329E1D55800",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329E1D55800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 2.12,
+        "ptr": "0x00000329E1D55800",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 2.12,
+        "ptr": "0x00000329E1D55800",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 2.12,
+        "ptr": "0x00000329E1D55800",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000329E1D55800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000329E1D55800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000329E1D55800",
+        "num_active": 0
+       }
+      ],
+      "particles/status_fx/status_effect_gush.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329D3801C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D5F400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329D3801C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D5F400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329D3801C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D5F400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329D3801C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329E1D5F400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329D3801C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329E1D5F400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329D3801C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329E1D5F400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329D3801C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E1D5F400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329D3801C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E1D5F400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329D3801C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E1D5F400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329D3801C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329E1D5F400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329D3801C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329E1D5F400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329D3801C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329E1D5F400",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_slow_c_low.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329D3801000",
+        "num_active": 13
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D5E800",
+        "num_active": 13
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329D3801000",
+        "num_active": 13
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D5E800",
+        "num_active": 13
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329D3801000",
+        "num_active": 13
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D5E800",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329D3801000",
+        "num_active": 56
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329E1D5E800",
+        "num_active": 58
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329D3801000",
+        "num_active": 56
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329E1D5E800",
+        "num_active": 58
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329D3801000",
+        "num_active": 56
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329E1D5E800",
+        "num_active": 58
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329D3801000",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E1D5E800",
+        "num_active": 59
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329D3801000",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E1D5E800",
+        "num_active": 59
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329D3801000",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E1D5E800",
+        "num_active": 59
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329D3801000",
+        "num_active": 60
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329E1D5E800",
+        "num_active": 58
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329D3801000",
+        "num_active": 60
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329E1D5E800",
+        "num_active": 58
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329D3801000",
+        "num_active": 60
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329E1D5E800",
+        "num_active": 58
+       }
+      ],
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_upgrade_spray.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D5B800",
+        "num_active": 23
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D5B800",
+        "num_active": 23
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D5B800",
+        "num_active": 23
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329E1D5B800",
+        "num_active": 121
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329E1D5B800",
+        "num_active": 121
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329E1D5B800",
+        "num_active": 121
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E1D5B800",
+        "num_active": 122
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E1D5B800",
+        "num_active": 122
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E1D5B800",
+        "num_active": 122
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329E1D5B800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329E1D5B800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329E1D5B800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_upgrade_d.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D8C400",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D8C400",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D8C400",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329E1D8C400",
+        "num_active": 46
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329E1D8C400",
+        "num_active": 46
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329E1D8C400",
+        "num_active": 46
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E1D8C400",
+        "num_active": 42
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E1D8C400",
+        "num_active": 42
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E1D8C400",
+        "num_active": 42
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329E1D8C400",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329E1D8C400",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329E1D8C400",
+        "num_active": 8
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.03,
+        "ptr": "0x00000329E1D57000",
+        "num_active": 17
+       },
+       {
+        "at": "s0",
+        "age": 1.03,
+        "ptr": "0x00000329E1D57000",
+        "num_active": 17
+       },
+       {
+        "at": "s0",
+        "age": 1.03,
+        "ptr": "0x00000329E1D57000",
+        "num_active": 17
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329E1D57000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329E1D57000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000329E1D57000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.12,
+        "ptr": "0x00000329E1D57000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.12,
+        "ptr": "0x00000329E1D57000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.12,
+        "ptr": "0x00000329E1D57000",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000329E1D57000",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000329E1D57000",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000329E1D57000",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_upgrade_rings.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D5AC00",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D5AC00",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D5AC00",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329E1D5AC00",
+        "num_active": 34
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329E1D5AC00",
+        "num_active": 34
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329E1D5AC00",
+        "num_active": 34
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E1D5AC00",
+        "num_active": 46
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E1D5AC00",
+        "num_active": 46
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E1D5AC00",
+        "num_active": 46
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329E1D5AC00",
+        "num_active": 19
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329E1D5AC00",
+        "num_active": 19
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329E1D5AC00",
+        "num_active": 19
+       }
+      ],
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_upgrade_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D8AC00",
+        "num_active": 9
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D8AC00",
+        "num_active": 9
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D8AC00",
+        "num_active": 9
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329E1D8AC00",
+        "num_active": 74
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329E1D8AC00",
+        "num_active": 74
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329E1D8AC00",
+        "num_active": 74
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E1D8AC00",
+        "num_active": 118
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E1D8AC00",
+        "num_active": 118
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E1D8AC00",
+        "num_active": 118
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329E1D8AC00",
+        "num_active": 44
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329E1D8AC00",
+        "num_active": 44
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329E1D8AC00",
+        "num_active": 44
+       }
+      ],
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_upgrade_edge.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D8A000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D8A000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D8A000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329E1D8A000",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329E1D8A000",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329E1D8A000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E1D8A000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E1D8A000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E1D8A000",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329E1D8A000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329E1D8A000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329E1D8A000",
+        "num_active": 0
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329F324C400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329F324AC00",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329F324C400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329F324AC00",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329F324C400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329F324AC00",
+        "num_active": 3
+       }
+      ],
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_upgrade.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329F324B800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329F324B800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329F324B800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329F324B800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329F324B800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329F324B800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329F324B800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329F324B800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329F324B800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329F324B800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329F324B800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329F324B800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_upgrade_l.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D5A000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D5A000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D5A000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329E1D5A000",
+        "num_active": 48
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329E1D5A000",
+        "num_active": 48
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329E1D5A000",
+        "num_active": 48
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E1D5A000",
+        "num_active": 59
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E1D5A000",
+        "num_active": 59
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E1D5A000",
+        "num_active": 59
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329E1D5A000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329E1D5A000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329E1D5A000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_upgrade_r.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D59400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D59400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329E1D59400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329E1D59400",
+        "num_active": 48
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329E1D59400",
+        "num_active": 48
+       },
+       {
+        "at": "s1",
+        "age": 0.53,
+        "ptr": "0x00000329E1D59400",
+        "num_active": 48
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E1D59400",
+        "num_active": 59
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E1D59400",
+        "num_active": 59
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E1D59400",
+        "num_active": 59
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329E1D59400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329E1D59400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329E1D59400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_tidehunter/tidehunter_gush_upgrade_end.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.55,
+        "ptr": "0x00000329E1D5C400",
+        "num_active": 28
+       },
+       {
+        "at": "s3",
+        "age": 0.55,
+        "ptr": "0x00000329E1D5C400",
+        "num_active": 28
+       },
+       {
+        "at": "s3",
+        "age": 0.55,
+        "ptr": "0x00000329E1D5C400",
+        "num_active": 28
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_172753.json"
+    }
+   },
+   "particles": [
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/status_fx/status_effect_gush.vpcf",
+    "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+    "particles/ui/hud/aghs_status_shard_start.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+    "particles/units/heroes/hero_tidehunter/tidehunter_gush_slow_c_low.vpcf",
+    "particles/units/heroes/hero_tidehunter/tidehunter_gush_slow_low.vpcf",
+    "particles/units/heroes/hero_tidehunter/tidehunter_gush_upgrade.vpcf",
+    "particles/units/heroes/hero_tidehunter/tidehunter_gush_upgrade_b.vpcf",
+    "particles/units/heroes/hero_tidehunter/tidehunter_gush_upgrade_d.vpcf",
+    "particles/units/heroes/hero_tidehunter/tidehunter_gush_upgrade_e.vpcf",
+    "particles/units/heroes/hero_tidehunter/tidehunter_gush_upgrade_edge.vpcf",
+    "particles/units/heroes/hero_tidehunter/tidehunter_gush_upgrade_end.vpcf",
+    "particles/units/heroes/hero_tidehunter/tidehunter_gush_upgrade_l.vpcf",
+    "particles/units/heroes/hero_tidehunter/tidehunter_gush_upgrade_parent.vpcf",
+    "particles/units/heroes/hero_tidehunter/tidehunter_gush_upgrade_puddle.vpcf",
+    "particles/units/heroes/hero_tidehunter/tidehunter_gush_upgrade_r.vpcf",
+    "particles/units/heroes/hero_tidehunter/tidehunter_gush_upgrade_rings.vpcf",
+    "particles/units/heroes/hero_tidehunter/tidehunter_gush_upgrade_spray.vpcf"
+   ]
+  }
+ }
+}

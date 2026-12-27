@@ -1,0 +1,1805 @@
+{
+ "hero": "npc_dota_hero_medusa",
+ "ability": "medusa_stone_gaze",
+ "generated_at": "2026-12-27T17:58:06",
+ "source_probes": [
+  "logs\\probe_20261227_175722.json"
+ ],
+ "particle_count": 20,
+ "particles": [
+  "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+  "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+  "particles/ui/hud/aghs_status_shard_start.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+  "particles/units/heroes/hero_medusa/medusa_stone_gaze_active.vpcf",
+  "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyes.vpcf",
+  "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyes_l02.vpcf",
+  "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyes_light.vpcf",
+  "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyes_r02.vpcf",
+  "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyes_third.vpcf",
+  "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyesc_l02.vpcf",
+  "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyesc_l03.vpcf",
+  "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyesc_l04.vpcf",
+  "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyesc_l05.vpcf",
+  "particles/units/heroes/hero_medusa/medusa_stone_gaze_cast_bits01.vpcf",
+  "particles/units/heroes/hero_medusa/medusa_stone_gaze_cast_eyes01.vpcf",
+  "particles/units/heroes/hero_medusa/medusa_stone_gaze_cast_eyes02.vpcf",
+  "particles/units/heroes/hero_medusa/medusa_stone_gaze_cast_eyes03.vpcf"
+ ],
+ "modes": {
+  "base": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_active.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyes.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyes_l02.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyes_light.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyes_r02.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyes_third.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyesc_l02.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyesc_l03.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyesc_l04.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyesc_l05.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_cast_bits01.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_cast_eyes01.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_cast_eyes02.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_cast_eyes03.vpcf"
+     ],
+     "particle_count": 14,
+     "occurrences": {
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_active.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.51,
+        "ptr": "0x00000483F6A08C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.51,
+        "ptr": "0x00000483F6A08C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.51,
+        "ptr": "0x00000483F6A08C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.13,
+        "ptr": "0x00000483F6A08C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.13,
+        "ptr": "0x00000483F6A08C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.13,
+        "ptr": "0x00000483F6A08C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A08C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A08C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A08C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyesc_l04.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.51,
+        "ptr": "0x00000483F6A07400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.51,
+        "ptr": "0x00000483F6A07400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.51,
+        "ptr": "0x00000483F6A07400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.13,
+        "ptr": "0x00000483F6A07400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.13,
+        "ptr": "0x00000483F6A07400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.13,
+        "ptr": "0x00000483F6A07400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A07400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A07400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A07400",
+        "num_active": 3
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyesc_l05.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.51,
+        "ptr": "0x00000483F6A04400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.51,
+        "ptr": "0x00000483F6A04400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.51,
+        "ptr": "0x00000483F6A04400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.13,
+        "ptr": "0x00000483F6A04400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.13,
+        "ptr": "0x00000483F6A04400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.13,
+        "ptr": "0x00000483F6A04400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A04400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A04400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A04400",
+        "num_active": 3
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyes_l02.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.51,
+        "ptr": "0x00000483F6A0BC00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.51,
+        "ptr": "0x00000483F6A0BC00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.51,
+        "ptr": "0x00000483F6A0BC00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.13,
+        "ptr": "0x00000483F6A0BC00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.13,
+        "ptr": "0x00000483F6A0BC00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.13,
+        "ptr": "0x00000483F6A0BC00",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A0BC00",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A0BC00",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A0BC00",
+        "num_active": 3
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_cast_eyes02.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.51,
+        "ptr": "0x00000483F6A08000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.51,
+        "ptr": "0x00000483F6A08000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.51,
+        "ptr": "0x00000483F6A08000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.13,
+        "ptr": "0x00000483F6A08000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.13,
+        "ptr": "0x00000483F6A08000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.13,
+        "ptr": "0x00000483F6A08000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A08000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A08000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A08000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_cast_eyes03.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.51,
+        "ptr": "0x00000484DB01E800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.51,
+        "ptr": "0x00000484DB01E800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.13,
+        "ptr": "0x00000484DB01E800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.13,
+        "ptr": "0x00000484DB01E800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.13,
+        "ptr": "0x00000484DB01E800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000484DB01E800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000484DB01E800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000484DB01E800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyesc_l02.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.51,
+        "ptr": "0x00000483F6A09800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.51,
+        "ptr": "0x00000483F6A09800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.13,
+        "ptr": "0x00000483F6A09800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.13,
+        "ptr": "0x00000483F6A09800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.13,
+        "ptr": "0x00000483F6A09800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A09800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A09800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A09800",
+        "num_active": 3
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyesc_l03.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.51,
+        "ptr": "0x00000483F6A06800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.51,
+        "ptr": "0x00000483F6A06800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.13,
+        "ptr": "0x00000483F6A06800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.13,
+        "ptr": "0x00000483F6A06800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.13,
+        "ptr": "0x00000483F6A06800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A06800",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A06800",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A06800",
+        "num_active": 8
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyes_third.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.51,
+        "ptr": "0x00000483F6A0B000",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.51,
+        "ptr": "0x00000483F6A0B000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.13,
+        "ptr": "0x00000483F6A0B000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.13,
+        "ptr": "0x00000483F6A0B000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.13,
+        "ptr": "0x00000483F6A0B000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A0B000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A0B000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A0B000",
+        "num_active": 5
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyes_light.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.51,
+        "ptr": "0x00000483F6A05000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.51,
+        "ptr": "0x00000483F6A05000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.13,
+        "ptr": "0x00000483F6A05000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.13,
+        "ptr": "0x00000483F6A05000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.13,
+        "ptr": "0x00000483F6A05000",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A05000",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A05000",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A05000",
+        "num_active": 4
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_cast_bits01.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.51,
+        "ptr": "0x00000484DB01D000",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.51,
+        "ptr": "0x00000484DB01D000",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 1.13,
+        "ptr": "0x00000484DB01D000",
+        "num_active": 11
+       },
+       {
+        "at": "s2",
+        "age": 1.13,
+        "ptr": "0x00000484DB01D000",
+        "num_active": 11
+       },
+       {
+        "at": "s2",
+        "age": 1.13,
+        "ptr": "0x00000484DB01D000",
+        "num_active": 11
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000484DB01D000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000484DB01D000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000484DB01D000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyes_r02.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.51,
+        "ptr": "0x00000483F6A0A400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.51,
+        "ptr": "0x00000483F6A0A400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.13,
+        "ptr": "0x00000483F6A0A400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.13,
+        "ptr": "0x00000483F6A0A400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.13,
+        "ptr": "0x00000483F6A0A400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A0A400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A0A400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A0A400",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_cast_eyes01.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.51,
+        "ptr": "0x00000483F6A05C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.51,
+        "ptr": "0x00000483F6A05C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.13,
+        "ptr": "0x00000483F6A05C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.13,
+        "ptr": "0x00000483F6A05C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.13,
+        "ptr": "0x00000483F6A05C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A05C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A05C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A05C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyes.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.51,
+        "ptr": "0x00000483F6A03800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.51,
+        "ptr": "0x00000483F6A03800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.13,
+        "ptr": "0x00000483F6A03800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.13,
+        "ptr": "0x00000483F6A03800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.13,
+        "ptr": "0x00000483F6A03800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A03800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A03800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A03800",
+        "num_active": 0
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_175722.json"
+    }
+   },
+   "particles": [
+    "particles/units/heroes/hero_medusa/medusa_stone_gaze_active.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyes.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyes_l02.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyes_light.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyes_r02.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyes_third.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyesc_l02.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyesc_l03.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyesc_l04.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyesc_l05.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_stone_gaze_cast_bits01.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_stone_gaze_cast_eyes01.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_stone_gaze_cast_eyes02.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_stone_gaze_cast_eyes03.vpcf"
+   ]
+  },
+  "both": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+      "particles/ui/hud/aghs_status_shard_start.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_active.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyes.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyes_l02.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyes_light.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyes_r02.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyes_third.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyesc_l02.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyesc_l03.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyesc_l04.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyesc_l05.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_cast_bits01.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_cast_eyes01.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_cast_eyes02.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_cast_eyes03.vpcf"
+     ],
+     "particle_count": 20,
+     "occurrences": {
+      "particles/ui/hud/aghs_status_shard_start.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.05,
+        "ptr": "0x00000483F4279800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 1.05,
+        "ptr": "0x00000483F4279800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 1.05,
+        "ptr": "0x00000483F4279800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.6,
+        "ptr": "0x00000483F4279800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.6,
+        "ptr": "0x00000483F4279800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.33,
+        "ptr": "0x00000483F4279800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.33,
+        "ptr": "0x00000483F4279800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.33,
+        "ptr": "0x00000483F4279800",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.05,
+        "ptr": "0x00000484D5050C00",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.05,
+        "ptr": "0x00000484D5050C00",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.05,
+        "ptr": "0x00000484D5050C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.6,
+        "ptr": "0x00000484D5050C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.6,
+        "ptr": "0x00000484D5050C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.33,
+        "ptr": "0x00000484D5050C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.33,
+        "ptr": "0x00000484D5050C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.33,
+        "ptr": "0x00000484D5050C00",
+        "num_active": 16
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.05,
+        "ptr": "0x00000484D5050000",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.05,
+        "ptr": "0x00000484D5050000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.6,
+        "ptr": "0x00000484D5050000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.6,
+        "ptr": "0x00000484D5050000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.33,
+        "ptr": "0x00000484D5050000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.33,
+        "ptr": "0x00000484D5050000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.33,
+        "ptr": "0x00000484D5050000",
+        "num_active": 16
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_acquired.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.05,
+        "ptr": "0x00000483F4278000",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 1.05,
+        "ptr": "0x00000483F4278000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.6,
+        "ptr": "0x00000483F4278000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.6,
+        "ptr": "0x00000483F4278000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 2.33,
+        "ptr": "0x00000483F4278000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 2.33,
+        "ptr": "0x00000483F4278000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 2.33,
+        "ptr": "0x00000483F4278000",
+        "num_active": 8
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.05,
+        "ptr": "0x00000483F4278C00",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.05,
+        "ptr": "0x00000483F4278C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.6,
+        "ptr": "0x00000483F4278C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.6,
+        "ptr": "0x00000483F4278C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.33,
+        "ptr": "0x00000483F4278C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.33,
+        "ptr": "0x00000483F4278C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.33,
+        "ptr": "0x00000483F4278C00",
+        "num_active": 16
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484D5051800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484D5051800",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_active.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000483F6AFEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000483F6AFEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000483F6AFEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000483F6AFEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000483F6AFEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.17,
+        "ptr": "0x00000483F6AFEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.17,
+        "ptr": "0x00000483F6AFEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.17,
+        "ptr": "0x00000483F6AFEC00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyesc_l04.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484D5056000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484D5056000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484D5056000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484D5056000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484D5056000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.17,
+        "ptr": "0x00000484D5056000",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 2.17,
+        "ptr": "0x00000484D5056000",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 2.17,
+        "ptr": "0x00000484D5056000",
+        "num_active": 4
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyesc_l05.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484D5056C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484D5056C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484D5056C00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484D5056C00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484D5056C00",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.17,
+        "ptr": "0x00000484D5056C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.17,
+        "ptr": "0x00000484D5056C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.17,
+        "ptr": "0x00000484D5056C00",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyes_l02.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484D5053000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484D5053000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484D5053000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484D5053000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484D5053000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.17,
+        "ptr": "0x00000484D5053000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.17,
+        "ptr": "0x00000484D5053000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.17,
+        "ptr": "0x00000484D5053000",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_cast_eyes02.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484D5059000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484D5059000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484D5059000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484D5059000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484D5059000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.17,
+        "ptr": "0x00000484D5059000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.17,
+        "ptr": "0x00000484D5059000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.17,
+        "ptr": "0x00000484D5059000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_cast_eyes03.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484D5059C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484D5059C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484D5059C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484D5059C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484D5059C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.17,
+        "ptr": "0x00000484D5059C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.17,
+        "ptr": "0x00000484D5059C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.17,
+        "ptr": "0x00000484D5059C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyesc_l02.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484D5054800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484D5054800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484D5054800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484D5054800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484D5054800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.17,
+        "ptr": "0x00000484D5054800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 2.17,
+        "ptr": "0x00000484D5054800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 2.17,
+        "ptr": "0x00000484D5054800",
+        "num_active": 4
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyesc_l03.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484D5055400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484D5055400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484D5055400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484D5055400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484D5055400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.17,
+        "ptr": "0x00000484D5055400",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 2.17,
+        "ptr": "0x00000484D5055400",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 2.17,
+        "ptr": "0x00000484D5055400",
+        "num_active": 7
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyes_third.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484D5053C00",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484D5053C00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484D5053C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484D5053C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484D5053C00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.17,
+        "ptr": "0x00000484D5053C00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.17,
+        "ptr": "0x00000484D5053C00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.17,
+        "ptr": "0x00000484D5053C00",
+        "num_active": 5
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyes_light.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484D5057800",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484D5057800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484D5057800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484D5057800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484D5057800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 2.17,
+        "ptr": "0x00000484D5057800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 2.17,
+        "ptr": "0x00000484D5057800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 2.17,
+        "ptr": "0x00000484D5057800",
+        "num_active": 4
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_cast_bits01.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484D505A800",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484D505A800",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484D505A800",
+        "num_active": 11
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484D505A800",
+        "num_active": 11
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484D505A800",
+        "num_active": 11
+       },
+       {
+        "at": "s3",
+        "age": 2.17,
+        "ptr": "0x00000484D505A800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.17,
+        "ptr": "0x00000484D505A800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.17,
+        "ptr": "0x00000484D505A800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyes_r02.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000483F6AFC800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000483F6AFC800",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000483F6AFC800",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000483F6AFC800",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000483F6AFC800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.17,
+        "ptr": "0x00000483F6AFC800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.17,
+        "ptr": "0x00000483F6AFC800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.17,
+        "ptr": "0x00000483F6AFC800",
+        "num_active": 3
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_cast_eyes01.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484D5058400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484D5058400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484D5058400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484D5058400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484D5058400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.17,
+        "ptr": "0x00000484D5058400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.17,
+        "ptr": "0x00000484D5058400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.17,
+        "ptr": "0x00000484D5058400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyes.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000483F6AFE000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000483F6AFE000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000483F6AFE000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000483F6AFE000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000483F6AFE000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.17,
+        "ptr": "0x00000483F6AFE000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.17,
+        "ptr": "0x00000483F6AFE000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.17,
+        "ptr": "0x00000483F6AFE000",
+        "num_active": 0
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_175722.json"
+    }
+   },
+   "particles": [
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+    "particles/ui/hud/aghs_status_shard_start.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_stone_gaze_active.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyes.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyes_l02.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyes_light.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyes_r02.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyes_third.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyesc_l02.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyesc_l03.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyesc_l04.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_stone_gaze_active_eyesc_l05.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_stone_gaze_cast_bits01.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_stone_gaze_cast_eyes01.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_stone_gaze_cast_eyes02.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_stone_gaze_cast_eyes03.vpcf"
+   ]
+  }
+ }
+}

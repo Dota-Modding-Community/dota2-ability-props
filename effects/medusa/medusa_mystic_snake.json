@@ -1,0 +1,3950 @@
+{
+ "hero": "npc_dota_hero_medusa",
+ "ability": "medusa_mystic_snake",
+ "generated_at": "2026-12-27T17:58:06",
+ "source_probes": [
+  "logs\\probe_20261227_175722.json"
+ ],
+ "particle_count": 33,
+ "particles": [
+  "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+  "particles/msg_fx/msg_mana_add.vpcf",
+  "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+  "particles/ui/hud/aghs_status_shard_start.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+  "particles/units/heroes/hero_medusa/medusa_mystic_snake_cast.vpcf",
+  "particles/units/heroes/hero_medusa/medusa_mystic_snake_cast_flash.vpcf",
+  "particles/units/heroes/hero_medusa/medusa_mystic_snake_impact.vpcf",
+  "particles/units/heroes/hero_medusa/medusa_mystic_snake_impact_blood.vpcf",
+  "particles/units/heroes/hero_medusa/medusa_mystic_snake_impact_flash.vpcf",
+  "particles/units/heroes/hero_medusa/medusa_mystic_snake_impact_return_bits.vpcf",
+  "particles/units/heroes/hero_medusa/medusa_mystic_snake_impact_return_front.vpcf",
+  "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile.vpcf",
+  "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head.vpcf",
+  "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_model.vpcf",
+  "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake02.vpcf",
+  "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake03.vpcf",
+  "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake04.vpcf",
+  "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake05.vpcf",
+  "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake06.vpcf",
+  "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake08.vpcf",
+  "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake09.vpcf",
+  "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake10.vpcf",
+  "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_initial.vpcf",
+  "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_return.vpcf",
+  "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_return_wake02.vpcf",
+  "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_return_wake03.vpcf",
+  "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_return_wake04.vpcf",
+  "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_return_wake05.vpcf",
+  "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_return_wake09.vpcf",
+  "particles/units/heroes/hero_medusa/medusa_mystic_snake_return_flash.vpcf"
+ ],
+ "modes": {
+  "base": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/msg_fx/msg_mana_add.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_cast.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_cast_flash.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_impact.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_impact_blood.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_impact_flash.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_impact_return_bits.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_impact_return_front.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_model.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake02.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake03.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake04.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake05.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake06.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake08.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake09.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake10.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_initial.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_return.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_return_wake02.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_return_wake03.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_return_wake04.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_return_wake05.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_return_wake09.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_return_flash.vpcf"
+     ],
+     "particle_count": 27,
+     "occurrences": {
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake05.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484DB01B800",
+        "num_active": 36
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484DB01B800",
+        "num_active": 36
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484DB01B800",
+        "num_active": 36
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484DB008000",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.62,
+        "ptr": "0x00000484B2C23800",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.86,
+        "ptr": "0x00000484DB01B800",
+        "num_active": 34
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484DB008000",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.62,
+        "ptr": "0x00000484B2C23800",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.86,
+        "ptr": "0x00000484DB01B800",
+        "num_active": 34
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484DB008000",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.62,
+        "ptr": "0x00000484B2C23800",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.86,
+        "ptr": "0x00000484DB01B800",
+        "num_active": 34
+       },
+       {
+        "at": "s2",
+        "age": 1.32,
+        "ptr": "0x00000484DB008000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.32,
+        "ptr": "0x00000484DB008000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.32,
+        "ptr": "0x00000484DB008000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_impact_blood.vpcf": [
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000484DB016400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000484DB016400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000484DB016400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000484D8BB2800",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.62,
+        "ptr": "0x00000484DB016400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000484D8BB2800",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.62,
+        "ptr": "0x00000484DB016400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000484D8BB2800",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.62,
+        "ptr": "0x00000484DB016400",
+        "num_active": 4
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484DB019400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484DB019400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484DB019400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484DB003800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.62,
+        "ptr": "0x00000484D8BB1C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.86,
+        "ptr": "0x00000484DB019400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484DB003800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.62,
+        "ptr": "0x00000484D8BB1C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.86,
+        "ptr": "0x00000484DB019400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484DB003800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.62,
+        "ptr": "0x00000484D8BB1C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.86,
+        "ptr": "0x00000484DB019400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.32,
+        "ptr": "0x00000484DB003800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.32,
+        "ptr": "0x00000484DB003800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.32,
+        "ptr": "0x00000484DB003800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_cast_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484D8BB1C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484D8BB1C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484D8BB1C00",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_impact_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000484DB014C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000484DB014C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000484DB014C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000484D8BB1000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.62,
+        "ptr": "0x00000484DB014C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000484D8BB1000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.62,
+        "ptr": "0x00000484DB014C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000484D8BB1000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.62,
+        "ptr": "0x00000484DB014C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake10.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484A5765800",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484A5765800",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484A5765800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484DB00C800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.62,
+        "ptr": "0x00000484DB002C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.86,
+        "ptr": "0x00000484A5765800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484DB00C800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.62,
+        "ptr": "0x00000484DB002C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.86,
+        "ptr": "0x00000484A5765800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484DB00C800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.62,
+        "ptr": "0x00000484DB002C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.86,
+        "ptr": "0x00000484A5765800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.32,
+        "ptr": "0x00000484DB00C800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.32,
+        "ptr": "0x00000484DB00C800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.32,
+        "ptr": "0x00000484DB00C800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake03.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484DB01AC00",
+        "num_active": 36
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484DB01AC00",
+        "num_active": 36
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484DB01AC00",
+        "num_active": 36
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484DB007400",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.62,
+        "ptr": "0x00000484D37EF400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.86,
+        "ptr": "0x00000484DB01AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484DB007400",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.62,
+        "ptr": "0x00000484D37EF400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.86,
+        "ptr": "0x00000484DB01AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484DB007400",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.62,
+        "ptr": "0x00000484D37EF400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.86,
+        "ptr": "0x00000484DB01AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.32,
+        "ptr": "0x00000484DB007400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.32,
+        "ptr": "0x00000484DB007400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.32,
+        "ptr": "0x00000484DB007400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_initial.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484DB017C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484DB017C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484DB017C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.86,
+        "ptr": "0x00000484DB017C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.86,
+        "ptr": "0x00000484DB017C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.86,
+        "ptr": "0x00000484DB017C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake06.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484DB01D000",
+        "num_active": 18
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484DB01D000",
+        "num_active": 18
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484DB01D000",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484DB009800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.62,
+        "ptr": "0x0000048494FD2400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.86,
+        "ptr": "0x00000484DB01D000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484DB009800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.62,
+        "ptr": "0x0000048494FD2400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.86,
+        "ptr": "0x00000484DB01D000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484DB009800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.62,
+        "ptr": "0x0000048494FD2400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.86,
+        "ptr": "0x00000484DB01D000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.32,
+        "ptr": "0x00000484DB009800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.32,
+        "ptr": "0x00000484DB009800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.32,
+        "ptr": "0x00000484DB009800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_model.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484DB01F400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484DB01F400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484DB01F400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484DB00BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.62,
+        "ptr": "0x00000484DB002000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.86,
+        "ptr": "0x00000484DB01F400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484DB00BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.62,
+        "ptr": "0x00000484DB002000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.86,
+        "ptr": "0x00000484DB01F400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484DB00BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.62,
+        "ptr": "0x00000484DB002000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.86,
+        "ptr": "0x00000484DB01F400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.32,
+        "ptr": "0x00000484DB00BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.32,
+        "ptr": "0x00000484DB00BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.32,
+        "ptr": "0x00000484DB00BC00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_cast.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484D8BB1000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484D8BB1000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484D8BB1000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake09.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484DB01DC00",
+        "num_active": 27
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484DB01DC00",
+        "num_active": 27
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484DB01DC00",
+        "num_active": 27
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484DB00A400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.62,
+        "ptr": "0x00000484DB000800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.86,
+        "ptr": "0x00000484DB01DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484DB00A400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.62,
+        "ptr": "0x00000484DB000800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.86,
+        "ptr": "0x00000484DB01DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484DB00A400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.62,
+        "ptr": "0x00000484DB000800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.86,
+        "ptr": "0x00000484DB01DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.32,
+        "ptr": "0x00000484DB00A400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.32,
+        "ptr": "0x00000484DB00A400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.32,
+        "ptr": "0x00000484DB00A400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake04.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484DB01A000",
+        "num_active": 36
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484DB01A000",
+        "num_active": 36
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484DB01A000",
+        "num_active": 36
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484DB006800",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.62,
+        "ptr": "0x00000484D8BB0400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.86,
+        "ptr": "0x00000484DB01A000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484DB006800",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.62,
+        "ptr": "0x00000484D8BB0400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.86,
+        "ptr": "0x00000484DB01A000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484DB006800",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.62,
+        "ptr": "0x00000484D8BB0400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.86,
+        "ptr": "0x00000484DB01A000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.32,
+        "ptr": "0x00000484DB006800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.32,
+        "ptr": "0x00000484DB006800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.32,
+        "ptr": "0x00000484DB006800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake08.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484DB01E800",
+        "num_active": 27
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484DB01E800",
+        "num_active": 27
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484DB01E800",
+        "num_active": 27
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484DB00B000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.62,
+        "ptr": "0x00000484DB001400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.86,
+        "ptr": "0x00000484DB01E800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484DB00B000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.62,
+        "ptr": "0x00000484DB001400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.86,
+        "ptr": "0x00000484DB01E800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484DB00B000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.62,
+        "ptr": "0x00000484DB001400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.86,
+        "ptr": "0x00000484DB01E800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.32,
+        "ptr": "0x00000484DB00B000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.32,
+        "ptr": "0x00000484DB00B000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.32,
+        "ptr": "0x00000484DB00B000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake02.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484DB01C400",
+        "num_active": 36
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484DB01C400",
+        "num_active": 36
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484DB01C400",
+        "num_active": 36
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484DB008C00",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.62,
+        "ptr": "0x00000484DB015800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.86,
+        "ptr": "0x00000484DB01C400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484DB008C00",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.62,
+        "ptr": "0x00000484DB015800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.86,
+        "ptr": "0x00000484DB01C400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484DB008C00",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.62,
+        "ptr": "0x00000484DB015800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.86,
+        "ptr": "0x00000484DB01C400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.32,
+        "ptr": "0x00000484DB008C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.32,
+        "ptr": "0x00000484DB008C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.32,
+        "ptr": "0x00000484DB008C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_return_wake03.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000484DB00EC00",
+        "num_active": 111
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000484DB00EC00",
+        "num_active": 111
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000484DB00EC00",
+        "num_active": 111
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DB00EC00",
+        "num_active": 76
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DB00EC00",
+        "num_active": 76
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DB00EC00",
+        "num_active": 76
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_impact_return_bits.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000484DF032800",
+        "num_active": 62
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000484DF032800",
+        "num_active": 62
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000484DF032800",
+        "num_active": 62
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DF032800",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DF032800",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DF032800",
+        "num_active": 6
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_return.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484DB004400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484DB004400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484DB004400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.32,
+        "ptr": "0x00000484DB004400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.32,
+        "ptr": "0x00000484DB004400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.32,
+        "ptr": "0x00000484DB004400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.62,
+        "ptr": "0x00000484D8BB4C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.62,
+        "ptr": "0x00000484D8BB4C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.62,
+        "ptr": "0x00000484D8BB4C00",
+        "num_active": 0
+       }
+      ],
+      "particles/msg_fx/msg_mana_add.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.41,
+        "ptr": "0x00000484DF034C00",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.41,
+        "ptr": "0x00000484DF034C00",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.41,
+        "ptr": "0x00000484DF034C00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.18,
+        "ptr": "0x00000484DF034C00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.18,
+        "ptr": "0x00000484DF034C00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.18,
+        "ptr": "0x00000484DF034C00",
+        "num_active": 4
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_return_wake05.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000484DB00E000",
+        "num_active": 21
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000484DB00E000",
+        "num_active": 21
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000484DB00E000",
+        "num_active": 21
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DB00E000",
+        "num_active": 50
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DB00E000",
+        "num_active": 50
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DB00E000",
+        "num_active": 50
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_return_wake09.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000484DF031000",
+        "num_active": 26
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000484DF031000",
+        "num_active": 26
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000484DF031000",
+        "num_active": 26
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DF031000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DF031000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DF031000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_return_flash.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000484DF033400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000484DF033400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000484DF033400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DF033400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DF033400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DF033400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_return_wake02.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000484DF031C00",
+        "num_active": 111
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000484DF031C00",
+        "num_active": 111
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000484DF031C00",
+        "num_active": 111
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DF031C00",
+        "num_active": 76
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DF031C00",
+        "num_active": 76
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DF031C00",
+        "num_active": 76
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_impact.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000484D8BB5800",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.62,
+        "ptr": "0x00000484DB017000",
+        "num_active": 63
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000484D8BB5800",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.62,
+        "ptr": "0x00000484DB017000",
+        "num_active": 63
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000484D8BB5800",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.62,
+        "ptr": "0x00000484DB017000",
+        "num_active": 63
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_impact_return_front.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000484DB00D400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000484DB00D400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000484DB00D400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DB00D400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DB00D400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DB00D400",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_return_wake04.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000484DF030400",
+        "num_active": 111
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000484DF030400",
+        "num_active": 111
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000484DF030400",
+        "num_active": 111
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DF030400",
+        "num_active": 76
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DF030400",
+        "num_active": 76
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DF030400",
+        "num_active": 76
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_175722.json"
+    }
+   },
+   "particles": [
+    "particles/msg_fx/msg_mana_add.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_cast.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_cast_flash.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_impact.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_impact_blood.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_impact_flash.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_impact_return_bits.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_impact_return_front.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_model.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake02.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake03.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake04.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake05.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake06.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake08.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake09.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake10.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_initial.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_return.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_return_wake02.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_return_wake03.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_return_wake04.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_return_wake05.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_return_wake09.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_return_flash.vpcf"
+   ]
+  },
+  "both": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/msg_fx/msg_mana_add.vpcf",
+      "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+      "particles/ui/hud/aghs_status_shard_start.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_cast.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_cast_flash.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_impact.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_impact_blood.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_impact_flash.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_impact_return_bits.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_impact_return_front.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_model.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake02.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake03.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake04.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake05.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake06.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake08.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake09.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake10.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_initial.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_return.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_return_wake02.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_return_wake03.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_return_wake04.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_return_wake05.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_return_wake09.vpcf",
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_return_flash.vpcf"
+     ],
+     "particle_count": 33,
+     "occurrences": {
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake05.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x0000048494FD2400",
+        "num_active": 34
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x0000048494FD2400",
+        "num_active": 34
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x0000048494FD2400",
+        "num_active": 34
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000483F6A0D400",
+        "num_active": 29
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000483F6A03800",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x0000048494FD2400",
+        "num_active": 61
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000483F6A0D400",
+        "num_active": 29
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000483F6A03800",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x0000048494FD2400",
+        "num_active": 61
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000483F6A0D400",
+        "num_active": 29
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000483F6A03800",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x0000048494FD2400",
+        "num_active": 61
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x00000483F6A0D400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x00000483F6A0D400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x00000483F6A0D400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A0D400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A0D400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A0D400",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.07,
+        "ptr": "0x000004850DAE8400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 1.07,
+        "ptr": "0x000004850DAE8400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 1.07,
+        "ptr": "0x000004850DAE8400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.6,
+        "ptr": "0x000004850DAE8400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.6,
+        "ptr": "0x000004850DAE8400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.6,
+        "ptr": "0x000004850DAE8400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.21,
+        "ptr": "0x000004850DAE8400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.21,
+        "ptr": "0x000004850DAE8400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.21,
+        "ptr": "0x000004850DAE8400",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.07,
+        "ptr": "0x000004850DAEA800",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.07,
+        "ptr": "0x000004850DAEA800",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.07,
+        "ptr": "0x000004850DAEA800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.6,
+        "ptr": "0x000004850DAEA800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.6,
+        "ptr": "0x000004850DAEA800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.6,
+        "ptr": "0x000004850DAEA800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.21,
+        "ptr": "0x000004850DAEA800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.21,
+        "ptr": "0x000004850DAEA800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.21,
+        "ptr": "0x000004850DAEA800",
+        "num_active": 16
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.07,
+        "ptr": "0x000004850DAE6C00",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.07,
+        "ptr": "0x000004850DAE6C00",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.07,
+        "ptr": "0x000004850DAE6C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.6,
+        "ptr": "0x000004850DAE6C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.6,
+        "ptr": "0x000004850DAE6C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.6,
+        "ptr": "0x000004850DAE6C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.21,
+        "ptr": "0x000004850DAE6C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.21,
+        "ptr": "0x000004850DAE6C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.21,
+        "ptr": "0x000004850DAE6C00",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_impact_blood.vpcf": [
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x000004850DAECC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x000004850DAECC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x000004850DAECC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.4,
+        "ptr": "0x00000484DAFD7400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x000004850DAECC00",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.4,
+        "ptr": "0x00000484DAFD7400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x000004850DAECC00",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.4,
+        "ptr": "0x00000484DAFD7400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x000004850DAECC00",
+        "num_active": 4
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484A5765800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484A5765800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484A5765800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000483F6A0B000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000483F6A01400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000484A5765800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000483F6A0B000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000483F6A01400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000484A5765800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000483F6A0B000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000483F6A01400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000484A5765800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x00000483F6A0B000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x00000483F6A0B000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x00000483F6A0B000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A0B000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A0B000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A0B000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_cast_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484DAFDA400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484DAFDA400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484DAFDA400",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_impact_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x000004850DAE9C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x000004850DAE9C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x000004850DAE9C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.4,
+        "ptr": "0x00000483F6A00800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x000004850DAE9C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.4,
+        "ptr": "0x00000483F6A00800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x000004850DAE9C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.4,
+        "ptr": "0x00000483F6A00800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x000004850DAE9C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake10.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484DAFDB000",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484DAFDB000",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484DAFDB000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000483F6AF2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000483F6A08000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000484DAFDB000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000483F6AF2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000483F6A08000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000484DAFDB000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000483F6AF2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000483F6A08000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000484DAFDB000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x00000483F6AF2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x00000483F6AF2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x00000483F6AF2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6AF2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6AF2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6AF2C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake03.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x000004850CC1B400",
+        "num_active": 34
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x000004850CC1B400",
+        "num_active": 34
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x000004850CC1B400",
+        "num_active": 34
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000483F6A0C800",
+        "num_active": 29
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000483F6A02C00",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x000004850CC1B400",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000483F6A0C800",
+        "num_active": 29
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000483F6A02C00",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x000004850CC1B400",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000483F6A0C800",
+        "num_active": 29
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000483F6A02C00",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x000004850CC1B400",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x00000483F6A0C800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x00000483F6A0C800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x00000483F6A0C800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A0C800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A0C800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A0C800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_initial.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x000004850DAE5400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x000004850DAE5400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x000004850DAE5400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x000004850DAE5400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x000004850DAE5400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x000004850DAE5400",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_acquired.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.07,
+        "ptr": "0x00000484DAFDEC00",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 1.07,
+        "ptr": "0x00000484DAFDEC00",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 1.07,
+        "ptr": "0x00000484DAFDEC00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.6,
+        "ptr": "0x00000484DAFDEC00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.6,
+        "ptr": "0x00000484DAFDEC00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.6,
+        "ptr": "0x00000484DAFDEC00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 2.21,
+        "ptr": "0x00000484DAFDEC00",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 2.21,
+        "ptr": "0x00000484DAFDEC00",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 2.21,
+        "ptr": "0x00000484DAFDEC00",
+        "num_active": 7
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.07,
+        "ptr": "0x000004850DAEC000",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.07,
+        "ptr": "0x000004850DAEC000",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.07,
+        "ptr": "0x000004850DAEC000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.6,
+        "ptr": "0x000004850DAEC000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.6,
+        "ptr": "0x000004850DAEC000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.6,
+        "ptr": "0x000004850DAEC000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.21,
+        "ptr": "0x000004850DAEC000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.21,
+        "ptr": "0x000004850DAEC000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.21,
+        "ptr": "0x000004850DAEC000",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake06.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484D37EF400",
+        "num_active": 17
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484D37EF400",
+        "num_active": 17
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484D37EF400",
+        "num_active": 17
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000483F6A0EC00",
+        "num_active": 14
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000483F6A05000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000484D37EF400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000483F6A0EC00",
+        "num_active": 14
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000483F6A05000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000484D37EF400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000483F6A0EC00",
+        "num_active": 14
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000483F6A05000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000484D37EF400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x00000483F6A0EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x00000483F6A0EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x00000483F6A0EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A0EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A0EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A0EC00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_model.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484DAFDE000",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484DAFDE000",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484DAFDE000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000483F6AF2000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000483F6A07400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000484DAFDE000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000483F6AF2000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000483F6A07400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000484DAFDE000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000483F6AF2000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000483F6A07400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000484DAFDE000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x00000483F6AF2000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x00000483F6AF2000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x00000483F6AF2000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6AF2000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6AF2000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6AF2000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_cast.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484DAFD8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484DAFD8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484DAFD8C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake09.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484DB01D000",
+        "num_active": 26
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484DB01D000",
+        "num_active": 26
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484DB01D000",
+        "num_active": 26
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000483F6AF0800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000483F6A05C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000484DB01D000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000483F6AF0800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000483F6A05C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000484DB01D000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000483F6AF0800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000483F6A05C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000484DB01D000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x00000483F6AF0800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x00000483F6AF0800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x00000483F6AF0800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6AF0800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6AF0800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6AF0800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake04.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x000004850CC1C000",
+        "num_active": 34
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x000004850CC1C000",
+        "num_active": 34
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x000004850CC1C000",
+        "num_active": 34
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000483F6A0BC00",
+        "num_active": 29
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000483F6A02000",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x000004850CC1C000",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000483F6A0BC00",
+        "num_active": 29
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000483F6A02000",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x000004850CC1C000",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000483F6A0BC00",
+        "num_active": 29
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000483F6A02000",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x000004850CC1C000",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x00000483F6A0BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x00000483F6A0BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x00000483F6A0BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A0BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A0BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A0BC00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake08.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484DB01E800",
+        "num_active": 26
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484DB01E800",
+        "num_active": 26
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484DB01E800",
+        "num_active": 26
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000483F6AF1400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000483F6A06800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000484DB01E800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000483F6AF1400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000483F6A06800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000484DB01E800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000483F6AF1400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000483F6A06800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000484DB01E800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x00000483F6AF1400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x00000483F6AF1400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x00000483F6AF1400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6AF1400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6AF1400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6AF1400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake02.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484B2C23800",
+        "num_active": 34
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484B2C23800",
+        "num_active": 34
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484B2C23800",
+        "num_active": 34
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000483F6A0E000",
+        "num_active": 29
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000483F6A04400",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000484B2C23800",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000483F6A0E000",
+        "num_active": 29
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000483F6A04400",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000484B2C23800",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000483F6A0E000",
+        "num_active": 29
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000483F6A04400",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000484B2C23800",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x00000483F6A0E000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x00000483F6A0E000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x00000483F6A0E000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A0E000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A0E000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A0E000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_return_wake03.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000483F6AF5000",
+        "num_active": 66
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000483F6AF5000",
+        "num_active": 66
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000483F6AF5000",
+        "num_active": 66
+       },
+       {
+        "at": "s2",
+        "age": 0.86,
+        "ptr": "0x00000483F6AF5000",
+        "num_active": 128
+       },
+       {
+        "at": "s2",
+        "age": 0.86,
+        "ptr": "0x00000483F6AF5000",
+        "num_active": 128
+       },
+       {
+        "at": "s2",
+        "age": 0.86,
+        "ptr": "0x00000483F6AF5000",
+        "num_active": 128
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000483F6AF5000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000483F6AF5000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000483F6AF5000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_impact_return_bits.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000483F6AF8000",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000483F6AF8000",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000483F6AF8000",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 0.86,
+        "ptr": "0x00000483F6AF8000",
+        "num_active": 31
+       },
+       {
+        "at": "s2",
+        "age": 0.86,
+        "ptr": "0x00000483F6AF8000",
+        "num_active": 31
+       },
+       {
+        "at": "s2",
+        "age": 0.86,
+        "ptr": "0x00000483F6AF8000",
+        "num_active": 31
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000483F6AF8000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000483F6AF8000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000483F6AF8000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_return.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000483F6A0A400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000483F6A0A400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000483F6A0A400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x00000483F6A0A400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x00000483F6A0A400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x00000483F6A0A400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A0A400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A0A400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.89,
+        "ptr": "0x00000483F6A0A400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000484DAFD8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000484DAFD8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000484DAFD8C00",
+        "num_active": 0
+       }
+      ],
+      "particles/msg_fx/msg_mana_add.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.23,
+        "ptr": "0x00000483F6AFA400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.23,
+        "ptr": "0x00000483F6AFA400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.23,
+        "ptr": "0x00000483F6AFA400",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.84,
+        "ptr": "0x00000483F6AFA400",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.84,
+        "ptr": "0x00000483F6AFA400",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.84,
+        "ptr": "0x00000483F6AFA400",
+        "num_active": 4
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_return_wake05.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000483F6AF4400",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000483F6AF4400",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000483F6AF4400",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 0.86,
+        "ptr": "0x00000483F6AF4400",
+        "num_active": 43
+       },
+       {
+        "at": "s2",
+        "age": 0.86,
+        "ptr": "0x00000483F6AF4400",
+        "num_active": 43
+       },
+       {
+        "at": "s2",
+        "age": 0.86,
+        "ptr": "0x00000483F6AF4400",
+        "num_active": 43
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000483F6AF4400",
+        "num_active": 22
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000483F6AF4400",
+        "num_active": 22
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000483F6AF4400",
+        "num_active": 22
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_return_wake09.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000483F6AF6800",
+        "num_active": 26
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000483F6AF6800",
+        "num_active": 26
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000483F6AF6800",
+        "num_active": 26
+       },
+       {
+        "at": "s2",
+        "age": 0.86,
+        "ptr": "0x00000483F6AF6800",
+        "num_active": 26
+       },
+       {
+        "at": "s2",
+        "age": 0.86,
+        "ptr": "0x00000483F6AF6800",
+        "num_active": 26
+       },
+       {
+        "at": "s2",
+        "age": 0.86,
+        "ptr": "0x00000483F6AF6800",
+        "num_active": 26
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000483F6AF6800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000483F6AF6800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000483F6AF6800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_return_flash.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000483F6AF8C00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000483F6AF8C00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000483F6AF8C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.86,
+        "ptr": "0x00000483F6AF8C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.86,
+        "ptr": "0x00000483F6AF8C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.86,
+        "ptr": "0x00000483F6AF8C00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000483F6AF8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000483F6AF8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000483F6AF8C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_return_wake02.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000483F6AF7400",
+        "num_active": 66
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000483F6AF7400",
+        "num_active": 66
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000483F6AF7400",
+        "num_active": 66
+       },
+       {
+        "at": "s2",
+        "age": 0.86,
+        "ptr": "0x00000483F6AF7400",
+        "num_active": 128
+       },
+       {
+        "at": "s2",
+        "age": 0.86,
+        "ptr": "0x00000483F6AF7400",
+        "num_active": 128
+       },
+       {
+        "at": "s2",
+        "age": 0.86,
+        "ptr": "0x00000483F6AF7400",
+        "num_active": 128
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000483F6AF7400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000483F6AF7400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000483F6AF7400",
+        "num_active": 0
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.37,
+        "ptr": "0x00000483F6A09800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484DAFD9800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.37,
+        "ptr": "0x00000483F6A09800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484DAFD9800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.37,
+        "ptr": "0x00000483F6A09800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484DAFD9800",
+        "num_active": 3
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_impact.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.4,
+        "ptr": "0x00000484DAFDA400",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x000004850DAE6000",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.4,
+        "ptr": "0x00000484DAFDA400",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x000004850DAE6000",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.4,
+        "ptr": "0x00000484DAFDA400",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x000004850DAE6000",
+        "num_active": 64
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_impact_return_front.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000483F6AF3800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000483F6AF3800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000483F6AF3800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.86,
+        "ptr": "0x00000483F6AF3800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.86,
+        "ptr": "0x00000483F6AF3800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.86,
+        "ptr": "0x00000483F6AF3800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000483F6AF3800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000483F6AF3800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000483F6AF3800",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_return_wake04.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000483F6AF5C00",
+        "num_active": 66
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000483F6AF5C00",
+        "num_active": 66
+       },
+       {
+        "at": "s1",
+        "age": 0.26,
+        "ptr": "0x00000483F6AF5C00",
+        "num_active": 66
+       },
+       {
+        "at": "s2",
+        "age": 0.86,
+        "ptr": "0x00000483F6AF5C00",
+        "num_active": 128
+       },
+       {
+        "at": "s2",
+        "age": 0.86,
+        "ptr": "0x00000483F6AF5C00",
+        "num_active": 128
+       },
+       {
+        "at": "s2",
+        "age": 0.86,
+        "ptr": "0x00000483F6AF5C00",
+        "num_active": 128
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000483F6AF5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000483F6AF5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.77,
+        "ptr": "0x00000483F6AF5C00",
+        "num_active": 0
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_175722.json"
+    }
+   },
+   "particles": [
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/msg_fx/msg_mana_add.vpcf",
+    "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+    "particles/ui/hud/aghs_status_shard_start.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_cast.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_cast_flash.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_impact.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_impact_blood.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_impact_flash.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_impact_return_bits.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_impact_return_front.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_model.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake02.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake03.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake04.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake05.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake06.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake08.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake09.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_head_wake10.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_initial.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_return.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_return_wake02.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_return_wake03.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_return_wake04.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_return_wake05.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_projectile_return_wake09.vpcf",
+    "particles/units/heroes/hero_medusa/medusa_mystic_snake_return_flash.vpcf"
+   ]
+  }
+ }
+}

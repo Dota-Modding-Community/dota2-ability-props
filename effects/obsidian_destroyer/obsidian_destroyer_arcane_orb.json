@@ -1,0 +1,5039 @@
+{
+ "hero": "npc_dota_hero_obsidian_destroyer",
+ "ability": "obsidian_destroyer_arcane_orb",
+ "generated_at": "2026-12-27T17:53:25",
+ "source_probes": [
+  "logs\\probe_20261227_175241.json"
+ ],
+ "particle_count": 42,
+ "particles": [
+  "particles/generic_gameplay/damage_flash.vpcf",
+  "particles/generic_gameplay/generic_hit_blood.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+  "particles/msg_fx/msg_block.vpcf",
+  "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+  "particles/msg_fx/msg_spell.vpcf",
+  "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+  "particles/ui/hud/aghs_status_shard_start.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+  "particles/ui/hud/autocasting_child.vpcf",
+  "particles/ui/hud/autocasting_child_embers.vpcf",
+  "particles/ui/hud/autocasting_square.vpcf",
+  "particles/ui_mouseactions/hero_ring.vpcf",
+  "particles/ui_mouseactions/hero_ring_arrow.vpcf",
+  "particles/ui_mouseactions/hero_ring_arrowshadow.vpcf",
+  "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb.vpcf",
+  "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_blue.vpcf",
+  "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_core.vpcf",
+  "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_edge.vpcf",
+  "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_energy.vpcf",
+  "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_hit.vpcf",
+  "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_hit_burst.vpcf",
+  "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_hit_energy.vpcf",
+  "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_hit_glow.vpcf",
+  "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_hit_ring.vpcf",
+  "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_hit_sparks.vpcf",
+  "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_launch_flash.vpcf",
+  "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_launch_glow.vpcf",
+  "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_model.vpcf",
+  "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_ring.vpcf",
+  "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_streak.vpcf",
+  "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_trail.vpcf",
+  "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_trail_core.vpcf",
+  "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_trail_smoke.vpcf",
+  "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_essence_effect.vpcf",
+  "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_essence_effect_spiral.vpcf",
+  "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_essence_effect_spiral_glow.vpcf",
+  "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_matter_manasteal.vpcf"
+ ],
+ "modes": {
+  "base": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/generic_gameplay/damage_flash.vpcf",
+      "particles/generic_gameplay/generic_hit_blood.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+      "particles/msg_fx/msg_block.vpcf",
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/msg_fx/msg_spell.vpcf",
+      "particles/ui/hud/autocasting_child.vpcf",
+      "particles/ui/hud/autocasting_child_embers.vpcf",
+      "particles/ui/hud/autocasting_square.vpcf",
+      "particles/ui_mouseactions/hero_ring.vpcf",
+      "particles/ui_mouseactions/hero_ring_arrow.vpcf",
+      "particles/ui_mouseactions/hero_ring_arrowshadow.vpcf",
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb.vpcf",
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_blue.vpcf",
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_core.vpcf",
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_edge.vpcf",
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_energy.vpcf",
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_hit.vpcf",
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_hit_burst.vpcf",
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_hit_energy.vpcf",
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_hit_glow.vpcf",
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_hit_ring.vpcf",
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_hit_sparks.vpcf",
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_launch_flash.vpcf",
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_launch_glow.vpcf",
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_model.vpcf",
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_ring.vpcf",
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_streak.vpcf",
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_trail.vpcf",
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_trail_core.vpcf",
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_trail_smoke.vpcf",
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_essence_effect.vpcf",
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_essence_effect_spiral.vpcf",
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_essence_effect_spiral_glow.vpcf",
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_matter_manasteal.vpcf"
+     ],
+     "particle_count": 37,
+     "occurrences": {
+      "particles/msg_fx/msg_block.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000484F7F06400",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000484F7F06400",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000484F7F06400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000484F7F06400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000484F7F06400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000484F7F06400",
+        "num_active": 5
+       }
+      ],
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_model.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484F7B01400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484F7B01400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484F7B01400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484F7B01400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484F7B01400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484F7B01400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x00000484F7F07C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x00000484F7F07C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x00000484F7F07C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000484F7F16C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000484F7F16C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000484F7F16C00",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_energy.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484F7B02000",
+        "num_active": 22
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484F7B02000",
+        "num_active": 22
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484F7B02000",
+        "num_active": 22
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484F7B02000",
+        "num_active": 22
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484F7B02000",
+        "num_active": 22
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484F7B02000",
+        "num_active": 22
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x00000484F7F07000",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x00000484F7F07000",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x00000484F7F07000",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000484F7F1B400",
+        "num_active": 21
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000484F7F1B400",
+        "num_active": 21
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000484F7F1B400",
+        "num_active": 21
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000484F7F07C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000484F7F07C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000484F7F07C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484F7F16000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484F7F16000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484F7F16000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484F7B06800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484F7B06800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484F7B06800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_launch_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484F7F02800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484F7F02800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484F7F02800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484F7F02800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484F7F02800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484F7F02800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x00000484F7F11800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x00000484F7F11800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x00000484F7F11800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000484F7B09800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000484F7B09800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000484F7B09800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_trail_core.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484F7B0B000",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484F7B0B000",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484F7B0B000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484F7B0B000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484F7B0B000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484F7B0B000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x00000484F7F0C400",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x00000484F7F0C400",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x00000484F7F0C400",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000484F7F19000",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000484F7F19000",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000484F7F19000",
+        "num_active": 3
+       }
+      ],
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_trail_smoke.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484F7B0A400",
+        "num_active": 11
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484F7B0A400",
+        "num_active": 11
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484F7B0A400",
+        "num_active": 11
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484F7B0A400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484F7B0A400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484F7B0A400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x00000484F7F0AC00",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x00000484F7F0AC00",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x00000484F7F0AC00",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000484F7F18400",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000484F7F18400",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000484F7F18400",
+        "num_active": 10
+       }
+      ],
+      "particles/msg_fx/msg_spell.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000484F7F05800",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000484F7F05800",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000484F7F05800",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000484F7F05800",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000484F7F05800",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000484F7F05800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484F7F14800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.49,
+        "ptr": "0x00000484F7F05800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484F7F14800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.49,
+        "ptr": "0x00000484F7F05800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484F7F14800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.49,
+        "ptr": "0x00000484F7F05800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484F7B01400",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 1.43,
+        "ptr": "0x00000484F7F14800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484F7B01400",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 1.43,
+        "ptr": "0x00000484F7F14800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484F7B01400",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 1.43,
+        "ptr": "0x00000484F7F14800",
+        "num_active": 4
+       }
+      ],
+      "particles/ui/hud/autocasting_child_embers.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.3,
+        "ptr": "0x00000484F7B03800",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.3,
+        "ptr": "0x00000484F7B03800",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.3,
+        "ptr": "0x00000484F7B03800",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484F7B03800",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484F7B03800",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484F7B03800",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": 1.75,
+        "ptr": "0x00000484F7B03800",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": 1.75,
+        "ptr": "0x00000484F7B03800",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": 1.75,
+        "ptr": "0x00000484F7B03800",
+        "num_active": 13
+       },
+       {
+        "at": "s3",
+        "age": 2.8,
+        "ptr": "0x00000484F7B03800",
+        "num_active": 17
+       },
+       {
+        "at": "s3",
+        "age": 2.8,
+        "ptr": "0x00000484F7B03800",
+        "num_active": 17
+       },
+       {
+        "at": "s3",
+        "age": 2.8,
+        "ptr": "0x00000484F7B03800",
+        "num_active": 17
+       }
+      ],
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_hit_energy.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484F7F01C00",
+        "num_active": 64
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484F7F01C00",
+        "num_active": 64
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484F7F01C00",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484F7F01C00",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484F7F01C00",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484F7F01C00",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 0.37,
+        "ptr": "0x00000484F7F10C00",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 0.37,
+        "ptr": "0x00000484F7F10C00",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 0.37,
+        "ptr": "0x00000484F7F10C00",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484F7B04400",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484F7B04400",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484F7B04400",
+        "num_active": 64
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000484F7F08800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000484F7F08800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000484F7F08800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484F7F16C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484F7F16C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484F7F16C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484F7B02000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484F7B02000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484F7B02000",
+        "num_active": 0
+       }
+      ],
+      "particles/ui_mouseactions/hero_ring_arrow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000484D49A2C00",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000484F7594400",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000484F7B0D400",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000484D49A2C00",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000484F7594400",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000484F7B0D400",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000484D49A2C00",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000484F7594400",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000484F7B0D400",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.33,
+        "ptr": "0x00000484D49A2C00",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.33,
+        "ptr": "0x00000484F7594400",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.33,
+        "ptr": "0x00000484F7B0D400",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.33,
+        "ptr": "0x00000484D49A2C00",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.33,
+        "ptr": "0x00000484F7594400",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.33,
+        "ptr": "0x00000484F7B0D400",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.33,
+        "ptr": "0x00000484D49A2C00",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.33,
+        "ptr": "0x00000484F7594400",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.33,
+        "ptr": "0x00000484F7B0D400",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000484D49A2C00",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000484F7594400",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000484F7B0D400",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000484D49A2C00",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000484F7594400",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000484F7B0D400",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000484D49A2C00",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000484F7594400",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000484F7B0D400",
+        "num_active": 72
+       }
+      ],
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_ring.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484F7B05C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484F7B05C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484F7B05C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484F7B05C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484F7B05C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484F7B05C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x00000484F7F04C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x00000484F7F04C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x00000484F7F04C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000484F7F16000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000484F7F16000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000484F7F16000",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000484F7F07000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000484F7F07000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000484F7F07000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484F7F15400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484F7F15400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484F7F15400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484F7B02C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484F7B02C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484F7B02C00",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_blue.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484F7F04000",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484F7F04000",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484F7F04000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484F7F04000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484F7F04000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484F7F04000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x00000484F7F13000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x00000484F7F13000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x00000484F7F13000",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000484F7B08C00",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000484F7B08C00",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000484F7B08C00",
+        "num_active": 8
+       }
+      ],
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_hit_ring.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484F7B08000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484F7B08000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484F7B08000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484F7B08000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484F7B08000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484F7B08000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.37,
+        "ptr": "0x00000484F7F0E800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.37,
+        "ptr": "0x00000484F7F0E800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.37,
+        "ptr": "0x00000484F7F0E800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484F7F1D800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484F7F1D800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484F7F1D800",
+        "num_active": 0
+       }
+      ],
+      "particles/ui_mouseactions/hero_ring.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000484F7592C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000484F7B0E000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000484F7B0BC00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000484F7592C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000484F7B0E000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000484F7B0BC00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000484F7592C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000484F7B0E000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000484F7B0BC00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.33,
+        "ptr": "0x00000484F7592C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.33,
+        "ptr": "0x00000484F7B0E000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.33,
+        "ptr": "0x00000484F7B0BC00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.33,
+        "ptr": "0x00000484F7592C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.33,
+        "ptr": "0x00000484F7B0E000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.33,
+        "ptr": "0x00000484F7B0BC00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.33,
+        "ptr": "0x00000484F7592C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.33,
+        "ptr": "0x00000484F7B0E000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.33,
+        "ptr": "0x00000484F7B0BC00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000484F7592C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000484F7B0E000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000484F7B0BC00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000484F7592C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000484F7B0E000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000484F7B0BC00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000484F7592C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000484F7B0E000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000484F7B0BC00",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_hit_sparks.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484F7F01000",
+        "num_active": 64
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484F7F01000",
+        "num_active": 64
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484F7F01000",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484F7F01000",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484F7F01000",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484F7F01000",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 0.37,
+        "ptr": "0x00000484F7F10000",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 0.37,
+        "ptr": "0x00000484F7F10000",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 0.37,
+        "ptr": "0x00000484F7F10000",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484F7F1F000",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484F7F1F000",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484F7F1F000",
+        "num_active": 64
+       }
+      ],
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_hit_burst.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484F7F00400",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484F7F00400",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484F7F00400",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484F7F00400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484F7F00400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484F7F00400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.37,
+        "ptr": "0x00000484F7F0F400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.37,
+        "ptr": "0x00000484F7F0F400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.37,
+        "ptr": "0x00000484F7F0F400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484F7F1E400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484F7F1E400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484F7F1E400",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000484F7F09400",
+        "num_active": 11
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000484F7F09400",
+        "num_active": 11
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000484F7F09400",
+        "num_active": 11
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484F7F17800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484F7F17800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484F7F17800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484F7F05800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484F7F05800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484F7F05800",
+        "num_active": 4
+       }
+      ],
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_hit_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484F7B08C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484F7B08C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484F7B08C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484F7B08C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484F7B08C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484F7B08C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.37,
+        "ptr": "0x00000484F7F0DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.37,
+        "ptr": "0x00000484F7F0DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.37,
+        "ptr": "0x00000484F7F0DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484F7F1CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484F7F1CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484F7F1CC00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484F7B04400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484F7B04400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484F7B04400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484F7B04400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484F7B04400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484F7B04400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x00000484F7F0B800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x00000484F7F0B800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x00000484F7F0B800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000484F7F19C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000484F7F19C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000484F7F19C00",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/autocasting_child.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.3,
+        "ptr": "0x00000484D3B86C00",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.3,
+        "ptr": "0x00000484D3B86C00",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.3,
+        "ptr": "0x00000484D3B86C00",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484D3B86C00",
+        "num_active": 21
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484D3B86C00",
+        "num_active": 21
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484D3B86C00",
+        "num_active": 21
+       },
+       {
+        "at": "s2",
+        "age": 1.75,
+        "ptr": "0x00000484D3B86C00",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 1.75,
+        "ptr": "0x00000484D3B86C00",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 1.75,
+        "ptr": "0x00000484D3B86C00",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 2.8,
+        "ptr": "0x00000484D3B86C00",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 2.8,
+        "ptr": "0x00000484D3B86C00",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 2.8,
+        "ptr": "0x00000484D3B86C00",
+        "num_active": 24
+       }
+      ],
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_streak.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484F7B02C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484F7B02C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484F7B02C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484F7B02C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484F7B02C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484F7B02C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x00000484F7F08800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x00000484F7F08800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x00000484F7F08800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000484F7F17800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000484F7F17800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000484F7F17800",
+        "num_active": 0
+       }
+      ],
+      "particles/ui_mouseactions/hero_ring_arrowshadow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000484D49A5C00",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000484F7B0EC00",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000484F7B0C800",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000484D49A5C00",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000484F7B0EC00",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000484F7B0C800",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000484D49A5C00",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000484F7B0EC00",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000484F7B0C800",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.33,
+        "ptr": "0x00000484D49A5C00",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.33,
+        "ptr": "0x00000484F7B0EC00",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.33,
+        "ptr": "0x00000484F7B0C800",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.33,
+        "ptr": "0x00000484D49A5C00",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.33,
+        "ptr": "0x00000484F7B0EC00",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.33,
+        "ptr": "0x00000484F7B0C800",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.33,
+        "ptr": "0x00000484D49A5C00",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.33,
+        "ptr": "0x00000484F7B0EC00",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.33,
+        "ptr": "0x00000484F7B0C800",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000484D49A5C00",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000484F7B0EC00",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000484F7B0C800",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000484D49A5C00",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000484F7B0EC00",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000484F7B0C800",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000484D49A5C00",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000484F7B0EC00",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000484F7B0C800",
+        "num_active": 72
+       }
+      ],
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_core.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484F7B05000",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484F7B05000",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484F7B05000",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484F7B05000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484F7B05000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484F7B05000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x00000484F7F06400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x00000484F7F06400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x00000484F7F06400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000484F7F1A800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000484F7F1A800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000484F7F1A800",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/autocasting_square.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.3,
+        "ptr": "0x00000484D3B88400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.3,
+        "ptr": "0x00000484D3B88400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.3,
+        "ptr": "0x00000484D3B88400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484D3B88400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484D3B88400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.9,
+        "ptr": "0x00000484D3B88400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.75,
+        "ptr": "0x00000484D3B88400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.75,
+        "ptr": "0x00000484D3B88400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.75,
+        "ptr": "0x00000484D3B88400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.8,
+        "ptr": "0x00000484D3B88400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.8,
+        "ptr": "0x00000484D3B88400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.8,
+        "ptr": "0x00000484D3B88400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_edge.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484F7B07400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484F7B07400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484F7B07400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484F7B07400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484F7B07400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484F7B07400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x00000484F7F0A000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x00000484F7F0A000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x00000484F7F0A000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000484F7F13C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000484F7F13C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000484F7F13C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_launch_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484F7F03400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484F7F03400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484F7F03400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484F7F03400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484F7F03400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484F7F03400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x00000484F7F12400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x00000484F7F12400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x00000484F7F12400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000484F7B08000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000484F7B08000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000484F7B08000",
+        "num_active": 0
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000484F7F0A000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000484F7F04C00",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000484F7F0A000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000484F7F04C00",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000484F7F0A000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000484F7F04C00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484F7F18400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484F7F13C00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484F7F18400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484F7F13C00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484F7F18400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484F7F13C00",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484F7F02800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484F7B05C00",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484F7F02800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484F7B05C00",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484F7F02800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484F7B05C00",
+        "num_active": 3
+       }
+      ],
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_hit.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484F7B09800",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484F7B09800",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484F7B09800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484F7B09800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484F7B09800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484F7B09800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.37,
+        "ptr": "0x00000484F7F0D000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.37,
+        "ptr": "0x00000484F7F0D000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.37,
+        "ptr": "0x00000484F7F0D000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484F7F1C000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484F7F1C000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484F7F1C000",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/damage_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000484F7F0AC00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000484F7F0AC00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000484F7F0AC00",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_trail.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484F7B06800",
+        "num_active": 22
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484F7B06800",
+        "num_active": 22
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484F7B06800",
+        "num_active": 22
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484F7B06800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484F7B06800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484F7B06800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x00000484F7F09400",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x00000484F7F09400",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 0.49,
+        "ptr": "0x00000484F7F09400",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000484F7F15400",
+        "num_active": 21
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000484F7F15400",
+        "num_active": 21
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000484F7F15400",
+        "num_active": 21
+       }
+      ],
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_essence_effect_spiral_glow.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000484F7B0A400",
+        "num_active": 50
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000484F7B0A400",
+        "num_active": 50
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000484F7B0A400",
+        "num_active": 50
+       }
+      ],
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_essence_effect.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000484F7B05000",
+        "num_active": 96
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000484F7B05000",
+        "num_active": 96
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000484F7B05000",
+        "num_active": 96
+       }
+      ],
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_essence_effect_spiral.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000484F7B0B000",
+        "num_active": 50
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000484F7B0B000",
+        "num_active": 50
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000484F7B0B000",
+        "num_active": 50
+       }
+      ],
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_matter_manasteal.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000484F7B07400",
+        "num_active": 48
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000484F7B07400",
+        "num_active": 48
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000484F7B07400",
+        "num_active": 48
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_175241.json"
+    }
+   },
+   "particles": [
+    "particles/generic_gameplay/damage_flash.vpcf",
+    "particles/generic_gameplay/generic_hit_blood.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+    "particles/msg_fx/msg_block.vpcf",
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/msg_fx/msg_spell.vpcf",
+    "particles/ui/hud/autocasting_child.vpcf",
+    "particles/ui/hud/autocasting_child_embers.vpcf",
+    "particles/ui/hud/autocasting_square.vpcf",
+    "particles/ui_mouseactions/hero_ring.vpcf",
+    "particles/ui_mouseactions/hero_ring_arrow.vpcf",
+    "particles/ui_mouseactions/hero_ring_arrowshadow.vpcf",
+    "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb.vpcf",
+    "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_blue.vpcf",
+    "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_core.vpcf",
+    "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_edge.vpcf",
+    "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_energy.vpcf",
+    "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_hit.vpcf",
+    "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_hit_burst.vpcf",
+    "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_hit_energy.vpcf",
+    "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_hit_glow.vpcf",
+    "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_hit_ring.vpcf",
+    "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_hit_sparks.vpcf",
+    "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_launch_flash.vpcf",
+    "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_launch_glow.vpcf",
+    "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_model.vpcf",
+    "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_ring.vpcf",
+    "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_streak.vpcf",
+    "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_trail.vpcf",
+    "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_trail_core.vpcf",
+    "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_trail_smoke.vpcf",
+    "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_essence_effect.vpcf",
+    "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_essence_effect_spiral.vpcf",
+    "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_essence_effect_spiral_glow.vpcf",
+    "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_matter_manasteal.vpcf"
+   ]
+  },
+  "both": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/generic_gameplay/damage_flash.vpcf",
+      "particles/generic_gameplay/generic_hit_blood.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+      "particles/msg_fx/msg_block.vpcf",
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/msg_fx/msg_spell.vpcf",
+      "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+      "particles/ui/hud/aghs_status_shard_start.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb.vpcf",
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_blue.vpcf",
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_core.vpcf",
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_edge.vpcf",
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_energy.vpcf",
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_hit.vpcf",
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_hit_burst.vpcf",
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_hit_energy.vpcf",
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_hit_glow.vpcf",
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_hit_ring.vpcf",
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_hit_sparks.vpcf",
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_launch_flash.vpcf",
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_launch_glow.vpcf",
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_model.vpcf",
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_ring.vpcf",
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_streak.vpcf",
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_trail.vpcf",
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_trail_core.vpcf",
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_trail_smoke.vpcf"
+     ],
+     "particle_count": 32,
+     "occurrences": {
+      "particles/ui/hud/aghs_status_shard_start.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.95,
+        "ptr": "0x00000484E36A2000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.95,
+        "ptr": "0x00000484E36A2000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.95,
+        "ptr": "0x00000484E36A2000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000484E36A2000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000484E36A2000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000484E36A2000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.18,
+        "ptr": "0x00000484E36A2000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.18,
+        "ptr": "0x00000484E36A2000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.18,
+        "ptr": "0x00000484E36A2000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.97,
+        "ptr": "0x00000484E36A2000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.97,
+        "ptr": "0x00000484E36A2000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.97,
+        "ptr": "0x00000484E36A2000",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.95,
+        "ptr": "0x00000484ECF00000",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.95,
+        "ptr": "0x00000484ECF00000",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.95,
+        "ptr": "0x00000484ECF00000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000484ECF00000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000484ECF00000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000484ECF00000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.18,
+        "ptr": "0x00000484ECF00000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.18,
+        "ptr": "0x00000484ECF00000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.18,
+        "ptr": "0x00000484ECF00000",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.97,
+        "ptr": "0x00000484ECF00000",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.97,
+        "ptr": "0x00000484ECF00000",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.97,
+        "ptr": "0x00000484ECF00000",
+        "num_active": 16
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.95,
+        "ptr": "0x00000484E36A0800",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.95,
+        "ptr": "0x00000484E36A0800",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.95,
+        "ptr": "0x00000484E36A0800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000484E36A0800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000484E36A0800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000484E36A0800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.18,
+        "ptr": "0x00000484E36A0800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.18,
+        "ptr": "0x00000484E36A0800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.18,
+        "ptr": "0x00000484E36A0800",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.97,
+        "ptr": "0x00000484E36A0800",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.97,
+        "ptr": "0x00000484E36A0800",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.97,
+        "ptr": "0x00000484E36A0800",
+        "num_active": 16
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_acquired.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.95,
+        "ptr": "0x00000484E36A2C00",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.95,
+        "ptr": "0x00000484E36A2C00",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.95,
+        "ptr": "0x00000484E36A2C00",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000484E36A2C00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000484E36A2C00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000484E36A2C00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 2.18,
+        "ptr": "0x00000484E36A2C00",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 2.18,
+        "ptr": "0x00000484E36A2C00",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 2.18,
+        "ptr": "0x00000484E36A2C00",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 2.97,
+        "ptr": "0x00000484E36A2C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.97,
+        "ptr": "0x00000484E36A2C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.97,
+        "ptr": "0x00000484E36A2C00",
+        "num_active": 2
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.95,
+        "ptr": "0x00000484E36A1400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.95,
+        "ptr": "0x00000484E36A1400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.95,
+        "ptr": "0x00000484E36A1400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000484E36A1400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000484E36A1400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.5,
+        "ptr": "0x00000484E36A1400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.18,
+        "ptr": "0x00000484E36A1400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.18,
+        "ptr": "0x00000484E36A1400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.18,
+        "ptr": "0x00000484E36A1400",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.97,
+        "ptr": "0x00000484E36A1400",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.97,
+        "ptr": "0x00000484E36A1400",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.97,
+        "ptr": "0x00000484E36A1400",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_model.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484E36D2000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484E36D2000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484E36D2000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.15,
+        "ptr": "0x00000484ECF0A800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484E36D2000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.15,
+        "ptr": "0x00000484ECF0A800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484E36D2000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.15,
+        "ptr": "0x00000484ECF0A800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484E36D2000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.95,
+        "ptr": "0x00000484ECF0A800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.95,
+        "ptr": "0x00000484ECF0A800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.95,
+        "ptr": "0x00000484ECF0A800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_energy.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484ECF02400",
+        "num_active": 21
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484ECF02400",
+        "num_active": 21
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484ECF02400",
+        "num_active": 21
+       },
+       {
+        "at": "s2",
+        "age": 0.15,
+        "ptr": "0x00000484ECF09000",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484ECF02400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.15,
+        "ptr": "0x00000484ECF09000",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484ECF02400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.15,
+        "ptr": "0x00000484ECF09000",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484ECF02400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.95,
+        "ptr": "0x00000484ECF09000",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.95,
+        "ptr": "0x00000484ECF09000",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.95,
+        "ptr": "0x00000484ECF09000",
+        "num_active": 4
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484ECF08400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484ECF08400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484ECF08400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x00000484F759E000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x00000484F759E000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x00000484F759E000",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_launch_glow.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484E36D1400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484E36D1400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484E36D1400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.15,
+        "ptr": "0x00000484E36D5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484E36D1400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.15,
+        "ptr": "0x00000484E36D5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484E36D1400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.15,
+        "ptr": "0x00000484E36D5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484E36D1400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.95,
+        "ptr": "0x00000484E36D5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.95,
+        "ptr": "0x00000484E36D5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.95,
+        "ptr": "0x00000484E36D5C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_trail_core.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484E36D8C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484E36D8C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484E36D8C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.15,
+        "ptr": "0x00000484ECF0D800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484E36D8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.15,
+        "ptr": "0x00000484ECF0D800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484E36D8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.15,
+        "ptr": "0x00000484ECF0D800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484E36D8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.95,
+        "ptr": "0x00000484ECF0D800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.95,
+        "ptr": "0x00000484ECF0D800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.95,
+        "ptr": "0x00000484ECF0D800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_trail_smoke.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484E36D7400",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484E36D7400",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484E36D7400",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.15,
+        "ptr": "0x00000484ECF0CC00",
+        "num_active": 15
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484E36D7400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.15,
+        "ptr": "0x00000484ECF0CC00",
+        "num_active": 15
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484E36D7400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.15,
+        "ptr": "0x00000484ECF0CC00",
+        "num_active": 15
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484E36D7400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.95,
+        "ptr": "0x00000484ECF0CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.95,
+        "ptr": "0x00000484ECF0CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.95,
+        "ptr": "0x00000484ECF0CC00",
+        "num_active": 0
+       }
+      ],
+      "particles/msg_fx/msg_spell.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484ECF06C00",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484ECF06C00",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484ECF06C00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x00000484D49A5C00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.11,
+        "ptr": "0x00000484ECF06C00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x00000484D49A5C00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.11,
+        "ptr": "0x00000484ECF06C00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x00000484D49A5C00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.11,
+        "ptr": "0x00000484ECF06C00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.81,
+        "ptr": "0x00000484D49A5C00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.81,
+        "ptr": "0x00000484D49A5C00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.81,
+        "ptr": "0x00000484D49A5C00",
+        "num_active": 4
+       }
+      ],
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_hit_energy.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484E36DEC00",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484E36DEC00",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484E36DEC00",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000484E36D5000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.11,
+        "ptr": "0x00000484E36DEC00",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000484E36D5000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.11,
+        "ptr": "0x00000484E36DEC00",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000484E36D5000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.11,
+        "ptr": "0x00000484E36DEC00",
+        "num_active": 13
+       },
+       {
+        "at": "s3",
+        "age": 0.78,
+        "ptr": "0x00000484E36D5000",
+        "num_active": 60
+       },
+       {
+        "at": "s3",
+        "age": 0.78,
+        "ptr": "0x00000484E36D5000",
+        "num_active": 60
+       },
+       {
+        "at": "s3",
+        "age": 0.78,
+        "ptr": "0x00000484E36D5000",
+        "num_active": 60
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484ECF09000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484ECF09000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484ECF09000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x00000484F759EC00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x00000484F759EC00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x00000484F759EC00",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_ring.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484E36D0800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484E36D0800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484E36D0800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.15,
+        "ptr": "0x00000484ECF0B400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484E36D0800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.15,
+        "ptr": "0x00000484ECF0B400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484E36D0800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.15,
+        "ptr": "0x00000484ECF0B400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484E36D0800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.95,
+        "ptr": "0x00000484ECF0B400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.95,
+        "ptr": "0x00000484ECF0B400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.95,
+        "ptr": "0x00000484ECF0B400",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484ECF07800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484ECF07800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484ECF07800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x00000484F759D400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x00000484F759D400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x00000484F759D400",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_blue.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484ECF03C00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484ECF03C00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484ECF03C00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 0.15,
+        "ptr": "0x00000484D49A2000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484ECF03C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.15,
+        "ptr": "0x00000484D49A2000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484ECF03C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.15,
+        "ptr": "0x00000484D49A2000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484ECF03C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.95,
+        "ptr": "0x00000484D49A2000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.95,
+        "ptr": "0x00000484D49A2000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.95,
+        "ptr": "0x00000484D49A2000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_hit_ring.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484E36DC800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484E36DC800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484E36DC800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000484E36D2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.11,
+        "ptr": "0x00000484E36DC800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000484E36D2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.11,
+        "ptr": "0x00000484E36DC800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000484E36D2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.11,
+        "ptr": "0x00000484E36DC800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.78,
+        "ptr": "0x00000484E36D2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.78,
+        "ptr": "0x00000484E36D2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.78,
+        "ptr": "0x00000484E36D2C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_hit_sparks.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484E36DE000",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484E36DE000",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484E36DE000",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000484E36D4400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.11,
+        "ptr": "0x00000484E36DE000",
+        "num_active": 17
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000484E36D4400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.11,
+        "ptr": "0x00000484E36DE000",
+        "num_active": 17
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000484E36D4400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.11,
+        "ptr": "0x00000484E36DE000",
+        "num_active": 17
+       },
+       {
+        "at": "s3",
+        "age": 0.78,
+        "ptr": "0x00000484E36D4400",
+        "num_active": 60
+       },
+       {
+        "at": "s3",
+        "age": 0.78,
+        "ptr": "0x00000484E36D4400",
+        "num_active": 60
+       },
+       {
+        "at": "s3",
+        "age": 0.78,
+        "ptr": "0x00000484E36D4400",
+        "num_active": 60
+       }
+      ],
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_hit_burst.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484E36DD400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484E36DD400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484E36DD400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000484E36D3800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.11,
+        "ptr": "0x00000484E36DD400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000484E36D3800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.11,
+        "ptr": "0x00000484E36DD400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000484E36D3800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.11,
+        "ptr": "0x00000484E36DD400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.78,
+        "ptr": "0x00000484E36D3800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.78,
+        "ptr": "0x00000484E36D3800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.78,
+        "ptr": "0x00000484E36D3800",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484ECF09C00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484ECF09C00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484ECF09C00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x00000484F759B000",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x00000484F759B000",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x00000484F759B000",
+        "num_active": 9
+       }
+      ],
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_hit_glow.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484E36D6800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484E36D6800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484E36D6800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000484ECF0F000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.11,
+        "ptr": "0x00000484E36D6800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000484ECF0F000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.11,
+        "ptr": "0x00000484E36D6800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000484ECF0F000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.11,
+        "ptr": "0x00000484E36D6800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.78,
+        "ptr": "0x00000484ECF0F000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.78,
+        "ptr": "0x00000484ECF0F000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.78,
+        "ptr": "0x00000484ECF0F000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484ECF00C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484ECF00C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484ECF00C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.15,
+        "ptr": "0x00000484ECF07800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484ECF00C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.15,
+        "ptr": "0x00000484ECF07800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484ECF00C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.15,
+        "ptr": "0x00000484ECF07800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484ECF00C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.95,
+        "ptr": "0x00000484ECF07800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.95,
+        "ptr": "0x00000484ECF07800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.95,
+        "ptr": "0x00000484ECF07800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_streak.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484E36D9800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484E36D9800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484E36D9800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.15,
+        "ptr": "0x00000484ECF06000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484E36D9800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.15,
+        "ptr": "0x00000484ECF06000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484E36D9800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.15,
+        "ptr": "0x00000484ECF06000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484E36D9800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.95,
+        "ptr": "0x00000484ECF06000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.95,
+        "ptr": "0x00000484ECF06000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.95,
+        "ptr": "0x00000484ECF06000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_core.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484ECF01800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484ECF01800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484ECF01800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.15,
+        "ptr": "0x00000484ECF09C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484ECF01800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.15,
+        "ptr": "0x00000484ECF09C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484ECF01800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.15,
+        "ptr": "0x00000484ECF09C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484ECF01800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.95,
+        "ptr": "0x00000484ECF09C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.95,
+        "ptr": "0x00000484ECF09C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.95,
+        "ptr": "0x00000484ECF09C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_edge.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484E36DBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484E36DBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484E36DBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.15,
+        "ptr": "0x00000484ECF0C000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484E36DBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.15,
+        "ptr": "0x00000484ECF0C000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484E36DBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.15,
+        "ptr": "0x00000484ECF0C000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484E36DBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.95,
+        "ptr": "0x00000484ECF0C000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.95,
+        "ptr": "0x00000484ECF0C000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.95,
+        "ptr": "0x00000484ECF0C000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_launch_flash.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484ECF03000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484ECF03000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484ECF03000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.15,
+        "ptr": "0x00000484D49A0800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484ECF03000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.15,
+        "ptr": "0x00000484D49A0800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484ECF03000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.15,
+        "ptr": "0x00000484D49A0800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484ECF03000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.95,
+        "ptr": "0x00000484D49A0800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.95,
+        "ptr": "0x00000484D49A0800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.95,
+        "ptr": "0x00000484D49A0800",
+        "num_active": 0
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484ECF0A800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484ECF06000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484ECF0A800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484ECF06000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484ECF0A800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484ECF06000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x00000484F759A400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x00000484D49A1400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x00000484F759A400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x00000484D49A1400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x00000484F759A400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x00000484D49A1400",
+        "num_active": 3
+       }
+      ],
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_hit.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484E36DA400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484E36DA400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000484E36DA400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.11,
+        "ptr": "0x00000484E36DA400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.11,
+        "ptr": "0x00000484E36DA400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.11,
+        "ptr": "0x00000484E36DA400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.78,
+        "ptr": "0x00000484ECF0E400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.78,
+        "ptr": "0x00000484ECF0E400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.78,
+        "ptr": "0x00000484ECF0E400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_trail.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484E36D8000",
+        "num_active": 15
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484E36D8000",
+        "num_active": 15
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484E36D8000",
+        "num_active": 15
+       },
+       {
+        "at": "s2",
+        "age": 0.15,
+        "ptr": "0x00000484ECF08400",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484E36D8000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.15,
+        "ptr": "0x00000484ECF08400",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484E36D8000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.15,
+        "ptr": "0x00000484ECF08400",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484E36D8000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.95,
+        "ptr": "0x00000484ECF08400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.95,
+        "ptr": "0x00000484ECF08400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.95,
+        "ptr": "0x00000484ECF08400",
+        "num_active": 0
+       }
+      ],
+      "particles/msg_fx/msg_block.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x00000484D49A2C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x00000484D49A2C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x00000484D49A2C00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.81,
+        "ptr": "0x00000484D49A2C00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.81,
+        "ptr": "0x00000484D49A2C00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.81,
+        "ptr": "0x00000484D49A2C00",
+        "num_active": 5
+       }
+      ],
+      "particles/generic_gameplay/damage_flash.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x00000484F7592C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x00000484F7592C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x00000484F7592C00",
+        "num_active": 1
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_175241.json"
+    }
+   },
+   "particles": [
+    "particles/generic_gameplay/damage_flash.vpcf",
+    "particles/generic_gameplay/generic_hit_blood.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+    "particles/msg_fx/msg_block.vpcf",
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/msg_fx/msg_spell.vpcf",
+    "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+    "particles/ui/hud/aghs_status_shard_start.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+    "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb.vpcf",
+    "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_blue.vpcf",
+    "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_core.vpcf",
+    "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_edge.vpcf",
+    "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_energy.vpcf",
+    "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_hit.vpcf",
+    "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_hit_burst.vpcf",
+    "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_hit_energy.vpcf",
+    "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_hit_glow.vpcf",
+    "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_hit_ring.vpcf",
+    "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_hit_sparks.vpcf",
+    "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_launch_flash.vpcf",
+    "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_launch_glow.vpcf",
+    "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_model.vpcf",
+    "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_ring.vpcf",
+    "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_streak.vpcf",
+    "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_trail.vpcf",
+    "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_trail_core.vpcf",
+    "particles/units/heroes/hero_obsidian_destroyer/obsidian_destroyer_arcane_orb_trail_smoke.vpcf"
+   ]
+  }
+ }
+}

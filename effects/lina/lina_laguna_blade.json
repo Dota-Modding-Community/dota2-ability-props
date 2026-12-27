@@ -1,0 +1,2988 @@
+{
+ "hero": "npc_dota_hero_lina",
+ "ability": "lina_laguna_blade",
+ "generated_at": "2026-12-27T17:37:42",
+ "source_probes": [
+  "logs\\probe_20261227_173702.json"
+ ],
+ "particle_count": 25,
+ "particles": [
+  "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+  "particles/status_fx/status_effect_burn.vpcf",
+  "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+  "particles/ui/hud/aghs_status_shard_start.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+  "particles/units/heroes/hero_jakiro/jakiro_liquid_fire_debuff.vpcf",
+  "particles/units/heroes/hero_jakiro/jakiro_liquid_fire_debuff_c.vpcf",
+  "particles/units/heroes/hero_lina/lina_spell_laguna_blade.vpcf",
+  "particles/units/heroes/hero_lina/lina_spell_laguna_blade_core.vpcf",
+  "particles/units/heroes/hero_lina/lina_spell_laguna_blade_core_b.vpcf",
+  "particles/units/heroes/hero_lina/lina_spell_laguna_blade_core_c.vpcf",
+  "particles/units/heroes/hero_lina/lina_spell_laguna_blade_core_light.vpcf",
+  "particles/units/heroes/hero_lina/lina_spell_laguna_blade_endpoint.vpcf",
+  "particles/units/heroes/hero_lina/lina_spell_laguna_blade_endpoint_b.vpcf",
+  "particles/units/heroes/hero_lina/lina_spell_laguna_blade_flameouts.vpcf",
+  "particles/units/heroes/hero_lina/lina_spell_laguna_blade_impact_fire.vpcf",
+  "particles/units/heroes/hero_lina/lina_spell_laguna_blade_impact_sparks.vpcf",
+  "particles/units/heroes/hero_lina/lina_spell_laguna_blade_smoke.vpcf",
+  "particles/units/heroes/hero_lina/lina_spell_laguna_blade_startpoint.vpcf",
+  "particles/units/heroes/hero_lina/lina_spell_laguna_blade_swoop.vpcf",
+  "particles/units/heroes/hero_lina/lina_supercharge_buff.vpcf",
+  "particles/units/heroes/hero_lina/lina_supercharge_buff_ember.vpcf",
+  "particles/units/heroes/hero_lina/lina_supercharge_buff_stretch.vpcf"
+ ],
+ "modes": {
+  "base": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/status_fx/status_effect_burn.vpcf",
+      "particles/units/heroes/hero_jakiro/jakiro_liquid_fire_debuff.vpcf",
+      "particles/units/heroes/hero_jakiro/jakiro_liquid_fire_debuff_c.vpcf",
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade.vpcf",
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade_core.vpcf",
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade_core_b.vpcf",
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade_core_c.vpcf",
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade_core_light.vpcf",
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade_endpoint.vpcf",
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade_endpoint_b.vpcf",
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade_flameouts.vpcf",
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade_impact_fire.vpcf",
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade_impact_sparks.vpcf",
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade_smoke.vpcf",
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade_startpoint.vpcf",
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade_swoop.vpcf"
+     ],
+     "particle_count": 17,
+     "occurrences": {
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade_startpoint.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329AB8A5800",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329AB8A5800",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329AB8A5800",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329AB8A5800",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329AB8A5800",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329AB8A5800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.24,
+        "ptr": "0x00000329AB8A5800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.24,
+        "ptr": "0x00000329AB8A5800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.24,
+        "ptr": "0x00000329AB8A5800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AB8A5800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AB8A5800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AB8A5800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x000003299108AC00",
+        "num_active": 99
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x000003299108AC00",
+        "num_active": 99
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x000003299108AC00",
+        "num_active": 99
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x000003299108AC00",
+        "num_active": 86
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x000003299108AC00",
+        "num_active": 86
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x000003299108AC00",
+        "num_active": 86
+       },
+       {
+        "at": "s2",
+        "age": 1.24,
+        "ptr": "0x000003299108AC00",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 1.24,
+        "ptr": "0x000003299108AC00",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 1.24,
+        "ptr": "0x000003299108AC00",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x000003299108AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x000003299108AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x000003299108AC00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade_swoop.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329AB8AB800",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329AB8AB800",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329AB8AB800",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329AB8AB800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329AB8AB800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329AB8AB800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.24,
+        "ptr": "0x00000329AB8AB800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.24,
+        "ptr": "0x00000329AB8AB800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.24,
+        "ptr": "0x00000329AB8AB800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AB8AB800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AB8AB800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AB8AB800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade_smoke.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x000003299108D000",
+        "num_active": 50
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x000003299108D000",
+        "num_active": 50
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x000003299108D000",
+        "num_active": 50
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x000003299108D000",
+        "num_active": 98
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x000003299108D000",
+        "num_active": 98
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x000003299108D000",
+        "num_active": 98
+       },
+       {
+        "at": "s2",
+        "age": 1.24,
+        "ptr": "0x000003299108D000",
+        "num_active": 78
+       },
+       {
+        "at": "s2",
+        "age": 1.24,
+        "ptr": "0x000003299108D000",
+        "num_active": 78
+       },
+       {
+        "at": "s2",
+        "age": 1.24,
+        "ptr": "0x000003299108D000",
+        "num_active": 78
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x000003299108D000",
+        "num_active": 47
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x000003299108D000",
+        "num_active": 47
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x000003299108D000",
+        "num_active": 47
+       }
+      ],
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade_core_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329AB8A4C00",
+        "num_active": 25
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329AB8A4C00",
+        "num_active": 25
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329AB8A4C00",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329AB8A4C00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329AB8A4C00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329AB8A4C00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.24,
+        "ptr": "0x00000329AB8A4C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.24,
+        "ptr": "0x00000329AB8A4C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.24,
+        "ptr": "0x00000329AB8A4C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AB8A4C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AB8A4C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AB8A4C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade_impact_fire.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329AB8AA000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329AB8AA000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329AB8AA000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329AB8AA000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329AB8AA000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329AB8AA000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.24,
+        "ptr": "0x00000329AB8AA000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.24,
+        "ptr": "0x00000329AB8AA000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.24,
+        "ptr": "0x00000329AB8AA000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AB8AA000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AB8AA000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AB8AA000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade_flameouts.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x0000032991081000",
+        "num_active": 15
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x0000032991081000",
+        "num_active": 15
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x0000032991081000",
+        "num_active": 15
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x0000032991081000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x0000032991081000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x0000032991081000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.24,
+        "ptr": "0x0000032991081000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.24,
+        "ptr": "0x0000032991081000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.24,
+        "ptr": "0x0000032991081000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x0000032991081000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x0000032991081000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x0000032991081000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade_impact_sparks.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329AB8AAC00",
+        "num_active": 212
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329AB8AAC00",
+        "num_active": 212
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329AB8AAC00",
+        "num_active": 212
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329AB8AAC00",
+        "num_active": 201
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329AB8AAC00",
+        "num_active": 201
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329AB8AAC00",
+        "num_active": 201
+       },
+       {
+        "at": "s2",
+        "age": 1.24,
+        "ptr": "0x00000329AB8AAC00",
+        "num_active": 22
+       },
+       {
+        "at": "s2",
+        "age": 1.24,
+        "ptr": "0x00000329AB8AAC00",
+        "num_active": 22
+       },
+       {
+        "at": "s2",
+        "age": 1.24,
+        "ptr": "0x00000329AB8AAC00",
+        "num_active": 22
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AB8AAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AB8AAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AB8AAC00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade_endpoint.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329AB8A9400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329AB8A9400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329AB8A9400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329AB8A9400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329AB8A9400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329AB8A9400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.24,
+        "ptr": "0x00000329AB8A9400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.24,
+        "ptr": "0x00000329AB8A9400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.24,
+        "ptr": "0x00000329AB8A9400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AB8A9400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AB8A9400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AB8A9400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade_endpoint_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329AB8A6400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329AB8A6400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329AB8A6400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329AB8A6400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329AB8A6400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329AB8A6400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.24,
+        "ptr": "0x00000329AB8A6400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.24,
+        "ptr": "0x00000329AB8A6400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.24,
+        "ptr": "0x00000329AB8A6400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AB8A6400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AB8A6400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AB8A6400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade_core.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x0000032991088800",
+        "num_active": 25
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x0000032991088800",
+        "num_active": 25
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x0000032991088800",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x0000032991088800",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x0000032991088800",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x0000032991088800",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.24,
+        "ptr": "0x0000032991088800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.24,
+        "ptr": "0x0000032991088800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.24,
+        "ptr": "0x0000032991088800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x0000032991088800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x0000032991088800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x0000032991088800",
+        "num_active": 0
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.12,
+        "ptr": "0x000003299108A000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.12,
+        "ptr": "0x000003299108C400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.12,
+        "ptr": "0x000003299108A000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.12,
+        "ptr": "0x000003299108C400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.12,
+        "ptr": "0x000003299108A000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.12,
+        "ptr": "0x000003299108C400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329AB8A7C00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329AB8A7C00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329AB8A7C00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x000003299104EC00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x000003299104D400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x000003299104EC00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x000003299104D400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x000003299104EC00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x000003299104D400",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade_core_c.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329AB8A4000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329AB8AC400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x0000032991087C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329AB8A4000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329AB8AC400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x0000032991087C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329AB8A4000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329AB8AC400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x0000032991087C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329AB8A4000",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329AB8AC400",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x0000032991087C00",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329AB8A4000",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329AB8AC400",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x0000032991087C00",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329AB8A4000",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329AB8AC400",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x0000032991087C00",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.24,
+        "ptr": "0x00000329AB8A4000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.24,
+        "ptr": "0x00000329AB8AC400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.24,
+        "ptr": "0x0000032991087C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.24,
+        "ptr": "0x00000329AB8A4000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.24,
+        "ptr": "0x00000329AB8AC400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.24,
+        "ptr": "0x0000032991087C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.24,
+        "ptr": "0x00000329AB8A4000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.24,
+        "ptr": "0x00000329AB8AC400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.24,
+        "ptr": "0x0000032991087C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AB8A4000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AB8AC400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x0000032991087C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AB8A4000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AB8AC400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x0000032991087C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AB8A4000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AB8AC400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x0000032991087C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade_core_light.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329AB8A7000",
+        "num_active": 25
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329AB8A7000",
+        "num_active": 25
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329AB8A7000",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329AB8A7000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329AB8A7000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329AB8A7000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.24,
+        "ptr": "0x00000329AB8A7000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.24,
+        "ptr": "0x00000329AB8A7000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.24,
+        "ptr": "0x00000329AB8A7000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AB8A7000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AB8A7000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329AB8A7000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_jakiro/jakiro_liquid_fire_debuff.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329AB8A8800",
+        "num_active": 34
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329AB8A8800",
+        "num_active": 34
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329AB8A8800",
+        "num_active": 34
+       },
+       {
+        "at": "s2",
+        "age": 0.97,
+        "ptr": "0x00000329AB8A8800",
+        "num_active": 65
+       },
+       {
+        "at": "s2",
+        "age": 0.97,
+        "ptr": "0x00000329AB8A8800",
+        "num_active": 65
+       },
+       {
+        "at": "s2",
+        "age": 0.97,
+        "ptr": "0x00000329AB8A8800",
+        "num_active": 65
+       },
+       {
+        "at": "s3",
+        "age": 1.72,
+        "ptr": "0x00000329AB8A8800",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 1.72,
+        "ptr": "0x00000329AB8A8800",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 1.72,
+        "ptr": "0x00000329AB8A8800",
+        "num_active": 64
+       }
+      ],
+      "particles/units/heroes/hero_jakiro/jakiro_liquid_fire_debuff_c.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x000003299104BC00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x000003299104BC00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x000003299104BC00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 0.97,
+        "ptr": "0x000003299104BC00",
+        "num_active": 15
+       },
+       {
+        "at": "s2",
+        "age": 0.97,
+        "ptr": "0x000003299104BC00",
+        "num_active": 15
+       },
+       {
+        "at": "s2",
+        "age": 0.97,
+        "ptr": "0x000003299104BC00",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 1.72,
+        "ptr": "0x000003299104BC00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 1.72,
+        "ptr": "0x000003299104BC00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 1.72,
+        "ptr": "0x000003299104BC00",
+        "num_active": 16
+       }
+      ],
+      "particles/status_fx/status_effect_burn.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x000003299104C800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x000003299104C800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x000003299104C800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.97,
+        "ptr": "0x000003299104C800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.97,
+        "ptr": "0x000003299104C800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.97,
+        "ptr": "0x000003299104C800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.72,
+        "ptr": "0x000003299104C800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.72,
+        "ptr": "0x000003299104C800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.72,
+        "ptr": "0x000003299104C800",
+        "num_active": 1
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_173702.json"
+    }
+   },
+   "particles": [
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/status_fx/status_effect_burn.vpcf",
+    "particles/units/heroes/hero_jakiro/jakiro_liquid_fire_debuff.vpcf",
+    "particles/units/heroes/hero_jakiro/jakiro_liquid_fire_debuff_c.vpcf",
+    "particles/units/heroes/hero_lina/lina_spell_laguna_blade.vpcf",
+    "particles/units/heroes/hero_lina/lina_spell_laguna_blade_core.vpcf",
+    "particles/units/heroes/hero_lina/lina_spell_laguna_blade_core_b.vpcf",
+    "particles/units/heroes/hero_lina/lina_spell_laguna_blade_core_c.vpcf",
+    "particles/units/heroes/hero_lina/lina_spell_laguna_blade_core_light.vpcf",
+    "particles/units/heroes/hero_lina/lina_spell_laguna_blade_endpoint.vpcf",
+    "particles/units/heroes/hero_lina/lina_spell_laguna_blade_endpoint_b.vpcf",
+    "particles/units/heroes/hero_lina/lina_spell_laguna_blade_flameouts.vpcf",
+    "particles/units/heroes/hero_lina/lina_spell_laguna_blade_impact_fire.vpcf",
+    "particles/units/heroes/hero_lina/lina_spell_laguna_blade_impact_sparks.vpcf",
+    "particles/units/heroes/hero_lina/lina_spell_laguna_blade_smoke.vpcf",
+    "particles/units/heroes/hero_lina/lina_spell_laguna_blade_startpoint.vpcf",
+    "particles/units/heroes/hero_lina/lina_spell_laguna_blade_swoop.vpcf"
+   ]
+  },
+  "both": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/status_fx/status_effect_burn.vpcf",
+      "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+      "particles/ui/hud/aghs_status_shard_start.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+      "particles/units/heroes/hero_jakiro/jakiro_liquid_fire_debuff.vpcf",
+      "particles/units/heroes/hero_jakiro/jakiro_liquid_fire_debuff_c.vpcf",
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade.vpcf",
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade_core.vpcf",
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade_core_b.vpcf",
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade_core_c.vpcf",
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade_core_light.vpcf",
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade_endpoint.vpcf",
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade_endpoint_b.vpcf",
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade_flameouts.vpcf",
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade_impact_fire.vpcf",
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade_impact_sparks.vpcf",
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade_smoke.vpcf",
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade_startpoint.vpcf",
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade_swoop.vpcf",
+      "particles/units/heroes/hero_lina/lina_supercharge_buff.vpcf",
+      "particles/units/heroes/hero_lina/lina_supercharge_buff_ember.vpcf",
+      "particles/units/heroes/hero_lina/lina_supercharge_buff_stretch.vpcf"
+     ],
+     "particle_count": 25,
+     "occurrences": {
+      "particles/ui/hud/aghs_status_shard_start.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.98,
+        "ptr": "0x00000328EF24CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.98,
+        "ptr": "0x00000328EF24CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.98,
+        "ptr": "0x00000328EF24CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.46,
+        "ptr": "0x00000328EF24CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.46,
+        "ptr": "0x00000328EF24CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.46,
+        "ptr": "0x00000328EF24CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.1,
+        "ptr": "0x00000328EF24CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.1,
+        "ptr": "0x00000328EF24CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.1,
+        "ptr": "0x00000328EF24CC00",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.98,
+        "ptr": "0x00000328EF24B400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.98,
+        "ptr": "0x00000328EF24B400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.98,
+        "ptr": "0x00000328EF24B400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.46,
+        "ptr": "0x00000328EF24B400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.46,
+        "ptr": "0x00000328EF24B400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.46,
+        "ptr": "0x00000328EF24B400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.1,
+        "ptr": "0x00000328EF24B400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.1,
+        "ptr": "0x00000328EF24B400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.1,
+        "ptr": "0x00000328EF24B400",
+        "num_active": 16
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.98,
+        "ptr": "0x0000032991046800",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.98,
+        "ptr": "0x0000032991046800",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.98,
+        "ptr": "0x0000032991046800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.46,
+        "ptr": "0x0000032991046800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.46,
+        "ptr": "0x0000032991046800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.46,
+        "ptr": "0x0000032991046800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.1,
+        "ptr": "0x0000032991046800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.1,
+        "ptr": "0x0000032991046800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.1,
+        "ptr": "0x0000032991046800",
+        "num_active": 16
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_acquired.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.98,
+        "ptr": "0x00000328EF24D800",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.98,
+        "ptr": "0x00000328EF24D800",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.98,
+        "ptr": "0x00000328EF24D800",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 1.46,
+        "ptr": "0x00000328EF24D800",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.46,
+        "ptr": "0x00000328EF24D800",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.46,
+        "ptr": "0x00000328EF24D800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 2.1,
+        "ptr": "0x00000328EF24D800",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 2.1,
+        "ptr": "0x00000328EF24D800",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 2.1,
+        "ptr": "0x00000328EF24D800",
+        "num_active": 6
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.98,
+        "ptr": "0x00000328EF24C000",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.98,
+        "ptr": "0x00000328EF24C000",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.98,
+        "ptr": "0x00000328EF24C000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.46,
+        "ptr": "0x00000328EF24C000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.46,
+        "ptr": "0x00000328EF24C000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.46,
+        "ptr": "0x00000328EF24C000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.1,
+        "ptr": "0x00000328EF24C000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.1,
+        "ptr": "0x00000328EF24C000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.1,
+        "ptr": "0x00000328EF24C000",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_jakiro/jakiro_liquid_fire_debuff.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.17,
+        "ptr": "0x000003299EF43400",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.17,
+        "ptr": "0x000003299EF43400",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.17,
+        "ptr": "0x000003299EF43400",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": 0.8,
+        "ptr": "0x000003299EF43400",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 0.8,
+        "ptr": "0x000003299EF43400",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 0.8,
+        "ptr": "0x000003299EF43400",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 1.72,
+        "ptr": "0x000003299EF43400",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 1.72,
+        "ptr": "0x000003299EF43400",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 1.72,
+        "ptr": "0x000003299EF43400",
+        "num_active": 64
+       }
+      ],
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade_startpoint.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x000003299EF41000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x000003299EF41000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x000003299EF41000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x000003299EF41000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x000003299EF41000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x000003299EF41000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x000003299EF41000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x000003299EF41000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x000003299EF41000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x000003299108F400",
+        "num_active": 99
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x000003299108F400",
+        "num_active": 99
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x000003299108F400",
+        "num_active": 99
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x000003299108F400",
+        "num_active": 28
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x000003299108F400",
+        "num_active": 28
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x000003299108F400",
+        "num_active": 28
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x000003299108F400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x000003299108F400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x000003299108F400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade_swoop.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329910B4000",
+        "num_active": 60
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329910B4000",
+        "num_active": 60
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329910B4000",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x00000329910B4000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x00000329910B4000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x00000329910B4000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329910B4000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329910B4000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329910B4000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_lina/lina_supercharge_buff_ember.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x000003299104C800",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x000003299104C800",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x000003299104C800",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x000003299104C800",
+        "num_active": 11
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x000003299104C800",
+        "num_active": 11
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x000003299104C800",
+        "num_active": 11
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x000003299104C800",
+        "num_active": 11
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x000003299104C800",
+        "num_active": 11
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x000003299104C800",
+        "num_active": 11
+       }
+      ],
+      "particles/units/heroes/hero_jakiro/jakiro_liquid_fire_debuff_c.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.17,
+        "ptr": "0x000003299EF44000",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.17,
+        "ptr": "0x000003299EF44000",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.17,
+        "ptr": "0x000003299EF44000",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 0.8,
+        "ptr": "0x000003299EF44000",
+        "num_active": 14
+       },
+       {
+        "at": "s2",
+        "age": 0.8,
+        "ptr": "0x000003299EF44000",
+        "num_active": 14
+       },
+       {
+        "at": "s2",
+        "age": 0.8,
+        "ptr": "0x000003299EF44000",
+        "num_active": 14
+       },
+       {
+        "at": "s3",
+        "age": 1.72,
+        "ptr": "0x000003299EF44000",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 1.72,
+        "ptr": "0x000003299EF44000",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 1.72,
+        "ptr": "0x000003299EF44000",
+        "num_active": 15
+       }
+      ],
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade_smoke.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x000003299108C400",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x000003299108C400",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x000003299108C400",
+        "num_active": 100
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x000003299108C400",
+        "num_active": 77
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x000003299108C400",
+        "num_active": 77
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x000003299108C400",
+        "num_active": 77
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x000003299108C400",
+        "num_active": 37
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x000003299108C400",
+        "num_active": 37
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x000003299108C400",
+        "num_active": 37
+       }
+      ],
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade_core_b.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329910B9400",
+        "num_active": 14
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329910B9400",
+        "num_active": 14
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329910B9400",
+        "num_active": 14
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x00000329910B9400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x00000329910B9400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x00000329910B9400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329910B9400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329910B9400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329910B9400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade_impact_fire.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329910B8800",
+        "num_active": 87
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329910B8800",
+        "num_active": 87
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329910B8800",
+        "num_active": 87
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x00000329910B8800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x00000329910B8800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x00000329910B8800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329910B8800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329910B8800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329910B8800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade_flameouts.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x000003299108A000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x000003299108A000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x000003299108A000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x000003299108A000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x000003299108A000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x000003299108A000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x000003299108A000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x000003299108A000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x000003299108A000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade_impact_sparks.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329910B4C00",
+        "num_active": 283
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329910B4C00",
+        "num_active": 283
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329910B4C00",
+        "num_active": 283
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x00000329910B4C00",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x00000329910B4C00",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x00000329910B4C00",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329910B4C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329910B4C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329910B4C00",
+        "num_active": 0
+       }
+      ],
+      "particles/status_fx/status_effect_burn.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.17,
+        "ptr": "0x000003299EF44C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.17,
+        "ptr": "0x000003299EF44C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.17,
+        "ptr": "0x000003299EF44C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.8,
+        "ptr": "0x000003299EF44C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.8,
+        "ptr": "0x000003299EF44C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.8,
+        "ptr": "0x000003299EF44C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.72,
+        "ptr": "0x000003299EF44C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.72,
+        "ptr": "0x000003299EF44C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.72,
+        "ptr": "0x000003299EF44C00",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_lina/lina_supercharge_buff.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x0000032991048000",
+        "num_active": 17
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x0000032991048000",
+        "num_active": 17
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x0000032991048000",
+        "num_active": 17
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x0000032991048000",
+        "num_active": 26
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x0000032991048000",
+        "num_active": 26
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x0000032991048000",
+        "num_active": 26
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x0000032991048000",
+        "num_active": 28
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x0000032991048000",
+        "num_active": 28
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x0000032991048000",
+        "num_active": 28
+       }
+      ],
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade_endpoint.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x000003299758C800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x000003299758C800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x000003299758C800",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x000003299758C800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x000003299758C800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x000003299758C800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x000003299758C800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x000003299758C800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x000003299758C800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade_endpoint_b.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x000003299EF40400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x000003299EF40400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x000003299EF40400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x000003299EF40400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x000003299EF40400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x000003299EF40400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x000003299EF40400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x000003299EF40400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x000003299EF40400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_lina/lina_supercharge_buff_stretch.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x0000032991081C00",
+        "num_active": 49
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x0000032991081C00",
+        "num_active": 49
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x0000032991081C00",
+        "num_active": 49
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x0000032991081C00",
+        "num_active": 50
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x0000032991081C00",
+        "num_active": 50
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x0000032991081C00",
+        "num_active": 50
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x0000032991081C00",
+        "num_active": 50
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x0000032991081C00",
+        "num_active": 50
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x0000032991081C00",
+        "num_active": 50
+       }
+      ],
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade_core.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x0000032991087C00",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x0000032991087C00",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x0000032991087C00",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x0000032991087C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x0000032991087C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x0000032991087C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x0000032991087C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x0000032991087C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x0000032991087C00",
+        "num_active": 0
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.17,
+        "ptr": "0x000003299EF42800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.17,
+        "ptr": "0x000003299EF42800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.17,
+        "ptr": "0x000003299EF42800",
+        "num_active": 3
+       }
+      ],
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade_core_c.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x000003299108AC00",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x000003299108D000",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x000003299108DC00",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x000003299108AC00",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x000003299108D000",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x000003299108DC00",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x000003299108AC00",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x000003299108D000",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x000003299108DC00",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x000003299108AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x000003299108D000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x000003299108DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x000003299108AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x000003299108D000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x000003299108DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x000003299108AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x000003299108D000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x000003299108DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x000003299108AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x000003299108D000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x000003299108DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x000003299108AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x000003299108D000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x000003299108DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x000003299108AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x000003299108D000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x000003299108DC00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_lina/lina_spell_laguna_blade_core_light.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x000003299EF41C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x000003299EF41C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x000003299EF41C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x000003299EF41C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x000003299EF41C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.07,
+        "ptr": "0x000003299EF41C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x000003299EF41C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x000003299EF41C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x000003299EF41C00",
+        "num_active": 0
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_173702.json"
+    }
+   },
+   "particles": [
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/status_fx/status_effect_burn.vpcf",
+    "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+    "particles/ui/hud/aghs_status_shard_start.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+    "particles/units/heroes/hero_jakiro/jakiro_liquid_fire_debuff.vpcf",
+    "particles/units/heroes/hero_jakiro/jakiro_liquid_fire_debuff_c.vpcf",
+    "particles/units/heroes/hero_lina/lina_spell_laguna_blade.vpcf",
+    "particles/units/heroes/hero_lina/lina_spell_laguna_blade_core.vpcf",
+    "particles/units/heroes/hero_lina/lina_spell_laguna_blade_core_b.vpcf",
+    "particles/units/heroes/hero_lina/lina_spell_laguna_blade_core_c.vpcf",
+    "particles/units/heroes/hero_lina/lina_spell_laguna_blade_core_light.vpcf",
+    "particles/units/heroes/hero_lina/lina_spell_laguna_blade_endpoint.vpcf",
+    "particles/units/heroes/hero_lina/lina_spell_laguna_blade_endpoint_b.vpcf",
+    "particles/units/heroes/hero_lina/lina_spell_laguna_blade_flameouts.vpcf",
+    "particles/units/heroes/hero_lina/lina_spell_laguna_blade_impact_fire.vpcf",
+    "particles/units/heroes/hero_lina/lina_spell_laguna_blade_impact_sparks.vpcf",
+    "particles/units/heroes/hero_lina/lina_spell_laguna_blade_smoke.vpcf",
+    "particles/units/heroes/hero_lina/lina_spell_laguna_blade_startpoint.vpcf",
+    "particles/units/heroes/hero_lina/lina_spell_laguna_blade_swoop.vpcf",
+    "particles/units/heroes/hero_lina/lina_supercharge_buff.vpcf",
+    "particles/units/heroes/hero_lina/lina_supercharge_buff_ember.vpcf",
+    "particles/units/heroes/hero_lina/lina_supercharge_buff_stretch.vpcf"
+   ]
+  }
+ }
+}

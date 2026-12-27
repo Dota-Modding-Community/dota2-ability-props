@@ -1,0 +1,1636 @@
+{
+ "hero": "npc_dota_hero_rubick",
+ "ability": "__attack__",
+ "generated_at": "2026-12-27T17:31:38",
+ "source_probes": [
+  "logs\\probe_20261227_173100.json"
+ ],
+ "particle_count": 23,
+ "particles": [
+  "particles/generic_gameplay/generic_hit_blood.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+  "particles/msg_fx/msg_block.vpcf",
+  "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+  "particles/units/heroes/hero_rubick/rubick_base_attack.vpcf",
+  "particles/units/heroes/hero_rubick/rubick_base_attack_b.vpcf",
+  "particles/units/heroes/hero_rubick/rubick_base_attack_c.vpcf",
+  "particles/units/heroes/hero_rubick/rubick_base_attack_core.vpcf",
+  "particles/units/heroes/hero_rubick/rubick_base_attack_core_b.vpcf",
+  "particles/units/heroes/hero_rubick/rubick_base_attack_d.vpcf",
+  "particles/units/heroes/hero_rubick/rubick_base_attack_impact.vpcf",
+  "particles/units/heroes/hero_rubick/rubick_base_attack_impact_b.vpcf",
+  "particles/units/heroes/hero_rubick/rubick_base_attack_impact_c.vpcf",
+  "particles/units/heroes/hero_rubick/rubick_base_attack_impact_d.vpcf",
+  "particles/units/heroes/hero_rubick/rubick_base_attack_impact_flash.vpcf",
+  "particles/units/heroes/hero_rubick/rubick_base_attack_impact_light.vpcf",
+  "particles/units/heroes/hero_rubick/rubick_base_attack_launch.vpcf",
+  "particles/units/heroes/hero_rubick/rubick_base_attack_launch_blob.vpcf",
+  "particles/units/heroes/hero_rubick/rubick_base_attack_launch_blob_glow.vpcf",
+  "particles/units/heroes/hero_rubick/rubick_base_attack_trail.vpcf",
+  "particles/units/heroes/hero_rubick/rubick_base_attack_trail_b.vpcf"
+ ],
+ "modes": {
+  "base": {
+   "scenarios": {
+    "normal_attack": {
+     "particles": [
+      "particles/generic_gameplay/generic_hit_blood.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+      "particles/msg_fx/msg_block.vpcf",
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/units/heroes/hero_rubick/rubick_base_attack.vpcf",
+      "particles/units/heroes/hero_rubick/rubick_base_attack_b.vpcf",
+      "particles/units/heroes/hero_rubick/rubick_base_attack_c.vpcf",
+      "particles/units/heroes/hero_rubick/rubick_base_attack_core.vpcf",
+      "particles/units/heroes/hero_rubick/rubick_base_attack_core_b.vpcf",
+      "particles/units/heroes/hero_rubick/rubick_base_attack_d.vpcf",
+      "particles/units/heroes/hero_rubick/rubick_base_attack_impact.vpcf",
+      "particles/units/heroes/hero_rubick/rubick_base_attack_impact_b.vpcf",
+      "particles/units/heroes/hero_rubick/rubick_base_attack_impact_c.vpcf",
+      "particles/units/heroes/hero_rubick/rubick_base_attack_impact_d.vpcf",
+      "particles/units/heroes/hero_rubick/rubick_base_attack_impact_flash.vpcf",
+      "particles/units/heroes/hero_rubick/rubick_base_attack_impact_light.vpcf",
+      "particles/units/heroes/hero_rubick/rubick_base_attack_launch.vpcf",
+      "particles/units/heroes/hero_rubick/rubick_base_attack_launch_blob.vpcf",
+      "particles/units/heroes/hero_rubick/rubick_base_attack_launch_blob_glow.vpcf",
+      "particles/units/heroes/hero_rubick/rubick_base_attack_trail.vpcf",
+      "particles/units/heroes/hero_rubick/rubick_base_attack_trail_b.vpcf"
+     ],
+     "particle_count": 23,
+     "occurrences": {
+      "particles/units/heroes/hero_rubick/rubick_base_attack_c.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000329CF65C800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000329CF65C800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000329CF65C800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329CF65C800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329CF65C800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329CF65C800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.41,
+        "ptr": "0x00000329D3A44C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.41,
+        "ptr": "0x00000329D3A44C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.41,
+        "ptr": "0x00000329D3A44C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000329AD880400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000329AD880400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000329AD880400",
+        "num_active": 3
+       }
+      ],
+      "particles/units/heroes/hero_rubick/rubick_base_attack_launch_blob.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000329AD88E800",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000329AD88E800",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000329AD88E800",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329AD88E800",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329AD88E800",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329AD88E800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.41,
+        "ptr": "0x00000329D3A41000",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.41,
+        "ptr": "0x00000329D3A41000",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.41,
+        "ptr": "0x00000329D3A41000",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000329AD884000",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000329AD884000",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000329AD884000",
+        "num_active": 10
+       }
+      ],
+      "particles/units/heroes/hero_rubick/rubick_base_attack_trail_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000329CF65BC00",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000329CF65BC00",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000329CF65BC00",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329CF65BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329CF65BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329CF65BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.41,
+        "ptr": "0x00000329D3A46400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.41,
+        "ptr": "0x00000329D3A46400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.41,
+        "ptr": "0x00000329D3A46400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000329AD852800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000329AD852800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000329AD852800",
+        "num_active": 3
+       }
+      ],
+      "particles/units/heroes/hero_rubick/rubick_base_attack_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000329CF65B000",
+        "num_active": 13
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000329CF65B000",
+        "num_active": 13
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000329CF65B000",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329CF65B000",
+        "num_active": 15
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329CF65B000",
+        "num_active": 15
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329CF65B000",
+        "num_active": 15
+       },
+       {
+        "at": "s2",
+        "age": 0.41,
+        "ptr": "0x00000329D3A45800",
+        "num_active": 17
+       },
+       {
+        "at": "s2",
+        "age": 0.41,
+        "ptr": "0x00000329D3A45800",
+        "num_active": 17
+       },
+       {
+        "at": "s2",
+        "age": 0.41,
+        "ptr": "0x00000329D3A45800",
+        "num_active": 17
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000329AD882800",
+        "num_active": 23
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000329AD882800",
+        "num_active": 23
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000329AD882800",
+        "num_active": 23
+       }
+      ],
+      "particles/units/heroes/hero_rubick/rubick_base_attack_core.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000329CF658000",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000329CF658000",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000329CF658000",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329CF658000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329CF658000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329CF658000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.41,
+        "ptr": "0x00000329D3A44000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.41,
+        "ptr": "0x00000329D3A44000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.41,
+        "ptr": "0x00000329D3A44000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000329AD881000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000329AD881000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000329AD881000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_rubick/rubick_base_attack_impact_b.vpcf": [
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329AD886400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329AD886400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329AD886400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329AD886400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329AD886400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329AD886400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.23,
+        "ptr": "0x00000329CBB8D000",
+        "num_active": 15
+       },
+       {
+        "at": "s2",
+        "age": 0.23,
+        "ptr": "0x00000329CBB8D000",
+        "num_active": 15
+       },
+       {
+        "at": "s2",
+        "age": 0.23,
+        "ptr": "0x00000329CBB8D000",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 0.13,
+        "ptr": "0x00000329AD887C00",
+        "num_active": 13
+       },
+       {
+        "at": "s3",
+        "age": 0.13,
+        "ptr": "0x00000329AD887C00",
+        "num_active": 13
+       },
+       {
+        "at": "s3",
+        "age": 0.13,
+        "ptr": "0x00000329AD887C00",
+        "num_active": 13
+       }
+      ],
+      "particles/units/heroes/hero_rubick/rubick_base_attack_impact_c.vpcf": [
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329AD885800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329AD885800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329AD885800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329AD885800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329AD885800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329AD885800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.23,
+        "ptr": "0x00000329CF4DC800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.23,
+        "ptr": "0x00000329CF4DC800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.23,
+        "ptr": "0x00000329CF4DC800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.13,
+        "ptr": "0x00000329AD88E800",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 0.13,
+        "ptr": "0x00000329AD88E800",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 0.13,
+        "ptr": "0x00000329AD88E800",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_rubick/rubick_base_attack_launch_blob_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000329AD88DC00",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000329AD88DC00",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000329AD88DC00",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329AD88DC00",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329AD88DC00",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329AD88DC00",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 0.41,
+        "ptr": "0x00000329D3A4D000",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.41,
+        "ptr": "0x00000329D3A4D000",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.41,
+        "ptr": "0x00000329D3A4D000",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000329AD884C00",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000329AD884C00",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000329AD884C00",
+        "num_active": 10
+       }
+      ],
+      "particles/units/heroes/hero_rubick/rubick_base_attack_impact_d.vpcf": [
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329AD884C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329AD884C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329AD884C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329AD884C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329AD884C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329AD884C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.23,
+        "ptr": "0x00000329AD888800",
+        "num_active": 11
+       },
+       {
+        "at": "s2",
+        "age": 0.23,
+        "ptr": "0x00000329AD888800",
+        "num_active": 11
+       },
+       {
+        "at": "s2",
+        "age": 0.23,
+        "ptr": "0x00000329AD888800",
+        "num_active": 11
+       },
+       {
+        "at": "s3",
+        "age": 0.13,
+        "ptr": "0x00000329AD88DC00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 0.13,
+        "ptr": "0x00000329AD88DC00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 0.13,
+        "ptr": "0x00000329AD88DC00",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_rubick/rubick_base_attack_launch.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000329AD88F400",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000329AD88F400",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000329AD88F400",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329AD88F400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329AD88F400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329AD88F400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.41,
+        "ptr": "0x00000329D3A41C00",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.41,
+        "ptr": "0x00000329D3A41C00",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.41,
+        "ptr": "0x00000329D3A41C00",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000329AD883400",
+        "num_active": 14
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000329AD883400",
+        "num_active": 14
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000329AD883400",
+        "num_active": 14
+       }
+      ],
+      "particles/units/heroes/hero_rubick/rubick_base_attack_trail.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000329AD887C00",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000329AD887C00",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000329AD887C00",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329AD887C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329AD887C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329AD887C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.41,
+        "ptr": "0x00000329D3A40400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.41,
+        "ptr": "0x00000329D3A40400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.41,
+        "ptr": "0x00000329D3A40400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000329AD885800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000329AD885800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000329AD885800",
+        "num_active": 3
+       }
+      ],
+      "particles/units/heroes/hero_rubick/rubick_base_attack_d.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000329AD88D000",
+        "num_active": 11
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000329AD88D000",
+        "num_active": 11
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000329AD88D000",
+        "num_active": 11
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329AD88D000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329AD88D000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329AD88D000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.41,
+        "ptr": "0x00000329D3A42800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 0.41,
+        "ptr": "0x00000329D3A42800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 0.41,
+        "ptr": "0x00000329D3A42800",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000329AD887000",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000329AD887000",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000329AD887000",
+        "num_active": 15
+       }
+      ],
+      "particles/units/heroes/hero_rubick/rubick_base_attack_impact_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329AD883400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329AD883400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329AD883400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329AD883400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329AD883400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329AD883400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.23,
+        "ptr": "0x00000329AD851000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.23,
+        "ptr": "0x00000329AD851000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.23,
+        "ptr": "0x00000329AD851000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.13,
+        "ptr": "0x00000329AD88D000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.13,
+        "ptr": "0x00000329AD88D000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.13,
+        "ptr": "0x00000329AD88D000",
+        "num_active": 5
+       }
+      ],
+      "particles/units/heroes/hero_rubick/rubick_base_attack_impact_light.vpcf": [
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329AD884000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329AD884000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329AD884000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329AD884000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329AD884000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329AD884000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.23,
+        "ptr": "0x00000329AD850400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.23,
+        "ptr": "0x00000329AD850400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.23,
+        "ptr": "0x00000329AD850400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.13,
+        "ptr": "0x00000329AD88F400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.13,
+        "ptr": "0x00000329AD88F400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.13,
+        "ptr": "0x00000329AD88F400",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_rubick/rubick_base_attack.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x000003299775B400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x000003299775B400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x000003299775B400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x000003299775B400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x000003299775B400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x000003299775B400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.41,
+        "ptr": "0x00000329D3A47000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.41,
+        "ptr": "0x00000329D3A47000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.41,
+        "ptr": "0x00000329D3A47000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000329AD851C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000329AD851C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000329AD851C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_rubick/rubick_base_attack_core_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000329AD88C400",
+        "num_active": 21
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000329AD88C400",
+        "num_active": 21
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000329AD88C400",
+        "num_active": 21
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329AD88C400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329AD88C400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329AD88C400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.41,
+        "ptr": "0x00000329D3A43400",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.41,
+        "ptr": "0x00000329D3A43400",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.41,
+        "ptr": "0x00000329D3A43400",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000329AD881C00",
+        "num_active": 18
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000329AD881C00",
+        "num_active": 18
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000329AD881C00",
+        "num_active": 18
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329AD881C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329AD881C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329AD881C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.23,
+        "ptr": "0x00000329AD852800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.23,
+        "ptr": "0x00000329AD852800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.23,
+        "ptr": "0x00000329AD852800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.13,
+        "ptr": "0x00000329AD851000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.13,
+        "ptr": "0x00000329AD851000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.13,
+        "ptr": "0x00000329AD851000",
+        "num_active": 2
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329AD882800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329AD882800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329AD882800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.23,
+        "ptr": "0x00000329AD851C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.23,
+        "ptr": "0x00000329AD851C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.23,
+        "ptr": "0x00000329AD851C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.13,
+        "ptr": "0x00000329AD888800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.13,
+        "ptr": "0x00000329AD888800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.13,
+        "ptr": "0x00000329AD888800",
+        "num_active": 1
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329AD881000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329AD881000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329AD881000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.23,
+        "ptr": "0x00000329CF65B000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.23,
+        "ptr": "0x00000329CF65B000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.23,
+        "ptr": "0x00000329CF65B000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.13,
+        "ptr": "0x00000329AD850400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.13,
+        "ptr": "0x00000329AD850400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.13,
+        "ptr": "0x00000329AD850400",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329AD880400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329AD880400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329AD880400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.23,
+        "ptr": "0x00000329CF658000",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 0.23,
+        "ptr": "0x00000329CF658000",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 0.23,
+        "ptr": "0x00000329CF658000",
+        "num_active": 18
+       },
+       {
+        "at": "s3",
+        "age": 0.13,
+        "ptr": "0x00000329AD853400",
+        "num_active": 17
+       },
+       {
+        "at": "s3",
+        "age": 0.13,
+        "ptr": "0x00000329AD853400",
+        "num_active": 17
+       },
+       {
+        "at": "s3",
+        "age": 0.13,
+        "ptr": "0x00000329AD853400",
+        "num_active": 17
+       }
+      ],
+      "particles/units/heroes/hero_rubick/rubick_base_attack_impact.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329AD887000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329AD887000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329AD887000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.23,
+        "ptr": "0x00000329CBB86400",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 0.23,
+        "ptr": "0x00000329CBB86400",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 0.23,
+        "ptr": "0x00000329CBB86400",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 0.13,
+        "ptr": "0x00000329AD886400",
+        "num_active": 61
+       },
+       {
+        "at": "s3",
+        "age": 0.13,
+        "ptr": "0x00000329AD886400",
+        "num_active": 61
+       },
+       {
+        "at": "s3",
+        "age": 0.13,
+        "ptr": "0x00000329AD886400",
+        "num_active": 61
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329AD888800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329AD888800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.43,
+        "ptr": "0x00000329AD888800",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.23,
+        "ptr": "0x00000329CF65C800",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.23,
+        "ptr": "0x00000329CF65C800",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.23,
+        "ptr": "0x00000329CF65C800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.13,
+        "ptr": "0x00000329AD854000",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.13,
+        "ptr": "0x00000329AD854000",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.13,
+        "ptr": "0x00000329AD854000",
+        "num_active": 3
+       }
+      ],
+      "particles/msg_fx/msg_block.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.13,
+        "ptr": "0x00000329AD88C400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.13,
+        "ptr": "0x00000329AD88C400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.13,
+        "ptr": "0x00000329AD88C400",
+        "num_active": 5
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_173100.json"
+    }
+   },
+   "particles": [
+    "particles/generic_gameplay/generic_hit_blood.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+    "particles/msg_fx/msg_block.vpcf",
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/units/heroes/hero_rubick/rubick_base_attack.vpcf",
+    "particles/units/heroes/hero_rubick/rubick_base_attack_b.vpcf",
+    "particles/units/heroes/hero_rubick/rubick_base_attack_c.vpcf",
+    "particles/units/heroes/hero_rubick/rubick_base_attack_core.vpcf",
+    "particles/units/heroes/hero_rubick/rubick_base_attack_core_b.vpcf",
+    "particles/units/heroes/hero_rubick/rubick_base_attack_d.vpcf",
+    "particles/units/heroes/hero_rubick/rubick_base_attack_impact.vpcf",
+    "particles/units/heroes/hero_rubick/rubick_base_attack_impact_b.vpcf",
+    "particles/units/heroes/hero_rubick/rubick_base_attack_impact_c.vpcf",
+    "particles/units/heroes/hero_rubick/rubick_base_attack_impact_d.vpcf",
+    "particles/units/heroes/hero_rubick/rubick_base_attack_impact_flash.vpcf",
+    "particles/units/heroes/hero_rubick/rubick_base_attack_impact_light.vpcf",
+    "particles/units/heroes/hero_rubick/rubick_base_attack_launch.vpcf",
+    "particles/units/heroes/hero_rubick/rubick_base_attack_launch_blob.vpcf",
+    "particles/units/heroes/hero_rubick/rubick_base_attack_launch_blob_glow.vpcf",
+    "particles/units/heroes/hero_rubick/rubick_base_attack_trail.vpcf",
+    "particles/units/heroes/hero_rubick/rubick_base_attack_trail_b.vpcf"
+   ]
+  }
+ }
+}

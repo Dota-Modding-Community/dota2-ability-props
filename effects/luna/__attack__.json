@@ -1,0 +1,8876 @@
+{
+ "hero": "npc_dota_hero_luna",
+ "ability": "__attack__",
+ "generated_at": "2026-12-27T17:33:43",
+ "source_probes": [
+  "logs\\probe_20261227_173305.json"
+ ],
+ "particle_count": 31,
+ "particles": [
+  "particles/generic_gameplay/damage_flash.vpcf",
+  "particles/generic_gameplay/generic_hit_blood.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+  "particles/msg_fx/msg_block.vpcf",
+  "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+  "particles/units/heroes/hero_luna/luna_eclipse_impact.vpcf",
+  "particles/units/heroes/hero_luna/luna_lucent_beam_impact_bits.vpcf",
+  "particles/units/heroes/hero_luna/luna_lucent_beam_impact_burst.vpcf",
+  "particles/units/heroes/hero_luna/luna_lucent_beam_impact_flare.vpcf",
+  "particles/units/heroes/hero_luna/luna_lucent_beam_impact_flash_eclipse.vpcf",
+  "particles/units/heroes/hero_luna/luna_lucent_beam_impact_moonlight.vpcf",
+  "particles/units/heroes/hero_luna/luna_lucent_beam_impact_rings.vpcf",
+  "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft02.vpcf",
+  "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft03.vpcf",
+  "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft04.vpcf",
+  "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft05.vpcf",
+  "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft_bits.vpcf",
+  "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shared.vpcf",
+  "particles/units/heroes/hero_luna/luna_lucent_beam_impact_smoke.vpcf",
+  "particles/units/heroes/hero_luna/luna_moon_glaive.vpcf",
+  "particles/units/heroes/hero_luna/luna_moon_glaive_bounce.vpcf",
+  "particles/units/heroes/hero_luna/luna_moon_glaive_impact_point1.vpcf",
+  "particles/units/heroes/hero_luna/luna_moon_glaive_impact_point2.vpcf",
+  "particles/units/heroes/hero_luna/luna_moon_glaive_impact_slash_newflash.vpcf",
+  "particles/units/heroes/hero_luna/luna_moon_glaive_model.vpcf",
+  "particles/units/heroes/hero_luna/luna_moon_glaive_model_ghosts.vpcf",
+  "particles/units/heroes/hero_luna/luna_moon_glaive_model_glow.vpcf",
+  "particles/units/heroes/hero_luna/luna_moon_glaive_shield_target.vpcf",
+  "particles/units/heroes/hero_luna/luna_moon_glaive_shield_target_burst.vpcf"
+ ],
+ "modes": {
+  "base": {
+   "scenarios": {
+    "normal_attack": {
+     "particles": [
+      "particles/generic_gameplay/damage_flash.vpcf",
+      "particles/generic_gameplay/generic_hit_blood.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+      "particles/msg_fx/msg_block.vpcf",
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/units/heroes/hero_luna/luna_eclipse_impact.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_bits.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_burst.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_flare.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_flash_eclipse.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_moonlight.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_rings.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft02.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft03.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft04.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft05.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft_bits.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shared.vpcf",
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_smoke.vpcf",
+      "particles/units/heroes/hero_luna/luna_moon_glaive.vpcf",
+      "particles/units/heroes/hero_luna/luna_moon_glaive_bounce.vpcf",
+      "particles/units/heroes/hero_luna/luna_moon_glaive_impact_point1.vpcf",
+      "particles/units/heroes/hero_luna/luna_moon_glaive_impact_point2.vpcf",
+      "particles/units/heroes/hero_luna/luna_moon_glaive_impact_slash_newflash.vpcf",
+      "particles/units/heroes/hero_luna/luna_moon_glaive_model.vpcf",
+      "particles/units/heroes/hero_luna/luna_moon_glaive_model_ghosts.vpcf",
+      "particles/units/heroes/hero_luna/luna_moon_glaive_model_glow.vpcf",
+      "particles/units/heroes/hero_luna/luna_moon_glaive_shield_target.vpcf",
+      "particles/units/heroes/hero_luna/luna_moon_glaive_shield_target_burst.vpcf"
+     ],
+     "particle_count": 31,
+     "occurrences": {
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000328EFD7DC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.4,
+        "ptr": "0x00000329CF655C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000328EFD7DC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.4,
+        "ptr": "0x00000329CF655C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000328EFD7DC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.4,
+        "ptr": "0x00000329CF655C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x0000032A0735D800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.3,
+        "ptr": "0x00000329CF65BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x0000032990F6B800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.37,
+        "ptr": "0x00000329A3355800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.4,
+        "ptr": "0x00000329DA185C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329E929F000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000328EFD7DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x0000032A0735D800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.3,
+        "ptr": "0x00000329CF65BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x0000032990F6B800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.37,
+        "ptr": "0x00000329A3355800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.4,
+        "ptr": "0x00000329DA185C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329E929F000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000328EFD7DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x0000032A0735D800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.3,
+        "ptr": "0x00000329CF65BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x0000032990F6B800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.37,
+        "ptr": "0x00000329A3355800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.4,
+        "ptr": "0x00000329DA185C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329E929F000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000328EFD7DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.14,
+        "ptr": "0x00000329CE843800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.18,
+        "ptr": "0x00000329A3357000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.24,
+        "ptr": "0x0000032990F6D000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x00000329E7BFC800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.34,
+        "ptr": "0x00000329E7BF2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.44,
+        "ptr": "0x00000329D1F9D400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.14,
+        "ptr": "0x00000329CE843800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.18,
+        "ptr": "0x00000329A3357000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.24,
+        "ptr": "0x0000032990F6D000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x00000329E7BFC800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.34,
+        "ptr": "0x00000329E7BF2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.44,
+        "ptr": "0x00000329D1F9D400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.14,
+        "ptr": "0x00000329CE843800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.18,
+        "ptr": "0x00000329A3357000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.24,
+        "ptr": "0x0000032990F6D000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x00000329E7BFC800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.34,
+        "ptr": "0x00000329E7BF2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.44,
+        "ptr": "0x00000329D1F9D400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.31,
+        "ptr": "0x00000329A3351C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.34,
+        "ptr": "0x0000032A07357800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000329D222E400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x000003299E4DF000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.44,
+        "ptr": "0x00000329E7BF5000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000329D1FD3400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.57,
+        "ptr": "0x00000328EFD73400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.31,
+        "ptr": "0x00000329A3351C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.34,
+        "ptr": "0x0000032A07357800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000329D222E400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x000003299E4DF000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.44,
+        "ptr": "0x00000329E7BF5000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000329D1FD3400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.57,
+        "ptr": "0x00000328EFD73400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.31,
+        "ptr": "0x00000329A3351C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.34,
+        "ptr": "0x0000032A07357800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000329D222E400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x000003299E4DF000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.44,
+        "ptr": "0x00000329E7BF5000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000329D1FD3400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.57,
+        "ptr": "0x00000328EFD73400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft05.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x0000032A07356C00",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000329AA9E0000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x0000032A07356C00",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000329AA9E0000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x0000032A07356C00",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000329AA9E0000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1F95000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x0000032A07356C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329AA9E0000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1F95000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x0000032A07356C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329AA9E0000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1F95000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x0000032A07356C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329AA9E0000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.04,
+        "ptr": "0x00000329DA185C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x00000329D1F95000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x0000032A07356C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.04,
+        "ptr": "0x00000329DA185C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x00000329D1F95000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x0000032A07356C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.04,
+        "ptr": "0x00000329DA185C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x00000329D1F95000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x0000032A07356C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.27,
+        "ptr": "0x00000329CF636400",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 0.87,
+        "ptr": "0x00000329DA185C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.27,
+        "ptr": "0x00000329CF636400",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 0.87,
+        "ptr": "0x00000329DA185C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.27,
+        "ptr": "0x00000329CF636400",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 0.87,
+        "ptr": "0x00000329DA185C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft_bits.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x0000032A07357800",
+        "num_active": 64
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000329D1FDDC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x0000032A07357800",
+        "num_active": 64
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000329D1FDDC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x0000032A07357800",
+        "num_active": 64
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000329D1FDDC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000328EFD7A000",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x0000032A07357800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329D1FDDC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000328EFD7A000",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x0000032A07357800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329D1FDDC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000328EFD7A000",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x0000032A07357800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329D1FDDC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.04,
+        "ptr": "0x00000329CE849800",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x00000328EFD7A000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x0000032A07357800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.04,
+        "ptr": "0x00000329CE849800",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x00000328EFD7A000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x0000032A07357800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.04,
+        "ptr": "0x00000329CE849800",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x00000328EFD7A000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x0000032A07357800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.27,
+        "ptr": "0x00000329A3357000",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 0.87,
+        "ptr": "0x00000329CE849800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.27,
+        "ptr": "0x00000329A3357000",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 0.87,
+        "ptr": "0x00000329CE849800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.27,
+        "ptr": "0x00000329A3357000",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 0.87,
+        "ptr": "0x00000329CE849800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft03.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x0000032A07359C00",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000329D1FD7C00",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x0000032A07359C00",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000329D1FD7C00",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x0000032A07359C00",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000329D1FD7C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1F92C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x0000032A07359C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329D1FD7C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1F92C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x0000032A07359C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329D1FD7C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1F92C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x0000032A07359C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329D1FD7C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 0.04,
+        "ptr": "0x00000329CE84E000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x00000329D1F92C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x0000032A07359C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 0.04,
+        "ptr": "0x00000329CE84E000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x00000329D1F92C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x0000032A07359C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 0.04,
+        "ptr": "0x00000329CE84E000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x00000329D1F92C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x0000032A07359C00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 0.27,
+        "ptr": "0x00000329CF634000",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 0.87,
+        "ptr": "0x00000329CE84E000",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 0.27,
+        "ptr": "0x00000329CF634000",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 0.87,
+        "ptr": "0x00000329CE84E000",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 0.27,
+        "ptr": "0x00000329CF634000",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 0.87,
+        "ptr": "0x00000329CE84E000",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_moon_glaive.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000328EFD7AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.18,
+        "ptr": "0x00000329CF650800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000328EFD7AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.18,
+        "ptr": "0x00000329CF650800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000328EFD7AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.18,
+        "ptr": "0x00000329CF650800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.31,
+        "ptr": "0x00000329E929E400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.34,
+        "ptr": "0x00000329D222E400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000329A335D000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.41,
+        "ptr": "0x00000329A3352800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329D1FD1C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFD7AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x00000329CF650800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.31,
+        "ptr": "0x00000329E929E400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.34,
+        "ptr": "0x00000329D222E400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000329A335D000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.41,
+        "ptr": "0x00000329A3352800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329D1FD1C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFD7AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x00000329CF650800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.31,
+        "ptr": "0x00000329E929E400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.34,
+        "ptr": "0x00000329D222E400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000329A335D000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.41,
+        "ptr": "0x00000329A3352800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329D1FD1C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFD7AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x00000329CF650800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.18,
+        "ptr": "0x00000329CF658000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.22,
+        "ptr": "0x00000329AA9E0000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.25,
+        "ptr": "0x00000329D1FDAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x00000329CF651400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000329E7BF6800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329DA184400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.58,
+        "ptr": "0x00000329D1F96800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.95,
+        "ptr": "0x00000329E929E400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x00000329D222E400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329A335D000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.18,
+        "ptr": "0x00000329CF658000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.22,
+        "ptr": "0x00000329AA9E0000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.25,
+        "ptr": "0x00000329D1FDAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x00000329CF651400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000329E7BF6800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329DA184400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.58,
+        "ptr": "0x00000329D1F96800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.95,
+        "ptr": "0x00000329E929E400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x00000329D222E400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329A335D000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.18,
+        "ptr": "0x00000329CF658000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.22,
+        "ptr": "0x00000329AA9E0000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.25,
+        "ptr": "0x00000329D1FDAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x00000329CF651400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000329E7BF6800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329DA184400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.58,
+        "ptr": "0x00000329D1F96800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.95,
+        "ptr": "0x00000329E929E400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x00000329D222E400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329A335D000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.35,
+        "ptr": "0x00000329D1F9E000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x0000032A07353C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x0000032990F6F400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000329A3354000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000329D1FDD000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.58,
+        "ptr": "0x00000329E929E400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.72,
+        "ptr": "0x00000328EFD7AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.01,
+        "ptr": "0x00000329CF658000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.35,
+        "ptr": "0x00000329D1F9E000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x0000032A07353C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x0000032990F6F400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000329A3354000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000329D1FDD000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.58,
+        "ptr": "0x00000329E929E400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.72,
+        "ptr": "0x00000328EFD7AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.01,
+        "ptr": "0x00000329CF658000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.35,
+        "ptr": "0x00000329D1F9E000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x0000032A07353C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x0000032990F6F400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000329A3354000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000329D1FDD000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.58,
+        "ptr": "0x00000329E929E400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.72,
+        "ptr": "0x00000328EFD7AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.01,
+        "ptr": "0x00000329CF658000",
+        "num_active": 0
+       }
+      ],
+      "particles/msg_fx/msg_block.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.4,
+        "ptr": "0x00000329CF657400",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.8,
+        "ptr": "0x00000329E9290C00",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.4,
+        "ptr": "0x00000329CF657400",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.8,
+        "ptr": "0x00000329E9290C00",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.4,
+        "ptr": "0x00000329CF657400",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.8,
+        "ptr": "0x00000329E9290C00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x0000032A0735A800",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.3,
+        "ptr": "0x00000329CF653800",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.4,
+        "ptr": "0x00000329971D7C00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x00000329CF657400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x0000032A0735A800",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.3,
+        "ptr": "0x00000329CF653800",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.4,
+        "ptr": "0x00000329971D7C00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x00000329CF657400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x0000032A0735A800",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.3,
+        "ptr": "0x00000329CF653800",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.4,
+        "ptr": "0x00000329971D7C00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x00000329CF657400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.34,
+        "ptr": "0x00000329E7BF1400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.44,
+        "ptr": "0x00000329D1F9BC00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x0000032A0735A800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.94,
+        "ptr": "0x00000329CF653800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.34,
+        "ptr": "0x00000329E7BF1400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.44,
+        "ptr": "0x00000329D1F9BC00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x0000032A0735A800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.94,
+        "ptr": "0x00000329CF653800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.34,
+        "ptr": "0x00000329E7BF1400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.44,
+        "ptr": "0x00000329D1F9BC00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.91,
+        "ptr": "0x0000032A0735A800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.94,
+        "ptr": "0x00000329CF653800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.31,
+        "ptr": "0x00000329CE847400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.34,
+        "ptr": "0x0000032A07354800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329A3350400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.44,
+        "ptr": "0x00000329E7BF2C00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000329D1FD4C00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.31,
+        "ptr": "0x00000329CE847400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.34,
+        "ptr": "0x0000032A07354800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329A3350400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.44,
+        "ptr": "0x00000329E7BF2C00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000329D1FD4C00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.31,
+        "ptr": "0x00000329CE847400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.34,
+        "ptr": "0x0000032A07354800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329A3350400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.44,
+        "ptr": "0x00000329E7BF2C00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000329D1FD4C00",
+        "num_active": 5
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_flash_eclipse.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000328EFD7C400",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000329AA9E4800",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000328EFD7C400",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000329AA9E4800",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000328EFD7C400",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000329AA9E4800",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1F95C00",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000328EFD7C400",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329AA9E4800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1F95C00",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000328EFD7C400",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329AA9E4800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1F95C00",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000328EFD7C400",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329AA9E4800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.04,
+        "ptr": "0x00000328EFD7E800",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x00000329D1F95C00",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000328EFD7C400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.04,
+        "ptr": "0x00000328EFD7E800",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x00000329D1F95C00",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000328EFD7C400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.04,
+        "ptr": "0x00000328EFD7E800",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x00000329D1F95C00",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000328EFD7C400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.27,
+        "ptr": "0x00000329CF637000",
+        "num_active": 32
+       },
+       {
+        "at": "s3",
+        "age": 0.87,
+        "ptr": "0x00000328EFD7E800",
+        "num_active": 32
+       },
+       {
+        "at": "s3",
+        "age": 0.27,
+        "ptr": "0x00000329CF637000",
+        "num_active": 32
+       },
+       {
+        "at": "s3",
+        "age": 0.87,
+        "ptr": "0x00000328EFD7E800",
+        "num_active": 32
+       },
+       {
+        "at": "s3",
+        "age": 0.27,
+        "ptr": "0x00000329CF637000",
+        "num_active": 32
+       },
+       {
+        "at": "s3",
+        "age": 0.87,
+        "ptr": "0x00000328EFD7E800",
+        "num_active": 32
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_moon_glaive_model.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000328EFD77000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.18,
+        "ptr": "0x00000329CF65A400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000328EFD77000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.18,
+        "ptr": "0x00000329CF65A400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000328EFD77000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.18,
+        "ptr": "0x00000329CF65A400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.31,
+        "ptr": "0x00000328EFD73400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.34,
+        "ptr": "0x00000329CF65EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x000003299E4DF000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.41,
+        "ptr": "0x00000329A3351C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329D1FD4C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFD77000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x00000329CF65A400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.31,
+        "ptr": "0x00000328EFD73400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.34,
+        "ptr": "0x00000329CF65EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x000003299E4DF000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.41,
+        "ptr": "0x00000329A3351C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329D1FD4C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFD77000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x00000329CF65A400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.31,
+        "ptr": "0x00000328EFD73400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.34,
+        "ptr": "0x00000329CF65EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x000003299E4DF000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.41,
+        "ptr": "0x00000329A3351C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329D1FD4C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFD77000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x00000329CF65A400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.18,
+        "ptr": "0x00000329CF65B000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.22,
+        "ptr": "0x00000329E929C000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.25,
+        "ptr": "0x00000329D1FDC400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x00000329CF659800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000329E7BF7400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329A3354C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.58,
+        "ptr": "0x00000329D1F97400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.95,
+        "ptr": "0x00000328EFD73400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x00000329CF65EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x000003299E4DF000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.18,
+        "ptr": "0x00000329CF65B000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.22,
+        "ptr": "0x00000329E929C000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.25,
+        "ptr": "0x00000329D1FDC400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x00000329CF659800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000329E7BF7400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329A3354C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.58,
+        "ptr": "0x00000329D1F97400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.95,
+        "ptr": "0x00000328EFD73400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x00000329CF65EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x000003299E4DF000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.18,
+        "ptr": "0x00000329CF65B000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.22,
+        "ptr": "0x00000329E929C000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.25,
+        "ptr": "0x00000329D1FDC400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x00000329CF659800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000329E7BF7400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329A3354C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.58,
+        "ptr": "0x00000329D1F97400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.95,
+        "ptr": "0x00000328EFD73400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x00000329CF65EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x000003299E4DF000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.35,
+        "ptr": "0x00000329D1F9D400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x0000032A07356C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329CF650800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000329A335D000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000329E7BF0800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.58,
+        "ptr": "0x00000329E9290000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.72,
+        "ptr": "0x00000328EFD74000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.01,
+        "ptr": "0x00000329CF65B000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.35,
+        "ptr": "0x00000329D1F9D400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x0000032A07356C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329CF650800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000329A335D000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000329E7BF0800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.58,
+        "ptr": "0x00000329E9290000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.72,
+        "ptr": "0x00000328EFD74000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.01,
+        "ptr": "0x00000329CF65B000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.35,
+        "ptr": "0x00000329D1F9D400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x0000032A07356C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329CF650800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000329A335D000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000329E7BF0800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.58,
+        "ptr": "0x00000329E9290000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.72,
+        "ptr": "0x00000328EFD74000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.01,
+        "ptr": "0x00000329CF65B000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_flare.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x0000032A0735F000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000329D1FDF400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x0000032A0735F000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000329D1FDF400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x0000032A0735F000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000329D1FDF400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1F91400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x0000032A0735F000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329D1FDF400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1F91400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x0000032A0735F000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329D1FDF400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1F91400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x0000032A0735F000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329D1FDF400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.04,
+        "ptr": "0x00000329CE84C800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x00000329D1F91400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x0000032A0735F000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.04,
+        "ptr": "0x00000329CE84C800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x00000329D1F91400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x0000032A0735F000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.04,
+        "ptr": "0x00000329CE84C800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x00000329D1F91400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x0000032A0735F000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.27,
+        "ptr": "0x00000329CE843800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.87,
+        "ptr": "0x00000329CE84C800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.27,
+        "ptr": "0x00000329CE843800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.87,
+        "ptr": "0x00000329CE84C800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.27,
+        "ptr": "0x00000329CE843800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.87,
+        "ptr": "0x00000329CE84C800",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000328EFD7F400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.4,
+        "ptr": "0x00000329CF656800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000328EFD7F400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.4,
+        "ptr": "0x00000329CF656800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000328EFD7F400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.4,
+        "ptr": "0x00000329CF656800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x0000032A0735E400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.3,
+        "ptr": "0x00000329CF651400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x0000032990F6D000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.37,
+        "ptr": "0x00000329A3357C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.4,
+        "ptr": "0x00000329DA185000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329E929C000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000328EFD7F400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x0000032A0735E400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.3,
+        "ptr": "0x00000329CF651400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x0000032990F6D000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.37,
+        "ptr": "0x00000329A3357C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.4,
+        "ptr": "0x00000329DA185000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329E929C000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000328EFD7F400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x0000032A0735E400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.3,
+        "ptr": "0x00000329CF651400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x0000032990F6D000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.37,
+        "ptr": "0x00000329A3357C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.4,
+        "ptr": "0x00000329DA185000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329E929C000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000328EFD7F400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.14,
+        "ptr": "0x00000329CE842C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.18,
+        "ptr": "0x00000329A3357C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.21,
+        "ptr": "0x00000329D1FD9400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.24,
+        "ptr": "0x00000329A3358800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x00000329E7BF0800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.34,
+        "ptr": "0x00000329E7BF2000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.44,
+        "ptr": "0x00000329D1F9C800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.14,
+        "ptr": "0x00000329CE842C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.18,
+        "ptr": "0x00000329A3357C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.21,
+        "ptr": "0x00000329D1FD9400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.24,
+        "ptr": "0x00000329A3358800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x00000329E7BF0800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.34,
+        "ptr": "0x00000329E7BF2000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.44,
+        "ptr": "0x00000329D1F9C800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.14,
+        "ptr": "0x00000329CE842C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.18,
+        "ptr": "0x00000329A3357C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.21,
+        "ptr": "0x00000329D1FD9400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.24,
+        "ptr": "0x00000329A3358800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x00000329E7BF0800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.34,
+        "ptr": "0x00000329E7BF2000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.44,
+        "ptr": "0x00000329D1F9C800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.31,
+        "ptr": "0x00000329E7BF3800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.34,
+        "ptr": "0x0000032A07352400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000329CF65C800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329A3351000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.44,
+        "ptr": "0x00000329E7BFEC00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000329D1FD8800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.57,
+        "ptr": "0x00000328EFD76400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.31,
+        "ptr": "0x00000329E7BF3800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.34,
+        "ptr": "0x0000032A07352400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000329CF65C800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329A3351000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.44,
+        "ptr": "0x00000329E7BFEC00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000329D1FD8800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.57,
+        "ptr": "0x00000328EFD76400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.31,
+        "ptr": "0x00000329E7BF3800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.34,
+        "ptr": "0x0000032A07352400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000329CF65C800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329A3351000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.44,
+        "ptr": "0x00000329E7BFEC00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000329D1FD8800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.57,
+        "ptr": "0x00000328EFD76400",
+        "num_active": 1
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000328EFD7D000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.4,
+        "ptr": "0x00000329CF655000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000328EFD7D000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.4,
+        "ptr": "0x00000329CF655000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000328EFD7D000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.4,
+        "ptr": "0x00000329CF655000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x0000032A07356000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.3,
+        "ptr": "0x00000329CF652C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x0000032990F6E800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.37,
+        "ptr": "0x00000329A3356400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.4,
+        "ptr": "0x00000329DA180800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329E9291800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000328EFD7D000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x0000032A07356000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.3,
+        "ptr": "0x00000329CF652C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x0000032990F6E800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.37,
+        "ptr": "0x00000329A3356400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.4,
+        "ptr": "0x00000329DA180800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329E9291800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000328EFD7D000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x0000032A07356000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.3,
+        "ptr": "0x00000329CF652C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x0000032990F6E800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.37,
+        "ptr": "0x00000329A3356400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.4,
+        "ptr": "0x00000329DA180800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329E9291800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000328EFD7D000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.14,
+        "ptr": "0x00000329CE844400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.18,
+        "ptr": "0x00000329A3356400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.24,
+        "ptr": "0x0000032990F6E800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x00000329E7BFD400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.34,
+        "ptr": "0x00000329E7BF3800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.44,
+        "ptr": "0x00000329D1F9E000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.14,
+        "ptr": "0x00000329CE844400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.18,
+        "ptr": "0x00000329A3356400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.24,
+        "ptr": "0x0000032990F6E800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x00000329E7BFD400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.34,
+        "ptr": "0x00000329E7BF3800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.44,
+        "ptr": "0x00000329D1F9E000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.14,
+        "ptr": "0x00000329CE844400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.18,
+        "ptr": "0x00000329A3356400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.24,
+        "ptr": "0x0000032990F6E800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x00000329E7BFD400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.34,
+        "ptr": "0x00000329E7BF3800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.44,
+        "ptr": "0x00000329D1F9E000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.31,
+        "ptr": "0x00000329CF630400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.34,
+        "ptr": "0x0000032A0735C000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000329EE7CEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x000003299E4DE400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.44,
+        "ptr": "0x00000329E7BFBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000329D1FDA000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.57,
+        "ptr": "0x00000328EFD72800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.31,
+        "ptr": "0x00000329CF630400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.34,
+        "ptr": "0x0000032A0735C000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000329EE7CEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x000003299E4DE400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.44,
+        "ptr": "0x00000329E7BFBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000329D1FDA000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.57,
+        "ptr": "0x00000328EFD72800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.31,
+        "ptr": "0x00000329CF630400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.34,
+        "ptr": "0x0000032A0735C000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000329EE7CEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x000003299E4DE400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.44,
+        "ptr": "0x00000329E7BFBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000329D1FDA000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.57,
+        "ptr": "0x00000328EFD72800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shared.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x0000032A07353C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000329D1FDC400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x0000032A07353C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000329D1FDC400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x0000032A07353C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000329D1FDC400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329CF655C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x0000032A07353C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329D1FDC400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329CF655C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x0000032A07353C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329D1FDC400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329CF655C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x0000032A07353C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329D1FDC400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.04,
+        "ptr": "0x00000329CE848C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x00000329CF655C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x0000032A07353C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.04,
+        "ptr": "0x00000329CE848C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x00000329CF655C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x0000032A07353C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.04,
+        "ptr": "0x00000329CE848C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x00000329CF655C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x0000032A07353C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.27,
+        "ptr": "0x00000329A3355800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.87,
+        "ptr": "0x00000329CE848C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.27,
+        "ptr": "0x00000329A3355800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.87,
+        "ptr": "0x00000329CE848C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.27,
+        "ptr": "0x00000329A3355800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.87,
+        "ptr": "0x00000329CE848C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_moon_glaive_impact_point1.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x0000032A07350000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x0000032A07350000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x0000032A07350000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x00000328EFD75800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.31,
+        "ptr": "0x00000329CF656800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329AA99A400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000329A3353400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000329D1FD4000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.49,
+        "ptr": "0x00000328EFD74000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.56,
+        "ptr": "0x0000032A07350000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x00000328EFD75800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.31,
+        "ptr": "0x00000329CF656800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329AA99A400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000329A3353400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000329D1FD4000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.49,
+        "ptr": "0x00000328EFD74000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.56,
+        "ptr": "0x0000032A07350000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x00000328EFD75800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.31,
+        "ptr": "0x00000329CF656800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000329AA99A400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000329A3353400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000329D1FD4000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.49,
+        "ptr": "0x00000328EFD74000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.56,
+        "ptr": "0x0000032A07350000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x0000032A07351800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.18,
+        "ptr": "0x0000032A0735E400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.23,
+        "ptr": "0x00000329D1FD7C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.25,
+        "ptr": "0x00000329DA185000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.31,
+        "ptr": "0x00000329E7BF9800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.37,
+        "ptr": "0x00000328EFD7B800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.43,
+        "ptr": "0x00000329D1F99800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.92,
+        "ptr": "0x00000328EFD75800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.95,
+        "ptr": "0x00000329CF656800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000329AA99A400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x0000032A07351800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.18,
+        "ptr": "0x0000032A0735E400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.23,
+        "ptr": "0x00000329D1FD7C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.25,
+        "ptr": "0x00000329DA185000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.31,
+        "ptr": "0x00000329E7BF9800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.37,
+        "ptr": "0x00000328EFD7B800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.43,
+        "ptr": "0x00000329D1F99800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.92,
+        "ptr": "0x00000328EFD75800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.95,
+        "ptr": "0x00000329CF656800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000329AA99A400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x0000032A07351800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.18,
+        "ptr": "0x0000032A0735E400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.23,
+        "ptr": "0x00000329D1FD7C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.25,
+        "ptr": "0x00000329DA185000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.31,
+        "ptr": "0x00000329E7BF9800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.37,
+        "ptr": "0x00000328EFD7B800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.43,
+        "ptr": "0x00000329D1F99800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.92,
+        "ptr": "0x00000328EFD75800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.95,
+        "ptr": "0x00000329CF656800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000329AA99A400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x0000032990F6B800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.36,
+        "ptr": "0x0000032A07359C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.39,
+        "ptr": "0x00000329CF654400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329A3353400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000329E7BFC800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000329D1FD1C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.57,
+        "ptr": "0x00000328EFD79400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.0,
+        "ptr": "0x0000032A07351800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x0000032990F6B800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.36,
+        "ptr": "0x0000032A07359C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.39,
+        "ptr": "0x00000329CF654400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329A3353400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000329E7BFC800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000329D1FD1C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.57,
+        "ptr": "0x00000328EFD79400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.0,
+        "ptr": "0x0000032A07351800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x0000032990F6B800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.36,
+        "ptr": "0x0000032A07359C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.39,
+        "ptr": "0x00000329CF654400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329A3353400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000329E7BFC800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000329D1FD1C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.57,
+        "ptr": "0x00000328EFD79400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.0,
+        "ptr": "0x0000032A07351800",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_moon_glaive_shield_target.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.4,
+        "ptr": "0x00000329CF65E000",
+        "num_active": 9
+       },
+       {
+        "at": "s0",
+        "age": 0.4,
+        "ptr": "0x00000329CF65E000",
+        "num_active": 9
+       },
+       {
+        "at": "s0",
+        "age": 0.4,
+        "ptr": "0x00000329CF65E000",
+        "num_active": 9
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_eclipse_impact.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x0000032A0735CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000329D1FDAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x0000032A0735CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000329D1FDAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x0000032A0735CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000329D1FDAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329CF65E000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x0000032A0735CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329D1FDAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329CF65E000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x0000032A0735CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329D1FDAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329CF65E000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x0000032A0735CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329D1FDAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.04,
+        "ptr": "0x00000329CE848000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x00000329CF65E000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x0000032A0735CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.04,
+        "ptr": "0x00000329CE848000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x00000329CF65E000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x0000032A0735CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.04,
+        "ptr": "0x00000329CE848000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x00000329CF65E000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x0000032A0735CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.27,
+        "ptr": "0x00000329A3357C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.87,
+        "ptr": "0x00000329CE848000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.27,
+        "ptr": "0x00000329A3357C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.87,
+        "ptr": "0x00000329CE848000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.27,
+        "ptr": "0x00000329A3357C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.87,
+        "ptr": "0x00000329CE848000",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000328EFD7B800",
+        "num_active": 11
+       },
+       {
+        "at": "s0",
+        "age": 0.4,
+        "ptr": "0x00000329CF654400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000328EFD7B800",
+        "num_active": 11
+       },
+       {
+        "at": "s0",
+        "age": 0.4,
+        "ptr": "0x00000329CF654400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000328EFD7B800",
+        "num_active": 11
+       },
+       {
+        "at": "s0",
+        "age": 0.4,
+        "ptr": "0x00000329CF654400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329D1FD1000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.3,
+        "ptr": "0x00000329CF659800",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x00000329CBFDAC00",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.37,
+        "ptr": "0x00000329A3357000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.4,
+        "ptr": "0x00000329DA183800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329AA9E2400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000328EFD7B800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329D1FD1000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.3,
+        "ptr": "0x00000329CF659800",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x00000329CBFDAC00",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.37,
+        "ptr": "0x00000329A3357000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.4,
+        "ptr": "0x00000329DA183800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329AA9E2400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000328EFD7B800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329D1FD1000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.3,
+        "ptr": "0x00000329CF659800",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x00000329CBFDAC00",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.37,
+        "ptr": "0x00000329A3357000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.4,
+        "ptr": "0x00000329DA183800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329AA9E2400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000328EFD7B800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.14,
+        "ptr": "0x00000329CE845000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 0.18,
+        "ptr": "0x00000329A3355800",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 0.24,
+        "ptr": "0x0000032990F6B800",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x00000329E7BFE000",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.34,
+        "ptr": "0x00000329E7BF4400",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 0.44,
+        "ptr": "0x00000329D1F9EC00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.14,
+        "ptr": "0x00000329CE845000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 0.18,
+        "ptr": "0x00000329A3355800",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 0.24,
+        "ptr": "0x0000032990F6B800",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x00000329E7BFE000",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.34,
+        "ptr": "0x00000329E7BF4400",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 0.44,
+        "ptr": "0x00000329D1F9EC00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.14,
+        "ptr": "0x00000329CE845000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 0.18,
+        "ptr": "0x00000329A3355800",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 0.24,
+        "ptr": "0x0000032990F6B800",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x00000329E7BFE000",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.34,
+        "ptr": "0x00000329E7BF4400",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 0.44,
+        "ptr": "0x00000329D1F9EC00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.31,
+        "ptr": "0x00000329CF631000",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.34,
+        "ptr": "0x0000032A0735A800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000329AA9E2400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329AA99A400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.44,
+        "ptr": "0x00000329971D7C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000329D1FD9400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.57,
+        "ptr": "0x00000328EFD77C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.31,
+        "ptr": "0x00000329CF631000",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.34,
+        "ptr": "0x0000032A0735A800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000329AA9E2400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329AA99A400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.44,
+        "ptr": "0x00000329971D7C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000329D1FD9400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.57,
+        "ptr": "0x00000328EFD77C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.31,
+        "ptr": "0x00000329CF631000",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.34,
+        "ptr": "0x0000032A0735A800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000329AA9E2400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329AA99A400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.44,
+        "ptr": "0x00000329971D7C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000329D1FD9400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.57,
+        "ptr": "0x00000328EFD77C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_moonlight.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x0000032A07354800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000329D1FD9400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x0000032A07354800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000329D1FD9400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x0000032A07354800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000329D1FD9400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x0000032A07355400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x0000032A07354800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329D1FD9400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x0000032A07355400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x0000032A07354800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329D1FD9400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x0000032A07355400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x0000032A07354800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329D1FD9400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.04,
+        "ptr": "0x00000329CE84B000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x0000032A07355400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x0000032A07354800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.04,
+        "ptr": "0x00000329CE84B000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x0000032A07355400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x0000032A07354800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.04,
+        "ptr": "0x00000329CE84B000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x0000032A07355400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x0000032A07354800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.27,
+        "ptr": "0x00000329CE845000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.87,
+        "ptr": "0x00000329CE84B000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.27,
+        "ptr": "0x00000329CE845000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.87,
+        "ptr": "0x00000329CE84B000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.27,
+        "ptr": "0x00000329CE845000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.87,
+        "ptr": "0x00000329CE84B000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_smoke.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x0000032A07352400",
+        "num_active": 9
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000329D1FDD000",
+        "num_active": 18
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x0000032A07352400",
+        "num_active": 9
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000329D1FDD000",
+        "num_active": 18
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x0000032A07352400",
+        "num_active": 9
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000329D1FDD000",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000328EFD74C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x0000032A07352400",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329D1FDD000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000328EFD74C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x0000032A07352400",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329D1FDD000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000328EFD74C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x0000032A07352400",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329D1FDD000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.04,
+        "ptr": "0x00000329CE84A400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x00000328EFD74C00",
+        "num_active": 22
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x0000032A07352400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.04,
+        "ptr": "0x00000329CE84A400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x00000328EFD74C00",
+        "num_active": 22
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x0000032A07352400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.04,
+        "ptr": "0x00000329CE84A400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x00000328EFD74C00",
+        "num_active": 22
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x0000032A07352400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.27,
+        "ptr": "0x00000329CE842C00",
+        "num_active": 17
+       },
+       {
+        "at": "s3",
+        "age": 0.87,
+        "ptr": "0x00000329CE84A400",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 0.27,
+        "ptr": "0x00000329CE842C00",
+        "num_active": 17
+       },
+       {
+        "at": "s3",
+        "age": 0.87,
+        "ptr": "0x00000329CE84A400",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 0.27,
+        "ptr": "0x00000329CE842C00",
+        "num_active": 17
+       },
+       {
+        "at": "s3",
+        "age": 0.87,
+        "ptr": "0x00000329CE84A400",
+        "num_active": 8
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_rings.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x0000032A0735C000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000329D1FDE800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x0000032A0735C000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000329D1FDE800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x0000032A0735C000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000329D1FDE800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x0000032990F6C400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x0000032A0735C000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329D1FDE800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x0000032990F6C400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x0000032A0735C000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329D1FDE800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x0000032990F6C400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x0000032A0735C000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329D1FDE800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.04,
+        "ptr": "0x00000329CE842000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x0000032990F6C400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x0000032A0735C000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.04,
+        "ptr": "0x00000329CE842000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x0000032990F6C400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x0000032A0735C000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.04,
+        "ptr": "0x00000329CE842000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x0000032990F6C400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x0000032A0735C000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.27,
+        "ptr": "0x00000329A3356400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.87,
+        "ptr": "0x00000329CE842000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.27,
+        "ptr": "0x00000329A3356400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.87,
+        "ptr": "0x00000329CE842000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.27,
+        "ptr": "0x00000329A3356400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.87,
+        "ptr": "0x00000329CE842000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_moon_glaive_impact_slash_newflash.vpcf": [
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329E929CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x0000032A07351800",
+        "num_active": 26
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329E929CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x0000032A07351800",
+        "num_active": 26
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329E929CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x0000032A07351800",
+        "num_active": 26
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x00000328EFD76400",
+        "num_active": 60
+       },
+       {
+        "at": "s1",
+        "age": 0.31,
+        "ptr": "0x00000329CF655000",
+        "num_active": 60
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x0000032990F6F400",
+        "num_active": 60
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000329A3359400",
+        "num_active": 59
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000329D1FD5800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.49,
+        "ptr": "0x00000329E929CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.56,
+        "ptr": "0x0000032A07351800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x00000328EFD76400",
+        "num_active": 60
+       },
+       {
+        "at": "s1",
+        "age": 0.31,
+        "ptr": "0x00000329CF655000",
+        "num_active": 60
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x0000032990F6F400",
+        "num_active": 60
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000329A3359400",
+        "num_active": 59
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000329D1FD5800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.49,
+        "ptr": "0x00000329E929CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.56,
+        "ptr": "0x0000032A07351800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x00000328EFD76400",
+        "num_active": 60
+       },
+       {
+        "at": "s1",
+        "age": 0.31,
+        "ptr": "0x00000329CF655000",
+        "num_active": 60
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x0000032990F6F400",
+        "num_active": 60
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000329A3359400",
+        "num_active": 59
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000329D1FD5800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.49,
+        "ptr": "0x00000329E929CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.56,
+        "ptr": "0x0000032A07351800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x00000329CE841400",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 0.18,
+        "ptr": "0x0000032A0735D800",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 0.23,
+        "ptr": "0x00000329D1FDF400",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 0.25,
+        "ptr": "0x00000329DA180800",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 0.31,
+        "ptr": "0x00000329E7BFB000",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 0.37,
+        "ptr": "0x00000328EFD7DC00",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 0.43,
+        "ptr": "0x00000329D1F9B000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.92,
+        "ptr": "0x00000328EFD76400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.95,
+        "ptr": "0x00000329CF655000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x0000032990F6F400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x00000329CE841400",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 0.18,
+        "ptr": "0x0000032A0735D800",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 0.23,
+        "ptr": "0x00000329D1FDF400",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 0.25,
+        "ptr": "0x00000329DA180800",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 0.31,
+        "ptr": "0x00000329E7BFB000",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 0.37,
+        "ptr": "0x00000328EFD7DC00",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 0.43,
+        "ptr": "0x00000329D1F9B000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.92,
+        "ptr": "0x00000328EFD76400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.95,
+        "ptr": "0x00000329CF655000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x0000032990F6F400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x00000329CE841400",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 0.18,
+        "ptr": "0x0000032A0735D800",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 0.23,
+        "ptr": "0x00000329D1FDF400",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 0.25,
+        "ptr": "0x00000329DA180800",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 0.31,
+        "ptr": "0x00000329E7BFB000",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 0.37,
+        "ptr": "0x00000328EFD7DC00",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 0.43,
+        "ptr": "0x00000329D1F9B000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.92,
+        "ptr": "0x00000328EFD76400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.95,
+        "ptr": "0x00000329CF655000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x0000032990F6F400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x0000032990F6D000",
+        "num_active": 60
+       },
+       {
+        "at": "s3",
+        "age": 0.36,
+        "ptr": "0x0000032A0735F000",
+        "num_active": 60
+       },
+       {
+        "at": "s3",
+        "age": 0.39,
+        "ptr": "0x00000329CF65EC00",
+        "num_active": 26
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329A3359400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000329E7BF4400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000329D1FDB800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.57,
+        "ptr": "0x00000328EFD78800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.0,
+        "ptr": "0x00000329CE841400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x0000032990F6D000",
+        "num_active": 60
+       },
+       {
+        "at": "s3",
+        "age": 0.36,
+        "ptr": "0x0000032A0735F000",
+        "num_active": 60
+       },
+       {
+        "at": "s3",
+        "age": 0.39,
+        "ptr": "0x00000329CF65EC00",
+        "num_active": 26
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329A3359400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000329E7BF4400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000329D1FDB800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.57,
+        "ptr": "0x00000328EFD78800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.0,
+        "ptr": "0x00000329CE841400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x0000032990F6D000",
+        "num_active": 60
+       },
+       {
+        "at": "s3",
+        "age": 0.36,
+        "ptr": "0x0000032A0735F000",
+        "num_active": 60
+       },
+       {
+        "at": "s3",
+        "age": 0.39,
+        "ptr": "0x00000329CF65EC00",
+        "num_active": 26
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329A3359400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000329E7BF4400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000329D1FDB800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.57,
+        "ptr": "0x00000328EFD78800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.0,
+        "ptr": "0x00000329CE841400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_burst.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x0000032A07350C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000329D1FDA000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x0000032A07350C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000329D1FDA000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x0000032A07350C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000329D1FDA000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1F90800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x0000032A07350C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329D1FDA000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1F90800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x0000032A07350C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329D1FDA000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1F90800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x0000032A07350C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329D1FDA000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.04,
+        "ptr": "0x00000329CE84BC00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x00000329D1F90800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x0000032A07350C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.04,
+        "ptr": "0x00000329CE84BC00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x00000329D1F90800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x0000032A07350C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.04,
+        "ptr": "0x00000329CE84BC00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x00000329D1F90800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x0000032A07350C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.27,
+        "ptr": "0x00000329CE844400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.87,
+        "ptr": "0x00000329CE84BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.27,
+        "ptr": "0x00000329CE844400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.87,
+        "ptr": "0x00000329CE84BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.27,
+        "ptr": "0x00000329CE844400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.87,
+        "ptr": "0x00000329CE84BC00",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/damage_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329E929E400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329E929E400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329E929E400",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_moon_glaive_shield_target_burst.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.4,
+        "ptr": "0x00000329CF652000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.4,
+        "ptr": "0x00000329CF652000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.4,
+        "ptr": "0x00000329CF652000",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_bits.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x0000032A07353000",
+        "num_active": 64
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000329D1FD2800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x0000032A07353000",
+        "num_active": 64
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000329D1FD2800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x0000032A07353000",
+        "num_active": 64
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000329D1FD2800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1F92000",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x0000032A07353000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329D1FD2800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1F92000",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x0000032A07353000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329D1FD2800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1F92000",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x0000032A07353000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329D1FD2800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.04,
+        "ptr": "0x00000329CE84D400",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x00000329D1F92000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x0000032A07353000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.04,
+        "ptr": "0x00000329CE84D400",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x00000329D1F92000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x0000032A07353000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.04,
+        "ptr": "0x00000329CE84D400",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x00000329D1F92000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x0000032A07353000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.27,
+        "ptr": "0x00000329CF633400",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 0.87,
+        "ptr": "0x00000329CE84D400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.27,
+        "ptr": "0x00000329CF633400",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 0.87,
+        "ptr": "0x00000329CE84D400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.27,
+        "ptr": "0x00000329CF633400",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 0.87,
+        "ptr": "0x00000329CE84D400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_moon_glaive_model_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000328EFD70400",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.18,
+        "ptr": "0x00000329CF658000",
+        "num_active": 11
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000328EFD70400",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.18,
+        "ptr": "0x00000329CF658000",
+        "num_active": 11
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000328EFD70400",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.18,
+        "ptr": "0x00000329CF658000",
+        "num_active": 11
+       },
+       {
+        "at": "s1",
+        "age": 0.31,
+        "ptr": "0x00000328EFD72800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.34,
+        "ptr": "0x00000329CF65D400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000329AA99E000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.41,
+        "ptr": "0x00000329A3350400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329D1FD8800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFD70400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x00000329CF658000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.31,
+        "ptr": "0x00000328EFD72800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.34,
+        "ptr": "0x00000329CF65D400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000329AA99E000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.41,
+        "ptr": "0x00000329A3350400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329D1FD8800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFD70400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x00000329CF658000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.31,
+        "ptr": "0x00000328EFD72800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.34,
+        "ptr": "0x00000329CF65D400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000329AA99E000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.41,
+        "ptr": "0x00000329A3350400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329D1FD8800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFD70400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x00000329CF658000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.18,
+        "ptr": "0x0000032A07359000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.22,
+        "ptr": "0x00000329E929F000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.25,
+        "ptr": "0x00000329D1FD7000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x00000329CF65BC00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000329E7BF8C00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000328EFD7F400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.58,
+        "ptr": "0x00000329D1F98C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.95,
+        "ptr": "0x00000328EFD72800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x00000329CF65D400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329AA99E000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.18,
+        "ptr": "0x0000032A07359000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.22,
+        "ptr": "0x00000329E929F000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.25,
+        "ptr": "0x00000329D1FD7000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x00000329CF65BC00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000329E7BF8C00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000328EFD7F400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.58,
+        "ptr": "0x00000329D1F98C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.95,
+        "ptr": "0x00000328EFD72800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x00000329CF65D400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329AA99E000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.18,
+        "ptr": "0x0000032A07359000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.22,
+        "ptr": "0x00000329E929F000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.25,
+        "ptr": "0x00000329D1FD7000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x00000329CF65BC00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000329E7BF8C00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000328EFD7F400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.58,
+        "ptr": "0x00000329D1F98C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.95,
+        "ptr": "0x00000328EFD72800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x00000329CF65D400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329AA99E000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.35,
+        "ptr": "0x00000329D1FD5800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x0000032A07358400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329CF656800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000329A3352800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000329E7BFD400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.58,
+        "ptr": "0x00000329D1FD0400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.72,
+        "ptr": "0x00000328EFD70400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.01,
+        "ptr": "0x0000032A07359000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.35,
+        "ptr": "0x00000329D1FD5800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x0000032A07358400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329CF656800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000329A3352800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000329E7BFD400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.58,
+        "ptr": "0x00000329D1FD0400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.72,
+        "ptr": "0x00000328EFD70400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.01,
+        "ptr": "0x0000032A07359000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.35,
+        "ptr": "0x00000329D1FD5800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x0000032A07358400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329CF656800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000329A3352800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000329E7BFD400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.58,
+        "ptr": "0x00000329D1FD0400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.72,
+        "ptr": "0x00000328EFD70400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.01,
+        "ptr": "0x0000032A07359000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_moon_glaive_model_ghosts.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000328EFD79400",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.18,
+        "ptr": "0x00000329CF65B000",
+        "num_active": 24
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000328EFD79400",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.18,
+        "ptr": "0x00000329CF65B000",
+        "num_active": 24
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000328EFD79400",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.18,
+        "ptr": "0x00000329CF65B000",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.31,
+        "ptr": "0x00000328EFD77C00",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.34,
+        "ptr": "0x00000329CF65C800",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x000003299E4DE400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.41,
+        "ptr": "0x00000329A3351000",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329D1FD3400",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFD79400",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x00000329CF65B000",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.31,
+        "ptr": "0x00000328EFD77C00",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.34,
+        "ptr": "0x00000329CF65C800",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x000003299E4DE400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.41,
+        "ptr": "0x00000329A3351000",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329D1FD3400",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFD79400",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x00000329CF65B000",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.31,
+        "ptr": "0x00000328EFD77C00",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.34,
+        "ptr": "0x00000329CF65C800",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x000003299E4DE400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.41,
+        "ptr": "0x00000329A3351000",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329D1FD3400",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFD79400",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x00000329CF65B000",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 0.18,
+        "ptr": "0x0000032A07350000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.22,
+        "ptr": "0x00000329E9291800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.25,
+        "ptr": "0x00000329D1FD6400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x00000329CF652C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000329E7BF8000",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329EE7C7400",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": 0.58,
+        "ptr": "0x00000329D1F98000",
+        "num_active": 23
+       },
+       {
+        "at": "s2",
+        "age": 0.95,
+        "ptr": "0x00000328EFD77C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x00000329CF65C800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x000003299E4DE400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.18,
+        "ptr": "0x0000032A07350000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.22,
+        "ptr": "0x00000329E9291800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.25,
+        "ptr": "0x00000329D1FD6400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x00000329CF652C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000329E7BF8000",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329EE7C7400",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": 0.58,
+        "ptr": "0x00000329D1F98000",
+        "num_active": 23
+       },
+       {
+        "at": "s2",
+        "age": 0.95,
+        "ptr": "0x00000328EFD77C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x00000329CF65C800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x000003299E4DE400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.18,
+        "ptr": "0x0000032A07350000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.22,
+        "ptr": "0x00000329E9291800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.25,
+        "ptr": "0x00000329D1FD6400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x00000329CF652C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000329E7BF8000",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329EE7C7400",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": 0.58,
+        "ptr": "0x00000329D1F98000",
+        "num_active": 23
+       },
+       {
+        "at": "s2",
+        "age": 0.95,
+        "ptr": "0x00000328EFD77C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x00000329CF65C800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x000003299E4DE400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.35,
+        "ptr": "0x00000329CBFDAC00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x0000032A0735B400",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329CF653800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000329A335F400",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000329E7BFE000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.58,
+        "ptr": "0x00000329E929CC00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 0.72,
+        "ptr": "0x00000328EFD77000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 1.01,
+        "ptr": "0x0000032A07350000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.35,
+        "ptr": "0x00000329CBFDAC00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x0000032A0735B400",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329CF653800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000329A335F400",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000329E7BFE000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.58,
+        "ptr": "0x00000329E929CC00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 0.72,
+        "ptr": "0x00000328EFD77000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 1.01,
+        "ptr": "0x0000032A07350000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.35,
+        "ptr": "0x00000329CBFDAC00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x0000032A0735B400",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329CF653800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000329A335F400",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000329E7BFE000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.58,
+        "ptr": "0x00000329E929CC00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 0.72,
+        "ptr": "0x00000328EFD77000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 1.01,
+        "ptr": "0x0000032A07350000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_moon_glaive_impact_point2.vpcf": [
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329E9290000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x0000032A07359000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329E9290000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x0000032A07359000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329E9290000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x0000032A07359000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x00000328EFD78800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.31,
+        "ptr": "0x00000329CF654400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x0000032990F6DC00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000329A335A000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000329D1FDB800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.49,
+        "ptr": "0x00000329E9290000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.56,
+        "ptr": "0x0000032A07359000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x00000328EFD78800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.31,
+        "ptr": "0x00000329CF654400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x0000032990F6DC00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000329A335A000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000329D1FDB800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.49,
+        "ptr": "0x00000329E9290000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.56,
+        "ptr": "0x0000032A07359000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.28,
+        "ptr": "0x00000328EFD78800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.31,
+        "ptr": "0x00000329CF654400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x0000032990F6DC00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000329A335A000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000329D1FDB800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.49,
+        "ptr": "0x00000329E9290000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.56,
+        "ptr": "0x0000032A07359000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x00000329CE840800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.18,
+        "ptr": "0x0000032A07356000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.23,
+        "ptr": "0x00000329D1FD2800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.25,
+        "ptr": "0x00000329DA183800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.31,
+        "ptr": "0x00000329E7BFA400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.37,
+        "ptr": "0x00000328EFD7D000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.43,
+        "ptr": "0x00000329D1F9A400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.92,
+        "ptr": "0x00000328EFD78800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.95,
+        "ptr": "0x00000329CF654400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x0000032990F6DC00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x00000329CE840800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.18,
+        "ptr": "0x0000032A07356000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.23,
+        "ptr": "0x00000329D1FD2800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.25,
+        "ptr": "0x00000329DA183800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.31,
+        "ptr": "0x00000329E7BFA400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.37,
+        "ptr": "0x00000328EFD7D000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.43,
+        "ptr": "0x00000329D1F9A400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.92,
+        "ptr": "0x00000328EFD78800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.95,
+        "ptr": "0x00000329CF654400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x0000032990F6DC00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x00000329CE840800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.18,
+        "ptr": "0x0000032A07356000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.23,
+        "ptr": "0x00000329D1FD2800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.25,
+        "ptr": "0x00000329DA183800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.31,
+        "ptr": "0x00000329E7BFA400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.37,
+        "ptr": "0x00000328EFD7D000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.43,
+        "ptr": "0x00000329D1F9A400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.92,
+        "ptr": "0x00000328EFD78800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.95,
+        "ptr": "0x00000329CF654400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x0000032990F6DC00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x0000032990F6E800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.36,
+        "ptr": "0x0000032A07353000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.39,
+        "ptr": "0x00000329CF655000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329A335A000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000329E7BF2000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000329D1FD4000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.57,
+        "ptr": "0x00000328EFD75800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.0,
+        "ptr": "0x00000329CE840800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x0000032990F6E800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.36,
+        "ptr": "0x0000032A07353000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.39,
+        "ptr": "0x00000329CF655000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329A335A000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000329E7BF2000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000329D1FD4000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.57,
+        "ptr": "0x00000328EFD75800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.0,
+        "ptr": "0x00000329CE840800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x0000032990F6E800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.36,
+        "ptr": "0x0000032A07353000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.39,
+        "ptr": "0x00000329CF655000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329A335A000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000329E7BF2000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000329D1FD4000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.57,
+        "ptr": "0x00000328EFD75800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.0,
+        "ptr": "0x00000329CE840800",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_moon_glaive_bounce.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000328EFD7E800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000328EFD7E800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000328EFD7E800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.31,
+        "ptr": "0x00000329E9290C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.34,
+        "ptr": "0x00000329EE7CEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000329A3354000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.41,
+        "ptr": "0x00000329A335F400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329D1FD0400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFD7E800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.31,
+        "ptr": "0x00000329E9290C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.34,
+        "ptr": "0x00000329EE7CEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000329A3354000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.41,
+        "ptr": "0x00000329A335F400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329D1FD0400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFD7E800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.31,
+        "ptr": "0x00000329E9290C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.34,
+        "ptr": "0x00000329EE7CEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.38,
+        "ptr": "0x00000329A3354000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.41,
+        "ptr": "0x00000329A335F400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329D1FD0400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFD7E800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.18,
+        "ptr": "0x00000329CF65A400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.22,
+        "ptr": "0x00000329AA9E4800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.25,
+        "ptr": "0x00000329D1FD1000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x00000329CF658C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000329E7BF5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329CF657400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.95,
+        "ptr": "0x00000329E9290C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x00000329EE7CEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329A3354000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.18,
+        "ptr": "0x00000329CF65A400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.22,
+        "ptr": "0x00000329AA9E4800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.25,
+        "ptr": "0x00000329D1FD1000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x00000329CF658C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000329E7BF5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329CF657400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.95,
+        "ptr": "0x00000329E9290C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x00000329EE7CEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329A3354000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.18,
+        "ptr": "0x00000329CF65A400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.22,
+        "ptr": "0x00000329AA9E4800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.25,
+        "ptr": "0x00000329D1FD1000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x00000329CF658C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000329E7BF5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329CF657400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.95,
+        "ptr": "0x00000329E9290C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.98,
+        "ptr": "0x00000329EE7CEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.02,
+        "ptr": "0x00000329A3354000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.35,
+        "ptr": "0x00000329D1F9EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x0000032A0735CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x0000032990F6DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000329CE846800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000329D1FDDC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.58,
+        "ptr": "0x00000329E9290C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.01,
+        "ptr": "0x00000329CF65A400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.35,
+        "ptr": "0x00000329D1F9EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x0000032A0735CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x0000032990F6DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000329CE846800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000329D1FDDC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.58,
+        "ptr": "0x00000329E9290C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.01,
+        "ptr": "0x00000329CF65A400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.35,
+        "ptr": "0x00000329D1F9EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x0000032A0735CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x0000032990F6DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000329CE846800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000329D1FDDC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.58,
+        "ptr": "0x00000329E9290C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.01,
+        "ptr": "0x00000329CF65A400",
+        "num_active": 0
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000328EFD7A000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x0000032A07355400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.4,
+        "ptr": "0x00000329CF653800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000328EFD7A000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x0000032A07355400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.4,
+        "ptr": "0x00000329CF653800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000328EFD7A000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x0000032A07355400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.4,
+        "ptr": "0x00000329CF653800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329CF652000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329A3358800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.3,
+        "ptr": "0x00000329CF658C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x00000329EE7C7400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.37,
+        "ptr": "0x00000329A3354C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.4,
+        "ptr": "0x00000329DA184400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329AA9E0C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329CF652000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329A3358800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.3,
+        "ptr": "0x00000329CF658C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x00000329EE7C7400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.37,
+        "ptr": "0x00000329A3354C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.4,
+        "ptr": "0x00000329DA184400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329AA9E0C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329CF652000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329A3358800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.3,
+        "ptr": "0x00000329CF658C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x00000329EE7C7400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.37,
+        "ptr": "0x00000329A3354C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.4,
+        "ptr": "0x00000329DA184400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000329AA9E0C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.04,
+        "ptr": "0x00000329CE847400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.14,
+        "ptr": "0x00000329CE845C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.18,
+        "ptr": "0x00000329CF650800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.21,
+        "ptr": "0x00000329AA9E2400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.24,
+        "ptr": "0x00000329CBFDAC00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x00000329E7BFEC00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.34,
+        "ptr": "0x00000329E7BF5000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.44,
+        "ptr": "0x00000329AA9E0C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.04,
+        "ptr": "0x00000329CE847400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.14,
+        "ptr": "0x00000329CE845C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.18,
+        "ptr": "0x00000329CF650800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.21,
+        "ptr": "0x00000329AA9E2400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.24,
+        "ptr": "0x00000329CBFDAC00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x00000329E7BFEC00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.34,
+        "ptr": "0x00000329E7BF5000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.44,
+        "ptr": "0x00000329AA9E0C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.04,
+        "ptr": "0x00000329CE847400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.14,
+        "ptr": "0x00000329CE845C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.18,
+        "ptr": "0x00000329CF650800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.21,
+        "ptr": "0x00000329AA9E2400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.24,
+        "ptr": "0x00000329CBFDAC00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x00000329E7BFEC00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.34,
+        "ptr": "0x00000329E7BF5000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.44,
+        "ptr": "0x00000329AA9E0C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.27,
+        "ptr": "0x00000329A335B800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.31,
+        "ptr": "0x00000329CF631C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.34,
+        "ptr": "0x00000329D1F9C800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000329AA9E0C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329AA99E000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.44,
+        "ptr": "0x00000329CE845C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000329D1FDE800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.27,
+        "ptr": "0x00000329A335B800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.31,
+        "ptr": "0x00000329CF631C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.34,
+        "ptr": "0x00000329D1F9C800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000329AA9E0C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329AA99E000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.44,
+        "ptr": "0x00000329CE845C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000329D1FDE800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.27,
+        "ptr": "0x00000329A335B800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.31,
+        "ptr": "0x00000329CF631C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.34,
+        "ptr": "0x00000329D1F9C800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000329AA9E0C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329AA99E000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.44,
+        "ptr": "0x00000329CE845C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000329D1FDE800",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft04.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x0000032A0735B400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000329D1FD6400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x0000032A0735B400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000329D1FD6400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x0000032A0735B400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000329D1FD6400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1F94400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x0000032A0735B400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329D1FD6400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1F94400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x0000032A0735B400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329D1FD6400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1F94400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x0000032A0735B400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329D1FD6400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.04,
+        "ptr": "0x00000329CF652000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x00000329D1F94400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x0000032A0735B400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.04,
+        "ptr": "0x00000329CF652000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x00000329D1F94400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x0000032A0735B400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.04,
+        "ptr": "0x00000329CF652000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x00000329D1F94400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x0000032A0735B400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.27,
+        "ptr": "0x00000329CF635800",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 0.87,
+        "ptr": "0x00000329CF652000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.27,
+        "ptr": "0x00000329CF635800",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 0.87,
+        "ptr": "0x00000329CF652000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.27,
+        "ptr": "0x00000329CF635800",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 0.87,
+        "ptr": "0x00000329CF652000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft02.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x0000032A07358400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000329D1FD7000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x0000032A07358400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000329D1FD7000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x0000032A07358400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.74,
+        "ptr": "0x00000329D1FD7000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1F93800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x0000032A07358400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329D1FD7000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1F93800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x0000032A07358400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329D1FD7000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1F93800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x0000032A07358400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.27,
+        "ptr": "0x00000329D1FD7000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.04,
+        "ptr": "0x00000329CE84EC00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x00000329D1F93800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x0000032A07358400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.04,
+        "ptr": "0x00000329CE84EC00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x00000329D1F93800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x0000032A07358400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.04,
+        "ptr": "0x00000329CE84EC00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x00000329D1F93800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x0000032A07358400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.27,
+        "ptr": "0x00000329CF634C00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 0.87,
+        "ptr": "0x00000329CE84EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.27,
+        "ptr": "0x00000329CF634C00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 0.87,
+        "ptr": "0x00000329CE84EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.27,
+        "ptr": "0x00000329CF634C00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 0.87,
+        "ptr": "0x00000329CE84EC00",
+        "num_active": 0
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_173305.json"
+    }
+   },
+   "particles": [
+    "particles/generic_gameplay/damage_flash.vpcf",
+    "particles/generic_gameplay/generic_hit_blood.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+    "particles/msg_fx/msg_block.vpcf",
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/units/heroes/hero_luna/luna_eclipse_impact.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_impact_bits.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_impact_burst.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_impact_flare.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_impact_flash_eclipse.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_impact_moonlight.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_impact_rings.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft02.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft03.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft04.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft05.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shaft_bits.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_impact_shared.vpcf",
+    "particles/units/heroes/hero_luna/luna_lucent_beam_impact_smoke.vpcf",
+    "particles/units/heroes/hero_luna/luna_moon_glaive.vpcf",
+    "particles/units/heroes/hero_luna/luna_moon_glaive_bounce.vpcf",
+    "particles/units/heroes/hero_luna/luna_moon_glaive_impact_point1.vpcf",
+    "particles/units/heroes/hero_luna/luna_moon_glaive_impact_point2.vpcf",
+    "particles/units/heroes/hero_luna/luna_moon_glaive_impact_slash_newflash.vpcf",
+    "particles/units/heroes/hero_luna/luna_moon_glaive_model.vpcf",
+    "particles/units/heroes/hero_luna/luna_moon_glaive_model_ghosts.vpcf",
+    "particles/units/heroes/hero_luna/luna_moon_glaive_model_glow.vpcf",
+    "particles/units/heroes/hero_luna/luna_moon_glaive_shield_target.vpcf",
+    "particles/units/heroes/hero_luna/luna_moon_glaive_shield_target_burst.vpcf"
+   ]
+  }
+ }
+}

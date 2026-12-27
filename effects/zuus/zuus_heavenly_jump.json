@@ -1,0 +1,5047 @@
+{
+ "hero": "npc_dota_hero_zuus",
+ "ability": "zuus_heavenly_jump",
+ "generated_at": "2026-12-27T17:27:52",
+ "source_probes": [
+  "logs\\probe_20261227_172659.json"
+ ],
+ "particle_count": 37,
+ "particles": [
+  "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+  "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+  "particles/ui/hud/aghs_status_shard_start.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+  "particles/units/heroes/hero_zuus/zuus_arc_lightning_e.vpcf",
+  "particles/units/heroes/hero_zuus/zuus_arc_lightning_e_flash.vpcf",
+  "particles/units/heroes/hero_zuus/zuus_shard.vpcf",
+  "particles/units/heroes/hero_zuus/zuus_shard_afterburn.vpcf",
+  "particles/units/heroes/hero_zuus/zuus_shard_b.vpcf",
+  "particles/units/heroes/hero_zuus/zuus_shard_c.vpcf",
+  "particles/units/heroes/hero_zuus/zuus_shard_e.vpcf",
+  "particles/units/heroes/hero_zuus/zuus_shard_e_flash.vpcf",
+  "particles/units/heroes/hero_zuus/zuus_shard_f.vpcf",
+  "particles/units/heroes/hero_zuus/zuus_shard_g.vpcf",
+  "particles/units/heroes/hero_zuus/zuus_shard_glow.vpcf",
+  "particles/units/heroes/hero_zuus/zuus_shard_head.vpcf",
+  "particles/units/heroes/hero_zuus/zuus_shard_head_b.vpcf",
+  "particles/units/heroes/hero_zuus/zuus_shard_head_c.vpcf",
+  "particles/units/heroes/hero_zuus/zuus_shard_head_light.vpcf",
+  "particles/units/heroes/hero_zuus/zuus_shard_impact.vpcf",
+  "particles/units/heroes/hero_zuus/zuus_shard_impact_b.vpcf",
+  "particles/units/heroes/hero_zuus/zuus_shard_jump_landing_ring.vpcf",
+  "particles/units/heroes/hero_zuus/zuus_shard_jump_launch_ring.vpcf",
+  "particles/units/heroes/hero_zuus/zuus_shard_light.vpcf",
+  "particles/units/heroes/hero_zuus/zuus_shard_purge_c.vpcf",
+  "particles/units/heroes/hero_zuus/zuus_shard_purge_d.vpcf",
+  "particles/units/heroes/hero_zuus/zuus_shard_slow.vpcf",
+  "particles/units/heroes/hero_zuus/zuus_shard_slow_b.vpcf",
+  "particles/units/heroes/hero_zuus/zuus_shard_slow_smoke.vpcf",
+  "particles/units/heroes/hero_zuus/zuus_shard_slow_sparks.vpcf",
+  "particles/units/heroes/hero_zuus/zuus_shard_sparks.vpcf",
+  "particles/units/heroes/hero_zuus/zuus_shard_trail.vpcf",
+  "particles/units/heroes/hero_zuus/zuus_static_field.vpcf",
+  "particles/units/heroes/hero_zuus/zuus_static_field_b.vpcf",
+  "particles/units/heroes/hero_zuus/zuus_static_field_c.vpcf"
+ ],
+ "modes": {
+  "base": {
+   "scenarios": {
+    "default": {
+     "particles": [],
+     "particle_count": 0,
+     "occurrences": {},
+     "source_probe": "logs\\probe_20261227_172659.json"
+    }
+   },
+   "particles": []
+  },
+  "both": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+      "particles/ui/hud/aghs_status_shard_start.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+      "particles/units/heroes/hero_zuus/zuus_arc_lightning_e.vpcf",
+      "particles/units/heroes/hero_zuus/zuus_arc_lightning_e_flash.vpcf",
+      "particles/units/heroes/hero_zuus/zuus_shard.vpcf",
+      "particles/units/heroes/hero_zuus/zuus_shard_afterburn.vpcf",
+      "particles/units/heroes/hero_zuus/zuus_shard_b.vpcf",
+      "particles/units/heroes/hero_zuus/zuus_shard_c.vpcf",
+      "particles/units/heroes/hero_zuus/zuus_shard_e.vpcf",
+      "particles/units/heroes/hero_zuus/zuus_shard_e_flash.vpcf",
+      "particles/units/heroes/hero_zuus/zuus_shard_f.vpcf",
+      "particles/units/heroes/hero_zuus/zuus_shard_g.vpcf",
+      "particles/units/heroes/hero_zuus/zuus_shard_glow.vpcf",
+      "particles/units/heroes/hero_zuus/zuus_shard_head.vpcf",
+      "particles/units/heroes/hero_zuus/zuus_shard_head_b.vpcf",
+      "particles/units/heroes/hero_zuus/zuus_shard_head_c.vpcf",
+      "particles/units/heroes/hero_zuus/zuus_shard_head_light.vpcf",
+      "particles/units/heroes/hero_zuus/zuus_shard_impact.vpcf",
+      "particles/units/heroes/hero_zuus/zuus_shard_impact_b.vpcf",
+      "particles/units/heroes/hero_zuus/zuus_shard_jump_landing_ring.vpcf",
+      "particles/units/heroes/hero_zuus/zuus_shard_jump_launch_ring.vpcf",
+      "particles/units/heroes/hero_zuus/zuus_shard_light.vpcf",
+      "particles/units/heroes/hero_zuus/zuus_shard_purge_c.vpcf",
+      "particles/units/heroes/hero_zuus/zuus_shard_purge_d.vpcf",
+      "particles/units/heroes/hero_zuus/zuus_shard_slow.vpcf",
+      "particles/units/heroes/hero_zuus/zuus_shard_slow_b.vpcf",
+      "particles/units/heroes/hero_zuus/zuus_shard_slow_smoke.vpcf",
+      "particles/units/heroes/hero_zuus/zuus_shard_slow_sparks.vpcf",
+      "particles/units/heroes/hero_zuus/zuus_shard_sparks.vpcf",
+      "particles/units/heroes/hero_zuus/zuus_shard_trail.vpcf",
+      "particles/units/heroes/hero_zuus/zuus_static_field.vpcf",
+      "particles/units/heroes/hero_zuus/zuus_static_field_b.vpcf",
+      "particles/units/heroes/hero_zuus/zuus_static_field_c.vpcf"
+     ],
+     "particle_count": 37,
+     "occurrences": {
+      "particles/ui/hud/aghs_status_shard_start.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.02,
+        "ptr": "0x00000329D07EE400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 1.02,
+        "ptr": "0x00000329D07EE400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 1.02,
+        "ptr": "0x00000329D07EE400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.52,
+        "ptr": "0x00000329D07EE400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.52,
+        "ptr": "0x00000329D07EE400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.52,
+        "ptr": "0x00000329D07EE400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.13,
+        "ptr": "0x00000329D07EE400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.13,
+        "ptr": "0x00000329D07EE400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.13,
+        "ptr": "0x00000329D07EE400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.93,
+        "ptr": "0x00000329D07EE400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.93,
+        "ptr": "0x00000329D07EE400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.93,
+        "ptr": "0x00000329D07EE400",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.02,
+        "ptr": "0x00000329D07E0000",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.02,
+        "ptr": "0x00000329D07E0000",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.02,
+        "ptr": "0x00000329D07E0000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.52,
+        "ptr": "0x00000329D07E0000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.52,
+        "ptr": "0x00000329D07E0000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.52,
+        "ptr": "0x00000329D07E0000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.13,
+        "ptr": "0x00000329D07E0000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.13,
+        "ptr": "0x00000329D07E0000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.13,
+        "ptr": "0x00000329D07E0000",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.93,
+        "ptr": "0x00000329D07E0000",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.93,
+        "ptr": "0x00000329D07E0000",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.93,
+        "ptr": "0x00000329D07E0000",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_zuus/zuus_shard_head_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2E1400",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A96000",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2E1400",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A96000",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2E1400",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A96000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329AC2E1400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7A96000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329AC2E1400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7A96000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329AC2E1400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7A96000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329AC2E1400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7A96000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329AC2E1400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7A96000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329AC2E1400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7A96000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329AC2E1400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7A96000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329AC2E1400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7A96000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329AC2E1400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7A96000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_zuus/zuus_static_field_c.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2E8C00",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A9D800",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2E8C00",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A9D800",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2E8C00",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A9D800",
+        "num_active": 4
+       }
+      ],
+      "particles/units/heroes/hero_zuus/zuus_shard_sparks.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2E5000",
+        "num_active": 45
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A99C00",
+        "num_active": 45
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2E5000",
+        "num_active": 45
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A99C00",
+        "num_active": 45
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2E5000",
+        "num_active": 45
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A99C00",
+        "num_active": 45
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329AC2E5000",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7A99C00",
+        "num_active": 26
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329AC2E5000",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7A99C00",
+        "num_active": 26
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329AC2E5000",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7A99C00",
+        "num_active": 26
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329AC2E5000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7A99C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329AC2E5000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7A99C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329AC2E5000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7A99C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329AC2E5000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7A99C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329AC2E5000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7A99C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329AC2E5000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7A99C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_zuus/zuus_shard_impact_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AA9800",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329F3B3C800",
+        "num_active": 13
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AA9800",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329F3B3C800",
+        "num_active": 13
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AA9800",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329F3B3C800",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7AA9800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329F3B3C800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7AA9800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329F3B3C800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7AA9800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329F3B3C800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7AA9800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329F3B3C800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7AA9800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329F3B3C800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7AA9800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329F3B3C800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7AA9800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329F3B3C800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7AA9800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329F3B3C800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7AA9800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329F3B3C800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_zuus/zuus_shard_g.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AAEC00",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A94800",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AAEC00",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A94800",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AAEC00",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A94800",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7AAEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7A94800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7AAEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7A94800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7AAEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7A94800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7AAEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7A94800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7AAEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7A94800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7AAEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7A94800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7AAEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7A94800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7AAEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7A94800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7AAEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7A94800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_zuus/zuus_shard_jump_launch_ring.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2E0800",
+        "num_active": 30
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A95400",
+        "num_active": 30
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2E0800",
+        "num_active": 30
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A95400",
+        "num_active": 30
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2E0800",
+        "num_active": 30
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A95400",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329AC2E0800",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7A95400",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329AC2E0800",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7A95400",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329AC2E0800",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7A95400",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329AC2E0800",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7A95400",
+        "num_active": 27
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329AC2E0800",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7A95400",
+        "num_active": 27
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329AC2E0800",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7A95400",
+        "num_active": 27
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329AC2E0800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7A95400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329AC2E0800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7A95400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329AC2E0800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7A95400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_zuus/zuus_shard.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AA5C00",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329D07CEC00",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AA5C00",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329D07CEC00",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AA5C00",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329D07CEC00",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7AA5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D07CEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7AA5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D07CEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7AA5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D07CEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7AA5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329D07CEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7AA5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329D07CEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7AA5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329D07CEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7AA5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329D07CEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7AA5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329D07CEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7AA5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329D07CEC00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_zuus/zuus_shard_impact.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AA8C00",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329F3B35C00",
+        "num_active": 9
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AA8C00",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329F3B35C00",
+        "num_active": 9
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AA8C00",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329F3B35C00",
+        "num_active": 9
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7AA8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329F3B35C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7AA8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329F3B35C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7AA8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329F3B35C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7AA8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329F3B35C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7AA8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329F3B35C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7AA8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329F3B35C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7AA8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329F3B35C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7AA8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329F3B35C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7AA8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329F3B35C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_zuus/zuus_shard_purge_d.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329D07CE000",
+        "num_active": 44
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E9EEB800",
+        "num_active": 44
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329D07CE000",
+        "num_active": 44
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E9EEB800",
+        "num_active": 44
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329D07CE000",
+        "num_active": 44
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E9EEB800",
+        "num_active": 44
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D07CE000",
+        "num_active": 35
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E9EEB800",
+        "num_active": 35
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D07CE000",
+        "num_active": 35
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E9EEB800",
+        "num_active": 35
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D07CE000",
+        "num_active": 35
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E9EEB800",
+        "num_active": 35
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329D07CE000",
+        "num_active": 14
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E9EEB800",
+        "num_active": 14
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329D07CE000",
+        "num_active": 14
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E9EEB800",
+        "num_active": 14
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329D07CE000",
+        "num_active": 14
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E9EEB800",
+        "num_active": 14
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329D07CE000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E9EEB800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329D07CE000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E9EEB800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329D07CE000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E9EEB800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_zuus/zuus_shard_slow_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E9EED000",
+        "num_active": 24
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329D07ED800",
+        "num_active": 27
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E9EED000",
+        "num_active": 24
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329D07ED800",
+        "num_active": 27
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E9EED000",
+        "num_active": 24
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329D07ED800",
+        "num_active": 27
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E9EED000",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D07ED800",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E9EED000",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D07ED800",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E9EED000",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D07ED800",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E9EED000",
+        "num_active": 31
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329D07ED800",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E9EED000",
+        "num_active": 31
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329D07ED800",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E9EED000",
+        "num_active": 31
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329D07ED800",
+        "num_active": 32
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E9EED000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329D07ED800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E9EED000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329D07ED800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E9EED000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329D07ED800",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.02,
+        "ptr": "0x00000329D07E8400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.02,
+        "ptr": "0x00000329D07E8400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.02,
+        "ptr": "0x00000329D07E8400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.52,
+        "ptr": "0x00000329D07E8400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.52,
+        "ptr": "0x00000329D07E8400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.52,
+        "ptr": "0x00000329D07E8400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.13,
+        "ptr": "0x00000329D07E8400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.13,
+        "ptr": "0x00000329D07E8400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.13,
+        "ptr": "0x00000329D07E8400",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.93,
+        "ptr": "0x00000329D07E8400",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.93,
+        "ptr": "0x00000329D07E8400",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.93,
+        "ptr": "0x00000329D07E8400",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_zuus/zuus_shard_head_light.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2E2C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A97800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2E2C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A97800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2E2C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A97800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329AC2E2C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7A97800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329AC2E2C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7A97800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329AC2E2C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7A97800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329AC2E2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7A97800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329AC2E2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7A97800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329AC2E2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7A97800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329AC2E2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7A97800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329AC2E2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7A97800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329AC2E2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7A97800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_zuus/zuus_arc_lightning_e.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2EE000",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2EC800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2EB000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2E9800",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AA3800",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AA2000",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AA0800",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A9E400",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2EE000",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2EC800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2EB000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2E9800",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AA3800",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AA2000",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AA0800",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A9E400",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2EE000",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2EC800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2EB000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2E9800",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AA3800",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AA2000",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AA0800",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A9E400",
+        "num_active": 32
+       }
+      ],
+      "particles/units/heroes/hero_zuus/zuus_shard_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AA7400",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329F3B3BC00",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AA7400",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329F3B3BC00",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AA7400",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329F3B3BC00",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7AA7400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329F3B3BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7AA7400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329F3B3BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7AA7400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329F3B3BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7AA7400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329F3B3BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7AA7400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329F3B3BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7AA7400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329F3B3BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7AA7400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329F3B3BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7AA7400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329F3B3BC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7AA7400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329F3B3BC00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_zuus/zuus_arc_lightning_e_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2EEC00",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2ED400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2EBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2EA400",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AA4400",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AA2C00",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AA1400",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A9F000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2EEC00",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2ED400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2EBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2EA400",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AA4400",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AA2C00",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AA1400",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A9F000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2EEC00",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2ED400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2EBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2EA400",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AA4400",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AA2C00",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AA1400",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A9F000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_zuus/zuus_shard_slow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E9EEE800",
+        "num_active": 22
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329D07E3C00",
+        "num_active": 22
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E9EEE800",
+        "num_active": 22
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329D07E3C00",
+        "num_active": 22
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E9EEE800",
+        "num_active": 22
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329D07E3C00",
+        "num_active": 22
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E9EEE800",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D07E3C00",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E9EEE800",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D07E3C00",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E9EEE800",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D07E3C00",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E9EEE800",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329D07E3C00",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E9EEE800",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329D07E3C00",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E9EEE800",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329D07E3C00",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E9EEE800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329D07E3C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E9EEE800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329D07E3C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E9EEE800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329D07E3C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_zuus/zuus_shard_f.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AAE000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A93C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AAE000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A93C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AAE000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A93C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7AAE000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7A93C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7AAE000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7A93C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7AAE000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7A93C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7AAE000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7A93C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7AAE000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7A93C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7AAE000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7A93C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7AAE000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7A93C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7AAE000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7A93C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7AAE000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7A93C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_zuus/zuus_shard_c.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AA8000",
+        "num_active": 30
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329F3B3B000",
+        "num_active": 30
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AA8000",
+        "num_active": 30
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329F3B3B000",
+        "num_active": 30
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AA8000",
+        "num_active": 30
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329F3B3B000",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7AA8000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329F3B3B000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7AA8000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329F3B3B000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7AA8000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329F3B3B000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7AA8000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329F3B3B000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7AA8000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329F3B3B000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7AA8000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329F3B3B000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7AA8000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329F3B3B000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7AA8000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329F3B3B000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7AA8000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329F3B3B000",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_acquired.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.02,
+        "ptr": "0x00000329D07EB400",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 1.02,
+        "ptr": "0x00000329D07EB400",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 1.02,
+        "ptr": "0x00000329D07EB400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.52,
+        "ptr": "0x00000329D07EB400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.52,
+        "ptr": "0x00000329D07EB400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.52,
+        "ptr": "0x00000329D07EB400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 2.13,
+        "ptr": "0x00000329D07EB400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 2.13,
+        "ptr": "0x00000329D07EB400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 2.13,
+        "ptr": "0x00000329D07EB400",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.93,
+        "ptr": "0x00000329D07EB400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.93,
+        "ptr": "0x00000329D07EB400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.93,
+        "ptr": "0x00000329D07EB400",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_zuus/zuus_shard_purge_c.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329D07CD400",
+        "num_active": 113
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E9EEDC00",
+        "num_active": 113
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329D07CD400",
+        "num_active": 113
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E9EEDC00",
+        "num_active": 113
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329D07CD400",
+        "num_active": 113
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E9EEDC00",
+        "num_active": 113
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D07CD400",
+        "num_active": 90
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E9EEDC00",
+        "num_active": 92
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D07CD400",
+        "num_active": 90
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E9EEDC00",
+        "num_active": 92
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D07CD400",
+        "num_active": 90
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E9EEDC00",
+        "num_active": 92
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329D07CD400",
+        "num_active": 46
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E9EEDC00",
+        "num_active": 49
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329D07CD400",
+        "num_active": 46
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E9EEDC00",
+        "num_active": 49
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329D07CD400",
+        "num_active": 46
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E9EEDC00",
+        "num_active": 49
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329D07CD400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E9EEDC00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329D07CD400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E9EEDC00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329D07CD400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E9EEDC00",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_zuus/zuus_shard_e_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AAD400",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AABC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A93000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A91800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AAD400",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AABC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A93000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A91800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AAD400",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AABC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A93000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A91800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7AAD400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7AABC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7A93000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7A91800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7AAD400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7AABC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7A93000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7A91800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7AAD400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7AABC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7A93000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7A91800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7AAD400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7AABC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7A93000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7A91800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7AAD400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7AABC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7A93000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7A91800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7AAD400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7AABC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7A93000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7A91800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7AAD400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7AABC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7A93000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7A91800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7AAD400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7AABC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7A93000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7A91800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7AAD400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7AABC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7A93000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7A91800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_zuus/zuus_shard_head_c.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2E2000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A96C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2E2000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A96C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2E2000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A96C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329AC2E2000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7A96C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329AC2E2000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7A96C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329AC2E2000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7A96C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329AC2E2000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7A96C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329AC2E2000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7A96C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329AC2E2000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7A96C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329AC2E2000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7A96C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329AC2E2000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7A96C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329AC2E2000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7A96C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_zuus/zuus_shard_light.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AAA400",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A90000",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AAA400",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A90000",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AAA400",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A90000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7AAA400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7A90000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7AAA400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7A90000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7AAA400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7A90000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7AAA400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7A90000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7AAA400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7A90000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7AAA400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7A90000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7AAA400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7A90000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7AAA400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7A90000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7AAA400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7A90000",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.02,
+        "ptr": "0x00000329D07E0C00",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.02,
+        "ptr": "0x00000329D07E0C00",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.02,
+        "ptr": "0x00000329D07E0C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.52,
+        "ptr": "0x00000329D07E0C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.52,
+        "ptr": "0x00000329D07E0C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.52,
+        "ptr": "0x00000329D07E0C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.13,
+        "ptr": "0x00000329D07E0C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.13,
+        "ptr": "0x00000329D07E0C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.13,
+        "ptr": "0x00000329D07E0C00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.93,
+        "ptr": "0x00000329D07E0C00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.93,
+        "ptr": "0x00000329D07E0C00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.93,
+        "ptr": "0x00000329D07E0C00",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_zuus/zuus_shard_trail.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.18,
+        "ptr": "0x00000329AC2E5C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.18,
+        "ptr": "0x00000329E7A9A800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.18,
+        "ptr": "0x00000329AC2E5C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.18,
+        "ptr": "0x00000329E7A9A800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.18,
+        "ptr": "0x00000329AC2E5C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.18,
+        "ptr": "0x00000329E7A9A800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000329AC2E5C00",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000329E7A9A800",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000329AC2E5C00",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000329E7A9A800",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000329AC2E5C00",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.67,
+        "ptr": "0x00000329E7A9A800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.29,
+        "ptr": "0x00000329AC2E5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.29,
+        "ptr": "0x00000329E7A9A800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.29,
+        "ptr": "0x00000329AC2E5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.29,
+        "ptr": "0x00000329E7A9A800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.29,
+        "ptr": "0x00000329AC2E5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.29,
+        "ptr": "0x00000329E7A9A800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.09,
+        "ptr": "0x00000329AC2E5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.09,
+        "ptr": "0x00000329E7A9A800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.09,
+        "ptr": "0x00000329AC2E5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.09,
+        "ptr": "0x00000329E7A9A800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.09,
+        "ptr": "0x00000329AC2E5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.09,
+        "ptr": "0x00000329E7A9A800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_zuus/zuus_shard_slow_sparks.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329D07CB000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E9EEA000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329D07CB000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E9EEA000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329D07CB000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E9EEA000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D07CB000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E9EEA000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D07CB000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E9EEA000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D07CB000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E9EEA000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329D07CB000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E9EEA000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329D07CB000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E9EEA000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329D07CB000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E9EEA000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329D07CB000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E9EEA000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329D07CB000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E9EEA000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329D07CB000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E9EEA000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_zuus/zuus_shard_afterburn.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AA6800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329F3B36800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AA6800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329F3B36800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AA6800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329F3B36800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7AA6800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329F3B36800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7AA6800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329F3B36800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7AA6800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329F3B36800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7AA6800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329F3B36800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7AA6800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329F3B36800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7AA6800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329F3B36800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7AA6800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329F3B36800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7AA6800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329F3B36800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7AA6800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329F3B36800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_zuus/zuus_static_field.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2E7400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A9C000",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2E7400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A9C000",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2E7400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A9C000",
+        "num_active": 16
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329D07E9000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329D07ECC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329D07E9C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329D07EC000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329D07E9000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329D07ECC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329D07E9C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329D07EC000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329D07E9000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329D07ECC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329D07E9C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329D07EC000",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_zuus/zuus_shard_e.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AAC800",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AAB000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A92400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A90C00",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AAC800",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AAB000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A92400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A90C00",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AAC800",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AAB000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A92400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A90C00",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7AAC800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7AAB000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7A92400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7A90C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7AAC800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7AAB000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7A92400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7A90C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7AAC800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7AAB000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7A92400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7A90C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7AAC800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7AAB000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7A92400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7A90C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7AAC800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7AAB000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7A92400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7A90C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7AAC800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7AAB000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7A92400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7A90C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7AAC800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7AAB000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7A92400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7A90C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7AAC800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7AAB000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7A92400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7A90C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7AAC800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7AAB000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7A92400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7A90C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_zuus/zuus_shard_head.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AA5000",
+        "num_active": 23
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329D07CC800",
+        "num_active": 23
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AA5000",
+        "num_active": 23
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329D07CC800",
+        "num_active": 23
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7AA5000",
+        "num_active": 23
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329D07CC800",
+        "num_active": 23
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7AA5000",
+        "num_active": 28
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D07CC800",
+        "num_active": 26
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7AA5000",
+        "num_active": 28
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D07CC800",
+        "num_active": 26
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7AA5000",
+        "num_active": 28
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D07CC800",
+        "num_active": 26
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7AA5000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329D07CC800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7AA5000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329D07CC800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7AA5000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329D07CC800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7AA5000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329D07CC800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7AA5000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329D07CC800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7AA5000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329D07CC800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_zuus/zuus_shard_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2E4400",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A99000",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2E4400",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A99000",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2E4400",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A99000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329AC2E4400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7A99000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329AC2E4400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7A99000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329AC2E4400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E7A99000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329AC2E4400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7A99000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329AC2E4400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7A99000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329AC2E4400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E7A99000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329AC2E4400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7A99000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329AC2E4400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7A99000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329AC2E4400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E7A99000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_zuus/zuus_shard_slow_smoke.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329D07CBC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E9EEAC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329D07CBC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E9EEAC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329D07CBC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E9EEAC00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D07CBC00",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E9EEAC00",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D07CBC00",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E9EEAC00",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D07CBC00",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E9EEAC00",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329D07CBC00",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E9EEAC00",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329D07CBC00",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E9EEAC00",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329D07CBC00",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329E9EEAC00",
+        "num_active": 13
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329D07CBC00",
+        "num_active": 13
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E9EEAC00",
+        "num_active": 13
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329D07CBC00",
+        "num_active": 13
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E9EEAC00",
+        "num_active": 13
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329D07CBC00",
+        "num_active": 13
+       },
+       {
+        "at": "s3",
+        "age": 2.14,
+        "ptr": "0x00000329E9EEAC00",
+        "num_active": 13
+       }
+      ],
+      "particles/units/heroes/hero_zuus/zuus_static_field_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2E8000",
+        "num_active": 24
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A9CC00",
+        "num_active": 24
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2E8000",
+        "num_active": 24
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A9CC00",
+        "num_active": 24
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329AC2E8000",
+        "num_active": 24
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000329E7A9CC00",
+        "num_active": 24
+       }
+      ],
+      "particles/units/heroes/hero_zuus/zuus_shard_jump_landing_ring.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.18,
+        "ptr": "0x00000329AC2E3800",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.18,
+        "ptr": "0x00000329E7A98400",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.18,
+        "ptr": "0x00000329AC2E3800",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.18,
+        "ptr": "0x00000329E7A98400",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.18,
+        "ptr": "0x00000329AC2E3800",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.18,
+        "ptr": "0x00000329E7A98400",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 0.8,
+        "ptr": "0x00000329AC2E3800",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 0.8,
+        "ptr": "0x00000329E7A98400",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 0.8,
+        "ptr": "0x00000329AC2E3800",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 0.8,
+        "ptr": "0x00000329E7A98400",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 0.8,
+        "ptr": "0x00000329AC2E3800",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 0.8,
+        "ptr": "0x00000329E7A98400",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 1.6,
+        "ptr": "0x00000329AC2E3800",
+        "num_active": 9
+       },
+       {
+        "at": "s3",
+        "age": 1.6,
+        "ptr": "0x00000329E7A98400",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 1.6,
+        "ptr": "0x00000329AC2E3800",
+        "num_active": 9
+       },
+       {
+        "at": "s3",
+        "age": 1.6,
+        "ptr": "0x00000329E7A98400",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 1.6,
+        "ptr": "0x00000329AC2E3800",
+        "num_active": 9
+       },
+       {
+        "at": "s3",
+        "age": 1.6,
+        "ptr": "0x00000329E7A98400",
+        "num_active": 6
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_172659.json"
+    }
+   },
+   "particles": [
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+    "particles/ui/hud/aghs_status_shard_start.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+    "particles/units/heroes/hero_zuus/zuus_arc_lightning_e.vpcf",
+    "particles/units/heroes/hero_zuus/zuus_arc_lightning_e_flash.vpcf",
+    "particles/units/heroes/hero_zuus/zuus_shard.vpcf",
+    "particles/units/heroes/hero_zuus/zuus_shard_afterburn.vpcf",
+    "particles/units/heroes/hero_zuus/zuus_shard_b.vpcf",
+    "particles/units/heroes/hero_zuus/zuus_shard_c.vpcf",
+    "particles/units/heroes/hero_zuus/zuus_shard_e.vpcf",
+    "particles/units/heroes/hero_zuus/zuus_shard_e_flash.vpcf",
+    "particles/units/heroes/hero_zuus/zuus_shard_f.vpcf",
+    "particles/units/heroes/hero_zuus/zuus_shard_g.vpcf",
+    "particles/units/heroes/hero_zuus/zuus_shard_glow.vpcf",
+    "particles/units/heroes/hero_zuus/zuus_shard_head.vpcf",
+    "particles/units/heroes/hero_zuus/zuus_shard_head_b.vpcf",
+    "particles/units/heroes/hero_zuus/zuus_shard_head_c.vpcf",
+    "particles/units/heroes/hero_zuus/zuus_shard_head_light.vpcf",
+    "particles/units/heroes/hero_zuus/zuus_shard_impact.vpcf",
+    "particles/units/heroes/hero_zuus/zuus_shard_impact_b.vpcf",
+    "particles/units/heroes/hero_zuus/zuus_shard_jump_landing_ring.vpcf",
+    "particles/units/heroes/hero_zuus/zuus_shard_jump_launch_ring.vpcf",
+    "particles/units/heroes/hero_zuus/zuus_shard_light.vpcf",
+    "particles/units/heroes/hero_zuus/zuus_shard_purge_c.vpcf",
+    "particles/units/heroes/hero_zuus/zuus_shard_purge_d.vpcf",
+    "particles/units/heroes/hero_zuus/zuus_shard_slow.vpcf",
+    "particles/units/heroes/hero_zuus/zuus_shard_slow_b.vpcf",
+    "particles/units/heroes/hero_zuus/zuus_shard_slow_smoke.vpcf",
+    "particles/units/heroes/hero_zuus/zuus_shard_slow_sparks.vpcf",
+    "particles/units/heroes/hero_zuus/zuus_shard_sparks.vpcf",
+    "particles/units/heroes/hero_zuus/zuus_shard_trail.vpcf",
+    "particles/units/heroes/hero_zuus/zuus_static_field.vpcf",
+    "particles/units/heroes/hero_zuus/zuus_static_field_b.vpcf",
+    "particles/units/heroes/hero_zuus/zuus_static_field_c.vpcf"
+   ]
+  }
+ }
+}

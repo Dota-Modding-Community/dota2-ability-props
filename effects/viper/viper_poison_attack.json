@@ -1,0 +1,6574 @@
+{
+ "hero": "npc_dota_hero_viper",
+ "ability": "viper_poison_attack",
+ "generated_at": "2026-12-27T17:41:34",
+ "source_probes": [
+  "logs\\probe_20261227_174052.json"
+ ],
+ "particle_count": 39,
+ "particles": [
+  "particles/generic_gameplay/damage_flash.vpcf",
+  "particles/generic_gameplay/generic_hit_blood.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+  "particles/items2_fx/medallion_of_courage.vpcf",
+  "particles/items2_fx/medallion_of_courage_b.vpcf",
+  "particles/items2_fx/medallion_of_courage_b_glow.vpcf",
+  "particles/items2_fx/medallion_of_courage_c.vpcf",
+  "particles/items2_fx/medallion_of_courage_d.vpcf",
+  "particles/items2_fx/medallion_of_courage_e.vpcf",
+  "particles/items2_fx/medallion_of_courage_f.vpcf",
+  "particles/msg_fx/msg_block.vpcf",
+  "particles/msg_fx/msg_damage.vpcf",
+  "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+  "particles/msg_fx/msg_poison.vpcf",
+  "particles/msg_fx/msg_spell.vpcf",
+  "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+  "particles/ui/hud/aghs_status_shard_start.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+  "particles/ui/hud/autocasting_child.vpcf",
+  "particles/ui/hud/autocasting_child_embers.vpcf",
+  "particles/ui/hud/autocasting_square.vpcf",
+  "particles/units/heroes/hero_viper/viper_poison_attack.vpcf",
+  "particles/units/heroes/hero_viper/viper_poison_attack_cloud_trail.vpcf",
+  "particles/units/heroes/hero_viper/viper_poison_attack_drip_trail.vpcf",
+  "particles/units/heroes/hero_viper/viper_poison_attack_drips.vpcf",
+  "particles/units/heroes/hero_viper/viper_poison_attack_drips_b.vpcf",
+  "particles/units/heroes/hero_viper/viper_poison_attack_explosion.vpcf",
+  "particles/units/heroes/hero_viper/viper_poison_attack_explosion_flash.vpcf",
+  "particles/units/heroes/hero_viper/viper_poison_attack_explosion_flash_b.vpcf",
+  "particles/units/heroes/hero_viper/viper_poison_attack_explosion_flash_c.vpcf",
+  "particles/units/heroes/hero_viper/viper_poison_attack_glow.vpcf",
+  "particles/units/heroes/hero_viper/viper_poison_attack_glow_2.vpcf",
+  "particles/units/heroes/hero_viper/viper_poison_attack_launch.vpcf",
+  "particles/units/heroes/hero_viper/viper_poison_attack_model.vpcf",
+  "particles/units/heroes/hero_viper/viper_poison_debuff.vpcf"
+ ],
+ "modes": {
+  "base": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/generic_gameplay/damage_flash.vpcf",
+      "particles/generic_gameplay/generic_hit_blood.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+      "particles/msg_fx/msg_block.vpcf",
+      "particles/msg_fx/msg_damage.vpcf",
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/msg_fx/msg_poison.vpcf",
+      "particles/ui/hud/autocasting_child.vpcf",
+      "particles/ui/hud/autocasting_child_embers.vpcf",
+      "particles/ui/hud/autocasting_square.vpcf",
+      "particles/units/heroes/hero_viper/viper_poison_attack.vpcf",
+      "particles/units/heroes/hero_viper/viper_poison_attack_cloud_trail.vpcf",
+      "particles/units/heroes/hero_viper/viper_poison_attack_drip_trail.vpcf",
+      "particles/units/heroes/hero_viper/viper_poison_attack_drips.vpcf",
+      "particles/units/heroes/hero_viper/viper_poison_attack_drips_b.vpcf",
+      "particles/units/heroes/hero_viper/viper_poison_attack_explosion.vpcf",
+      "particles/units/heroes/hero_viper/viper_poison_attack_explosion_flash.vpcf",
+      "particles/units/heroes/hero_viper/viper_poison_attack_explosion_flash_b.vpcf",
+      "particles/units/heroes/hero_viper/viper_poison_attack_explosion_flash_c.vpcf",
+      "particles/units/heroes/hero_viper/viper_poison_attack_glow.vpcf",
+      "particles/units/heroes/hero_viper/viper_poison_attack_glow_2.vpcf",
+      "particles/units/heroes/hero_viper/viper_poison_attack_launch.vpcf",
+      "particles/units/heroes/hero_viper/viper_poison_attack_model.vpcf",
+      "particles/units/heroes/hero_viper/viper_poison_debuff.vpcf"
+     ],
+     "particle_count": 26,
+     "occurrences": {
+      "particles/units/heroes/hero_viper/viper_poison_debuff.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.18,
+        "ptr": "0x00000329B406DC00",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.18,
+        "ptr": "0x00000329B406DC00",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.18,
+        "ptr": "0x00000329B406DC00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.83,
+        "ptr": "0x00000329B406DC00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.83,
+        "ptr": "0x00000329B406DC00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.83,
+        "ptr": "0x00000329B406DC00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.62,
+        "ptr": "0x00000329B406DC00",
+        "num_active": 26
+       },
+       {
+        "at": "s2",
+        "age": 1.62,
+        "ptr": "0x00000329B406DC00",
+        "num_active": 26
+       },
+       {
+        "at": "s2",
+        "age": 1.62,
+        "ptr": "0x00000329B406DC00",
+        "num_active": 26
+       },
+       {
+        "at": "s3",
+        "age": 2.69,
+        "ptr": "0x00000329B406DC00",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 2.69,
+        "ptr": "0x00000329B406DC00",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 2.69,
+        "ptr": "0x00000329B406DC00",
+        "num_active": 30
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.18,
+        "ptr": "0x00000329B406AC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.18,
+        "ptr": "0x00000329B406AC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.18,
+        "ptr": "0x00000329B406AC00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.06,
+        "ptr": "0x00000329B4096400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.06,
+        "ptr": "0x00000329B4096400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.06,
+        "ptr": "0x00000329B4096400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329E9662C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329E9662C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329E9662C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000329B40C1000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000329B40C1000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000329B40C1000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_viper/viper_poison_attack_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x00000329B4061000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x00000329B4061000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x00000329B4061000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000329B4069400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000329B4061000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000329B4069400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000329B4061000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000329B4069400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000329B4061000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x00000329B4096400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.93,
+        "ptr": "0x00000329B4069400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.66,
+        "ptr": "0x00000329B4061000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x00000329B4096400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.93,
+        "ptr": "0x00000329B4069400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.66,
+        "ptr": "0x00000329B4061000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x00000329B4096400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.93,
+        "ptr": "0x00000329B4069400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.66,
+        "ptr": "0x00000329B4061000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000329E9665000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.23,
+        "ptr": "0x00000329B4096400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.0,
+        "ptr": "0x00000329B4069400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.73,
+        "ptr": "0x00000329B4061000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000329E9665000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.23,
+        "ptr": "0x00000329B4096400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.0,
+        "ptr": "0x00000329B4069400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.73,
+        "ptr": "0x00000329B4061000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000329E9665000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.23,
+        "ptr": "0x00000329B4096400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.0,
+        "ptr": "0x00000329B4069400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.73,
+        "ptr": "0x00000329B4061000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_viper/viper_poison_attack_explosion_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.16,
+        "ptr": "0x00000329B4064C00",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.16,
+        "ptr": "0x00000329B4064C00",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.16,
+        "ptr": "0x00000329B4064C00",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.06,
+        "ptr": "0x00000329B4092800",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000329B4064C00",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.06,
+        "ptr": "0x00000329B4092800",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000329B4064C00",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.06,
+        "ptr": "0x00000329B4092800",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000329B4064C00",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329B409DC00",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 0.85,
+        "ptr": "0x00000329B4092800",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.61,
+        "ptr": "0x00000329B4064C00",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329B409DC00",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 0.85,
+        "ptr": "0x00000329B4092800",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.61,
+        "ptr": "0x00000329B4064C00",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329B409DC00",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 0.85,
+        "ptr": "0x00000329B4092800",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.61,
+        "ptr": "0x00000329B4064C00",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329E966C800",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 1.16,
+        "ptr": "0x00000329B409DC00",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 1.92,
+        "ptr": "0x00000329B4092800",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 2.67,
+        "ptr": "0x00000329B4064C00",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329E966C800",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 1.16,
+        "ptr": "0x00000329B409DC00",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 1.92,
+        "ptr": "0x00000329B4092800",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 2.67,
+        "ptr": "0x00000329B4064C00",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329E966C800",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 1.16,
+        "ptr": "0x00000329B409DC00",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 1.92,
+        "ptr": "0x00000329B4092800",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 2.67,
+        "ptr": "0x00000329B4064C00",
+        "num_active": 6
+       }
+      ],
+      "particles/units/heroes/hero_viper/viper_poison_attack_glow_2.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x00000329B4060400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x00000329B4060400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x00000329B4060400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000329B4068800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000329B4060400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000329B4068800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000329B4060400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000329B4068800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000329B4060400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x00000329B4097000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.93,
+        "ptr": "0x00000329B4068800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.66,
+        "ptr": "0x00000329B4060400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x00000329B4097000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.93,
+        "ptr": "0x00000329B4068800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.66,
+        "ptr": "0x00000329B4060400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x00000329B4097000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.93,
+        "ptr": "0x00000329B4068800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.66,
+        "ptr": "0x00000329B4060400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000329E9668C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.23,
+        "ptr": "0x00000329B4097000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.0,
+        "ptr": "0x00000329B4068800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.73,
+        "ptr": "0x00000329B4060400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000329E9668C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.23,
+        "ptr": "0x00000329B4097000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.0,
+        "ptr": "0x00000329B4068800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.73,
+        "ptr": "0x00000329B4060400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000329E9668C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.23,
+        "ptr": "0x00000329B4097000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.0,
+        "ptr": "0x00000329B4068800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.73,
+        "ptr": "0x00000329B4060400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_viper/viper_poison_attack_explosion_flash_c.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.16,
+        "ptr": "0x00000329B4066400",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.16,
+        "ptr": "0x00000329B4066400",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.16,
+        "ptr": "0x00000329B4066400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.06,
+        "ptr": "0x00000329B4094000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000329B4066400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.06,
+        "ptr": "0x00000329B4094000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000329B4066400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.06,
+        "ptr": "0x00000329B4094000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000329B4066400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329B409F400",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.85,
+        "ptr": "0x00000329B4094000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.61,
+        "ptr": "0x00000329B4066400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329B409F400",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.85,
+        "ptr": "0x00000329B4094000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.61,
+        "ptr": "0x00000329B4066400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329B409F400",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.85,
+        "ptr": "0x00000329B4094000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.61,
+        "ptr": "0x00000329B4066400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329E966E000",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 1.16,
+        "ptr": "0x00000329B409F400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.92,
+        "ptr": "0x00000329B4094000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.67,
+        "ptr": "0x00000329B4066400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329E966E000",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 1.16,
+        "ptr": "0x00000329B409F400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.92,
+        "ptr": "0x00000329B4094000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.67,
+        "ptr": "0x00000329B4066400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329E966E000",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 1.16,
+        "ptr": "0x00000329B409F400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.92,
+        "ptr": "0x00000329B4094000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.67,
+        "ptr": "0x00000329B4066400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_viper/viper_poison_attack_explosion.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.16,
+        "ptr": "0x00000329B4064000",
+        "num_active": 31
+       },
+       {
+        "at": "s0",
+        "age": 0.16,
+        "ptr": "0x00000329B4064000",
+        "num_active": 31
+       },
+       {
+        "at": "s0",
+        "age": 0.16,
+        "ptr": "0x00000329B4064000",
+        "num_active": 31
+       },
+       {
+        "at": "s1",
+        "age": 0.06,
+        "ptr": "0x00000329B4091C00",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000329B4064000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.06,
+        "ptr": "0x00000329B4091C00",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000329B4064000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.06,
+        "ptr": "0x00000329B4091C00",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000329B4064000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329B409D000",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 0.85,
+        "ptr": "0x00000329B4091C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.61,
+        "ptr": "0x00000329B4064000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329B409D000",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 0.85,
+        "ptr": "0x00000329B4091C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.61,
+        "ptr": "0x00000329B4064000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329B409D000",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 0.85,
+        "ptr": "0x00000329B4091C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.61,
+        "ptr": "0x00000329B4064000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329E966BC00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 1.16,
+        "ptr": "0x00000329B409D000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.92,
+        "ptr": "0x00000329B4091C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.67,
+        "ptr": "0x00000329B4064000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329E966BC00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 1.16,
+        "ptr": "0x00000329B409D000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.92,
+        "ptr": "0x00000329B4091C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.67,
+        "ptr": "0x00000329B4064000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329E966BC00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 1.16,
+        "ptr": "0x00000329B409D000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.92,
+        "ptr": "0x00000329B4091C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.67,
+        "ptr": "0x00000329B4064000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_viper/viper_poison_attack_cloud_trail.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x00000329B4061C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x00000329B4061C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x00000329B4061C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000329B406F400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000329B4061C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000329B406F400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000329B4061C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000329B406F400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000329B4061C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x00000329B4098800",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.93,
+        "ptr": "0x00000329B406F400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.66,
+        "ptr": "0x00000329B4061C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x00000329B4098800",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.93,
+        "ptr": "0x00000329B406F400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.66,
+        "ptr": "0x00000329B4061C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x00000329B4098800",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.93,
+        "ptr": "0x00000329B406F400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.66,
+        "ptr": "0x00000329B4061C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000329E9669800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.23,
+        "ptr": "0x00000329B4098800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.0,
+        "ptr": "0x00000329B406F400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.73,
+        "ptr": "0x00000329B4061C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000329E9669800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.23,
+        "ptr": "0x00000329B4098800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.0,
+        "ptr": "0x00000329B406F400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.73,
+        "ptr": "0x00000329B4061C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000329E9669800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.23,
+        "ptr": "0x00000329B4098800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.0,
+        "ptr": "0x00000329B406F400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.73,
+        "ptr": "0x00000329B4061C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_viper/viper_poison_attack_drip_trail.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x00000329B4062800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x00000329B4062800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x00000329B4062800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000329B4090400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000329B4062800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000329B4090400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000329B4062800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000329B4090400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000329B4062800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x00000329B4099400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.93,
+        "ptr": "0x00000329B4090400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.66,
+        "ptr": "0x00000329B4062800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x00000329B4099400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.93,
+        "ptr": "0x00000329B4090400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.66,
+        "ptr": "0x00000329B4062800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x00000329B4099400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.93,
+        "ptr": "0x00000329B4090400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.66,
+        "ptr": "0x00000329B4062800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000329E966A400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.23,
+        "ptr": "0x00000329B4099400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.0,
+        "ptr": "0x00000329B4090400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.73,
+        "ptr": "0x00000329B4062800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000329E966A400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.23,
+        "ptr": "0x00000329B4099400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.0,
+        "ptr": "0x00000329B4090400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.73,
+        "ptr": "0x00000329B4062800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000329E966A400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.23,
+        "ptr": "0x00000329B4099400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.0,
+        "ptr": "0x00000329B4090400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.73,
+        "ptr": "0x00000329B4062800",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/autocasting_child_embers.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329F63ACC00",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329F63ACC00",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329F63ACC00",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x00000329F63ACC00",
+        "num_active": 14
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x00000329F63ACC00",
+        "num_active": 14
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x00000329F63ACC00",
+        "num_active": 14
+       },
+       {
+        "at": "s2",
+        "age": 1.72,
+        "ptr": "0x00000329F63ACC00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.72,
+        "ptr": "0x00000329F63ACC00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.72,
+        "ptr": "0x00000329F63ACC00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.79,
+        "ptr": "0x00000329F63ACC00",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 2.79,
+        "ptr": "0x00000329F63ACC00",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 2.79,
+        "ptr": "0x00000329F63ACC00",
+        "num_active": 15
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.18,
+        "ptr": "0x00000329B406A000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.18,
+        "ptr": "0x00000329B406A000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.18,
+        "ptr": "0x00000329B406A000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.06,
+        "ptr": "0x00000329B406AC00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.06,
+        "ptr": "0x00000329B406AC00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.06,
+        "ptr": "0x00000329B406AC00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329E9662000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329E9662000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329E9662000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000329B40C0400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000329B40C0400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000329B40C0400",
+        "num_active": 1
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.18,
+        "ptr": "0x00000329B406B800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.18,
+        "ptr": "0x00000329B406B800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.18,
+        "ptr": "0x00000329B406B800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.06,
+        "ptr": "0x00000329B4097000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.06,
+        "ptr": "0x00000329B4097000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.06,
+        "ptr": "0x00000329B4097000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329E9663800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329E9663800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329E9663800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000329B40C1C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000329B40C1C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000329B40C1C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_viper/viper_poison_attack_drips.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x00000329B4063400",
+        "num_active": 15
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x00000329B4063400",
+        "num_active": 15
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x00000329B4063400",
+        "num_active": 15
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000329B4091000",
+        "num_active": 19
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000329B4063400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000329B4091000",
+        "num_active": 19
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000329B4063400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000329B4091000",
+        "num_active": 19
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000329B4063400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x00000329B409C400",
+        "num_active": 19
+       },
+       {
+        "at": "s2",
+        "age": 0.93,
+        "ptr": "0x00000329B4091000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.66,
+        "ptr": "0x00000329B4063400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x00000329B409C400",
+        "num_active": 19
+       },
+       {
+        "at": "s2",
+        "age": 0.93,
+        "ptr": "0x00000329B4091000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.66,
+        "ptr": "0x00000329B4063400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x00000329B409C400",
+        "num_active": 19
+       },
+       {
+        "at": "s2",
+        "age": 0.93,
+        "ptr": "0x00000329B4091000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.66,
+        "ptr": "0x00000329B4063400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000329E966B000",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 1.23,
+        "ptr": "0x00000329B409C400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.0,
+        "ptr": "0x00000329B4091000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.73,
+        "ptr": "0x00000329B4063400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000329E966B000",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 1.23,
+        "ptr": "0x00000329B409C400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.0,
+        "ptr": "0x00000329B4091000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.73,
+        "ptr": "0x00000329B4063400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000329E966B000",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 1.23,
+        "ptr": "0x00000329B409C400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.0,
+        "ptr": "0x00000329B4091000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.73,
+        "ptr": "0x00000329B4063400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_viper/viper_poison_attack_model.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x00000329F5B58800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x00000329F5B58800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x00000329F5B58800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000329B406E800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000329F5B58800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000329B406E800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000329F5B58800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000329B406E800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000329F5B58800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x00000329B4097C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.93,
+        "ptr": "0x00000329B406E800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.66,
+        "ptr": "0x00000329F5B58800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x00000329B4097C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.93,
+        "ptr": "0x00000329B406E800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.66,
+        "ptr": "0x00000329F5B58800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x00000329B4097C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.93,
+        "ptr": "0x00000329B406E800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.66,
+        "ptr": "0x00000329F5B58800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000329E9668000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.23,
+        "ptr": "0x00000329B4097C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.0,
+        "ptr": "0x00000329B406E800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.73,
+        "ptr": "0x00000329F5B58800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000329E9668000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.23,
+        "ptr": "0x00000329B4097C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.0,
+        "ptr": "0x00000329B406E800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.73,
+        "ptr": "0x00000329F5B58800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000329E9668000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.23,
+        "ptr": "0x00000329B4097C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.0,
+        "ptr": "0x00000329B406E800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.73,
+        "ptr": "0x00000329F5B58800",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/autocasting_child.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329F63AD800",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329F63AD800",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329F63AD800",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x00000329F63AD800",
+        "num_active": 22
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x00000329F63AD800",
+        "num_active": 22
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x00000329F63AD800",
+        "num_active": 22
+       },
+       {
+        "at": "s2",
+        "age": 1.72,
+        "ptr": "0x00000329F63AD800",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 1.72,
+        "ptr": "0x00000329F63AD800",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 1.72,
+        "ptr": "0x00000329F63AD800",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 2.79,
+        "ptr": "0x00000329F63AD800",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 2.79,
+        "ptr": "0x00000329F63AD800",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 2.79,
+        "ptr": "0x00000329F63AD800",
+        "num_active": 24
+       }
+      ],
+      "particles/units/heroes/hero_viper/viper_poison_attack_launch.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x00000329B4067000",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x00000329B4067000",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x00000329B4067000",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000329B4094C00",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000329B4067000",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000329B4094C00",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000329B4067000",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000329B4094C00",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000329B4067000",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x00000329B406AC00",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 0.93,
+        "ptr": "0x00000329B4094C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.66,
+        "ptr": "0x00000329B4067000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x00000329B406AC00",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 0.93,
+        "ptr": "0x00000329B4094C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.66,
+        "ptr": "0x00000329B4067000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x00000329B406AC00",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 0.93,
+        "ptr": "0x00000329B4094C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.66,
+        "ptr": "0x00000329B4067000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000329E966EC00",
+        "num_active": 22
+       },
+       {
+        "at": "s3",
+        "age": 1.23,
+        "ptr": "0x00000329B406AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.0,
+        "ptr": "0x00000329B4094C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.73,
+        "ptr": "0x00000329B4067000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000329E966EC00",
+        "num_active": 22
+       },
+       {
+        "at": "s3",
+        "age": 1.23,
+        "ptr": "0x00000329B406AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.0,
+        "ptr": "0x00000329B4094C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.73,
+        "ptr": "0x00000329B4067000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000329E966EC00",
+        "num_active": 22
+       },
+       {
+        "at": "s3",
+        "age": 1.23,
+        "ptr": "0x00000329B406AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.0,
+        "ptr": "0x00000329B4094C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.73,
+        "ptr": "0x00000329B4067000",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.18,
+        "ptr": "0x00000329B406C400",
+        "num_active": 15
+       },
+       {
+        "at": "s0",
+        "age": 0.18,
+        "ptr": "0x00000329B406C400",
+        "num_active": 15
+       },
+       {
+        "at": "s0",
+        "age": 0.18,
+        "ptr": "0x00000329B406C400",
+        "num_active": 15
+       },
+       {
+        "at": "s1",
+        "age": 0.06,
+        "ptr": "0x00000329B4097C00",
+        "num_active": 11
+       },
+       {
+        "at": "s1",
+        "age": 0.06,
+        "ptr": "0x00000329B4097C00",
+        "num_active": 11
+       },
+       {
+        "at": "s1",
+        "age": 0.06,
+        "ptr": "0x00000329B4097C00",
+        "num_active": 11
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329E9664400",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329E9664400",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329E9664400",
+        "num_active": 13
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000329B40C2800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000329B40C2800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000329B40C2800",
+        "num_active": 3
+       }
+      ],
+      "particles/units/heroes/hero_viper/viper_poison_attack_drips_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x00000329B4067C00",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x00000329B4067C00",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x00000329B4067C00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000329B4095800",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000329B4067C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000329B4095800",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000329B4067C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000329B4095800",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000329B4067C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x00000329B406A000",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.93,
+        "ptr": "0x00000329B4095800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.66,
+        "ptr": "0x00000329B4067C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x00000329B406A000",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.93,
+        "ptr": "0x00000329B4095800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.66,
+        "ptr": "0x00000329B4067C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x00000329B406A000",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.93,
+        "ptr": "0x00000329B4095800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.66,
+        "ptr": "0x00000329B4067C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000329B406C400",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 1.23,
+        "ptr": "0x00000329B406A000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.0,
+        "ptr": "0x00000329B4095800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.73,
+        "ptr": "0x00000329B4067C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000329B406C400",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 1.23,
+        "ptr": "0x00000329B406A000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.0,
+        "ptr": "0x00000329B4095800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.73,
+        "ptr": "0x00000329B4067C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000329B406C400",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 1.23,
+        "ptr": "0x00000329B406A000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.0,
+        "ptr": "0x00000329B4095800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.73,
+        "ptr": "0x00000329B4067C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_viper/viper_poison_attack_explosion_flash_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.16,
+        "ptr": "0x00000329B4065800",
+        "num_active": 12
+       },
+       {
+        "at": "s0",
+        "age": 0.16,
+        "ptr": "0x00000329B4065800",
+        "num_active": 12
+       },
+       {
+        "at": "s0",
+        "age": 0.16,
+        "ptr": "0x00000329B4065800",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.06,
+        "ptr": "0x00000329B4093400",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000329B4065800",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.06,
+        "ptr": "0x00000329B4093400",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000329B4065800",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.06,
+        "ptr": "0x00000329B4093400",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000329B4065800",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329B409E800",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 0.85,
+        "ptr": "0x00000329B4093400",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 1.61,
+        "ptr": "0x00000329B4065800",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329B409E800",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 0.85,
+        "ptr": "0x00000329B4093400",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 1.61,
+        "ptr": "0x00000329B4065800",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329B409E800",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 0.85,
+        "ptr": "0x00000329B4093400",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 1.61,
+        "ptr": "0x00000329B4065800",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329E966D400",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 1.16,
+        "ptr": "0x00000329B409E800",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 1.92,
+        "ptr": "0x00000329B4093400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.67,
+        "ptr": "0x00000329B4065800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329E966D400",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 1.16,
+        "ptr": "0x00000329B409E800",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 1.92,
+        "ptr": "0x00000329B4093400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.67,
+        "ptr": "0x00000329B4065800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329E966D400",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 1.16,
+        "ptr": "0x00000329B409E800",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 1.92,
+        "ptr": "0x00000329B4093400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.67,
+        "ptr": "0x00000329B4065800",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/autocasting_square.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329F63AC000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329F63AC000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329F63AC000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x00000329F63AC000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x00000329F63AC000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x00000329F63AC000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.72,
+        "ptr": "0x00000329F63AC000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.72,
+        "ptr": "0x00000329F63AC000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.72,
+        "ptr": "0x00000329F63AC000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.79,
+        "ptr": "0x00000329F63AC000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.79,
+        "ptr": "0x00000329F63AC000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.79,
+        "ptr": "0x00000329F63AC000",
+        "num_active": 0
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.18,
+        "ptr": "0x00000329B406D000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.18,
+        "ptr": "0x00000329B406D000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.18,
+        "ptr": "0x00000329B406D000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.06,
+        "ptr": "0x00000329B4098800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.06,
+        "ptr": "0x00000329B406A000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.06,
+        "ptr": "0x00000329B4098800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.06,
+        "ptr": "0x00000329B406A000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.06,
+        "ptr": "0x00000329B4098800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.06,
+        "ptr": "0x00000329B406A000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329E9665000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329B409A000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329E9665000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329B409A000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329E9665000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329B409A000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000329B40C3400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000329B406B800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000329B40C3400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000329B406B800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000329B40C3400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000329B406B800",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_viper/viper_poison_attack.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x00000329893F3800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x00000329893F3800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x00000329893F3800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000329B406D000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000329893F3800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000329B406D000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000329893F3800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000329B406D000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000329893F3800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x00000329B409B800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.93,
+        "ptr": "0x00000329B406D000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.66,
+        "ptr": "0x00000329893F3800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x00000329B409B800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.93,
+        "ptr": "0x00000329B406D000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.66,
+        "ptr": "0x00000329893F3800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x00000329B409B800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.93,
+        "ptr": "0x00000329B406D000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.66,
+        "ptr": "0x00000329893F3800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000329E9667400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.23,
+        "ptr": "0x00000329B409B800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.0,
+        "ptr": "0x00000329B406D000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.73,
+        "ptr": "0x00000329893F3800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000329E9667400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.23,
+        "ptr": "0x00000329B409B800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.0,
+        "ptr": "0x00000329B406D000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.73,
+        "ptr": "0x00000329893F3800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000329E9667400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.23,
+        "ptr": "0x00000329B409B800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.0,
+        "ptr": "0x00000329B406D000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.73,
+        "ptr": "0x00000329893F3800",
+        "num_active": 0
+       }
+      ],
+      "particles/msg_fx/msg_block.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.06,
+        "ptr": "0x00000329B406B800",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.06,
+        "ptr": "0x00000329B406B800",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.06,
+        "ptr": "0x00000329B406B800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329E9661400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.85,
+        "ptr": "0x00000329B406B800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329E9661400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.85,
+        "ptr": "0x00000329B406B800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329E9661400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.85,
+        "ptr": "0x00000329B406B800",
+        "num_active": 5
+       }
+      ],
+      "particles/msg_fx/msg_damage.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.06,
+        "ptr": "0x00000329B406C400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.06,
+        "ptr": "0x00000329B406C400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.06,
+        "ptr": "0x00000329B406C400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329E9660800",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.85,
+        "ptr": "0x00000329B406C400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329E9660800",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.85,
+        "ptr": "0x00000329B406C400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329E9660800",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.85,
+        "ptr": "0x00000329B406C400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000329B409A000",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000329B409A000",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000329B409A000",
+        "num_active": 3
+       }
+      ],
+      "particles/generic_gameplay/damage_flash.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.06,
+        "ptr": "0x00000329B4099400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.06,
+        "ptr": "0x00000329B4099400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.06,
+        "ptr": "0x00000329B4099400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329E9665C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329E9665C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329E9665C00",
+        "num_active": 1
+       }
+      ],
+      "particles/msg_fx/msg_poison.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.63,
+        "ptr": "0x00000329B409AC00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.63,
+        "ptr": "0x00000329B409AC00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.63,
+        "ptr": "0x00000329B409AC00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.69,
+        "ptr": "0x00000329E9666800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.69,
+        "ptr": "0x00000329E9666800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.69,
+        "ptr": "0x00000329E9666800",
+        "num_active": 4
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_174052.json"
+    }
+   },
+   "particles": [
+    "particles/generic_gameplay/damage_flash.vpcf",
+    "particles/generic_gameplay/generic_hit_blood.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+    "particles/msg_fx/msg_block.vpcf",
+    "particles/msg_fx/msg_damage.vpcf",
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/msg_fx/msg_poison.vpcf",
+    "particles/ui/hud/autocasting_child.vpcf",
+    "particles/ui/hud/autocasting_child_embers.vpcf",
+    "particles/ui/hud/autocasting_square.vpcf",
+    "particles/units/heroes/hero_viper/viper_poison_attack.vpcf",
+    "particles/units/heroes/hero_viper/viper_poison_attack_cloud_trail.vpcf",
+    "particles/units/heroes/hero_viper/viper_poison_attack_drip_trail.vpcf",
+    "particles/units/heroes/hero_viper/viper_poison_attack_drips.vpcf",
+    "particles/units/heroes/hero_viper/viper_poison_attack_drips_b.vpcf",
+    "particles/units/heroes/hero_viper/viper_poison_attack_explosion.vpcf",
+    "particles/units/heroes/hero_viper/viper_poison_attack_explosion_flash.vpcf",
+    "particles/units/heroes/hero_viper/viper_poison_attack_explosion_flash_b.vpcf",
+    "particles/units/heroes/hero_viper/viper_poison_attack_explosion_flash_c.vpcf",
+    "particles/units/heroes/hero_viper/viper_poison_attack_glow.vpcf",
+    "particles/units/heroes/hero_viper/viper_poison_attack_glow_2.vpcf",
+    "particles/units/heroes/hero_viper/viper_poison_attack_launch.vpcf",
+    "particles/units/heroes/hero_viper/viper_poison_attack_model.vpcf",
+    "particles/units/heroes/hero_viper/viper_poison_debuff.vpcf"
+   ]
+  },
+  "both": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/generic_gameplay/damage_flash.vpcf",
+      "particles/generic_gameplay/generic_hit_blood.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+      "particles/items2_fx/medallion_of_courage.vpcf",
+      "particles/items2_fx/medallion_of_courage_b.vpcf",
+      "particles/items2_fx/medallion_of_courage_b_glow.vpcf",
+      "particles/items2_fx/medallion_of_courage_c.vpcf",
+      "particles/items2_fx/medallion_of_courage_d.vpcf",
+      "particles/items2_fx/medallion_of_courage_e.vpcf",
+      "particles/items2_fx/medallion_of_courage_f.vpcf",
+      "particles/msg_fx/msg_block.vpcf",
+      "particles/msg_fx/msg_damage.vpcf",
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/msg_fx/msg_poison.vpcf",
+      "particles/msg_fx/msg_spell.vpcf",
+      "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+      "particles/ui/hud/aghs_status_shard_start.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+      "particles/units/heroes/hero_viper/viper_poison_attack.vpcf",
+      "particles/units/heroes/hero_viper/viper_poison_attack_cloud_trail.vpcf",
+      "particles/units/heroes/hero_viper/viper_poison_attack_drip_trail.vpcf",
+      "particles/units/heroes/hero_viper/viper_poison_attack_drips.vpcf",
+      "particles/units/heroes/hero_viper/viper_poison_attack_drips_b.vpcf",
+      "particles/units/heroes/hero_viper/viper_poison_attack_explosion.vpcf",
+      "particles/units/heroes/hero_viper/viper_poison_attack_explosion_flash.vpcf",
+      "particles/units/heroes/hero_viper/viper_poison_attack_explosion_flash_b.vpcf",
+      "particles/units/heroes/hero_viper/viper_poison_attack_explosion_flash_c.vpcf",
+      "particles/units/heroes/hero_viper/viper_poison_attack_glow.vpcf",
+      "particles/units/heroes/hero_viper/viper_poison_attack_glow_2.vpcf",
+      "particles/units/heroes/hero_viper/viper_poison_attack_launch.vpcf",
+      "particles/units/heroes/hero_viper/viper_poison_attack_model.vpcf",
+      "particles/units/heroes/hero_viper/viper_poison_debuff.vpcf"
+     ],
+     "particle_count": 36,
+     "occurrences": {
+      "particles/units/heroes/hero_viper/viper_poison_debuff.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x0000032A0764DC00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x0000032A0764DC00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x0000032A0764DC00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.56,
+        "ptr": "0x0000032A0764DC00",
+        "num_active": 11
+       },
+       {
+        "at": "s1",
+        "age": 0.56,
+        "ptr": "0x0000032A0764DC00",
+        "num_active": 11
+       },
+       {
+        "at": "s1",
+        "age": 0.56,
+        "ptr": "0x0000032A0764DC00",
+        "num_active": 11
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x0000032A0764DC00",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x0000032A0764DC00",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x0000032A0764DC00",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 2.07,
+        "ptr": "0x0000032A0764DC00",
+        "num_active": 27
+       },
+       {
+        "at": "s3",
+        "age": 2.07,
+        "ptr": "0x0000032A0764DC00",
+        "num_active": 27
+       },
+       {
+        "at": "s3",
+        "age": 2.07,
+        "ptr": "0x0000032A0764DC00",
+        "num_active": 27
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.04,
+        "ptr": "0x00000329B40C2800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 1.04,
+        "ptr": "0x00000329B40C2800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 1.04,
+        "ptr": "0x00000329B40C2800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.53,
+        "ptr": "0x00000329B40C2800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.53,
+        "ptr": "0x00000329B40C2800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.53,
+        "ptr": "0x00000329B40C2800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329B40C2800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329B40C2800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329B40C2800",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329893F0800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329893F0800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329893F0800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329ED4B6400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329ED4B6400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329ED4B6400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.53,
+        "ptr": "0x0000032991CC3000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.53,
+        "ptr": "0x0000032991CC3000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.53,
+        "ptr": "0x0000032991CC3000",
+        "num_active": 0
+       }
+      ],
+      "particles/items2_fx/medallion_of_courage.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329893EC000",
+        "num_active": 100
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329893EC000",
+        "num_active": 100
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329893EC000",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 0.56,
+        "ptr": "0x00000329893EC000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.56,
+        "ptr": "0x00000329893EC000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.56,
+        "ptr": "0x00000329893EC000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329893EC000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329893EC000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329893EC000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.07,
+        "ptr": "0x00000329893EC000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.07,
+        "ptr": "0x00000329893EC000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.07,
+        "ptr": "0x00000329893EC000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_viper/viper_poison_attack_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.11,
+        "ptr": "0x00000329EFB63C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.11,
+        "ptr": "0x00000329EFB63C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.11,
+        "ptr": "0x00000329EFB63C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.6,
+        "ptr": "0x00000329EFB63C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.6,
+        "ptr": "0x00000329EFB63C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.6,
+        "ptr": "0x00000329EFB63C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000329F5B58800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.26,
+        "ptr": "0x00000329EFB63C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000329F5B58800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.26,
+        "ptr": "0x00000329EFB63C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000329F5B58800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.26,
+        "ptr": "0x00000329EFB63C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.61,
+        "ptr": "0x00000329EFB6CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.38,
+        "ptr": "0x00000329F5B58800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.11,
+        "ptr": "0x00000329EFB63C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.61,
+        "ptr": "0x00000329EFB6CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.38,
+        "ptr": "0x00000329F5B58800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.11,
+        "ptr": "0x00000329EFB63C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.61,
+        "ptr": "0x00000329EFB6CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.38,
+        "ptr": "0x00000329F5B58800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.11,
+        "ptr": "0x00000329EFB63C00",
+        "num_active": 0
+       }
+      ],
+      "particles/items2_fx/medallion_of_courage_d.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329893EB400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329893EB400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329893EB400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.56,
+        "ptr": "0x00000329893EB400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.56,
+        "ptr": "0x00000329893EB400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.56,
+        "ptr": "0x00000329893EB400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329893EB400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329893EB400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329893EB400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.07,
+        "ptr": "0x00000329893EB400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.07,
+        "ptr": "0x00000329893EB400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.07,
+        "ptr": "0x00000329893EB400",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_viper/viper_poison_attack_explosion_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329EFB6C000",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329EFB6C000",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329EFB6C000",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329EFB6C000",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329EFB6C000",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329EFB6C000",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329ED4B1C00",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.2,
+        "ptr": "0x00000329EFB6C000",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329ED4B1C00",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.2,
+        "ptr": "0x00000329EFB6C000",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329ED4B1C00",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.2,
+        "ptr": "0x00000329EFB6C000",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 0.53,
+        "ptr": "0x00000329ED4B3400",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 1.3,
+        "ptr": "0x00000329ED4B1C00",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000329EFB6C000",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 0.53,
+        "ptr": "0x00000329ED4B3400",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 1.3,
+        "ptr": "0x00000329ED4B1C00",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000329EFB6C000",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 0.53,
+        "ptr": "0x00000329ED4B3400",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 1.3,
+        "ptr": "0x00000329ED4B1C00",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000329EFB6C000",
+        "num_active": 6
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.04,
+        "ptr": "0x00000329B40C5800",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.04,
+        "ptr": "0x00000329B40C5800",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.04,
+        "ptr": "0x00000329B40C5800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.53,
+        "ptr": "0x00000329B40C5800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.53,
+        "ptr": "0x00000329B40C5800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.53,
+        "ptr": "0x00000329B40C5800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329B40C5800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329B40C5800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329B40C5800",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_viper/viper_poison_attack_glow_2.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.11,
+        "ptr": "0x00000329EFB64800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.11,
+        "ptr": "0x00000329EFB64800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.11,
+        "ptr": "0x00000329EFB64800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.6,
+        "ptr": "0x00000329EFB64800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.6,
+        "ptr": "0x00000329EFB64800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.6,
+        "ptr": "0x00000329EFB64800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x0000032A0764E800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.26,
+        "ptr": "0x00000329EFB64800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x0000032A0764E800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.26,
+        "ptr": "0x00000329EFB64800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x0000032A0764E800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.26,
+        "ptr": "0x00000329EFB64800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.61,
+        "ptr": "0x00000329EFB6A800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.38,
+        "ptr": "0x0000032A0764E800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.11,
+        "ptr": "0x00000329EFB64800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.61,
+        "ptr": "0x00000329EFB6A800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.38,
+        "ptr": "0x0000032A0764E800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.11,
+        "ptr": "0x00000329EFB64800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.61,
+        "ptr": "0x00000329EFB6A800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.38,
+        "ptr": "0x0000032A0764E800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.11,
+        "ptr": "0x00000329EFB64800",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.04,
+        "ptr": "0x00000329EFB6B400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.04,
+        "ptr": "0x00000329EFB6B400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.04,
+        "ptr": "0x00000329EFB6B400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.53,
+        "ptr": "0x00000329EFB6B400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.53,
+        "ptr": "0x00000329EFB6B400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.53,
+        "ptr": "0x00000329EFB6B400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329EFB6B400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329EFB6B400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329EFB6B400",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_viper/viper_poison_attack_explosion_flash_c.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329EFB6E400",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329EFB6E400",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329EFB6E400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329EFB6E400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329EFB6E400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329EFB6E400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329ED4B1000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.2,
+        "ptr": "0x00000329EFB6E400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329ED4B1000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.2,
+        "ptr": "0x00000329EFB6E400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329ED4B1000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.2,
+        "ptr": "0x00000329EFB6E400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.53,
+        "ptr": "0x00000329ED4B6400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.3,
+        "ptr": "0x00000329ED4B1000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000329EFB6E400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.53,
+        "ptr": "0x00000329ED4B6400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.3,
+        "ptr": "0x00000329ED4B1000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000329EFB6E400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.53,
+        "ptr": "0x00000329ED4B6400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.3,
+        "ptr": "0x00000329ED4B1000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000329EFB6E400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_viper/viper_poison_attack_explosion.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329EFB60C00",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329EFB60C00",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329EFB60C00",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329EFB60C00",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329EFB60C00",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329EFB60C00",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329ED4B7C00",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 1.2,
+        "ptr": "0x00000329EFB60C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329ED4B7C00",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 1.2,
+        "ptr": "0x00000329EFB60C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329ED4B7C00",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 1.2,
+        "ptr": "0x00000329EFB60C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.53,
+        "ptr": "0x00000329ED4B9400",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 1.3,
+        "ptr": "0x00000329ED4B7C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000329EFB60C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.53,
+        "ptr": "0x00000329ED4B9400",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 1.3,
+        "ptr": "0x00000329ED4B7C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000329EFB60C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.53,
+        "ptr": "0x00000329ED4B9400",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 1.3,
+        "ptr": "0x00000329ED4B7C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000329EFB60C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_viper/viper_poison_attack_cloud_trail.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.11,
+        "ptr": "0x00000329EFB63000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.11,
+        "ptr": "0x00000329EFB63000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.11,
+        "ptr": "0x00000329EFB63000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.6,
+        "ptr": "0x00000329EFB63000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.6,
+        "ptr": "0x00000329EFB63000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.6,
+        "ptr": "0x00000329EFB63000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000329ED4BC400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.26,
+        "ptr": "0x00000329EFB63000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000329ED4BC400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.26,
+        "ptr": "0x00000329EFB63000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000329ED4BC400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.26,
+        "ptr": "0x00000329EFB63000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.61,
+        "ptr": "0x00000329893F3800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 1.38,
+        "ptr": "0x00000329ED4BC400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.11,
+        "ptr": "0x00000329EFB63000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.61,
+        "ptr": "0x00000329893F3800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 1.38,
+        "ptr": "0x00000329ED4BC400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.11,
+        "ptr": "0x00000329EFB63000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.61,
+        "ptr": "0x00000329893F3800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 1.38,
+        "ptr": "0x00000329ED4BC400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.11,
+        "ptr": "0x00000329EFB63000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_viper/viper_poison_attack_drip_trail.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.11,
+        "ptr": "0x00000329EFB62400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.11,
+        "ptr": "0x00000329EFB62400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.11,
+        "ptr": "0x00000329EFB62400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.6,
+        "ptr": "0x00000329EFB62400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.6,
+        "ptr": "0x00000329EFB62400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.6,
+        "ptr": "0x00000329EFB62400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000329ED4B2800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.26,
+        "ptr": "0x00000329EFB62400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000329ED4B2800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.26,
+        "ptr": "0x00000329EFB62400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000329ED4B2800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.26,
+        "ptr": "0x00000329EFB62400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.61,
+        "ptr": "0x00000329893F0800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.38,
+        "ptr": "0x00000329ED4B2800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.11,
+        "ptr": "0x00000329EFB62400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.61,
+        "ptr": "0x00000329893F0800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.38,
+        "ptr": "0x00000329ED4B2800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.11,
+        "ptr": "0x00000329EFB62400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.61,
+        "ptr": "0x00000329893F0800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.38,
+        "ptr": "0x00000329ED4B2800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.11,
+        "ptr": "0x00000329EFB62400",
+        "num_active": 0
+       }
+      ],
+      "particles/msg_fx/msg_damage.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329EFB66C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329EFB66C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329EFB66C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.56,
+        "ptr": "0x00000329EFB66C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.56,
+        "ptr": "0x00000329EFB66C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.56,
+        "ptr": "0x00000329EFB66C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329ED4BDC00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329ED4BDC00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329ED4BDC00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.53,
+        "ptr": "0x0000032991CC1800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.53,
+        "ptr": "0x0000032991CC1800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.53,
+        "ptr": "0x0000032991CC1800",
+        "num_active": 3
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329EFB6A800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329EFB6A800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329EFB6A800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329ED4B9400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329ED4B9400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329ED4B9400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.53,
+        "ptr": "0x0000032991CC2400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.53,
+        "ptr": "0x0000032991CC2400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.53,
+        "ptr": "0x0000032991CC2400",
+        "num_active": 1
+       }
+      ],
+      "particles/msg_fx/msg_spell.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.94,
+        "ptr": "0x00000329EFB69C00",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.94,
+        "ptr": "0x00000329EFB69C00",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.94,
+        "ptr": "0x00000329EFB69C00",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 1.43,
+        "ptr": "0x00000329EFB69C00",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 1.43,
+        "ptr": "0x00000329EFB69C00",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 1.43,
+        "ptr": "0x00000329EFB69C00",
+        "num_active": 4
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329893F3800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329893F3800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329893F3800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329ED4B7000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329ED4B7000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329ED4B7000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.53,
+        "ptr": "0x0000032991CC3C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.53,
+        "ptr": "0x0000032991CC3C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.53,
+        "ptr": "0x0000032991CC3C00",
+        "num_active": 0
+       }
+      ],
+      "particles/items2_fx/medallion_of_courage_c.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329893EF000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329893EF000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329893EF000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.56,
+        "ptr": "0x00000329893EF000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.56,
+        "ptr": "0x00000329893EF000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.56,
+        "ptr": "0x00000329893EF000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329893EF000",
+        "num_active": 19
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329893EF000",
+        "num_active": 19
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329893EF000",
+        "num_active": 19
+       },
+       {
+        "at": "s3",
+        "age": 2.07,
+        "ptr": "0x00000329893EF000",
+        "num_active": 19
+       },
+       {
+        "at": "s3",
+        "age": 2.07,
+        "ptr": "0x00000329893EF000",
+        "num_active": 19
+       },
+       {
+        "at": "s3",
+        "age": 2.07,
+        "ptr": "0x00000329893EF000",
+        "num_active": 19
+       }
+      ],
+      "particles/items2_fx/medallion_of_courage_e.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329893ECC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329893ECC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329893ECC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.56,
+        "ptr": "0x00000329893ECC00",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.56,
+        "ptr": "0x00000329893ECC00",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.56,
+        "ptr": "0x00000329893ECC00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329893ECC00",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329893ECC00",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329893ECC00",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 2.07,
+        "ptr": "0x00000329893ECC00",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.07,
+        "ptr": "0x00000329893ECC00",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.07,
+        "ptr": "0x00000329893ECC00",
+        "num_active": 8
+       }
+      ],
+      "particles/units/heroes/hero_viper/viper_poison_attack_drips.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.11,
+        "ptr": "0x00000329EFB61800",
+        "num_active": 15
+       },
+       {
+        "at": "s0",
+        "age": 0.11,
+        "ptr": "0x00000329EFB61800",
+        "num_active": 15
+       },
+       {
+        "at": "s0",
+        "age": 0.11,
+        "ptr": "0x00000329EFB61800",
+        "num_active": 15
+       },
+       {
+        "at": "s1",
+        "age": 0.6,
+        "ptr": "0x00000329EFB61800",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.6,
+        "ptr": "0x00000329EFB61800",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.6,
+        "ptr": "0x00000329EFB61800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000329ED4BA000",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 1.26,
+        "ptr": "0x00000329EFB61800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000329ED4BA000",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 1.26,
+        "ptr": "0x00000329EFB61800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000329ED4BA000",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 1.26,
+        "ptr": "0x00000329EFB61800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.61,
+        "ptr": "0x00000329EFB45000",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 1.38,
+        "ptr": "0x00000329ED4BA000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.11,
+        "ptr": "0x00000329EFB61800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.61,
+        "ptr": "0x00000329EFB45000",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 1.38,
+        "ptr": "0x00000329ED4BA000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.11,
+        "ptr": "0x00000329EFB61800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.61,
+        "ptr": "0x00000329EFB45000",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 1.38,
+        "ptr": "0x00000329ED4BA000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.11,
+        "ptr": "0x00000329EFB61800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_viper/viper_poison_attack_model.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.11,
+        "ptr": "0x00000329EFB65400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.11,
+        "ptr": "0x00000329EFB65400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.11,
+        "ptr": "0x00000329EFB65400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.6,
+        "ptr": "0x00000329EFB65400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.6,
+        "ptr": "0x00000329EFB65400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.6,
+        "ptr": "0x00000329EFB65400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x0000032A0764C400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.26,
+        "ptr": "0x00000329EFB65400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x0000032A0764C400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.26,
+        "ptr": "0x00000329EFB65400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x0000032A0764C400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.26,
+        "ptr": "0x00000329EFB65400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.61,
+        "ptr": "0x00000329EFB69C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.38,
+        "ptr": "0x0000032A0764C400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.11,
+        "ptr": "0x00000329EFB65400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.61,
+        "ptr": "0x00000329EFB69C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.38,
+        "ptr": "0x0000032A0764C400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.11,
+        "ptr": "0x00000329EFB65400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.61,
+        "ptr": "0x00000329EFB69C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.38,
+        "ptr": "0x0000032A0764C400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.11,
+        "ptr": "0x00000329EFB65400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_viper/viper_poison_attack_launch.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.11,
+        "ptr": "0x00000329EFB6F000",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.11,
+        "ptr": "0x00000329EFB6F000",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.11,
+        "ptr": "0x00000329EFB6F000",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.6,
+        "ptr": "0x00000329EFB6F000",
+        "num_active": 22
+       },
+       {
+        "at": "s1",
+        "age": 0.6,
+        "ptr": "0x00000329EFB6F000",
+        "num_active": 22
+       },
+       {
+        "at": "s1",
+        "age": 0.6,
+        "ptr": "0x00000329EFB6F000",
+        "num_active": 22
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000329ED4B4000",
+        "num_active": 22
+       },
+       {
+        "at": "s2",
+        "age": 1.26,
+        "ptr": "0x00000329EFB6F000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000329ED4B4000",
+        "num_active": 22
+       },
+       {
+        "at": "s2",
+        "age": 1.26,
+        "ptr": "0x00000329EFB6F000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000329ED4B4000",
+        "num_active": 22
+       },
+       {
+        "at": "s2",
+        "age": 1.26,
+        "ptr": "0x00000329EFB6F000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.61,
+        "ptr": "0x00000329ED4BE800",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 1.38,
+        "ptr": "0x00000329ED4B4000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.11,
+        "ptr": "0x00000329EFB6F000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.61,
+        "ptr": "0x00000329ED4BE800",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 1.38,
+        "ptr": "0x00000329ED4B4000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.11,
+        "ptr": "0x00000329EFB6F000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.61,
+        "ptr": "0x00000329ED4BE800",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 1.38,
+        "ptr": "0x00000329ED4B4000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.11,
+        "ptr": "0x00000329EFB6F000",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_acquired.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.04,
+        "ptr": "0x00000329B40C7000",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 1.04,
+        "ptr": "0x00000329B40C7000",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 1.04,
+        "ptr": "0x00000329B40C7000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.53,
+        "ptr": "0x00000329B40C7000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.53,
+        "ptr": "0x00000329B40C7000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.53,
+        "ptr": "0x00000329B40C7000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329B40C7000",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329B40C7000",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329B40C7000",
+        "num_active": 6
+       }
+      ],
+      "particles/items2_fx/medallion_of_courage_f.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329971D7C00",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329971D7C00",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329971D7C00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.56,
+        "ptr": "0x00000329971D7C00",
+        "num_active": 47
+       },
+       {
+        "at": "s1",
+        "age": 0.56,
+        "ptr": "0x00000329971D7C00",
+        "num_active": 47
+       },
+       {
+        "at": "s1",
+        "age": 0.56,
+        "ptr": "0x00000329971D7C00",
+        "num_active": 47
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329971D7C00",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329971D7C00",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329971D7C00",
+        "num_active": 60
+       },
+       {
+        "at": "s3",
+        "age": 2.07,
+        "ptr": "0x00000329971D7C00",
+        "num_active": 60
+       },
+       {
+        "at": "s3",
+        "age": 2.07,
+        "ptr": "0x00000329971D7C00",
+        "num_active": 60
+       },
+       {
+        "at": "s3",
+        "age": 2.07,
+        "ptr": "0x00000329971D7C00",
+        "num_active": 60
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329AB34D800",
+        "num_active": 12
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329AB34D800",
+        "num_active": 12
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329AB34D800",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329ED4B3400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329ED4B3400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329ED4B3400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.53,
+        "ptr": "0x0000032991CC4800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.53,
+        "ptr": "0x0000032991CC4800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.53,
+        "ptr": "0x0000032991CC4800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_viper/viper_poison_attack_drips_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.11,
+        "ptr": "0x00000329EFB6D800",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.11,
+        "ptr": "0x00000329EFB6D800",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.11,
+        "ptr": "0x00000329EFB6D800",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.6,
+        "ptr": "0x00000329EFB6D800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.6,
+        "ptr": "0x00000329EFB6D800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.6,
+        "ptr": "0x00000329EFB6D800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000329ED4BB800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.26,
+        "ptr": "0x00000329EFB6D800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000329ED4BB800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.26,
+        "ptr": "0x00000329EFB6D800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000329ED4BB800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.26,
+        "ptr": "0x00000329EFB6D800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.61,
+        "ptr": "0x0000032991CC0000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.38,
+        "ptr": "0x00000329ED4BB800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.11,
+        "ptr": "0x00000329EFB6D800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.61,
+        "ptr": "0x0000032991CC0000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.38,
+        "ptr": "0x00000329ED4BB800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.11,
+        "ptr": "0x00000329EFB6D800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.61,
+        "ptr": "0x0000032991CC0000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.38,
+        "ptr": "0x00000329ED4BB800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.11,
+        "ptr": "0x00000329EFB6D800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_viper/viper_poison_attack_explosion_flash_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329EFB67800",
+        "num_active": 12
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329EFB67800",
+        "num_active": 12
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329EFB67800",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329EFB67800",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329EFB67800",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329EFB67800",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329ED4BD000",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 1.2,
+        "ptr": "0x00000329EFB67800",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329ED4BD000",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 1.2,
+        "ptr": "0x00000329EFB67800",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329ED4BD000",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 1.2,
+        "ptr": "0x00000329EFB67800",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 0.53,
+        "ptr": "0x00000329ED4B7000",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 1.3,
+        "ptr": "0x00000329ED4BD000",
+        "num_active": 11
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000329EFB67800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.53,
+        "ptr": "0x00000329ED4B7000",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 1.3,
+        "ptr": "0x00000329ED4BD000",
+        "num_active": 11
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000329EFB67800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.53,
+        "ptr": "0x00000329ED4B7000",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 1.3,
+        "ptr": "0x00000329ED4BD000",
+        "num_active": 11
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000329EFB67800",
+        "num_active": 0
+       }
+      ],
+      "particles/items2_fx/medallion_of_courage_b_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329893EE400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329893EE400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329893EE400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.56,
+        "ptr": "0x00000329893EE400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.56,
+        "ptr": "0x00000329893EE400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.56,
+        "ptr": "0x00000329893EE400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329893EE400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329893EE400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329893EE400",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.07,
+        "ptr": "0x00000329893EE400",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 2.07,
+        "ptr": "0x00000329893EE400",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 2.07,
+        "ptr": "0x00000329893EE400",
+        "num_active": 7
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.04,
+        "ptr": "0x00000329B40C7C00",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.04,
+        "ptr": "0x00000329B40C7C00",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.04,
+        "ptr": "0x00000329B40C7C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.53,
+        "ptr": "0x00000329B40C7C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.53,
+        "ptr": "0x00000329B40C7C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.53,
+        "ptr": "0x00000329B40C7C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329B40C7C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329B40C7C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329B40C7C00",
+        "num_active": 16
+       }
+      ],
+      "particles/items2_fx/medallion_of_courage_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329893ED800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329893ED800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329893ED800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.56,
+        "ptr": "0x00000329893ED800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.56,
+        "ptr": "0x00000329893ED800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.56,
+        "ptr": "0x00000329893ED800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329893ED800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329893ED800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329893ED800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.07,
+        "ptr": "0x00000329893ED800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.07,
+        "ptr": "0x00000329893ED800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.07,
+        "ptr": "0x00000329893ED800",
+        "num_active": 1
+       }
+      ],
+      "particles/generic_gameplay/damage_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x0000032A0764E800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x0000032A0764E800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x0000032A0764E800",
+        "num_active": 1
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329AB34E400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329EFB6CC00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329AB34E400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329EFB6CC00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329AB34E400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329EFB6CC00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.22,
+        "ptr": "0x00000329AB34E400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329EFB45000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329ED4BE800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.22,
+        "ptr": "0x00000329AB34E400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329EFB45000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329ED4BE800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.22,
+        "ptr": "0x00000329AB34E400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329EFB45000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329ED4BE800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x0000032991CC6C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x0000032991CC6C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x0000032991CC6C00",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_viper/viper_poison_attack.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.11,
+        "ptr": "0x00000329EFB66000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.11,
+        "ptr": "0x00000329EFB66000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.11,
+        "ptr": "0x00000329EFB66000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.6,
+        "ptr": "0x00000329EFB66000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.6,
+        "ptr": "0x00000329EFB66000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.6,
+        "ptr": "0x00000329EFB66000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x0000032A0764D000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.26,
+        "ptr": "0x00000329EFB66000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x0000032A0764D000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.26,
+        "ptr": "0x00000329EFB66000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x0000032A0764D000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.26,
+        "ptr": "0x00000329EFB66000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.61,
+        "ptr": "0x00000329EFB66C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.38,
+        "ptr": "0x0000032A0764D000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.11,
+        "ptr": "0x00000329EFB66000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.61,
+        "ptr": "0x00000329EFB66C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.38,
+        "ptr": "0x0000032A0764D000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.11,
+        "ptr": "0x00000329EFB66000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.61,
+        "ptr": "0x00000329EFB66C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.38,
+        "ptr": "0x0000032A0764D000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.11,
+        "ptr": "0x00000329EFB66000",
+        "num_active": 0
+       }
+      ],
+      "particles/msg_fx/msg_poison.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.22,
+        "ptr": "0x00000329AB34D800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.22,
+        "ptr": "0x00000329AB34D800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.22,
+        "ptr": "0x00000329AB34D800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x0000032991CC7800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 1.07,
+        "ptr": "0x00000329AB34D800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x0000032991CC7800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 1.07,
+        "ptr": "0x00000329AB34D800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x0000032991CC7800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 1.07,
+        "ptr": "0x00000329AB34D800",
+        "num_active": 4
+       }
+      ],
+      "particles/msg_fx/msg_block.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329ED4B4C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329ED4B4C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329ED4B4C00",
+        "num_active": 5
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_174052.json"
+    }
+   },
+   "particles": [
+    "particles/generic_gameplay/damage_flash.vpcf",
+    "particles/generic_gameplay/generic_hit_blood.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+    "particles/items2_fx/medallion_of_courage.vpcf",
+    "particles/items2_fx/medallion_of_courage_b.vpcf",
+    "particles/items2_fx/medallion_of_courage_b_glow.vpcf",
+    "particles/items2_fx/medallion_of_courage_c.vpcf",
+    "particles/items2_fx/medallion_of_courage_d.vpcf",
+    "particles/items2_fx/medallion_of_courage_e.vpcf",
+    "particles/items2_fx/medallion_of_courage_f.vpcf",
+    "particles/msg_fx/msg_block.vpcf",
+    "particles/msg_fx/msg_damage.vpcf",
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/msg_fx/msg_poison.vpcf",
+    "particles/msg_fx/msg_spell.vpcf",
+    "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+    "particles/ui/hud/aghs_status_shard_start.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+    "particles/units/heroes/hero_viper/viper_poison_attack.vpcf",
+    "particles/units/heroes/hero_viper/viper_poison_attack_cloud_trail.vpcf",
+    "particles/units/heroes/hero_viper/viper_poison_attack_drip_trail.vpcf",
+    "particles/units/heroes/hero_viper/viper_poison_attack_drips.vpcf",
+    "particles/units/heroes/hero_viper/viper_poison_attack_drips_b.vpcf",
+    "particles/units/heroes/hero_viper/viper_poison_attack_explosion.vpcf",
+    "particles/units/heroes/hero_viper/viper_poison_attack_explosion_flash.vpcf",
+    "particles/units/heroes/hero_viper/viper_poison_attack_explosion_flash_b.vpcf",
+    "particles/units/heroes/hero_viper/viper_poison_attack_explosion_flash_c.vpcf",
+    "particles/units/heroes/hero_viper/viper_poison_attack_glow.vpcf",
+    "particles/units/heroes/hero_viper/viper_poison_attack_glow_2.vpcf",
+    "particles/units/heroes/hero_viper/viper_poison_attack_launch.vpcf",
+    "particles/units/heroes/hero_viper/viper_poison_attack_model.vpcf",
+    "particles/units/heroes/hero_viper/viper_poison_debuff.vpcf"
+   ]
+  }
+ }
+}

@@ -1,0 +1,2403 @@
+{
+ "hero": "npc_dota_hero_pugna",
+ "ability": "pugna_nether_blast",
+ "generated_at": "2026-12-27T17:40:51",
+ "source_probes": [
+  "logs\\probe_20261227_174006.json"
+ ],
+ "particle_count": 26,
+ "particles": [
+  "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+  "particles/ui/hud/pugna_oblivion_savant_hud.vpcf",
+  "particles/ui/hud/pugna_oblivion_savant_hud_line.vpcf",
+  "particles/ui/hud/pugna_oblivion_savant_hud_line_glow.vpcf",
+  "particles/ui/hud/pugna_oblivion_savant_hud_sparks.vpcf",
+  "particles/ui_mouseactions/hero_ring.vpcf",
+  "particles/ui_mouseactions/hero_ring_arrow.vpcf",
+  "particles/ui_mouseactions/hero_ring_arrowshadow.vpcf",
+  "particles/units/heroes/hero_pugna/pugna_netherblast.vpcf",
+  "particles/units/heroes/hero_pugna/pugna_netherblast_bits.vpcf",
+  "particles/units/heroes/hero_pugna/pugna_netherblast_dust.vpcf",
+  "particles/units/heroes/hero_pugna/pugna_netherblast_flash.vpcf",
+  "particles/units/heroes/hero_pugna/pugna_netherblast_fluidexp.vpcf",
+  "particles/units/heroes/hero_pugna/pugna_netherblast_glow.vpcf",
+  "particles/units/heroes/hero_pugna/pugna_netherblast_light.vpcf",
+  "particles/units/heroes/hero_pugna/pugna_netherblast_pre.vpcf",
+  "particles/units/heroes/hero_pugna/pugna_netherblast_pre_b.vpcf",
+  "particles/units/heroes/hero_pugna/pugna_netherblast_pre_c.vpcf",
+  "particles/units/heroes/hero_pugna/pugna_netherblast_pre_d.vpcf",
+  "particles/units/heroes/hero_pugna/pugna_netherblast_pre_e.vpcf",
+  "particles/units/heroes/hero_pugna/pugna_netherblast_pre_f.vpcf",
+  "particles/units/heroes/hero_pugna/pugna_netherblast_rings.vpcf",
+  "particles/units/heroes/hero_pugna/pugna_netherblast_rings_b.vpcf",
+  "particles/units/heroes/hero_pugna/pugna_netherblast_rings_c.vpcf",
+  "particles/units/heroes/hero_pugna/pugna_netherblast_sphere.vpcf",
+  "particles/units/heroes/hero_pugna/pugna_netherblast_sphere_b.vpcf"
+ ],
+ "modes": {
+  "base": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/units/heroes/hero_pugna/pugna_netherblast.vpcf",
+      "particles/units/heroes/hero_pugna/pugna_netherblast_bits.vpcf",
+      "particles/units/heroes/hero_pugna/pugna_netherblast_dust.vpcf",
+      "particles/units/heroes/hero_pugna/pugna_netherblast_flash.vpcf",
+      "particles/units/heroes/hero_pugna/pugna_netherblast_fluidexp.vpcf",
+      "particles/units/heroes/hero_pugna/pugna_netherblast_glow.vpcf",
+      "particles/units/heroes/hero_pugna/pugna_netherblast_light.vpcf",
+      "particles/units/heroes/hero_pugna/pugna_netherblast_pre.vpcf",
+      "particles/units/heroes/hero_pugna/pugna_netherblast_pre_b.vpcf",
+      "particles/units/heroes/hero_pugna/pugna_netherblast_pre_c.vpcf",
+      "particles/units/heroes/hero_pugna/pugna_netherblast_pre_d.vpcf",
+      "particles/units/heroes/hero_pugna/pugna_netherblast_pre_e.vpcf",
+      "particles/units/heroes/hero_pugna/pugna_netherblast_pre_f.vpcf",
+      "particles/units/heroes/hero_pugna/pugna_netherblast_rings.vpcf",
+      "particles/units/heroes/hero_pugna/pugna_netherblast_rings_b.vpcf",
+      "particles/units/heroes/hero_pugna/pugna_netherblast_rings_c.vpcf",
+      "particles/units/heroes/hero_pugna/pugna_netherblast_sphere.vpcf",
+      "particles/units/heroes/hero_pugna/pugna_netherblast_sphere_b.vpcf"
+     ],
+     "particle_count": 18,
+     "occurrences": {
+      "particles/units/heroes/hero_pugna/pugna_netherblast_pre.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.15,
+        "ptr": "0x00000329B5A46400",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.15,
+        "ptr": "0x00000329B5A46400",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.15,
+        "ptr": "0x00000329B5A46400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x00000329B5A46400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x00000329B5A46400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x00000329B5A46400",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_pugna/pugna_netherblast_pre_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.15,
+        "ptr": "0x00000329B5A47C00",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.15,
+        "ptr": "0x00000329B5A47C00",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.15,
+        "ptr": "0x00000329B5A47C00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x00000329B5A47C00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x00000329B5A47C00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x00000329B5A47C00",
+        "num_active": 8
+       }
+      ],
+      "particles/units/heroes/hero_pugna/pugna_netherblast_pre_e.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.15,
+        "ptr": "0x00000329B5A4DC00",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.15,
+        "ptr": "0x00000329B5A4D000",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.15,
+        "ptr": "0x00000329B5A4C400",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.15,
+        "ptr": "0x00000329B5A4B800",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.15,
+        "ptr": "0x00000329B5A4AC00",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.15,
+        "ptr": "0x00000329B5A4DC00",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.15,
+        "ptr": "0x00000329B5A4D000",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.15,
+        "ptr": "0x00000329B5A4C400",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.15,
+        "ptr": "0x00000329B5A4B800",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.15,
+        "ptr": "0x00000329B5A4AC00",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.15,
+        "ptr": "0x00000329B5A4DC00",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.15,
+        "ptr": "0x00000329B5A4D000",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.15,
+        "ptr": "0x00000329B5A4C400",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.15,
+        "ptr": "0x00000329B5A4B800",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.15,
+        "ptr": "0x00000329B5A4AC00",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x00000329B5A4DC00",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x00000329B5A4D000",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x00000329B5A4C400",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x00000329B5A4B800",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x00000329B5A4AC00",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x00000329B5A4DC00",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x00000329B5A4D000",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x00000329B5A4C400",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x00000329B5A4B800",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x00000329B5A4AC00",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x00000329B5A4DC00",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x00000329B5A4D000",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x00000329B5A4C400",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x00000329B5A4B800",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x00000329B5A4AC00",
+        "num_active": 12
+       }
+      ],
+      "particles/units/heroes/hero_pugna/pugna_netherblast_pre_f.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.15,
+        "ptr": "0x00000329B5A4E800",
+        "num_active": 12
+       },
+       {
+        "at": "s0",
+        "age": 0.15,
+        "ptr": "0x00000329B5A4E800",
+        "num_active": 12
+       },
+       {
+        "at": "s0",
+        "age": 0.15,
+        "ptr": "0x00000329B5A4E800",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x00000329B5A4E800",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x00000329B5A4E800",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x00000329B5A4E800",
+        "num_active": 12
+       }
+      ],
+      "particles/units/heroes/hero_pugna/pugna_netherblast_pre_c.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.15,
+        "ptr": "0x00000329B5A49400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.15,
+        "ptr": "0x00000329B5A49400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.15,
+        "ptr": "0x00000329B5A49400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x00000329B5A49400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x00000329B5A49400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x00000329B5A49400",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_pugna/pugna_netherblast_pre_d.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.15,
+        "ptr": "0x00000329B5A4A000",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.15,
+        "ptr": "0x00000329B5A4A000",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.15,
+        "ptr": "0x00000329B5A4A000",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x00000329B5A4A000",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x00000329B5A4A000",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x00000329B5A4A000",
+        "num_active": 5
+       }
+      ],
+      "particles/units/heroes/hero_pugna/pugna_netherblast_rings_c.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.82,
+        "ptr": "0x00000329B5A50C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.82,
+        "ptr": "0x00000329B5A50C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.82,
+        "ptr": "0x00000329B5A50C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329B5A50C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329B5A50C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329B5A50C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_pugna/pugna_netherblast_fluidexp.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.82,
+        "ptr": "0x00000329B5A57800",
+        "num_active": 52
+       },
+       {
+        "at": "s2",
+        "age": 0.82,
+        "ptr": "0x00000329B5A57800",
+        "num_active": 52
+       },
+       {
+        "at": "s2",
+        "age": 0.82,
+        "ptr": "0x00000329B5A57800",
+        "num_active": 52
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329B5A57800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329B5A57800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329B5A57800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_pugna/pugna_netherblast_bits.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.82,
+        "ptr": "0x00000329B5A56C00",
+        "num_active": 198
+       },
+       {
+        "at": "s2",
+        "age": 0.82,
+        "ptr": "0x00000329B5A56C00",
+        "num_active": 198
+       },
+       {
+        "at": "s2",
+        "age": 0.82,
+        "ptr": "0x00000329B5A56C00",
+        "num_active": 198
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329B5A56C00",
+        "num_active": 106
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329B5A56C00",
+        "num_active": 106
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329B5A56C00",
+        "num_active": 106
+       }
+      ],
+      "particles/units/heroes/hero_pugna/pugna_netherblast_rings.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.82,
+        "ptr": "0x00000329B5A53C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.82,
+        "ptr": "0x00000329B5A53C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.82,
+        "ptr": "0x00000329B5A53C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329B5A53C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329B5A53C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329B5A53C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_pugna/pugna_netherblast_light.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.82,
+        "ptr": "0x00000329B5A55400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.82,
+        "ptr": "0x00000329B5A55400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.82,
+        "ptr": "0x00000329B5A55400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329B5A55400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329B5A55400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329B5A55400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_pugna/pugna_netherblast.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.82,
+        "ptr": "0x00000329B5A50000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.82,
+        "ptr": "0x00000329B5A50000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.82,
+        "ptr": "0x00000329B5A50000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329B5A50000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329B5A50000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329B5A50000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_pugna/pugna_netherblast_flash.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.82,
+        "ptr": "0x00000329B5A56000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.82,
+        "ptr": "0x00000329B5A56000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.82,
+        "ptr": "0x00000329B5A56000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329B5A56000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329B5A56000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329B5A56000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_pugna/pugna_netherblast_sphere.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.82,
+        "ptr": "0x00000329B5A54800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.82,
+        "ptr": "0x00000329B5A54800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.82,
+        "ptr": "0x00000329B5A54800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329B5A54800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329B5A54800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329B5A54800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_pugna/pugna_netherblast_rings_b.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.82,
+        "ptr": "0x00000329B5A51800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.82,
+        "ptr": "0x00000329B5A51800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.82,
+        "ptr": "0x00000329B5A51800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329B5A51800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329B5A51800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329B5A51800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_pugna/pugna_netherblast_dust.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.82,
+        "ptr": "0x00000329B5A52400",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 0.82,
+        "ptr": "0x00000329B5A52400",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 0.82,
+        "ptr": "0x00000329B5A52400",
+        "num_active": 32
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329B5A52400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329B5A52400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329B5A52400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_pugna/pugna_netherblast_sphere_b.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.82,
+        "ptr": "0x00000329B5A58400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.82,
+        "ptr": "0x00000329B5A58400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.82,
+        "ptr": "0x00000329B5A58400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329B5A58400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329B5A58400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329B5A58400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_pugna/pugna_netherblast_glow.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.82,
+        "ptr": "0x00000329B5A53000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.82,
+        "ptr": "0x00000329B5A53000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.82,
+        "ptr": "0x00000329B5A53000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329B5A53000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329B5A53000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.94,
+        "ptr": "0x00000329B5A53000",
+        "num_active": 0
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_174006.json"
+    }
+   },
+   "particles": [
+    "particles/units/heroes/hero_pugna/pugna_netherblast.vpcf",
+    "particles/units/heroes/hero_pugna/pugna_netherblast_bits.vpcf",
+    "particles/units/heroes/hero_pugna/pugna_netherblast_dust.vpcf",
+    "particles/units/heroes/hero_pugna/pugna_netherblast_flash.vpcf",
+    "particles/units/heroes/hero_pugna/pugna_netherblast_fluidexp.vpcf",
+    "particles/units/heroes/hero_pugna/pugna_netherblast_glow.vpcf",
+    "particles/units/heroes/hero_pugna/pugna_netherblast_light.vpcf",
+    "particles/units/heroes/hero_pugna/pugna_netherblast_pre.vpcf",
+    "particles/units/heroes/hero_pugna/pugna_netherblast_pre_b.vpcf",
+    "particles/units/heroes/hero_pugna/pugna_netherblast_pre_c.vpcf",
+    "particles/units/heroes/hero_pugna/pugna_netherblast_pre_d.vpcf",
+    "particles/units/heroes/hero_pugna/pugna_netherblast_pre_e.vpcf",
+    "particles/units/heroes/hero_pugna/pugna_netherblast_pre_f.vpcf",
+    "particles/units/heroes/hero_pugna/pugna_netherblast_rings.vpcf",
+    "particles/units/heroes/hero_pugna/pugna_netherblast_rings_b.vpcf",
+    "particles/units/heroes/hero_pugna/pugna_netherblast_rings_c.vpcf",
+    "particles/units/heroes/hero_pugna/pugna_netherblast_sphere.vpcf",
+    "particles/units/heroes/hero_pugna/pugna_netherblast_sphere_b.vpcf"
+   ]
+  },
+  "both": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/ui/hud/pugna_oblivion_savant_hud.vpcf",
+      "particles/ui/hud/pugna_oblivion_savant_hud_line.vpcf",
+      "particles/ui/hud/pugna_oblivion_savant_hud_line_glow.vpcf",
+      "particles/ui/hud/pugna_oblivion_savant_hud_sparks.vpcf",
+      "particles/ui_mouseactions/hero_ring.vpcf",
+      "particles/ui_mouseactions/hero_ring_arrow.vpcf",
+      "particles/ui_mouseactions/hero_ring_arrowshadow.vpcf",
+      "particles/units/heroes/hero_pugna/pugna_netherblast.vpcf",
+      "particles/units/heroes/hero_pugna/pugna_netherblast_bits.vpcf",
+      "particles/units/heroes/hero_pugna/pugna_netherblast_dust.vpcf",
+      "particles/units/heroes/hero_pugna/pugna_netherblast_flash.vpcf",
+      "particles/units/heroes/hero_pugna/pugna_netherblast_fluidexp.vpcf",
+      "particles/units/heroes/hero_pugna/pugna_netherblast_glow.vpcf",
+      "particles/units/heroes/hero_pugna/pugna_netherblast_light.vpcf",
+      "particles/units/heroes/hero_pugna/pugna_netherblast_pre.vpcf",
+      "particles/units/heroes/hero_pugna/pugna_netherblast_pre_b.vpcf",
+      "particles/units/heroes/hero_pugna/pugna_netherblast_pre_c.vpcf",
+      "particles/units/heroes/hero_pugna/pugna_netherblast_pre_d.vpcf",
+      "particles/units/heroes/hero_pugna/pugna_netherblast_pre_e.vpcf",
+      "particles/units/heroes/hero_pugna/pugna_netherblast_pre_f.vpcf",
+      "particles/units/heroes/hero_pugna/pugna_netherblast_rings.vpcf",
+      "particles/units/heroes/hero_pugna/pugna_netherblast_rings_b.vpcf",
+      "particles/units/heroes/hero_pugna/pugna_netherblast_rings_c.vpcf",
+      "particles/units/heroes/hero_pugna/pugna_netherblast_sphere.vpcf",
+      "particles/units/heroes/hero_pugna/pugna_netherblast_sphere_b.vpcf"
+     ],
+     "particle_count": 26,
+     "occurrences": {
+      "particles/units/heroes/hero_pugna/pugna_netherblast_pre.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000329ACA18800",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000329ACA18800",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000329ACA18800",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329ACA18800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329ACA18800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329ACA18800",
+        "num_active": 3
+       }
+      ],
+      "particles/units/heroes/hero_pugna/pugna_netherblast_pre_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x0000032923EB8800",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x0000032923EB8800",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x0000032923EB8800",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x0000032923EB8800",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x0000032923EB8800",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x0000032923EB8800",
+        "num_active": 8
+       }
+      ],
+      "particles/units/heroes/hero_pugna/pugna_netherblast_pre_e.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x000003299FFA6000",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x000003299FFA8400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x000003299FFA0000",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x0000032923EBA000",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x0000032923EB7C00",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x000003299FFA6000",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x000003299FFA8400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x000003299FFA0000",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x0000032923EBA000",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x0000032923EB7C00",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x000003299FFA6000",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x000003299FFA8400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x000003299FFA0000",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x0000032923EBA000",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x0000032923EB7C00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x000003299FFA6000",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x000003299FFA8400",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x000003299FFA0000",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x0000032923EBA000",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x0000032923EB7C00",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x000003299FFA6000",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x000003299FFA8400",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x000003299FFA0000",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x0000032923EBA000",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x0000032923EB7C00",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x000003299FFA6000",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x000003299FFA8400",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x000003299FFA0000",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x0000032923EBA000",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x0000032923EB7C00",
+        "num_active": 12
+       }
+      ],
+      "particles/units/heroes/hero_pugna/pugna_netherblast_pre_f.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x000003299FFA7800",
+        "num_active": 12
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x000003299FFA7800",
+        "num_active": 12
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x000003299FFA7800",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x000003299FFA7800",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x000003299FFA7800",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x000003299FFA7800",
+        "num_active": 12
+       }
+      ],
+      "particles/units/heroes/hero_pugna/pugna_netherblast_pre_c.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x0000032923EB9400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x0000032923EB9400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x0000032923EB9400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x0000032923EB9400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x0000032923EB9400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x0000032923EB9400",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_pugna/pugna_netherblast_pre_d.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x0000032923EB7000",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x0000032923EB7000",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x0000032923EB7000",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x0000032923EB7000",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x0000032923EB7000",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x0000032923EB7000",
+        "num_active": 5
+       }
+      ],
+      "particles/ui/hud/pugna_oblivion_savant_hud.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000329ACA1B800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000329ACA1B800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000329ACA1B800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000329ACA1B800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000329ACA1B800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000329ACA1B800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.91,
+        "ptr": "0x00000329ACA1B800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.91,
+        "ptr": "0x00000329ACA1B800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.91,
+        "ptr": "0x00000329ACA1B800",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/pugna_oblivion_savant_hud_line.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000329ACA1AC00",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000329ACA1AC00",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000329ACA1AC00",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000329ACA1AC00",
+        "num_active": 19
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000329ACA1AC00",
+        "num_active": 19
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000329ACA1AC00",
+        "num_active": 19
+       },
+       {
+        "at": "s3",
+        "age": 1.91,
+        "ptr": "0x00000329ACA1AC00",
+        "num_active": 19
+       },
+       {
+        "at": "s3",
+        "age": 1.91,
+        "ptr": "0x00000329ACA1AC00",
+        "num_active": 19
+       },
+       {
+        "at": "s3",
+        "age": 1.91,
+        "ptr": "0x00000329ACA1AC00",
+        "num_active": 19
+       }
+      ],
+      "particles/ui/hud/pugna_oblivion_savant_hud_sparks.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000329ACA1DC00",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000329ACA1D000",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000329ACA1C400",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000329ACA1DC00",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000329ACA1D000",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000329ACA1C400",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000329ACA1DC00",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000329ACA1D000",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000329ACA1C400",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000329ACA1DC00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000329ACA1D000",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000329ACA1C400",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000329ACA1DC00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000329ACA1D000",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000329ACA1C400",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000329ACA1DC00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000329ACA1D000",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000329ACA1C400",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 1.91,
+        "ptr": "0x00000329ACA1DC00",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 1.91,
+        "ptr": "0x00000329ACA1D000",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 1.91,
+        "ptr": "0x00000329ACA1C400",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 1.91,
+        "ptr": "0x00000329ACA1DC00",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 1.91,
+        "ptr": "0x00000329ACA1D000",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 1.91,
+        "ptr": "0x00000329ACA1C400",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 1.91,
+        "ptr": "0x00000329ACA1DC00",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 1.91,
+        "ptr": "0x00000329ACA1D000",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 1.91,
+        "ptr": "0x00000329ACA1C400",
+        "num_active": 7
+       }
+      ],
+      "particles/ui/hud/pugna_oblivion_savant_hud_line_glow.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000329ACA1E800",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000329ACA1E800",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.44,
+        "ptr": "0x00000329ACA1E800",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000329ACA1E800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000329ACA1E800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000329ACA1E800",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 1.91,
+        "ptr": "0x00000329ACA1E800",
+        "num_active": 9
+       },
+       {
+        "at": "s3",
+        "age": 1.91,
+        "ptr": "0x00000329ACA1E800",
+        "num_active": 9
+       },
+       {
+        "at": "s3",
+        "age": 1.91,
+        "ptr": "0x00000329ACA1E800",
+        "num_active": 9
+       }
+      ],
+      "particles/units/heroes/hero_pugna/pugna_netherblast_rings_c.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x000003299FFAF000",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x000003299FFAF000",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x000003299FFAF000",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 1.25,
+        "ptr": "0x000003299FFAF000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.25,
+        "ptr": "0x000003299FFAF000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.25,
+        "ptr": "0x000003299FFAF000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_pugna/pugna_netherblast_fluidexp.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x000003299FFAD800",
+        "num_active": 80
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x000003299FFAD800",
+        "num_active": 80
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x000003299FFAD800",
+        "num_active": 80
+       },
+       {
+        "at": "s3",
+        "age": 1.25,
+        "ptr": "0x000003299FFAD800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.25,
+        "ptr": "0x000003299FFAD800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.25,
+        "ptr": "0x000003299FFAD800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_pugna/pugna_netherblast_bits.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x000003299FFA4800",
+        "num_active": 200
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x000003299FFA4800",
+        "num_active": 200
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x000003299FFA4800",
+        "num_active": 200
+       },
+       {
+        "at": "s3",
+        "age": 1.25,
+        "ptr": "0x000003299FFA4800",
+        "num_active": 164
+       },
+       {
+        "at": "s3",
+        "age": 1.25,
+        "ptr": "0x000003299FFA4800",
+        "num_active": 164
+       },
+       {
+        "at": "s3",
+        "age": 1.25,
+        "ptr": "0x000003299FFA4800",
+        "num_active": 164
+       }
+      ],
+      "particles/units/heroes/hero_pugna/pugna_netherblast_rings.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x000003299FFA2400",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x000003299FFA2400",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x000003299FFA2400",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 1.25,
+        "ptr": "0x000003299FFA2400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.25,
+        "ptr": "0x000003299FFA2400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.25,
+        "ptr": "0x000003299FFA2400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_pugna/pugna_netherblast_light.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x000003299FFA3C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x000003299FFA3C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x000003299FFA3C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.25,
+        "ptr": "0x000003299FFA3C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.25,
+        "ptr": "0x000003299FFA3C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.25,
+        "ptr": "0x000003299FFA3C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_pugna/pugna_netherblast.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x000003299FFAE400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x000003299FFAE400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x000003299FFAE400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.25,
+        "ptr": "0x000003299FFAE400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.25,
+        "ptr": "0x000003299FFAE400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.25,
+        "ptr": "0x000003299FFAE400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_pugna/pugna_netherblast_flash.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x000003299FFA5400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x000003299FFA5400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x000003299FFA5400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.25,
+        "ptr": "0x000003299FFA5400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.25,
+        "ptr": "0x000003299FFA5400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.25,
+        "ptr": "0x000003299FFA5400",
+        "num_active": 0
+       }
+      ],
+      "particles/ui_mouseactions/hero_ring_arrow.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.55,
+        "ptr": "0x00000329EE0DA400",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.55,
+        "ptr": "0x00000329EE0D6800",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.55,
+        "ptr": "0x00000329B5A4F400",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.55,
+        "ptr": "0x00000329EE0DA400",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.55,
+        "ptr": "0x00000329EE0D6800",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.55,
+        "ptr": "0x00000329B5A4F400",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.55,
+        "ptr": "0x00000329EE0DA400",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.55,
+        "ptr": "0x00000329EE0D6800",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.55,
+        "ptr": "0x00000329B5A4F400",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.35,
+        "ptr": "0x00000329EE0DA400",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.35,
+        "ptr": "0x00000329EE0D6800",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.35,
+        "ptr": "0x00000329B5A4F400",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.35,
+        "ptr": "0x00000329EE0DA400",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.35,
+        "ptr": "0x00000329EE0D6800",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.35,
+        "ptr": "0x00000329B5A4F400",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.35,
+        "ptr": "0x00000329EE0DA400",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.35,
+        "ptr": "0x00000329EE0D6800",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.35,
+        "ptr": "0x00000329B5A4F400",
+        "num_active": 72
+       }
+      ],
+      "particles/units/heroes/hero_pugna/pugna_netherblast_sphere.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x000003299FFA3000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x000003299FFA3000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x000003299FFA3000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.25,
+        "ptr": "0x000003299FFA3000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.25,
+        "ptr": "0x000003299FFA3000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.25,
+        "ptr": "0x000003299FFA3000",
+        "num_active": 0
+       }
+      ],
+      "particles/ui_mouseactions/hero_ring.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.55,
+        "ptr": "0x00000329B5A4E800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.55,
+        "ptr": "0x00000329B5A4E800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.55,
+        "ptr": "0x00000329B5A4E800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.35,
+        "ptr": "0x00000329B5A4E800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.35,
+        "ptr": "0x00000329B5A4E800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.35,
+        "ptr": "0x00000329B5A4E800",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_pugna/pugna_netherblast_rings_b.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x000003299FFACC00",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x000003299FFACC00",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x000003299FFACC00",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 1.25,
+        "ptr": "0x000003299FFACC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.25,
+        "ptr": "0x000003299FFACC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.25,
+        "ptr": "0x000003299FFACC00",
+        "num_active": 0
+       }
+      ],
+      "particles/ui_mouseactions/hero_ring_arrowshadow.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.55,
+        "ptr": "0x00000329EE0D7400",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.55,
+        "ptr": "0x00000329B5A4A000",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.55,
+        "ptr": "0x00000329EE0D7400",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.55,
+        "ptr": "0x00000329B5A4A000",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.55,
+        "ptr": "0x00000329EE0D7400",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.55,
+        "ptr": "0x00000329B5A4A000",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.35,
+        "ptr": "0x00000329EE0D7400",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.35,
+        "ptr": "0x00000329B5A4A000",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.35,
+        "ptr": "0x00000329EE0D7400",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.35,
+        "ptr": "0x00000329B5A4A000",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.35,
+        "ptr": "0x00000329EE0D7400",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.35,
+        "ptr": "0x00000329B5A4A000",
+        "num_active": 72
+       }
+      ],
+      "particles/units/heroes/hero_pugna/pugna_netherblast_dust.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x000003299FFA9000",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x000003299FFA9000",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x000003299FFA9000",
+        "num_active": 32
+       },
+       {
+        "at": "s3",
+        "age": 1.25,
+        "ptr": "0x000003299FFA9000",
+        "num_active": 19
+       },
+       {
+        "at": "s3",
+        "age": 1.25,
+        "ptr": "0x000003299FFA9000",
+        "num_active": 19
+       },
+       {
+        "at": "s3",
+        "age": 1.25,
+        "ptr": "0x000003299FFA9000",
+        "num_active": 19
+       }
+      ],
+      "particles/units/heroes/hero_pugna/pugna_netherblast_sphere_b.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329ACA1F400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329ACA1F400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x00000329ACA1F400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.25,
+        "ptr": "0x00000329ACA1F400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.25,
+        "ptr": "0x00000329ACA1F400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.25,
+        "ptr": "0x00000329ACA1F400",
+        "num_active": 0
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x000003299FFA9C00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x000003299FFAB400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x000003299FFA9C00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x000003299FFAB400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x000003299FFA9C00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x000003299FFAB400",
+        "num_active": 3
+       }
+      ],
+      "particles/units/heroes/hero_pugna/pugna_netherblast_glow.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x000003299FFAC000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x000003299FFAC000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.45,
+        "ptr": "0x000003299FFAC000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.25,
+        "ptr": "0x000003299FFAC000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.25,
+        "ptr": "0x000003299FFAC000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.25,
+        "ptr": "0x000003299FFAC000",
+        "num_active": 0
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_174006.json"
+    }
+   },
+   "particles": [
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/ui/hud/pugna_oblivion_savant_hud.vpcf",
+    "particles/ui/hud/pugna_oblivion_savant_hud_line.vpcf",
+    "particles/ui/hud/pugna_oblivion_savant_hud_line_glow.vpcf",
+    "particles/ui/hud/pugna_oblivion_savant_hud_sparks.vpcf",
+    "particles/ui_mouseactions/hero_ring.vpcf",
+    "particles/ui_mouseactions/hero_ring_arrow.vpcf",
+    "particles/ui_mouseactions/hero_ring_arrowshadow.vpcf",
+    "particles/units/heroes/hero_pugna/pugna_netherblast.vpcf",
+    "particles/units/heroes/hero_pugna/pugna_netherblast_bits.vpcf",
+    "particles/units/heroes/hero_pugna/pugna_netherblast_dust.vpcf",
+    "particles/units/heroes/hero_pugna/pugna_netherblast_flash.vpcf",
+    "particles/units/heroes/hero_pugna/pugna_netherblast_fluidexp.vpcf",
+    "particles/units/heroes/hero_pugna/pugna_netherblast_glow.vpcf",
+    "particles/units/heroes/hero_pugna/pugna_netherblast_light.vpcf",
+    "particles/units/heroes/hero_pugna/pugna_netherblast_pre.vpcf",
+    "particles/units/heroes/hero_pugna/pugna_netherblast_pre_b.vpcf",
+    "particles/units/heroes/hero_pugna/pugna_netherblast_pre_c.vpcf",
+    "particles/units/heroes/hero_pugna/pugna_netherblast_pre_d.vpcf",
+    "particles/units/heroes/hero_pugna/pugna_netherblast_pre_e.vpcf",
+    "particles/units/heroes/hero_pugna/pugna_netherblast_pre_f.vpcf",
+    "particles/units/heroes/hero_pugna/pugna_netherblast_rings.vpcf",
+    "particles/units/heroes/hero_pugna/pugna_netherblast_rings_b.vpcf",
+    "particles/units/heroes/hero_pugna/pugna_netherblast_rings_c.vpcf",
+    "particles/units/heroes/hero_pugna/pugna_netherblast_sphere.vpcf",
+    "particles/units/heroes/hero_pugna/pugna_netherblast_sphere_b.vpcf"
+   ]
+  }
+ }
+}

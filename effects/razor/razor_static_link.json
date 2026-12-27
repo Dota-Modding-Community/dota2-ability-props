@@ -1,0 +1,79 @@
+{
+ "hero": "npc_dota_hero_razor",
+ "ability": "razor_static_link",
+ "generated_at": "2026-12-27T17:26:58",
+ "source_probes": [
+  "logs\\probe_20261227_172621.json"
+ ],
+ "particle_count": 1,
+ "particles": [
+  "particles/generic_hero_status/hero_bloodpool.vpcf"
+ ],
+ "modes": {
+  "base": {
+   "scenarios": {
+    "default": {
+     "particles": [],
+     "particle_count": 0,
+     "occurrences": {},
+     "source_probe": "logs\\probe_20261227_172621.json"
+    }
+   },
+   "particles": []
+  },
+  "both": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/generic_hero_status/hero_bloodpool.vpcf"
+     ],
+     "particle_count": 1,
+     "occurrences": {
+      "particles/generic_hero_status/hero_bloodpool.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.12,
+        "ptr": "0x00000329E1499000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.12,
+        "ptr": "0x00000329E1499000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.12,
+        "ptr": "0x00000329E1499000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.88,
+        "ptr": "0x00000329E1499000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.88,
+        "ptr": "0x00000329E1499000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.88,
+        "ptr": "0x00000329E1499000",
+        "num_active": 1
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_172621.json"
+    }
+   },
+   "particles": [
+    "particles/generic_hero_status/hero_bloodpool.vpcf"
+   ]
+  }
+ }
+}

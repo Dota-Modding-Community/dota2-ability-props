@@ -1,0 +1,4818 @@
+{
+ "hero": "npc_dota_hero_vengefulspirit",
+ "ability": "vengefulspirit_wave_of_terror",
+ "generated_at": "2026-12-27T17:22:33",
+ "source_probes": [
+  "logs\\probe_20261227_172156.json"
+ ],
+ "particle_count": 29,
+ "particles": [
+  "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+  "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+  "particles/ui/hud/aghs_status_shard_start.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+  "particles/units/heroes/hero_vengeful/vengeful_shard_buff.vpcf",
+  "particles/units/heroes/hero_vengeful/vengeful_shard_buff_bodyspike.vpcf",
+  "particles/units/heroes/hero_vengeful/vengeful_shard_buff_ground_spike.vpcf",
+  "particles/units/heroes/hero_vengeful/vengeful_shard_buff_hands.vpcf",
+  "particles/units/heroes/hero_vengeful/vengeful_shard_buff_hands_glow.vpcf",
+  "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror.vpcf",
+  "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_black.vpcf",
+  "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_blackb.vpcf",
+  "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_e.vpcf",
+  "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_f.vpcf",
+  "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_g.vpcf",
+  "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_glow_c.vpcf",
+  "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_glowsoft.vpcf",
+  "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_h.vpcf",
+  "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_i.vpcf",
+  "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_j.vpcf",
+  "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_recipient.vpcf",
+  "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_recipient_b.vpcf",
+  "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_recipient_c.vpcf",
+  "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_recipient_reduction.vpcf",
+  "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_white.vpcf",
+  "particles/units/heroes/hero_vengeful/vengeful_wave_off_terror_head_glow.vpcf",
+  "particles/units/heroes/hero_vengeful/vengeful_wave_off_terror_smoke_swrl.vpcf"
+ ],
+ "modes": {
+  "base": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_shard_buff.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_shard_buff_bodyspike.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_shard_buff_ground_spike.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_shard_buff_hands.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_shard_buff_hands_glow.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_black.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_blackb.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_e.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_f.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_g.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_glow_c.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_glowsoft.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_h.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_i.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_j.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_recipient.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_recipient_b.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_recipient_c.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_recipient_reduction.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_white.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_wave_off_terror_head_glow.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_wave_off_terror_smoke_swrl.vpcf"
+     ],
+     "particle_count": 24,
+     "occurrences": {
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_glowsoft.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329E0F4B800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329E0F4B800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329E0F4B800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E0F4B800",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E0F4B800",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329E0F4B800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329E0F4B800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329E0F4B800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329E0F4B800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_g.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329CF30A000",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329CF30A000",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329CF30A000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329CF30A000",
+        "num_active": 52
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329CF30A000",
+        "num_active": 52
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329CF30A000",
+        "num_active": 52
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329CF30A000",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329CF30A000",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329CF30A000",
+        "num_active": 12
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_wave_off_terror_smoke_swrl.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329CF306400",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329CF306400",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329CF306400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329CF306400",
+        "num_active": 116
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329CF306400",
+        "num_active": 116
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329CF306400",
+        "num_active": 116
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329CF306400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329CF306400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329CF306400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_recipient_c.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329A306A800",
+        "num_active": 34
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329A3063C00",
+        "num_active": 34
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329A306A800",
+        "num_active": 34
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329A3063C00",
+        "num_active": 34
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329A306A800",
+        "num_active": 34
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329A3063C00",
+        "num_active": 34
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329A306A800",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329A3063C00",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329A306A800",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329A3063C00",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329A306A800",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329A3063C00",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329A306A800",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329A3063C00",
+        "num_active": 62
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329A306A800",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329A3063C00",
+        "num_active": 62
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329A306A800",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329A3063C00",
+        "num_active": 62
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329A306A800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329A3063C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329A306A800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329A3063C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329A306A800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329A3063C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_j.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329CF304C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329CF304C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329CF304C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329CF304C00",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329CF304C00",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329CF304C00",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329CF304C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329CF304C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329CF304C00",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_wave_off_terror_head_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329CF305800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329CF305800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329CF305800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329CF305800",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329CF305800",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329CF305800",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329CF305800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329CF305800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329CF305800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_f.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329CF307C00",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329CF307C00",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329CF307C00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329CF307C00",
+        "num_active": 52
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329CF307C00",
+        "num_active": 52
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329CF307C00",
+        "num_active": 52
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329CF307C00",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329CF307C00",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329CF307C00",
+        "num_active": 12
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_black.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329CF30D000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329CF30D000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329CF30D000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329CF30D000",
+        "num_active": 26
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329CF30D000",
+        "num_active": 26
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329CF30D000",
+        "num_active": 26
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329CF30D000",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329CF30D000",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329CF30D000",
+        "num_active": 6
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_shard_buff_ground_spike.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329A3067800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329A3060C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329A3067800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329A3060C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329A3067800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329A3060C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329A3067800",
+        "num_active": 28
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329A3060C00",
+        "num_active": 28
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329A3067800",
+        "num_active": 28
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329A3060C00",
+        "num_active": 28
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329A3067800",
+        "num_active": 28
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329A3060C00",
+        "num_active": 28
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329A3067800",
+        "num_active": 56
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329A3060C00",
+        "num_active": 52
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329A3067800",
+        "num_active": 56
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329A3060C00",
+        "num_active": 52
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329A3067800",
+        "num_active": 56
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329A3060C00",
+        "num_active": 52
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329A3067800",
+        "num_active": 62
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329A3060C00",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329A3067800",
+        "num_active": 62
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329A3060C00",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329A3067800",
+        "num_active": 62
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329A3060C00",
+        "num_active": 64
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_shard_buff_bodyspike.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329A3068400",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329A3061800",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329A3068400",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329A3061800",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329A3068400",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329A3061800",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329A3068400",
+        "num_active": 78
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329A3061800",
+        "num_active": 79
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329A3068400",
+        "num_active": 78
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329A3061800",
+        "num_active": 79
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329A3068400",
+        "num_active": 78
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329A3061800",
+        "num_active": 79
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329A3068400",
+        "num_active": 76
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329A3061800",
+        "num_active": 76
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329A3068400",
+        "num_active": 76
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329A3061800",
+        "num_active": 76
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329A3068400",
+        "num_active": 76
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329A3061800",
+        "num_active": 76
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329A3068400",
+        "num_active": 77
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329A3061800",
+        "num_active": 78
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329A3068400",
+        "num_active": 77
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329A3061800",
+        "num_active": 78
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329A3068400",
+        "num_active": 77
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329A3061800",
+        "num_active": 78
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_recipient_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329A3069C00",
+        "num_active": 11
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329A3063000",
+        "num_active": 11
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329A3069C00",
+        "num_active": 11
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329A3063000",
+        "num_active": 11
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329A3069C00",
+        "num_active": 11
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329A3063000",
+        "num_active": 11
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329A3069C00",
+        "num_active": 36
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329A3063000",
+        "num_active": 41
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329A3069C00",
+        "num_active": 36
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329A3063000",
+        "num_active": 41
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329A3069C00",
+        "num_active": 36
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329A3063000",
+        "num_active": 41
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329A3069C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329A3063000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329A3069C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329A3063000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329A3069C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329A3063000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329A3069C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329A3063000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329A3069C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329A3063000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329A3069C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329A3063000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329CF30B800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329CF30B800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329CF30B800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329CF30B800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329CF30B800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329CF30B800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329CF30B800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329CF30B800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329CF30B800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_i.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329CF308800",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329CF308800",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329CF308800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329CF308800",
+        "num_active": 52
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329CF308800",
+        "num_active": 52
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329CF308800",
+        "num_active": 52
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329CF308800",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329CF308800",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329CF308800",
+        "num_active": 12
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_shard_buff.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329A3065400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329AC114000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329A3065400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329AC114000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329A3065400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329AC114000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329A3065400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329AC114000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329A3065400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329AC114000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329A3065400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329AC114000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329A3065400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329AC114000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329A3065400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329AC114000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329A3065400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329AC114000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329A3065400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329AC114000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329A3065400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329AC114000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329A3065400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329AC114000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_blackb.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329CF30C400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329CF30C400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329CF30C400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329CF30C400",
+        "num_active": 26
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329CF30C400",
+        "num_active": 26
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329CF30C400",
+        "num_active": 26
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329CF30C400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329CF30C400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329CF30C400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_h.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329CF309400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329CF309400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329CF309400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329CF309400",
+        "num_active": 52
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329CF309400",
+        "num_active": 52
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329CF309400",
+        "num_active": 52
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329CF309400",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329CF309400",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329CF309400",
+        "num_active": 12
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329CF304000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329CF30DC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329CF304000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329CF30DC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329CF304000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329CF30DC00",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_e.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329CF30AC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329CF30AC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329CF30AC00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329CF30AC00",
+        "num_active": 39
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329CF30AC00",
+        "num_active": 39
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329CF30AC00",
+        "num_active": 39
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329CF30AC00",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329CF30AC00",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329CF30AC00",
+        "num_active": 9
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_recipient.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329A3069000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329A3062400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329A3069000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329A3062400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329A3069000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329A3062400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329A3069000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329A3062400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329A3069000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329A3062400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329A3069000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329A3062400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329A3069000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329A3062400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329A3069000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329A3062400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329A3069000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329A3062400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329A3069000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329A3062400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329A3069000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329A3062400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329A3069000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329A3062400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_shard_buff_hands.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329A3066C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329A3060000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329A3066C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329A3060000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329A3066C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329A3060000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329A3066C00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329A3060000",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329A3066C00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329A3060000",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329A3066C00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329A3060000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329A3066C00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329A3060000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329A3066C00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329A3060000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329A3066C00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329A3060000",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329A3066C00",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329A3060000",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329A3066C00",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329A3060000",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329A3066C00",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329A3060000",
+        "num_active": 8
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_glow_c.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329CF307000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329CF307000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329CF307000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329CF307000",
+        "num_active": 26
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329CF307000",
+        "num_active": 26
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329CF307000",
+        "num_active": 26
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329CF307000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329CF307000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329CF307000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_white.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329CF30F400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329CF30F400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329CF30F400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329CF30F400",
+        "num_active": 52
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329CF30F400",
+        "num_active": 52
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329CF30F400",
+        "num_active": 52
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329CF30F400",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329CF30F400",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329CF30F400",
+        "num_active": 12
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_recipient_reduction.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329A306B400",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329A3064800",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329A306B400",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329A3064800",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329A306B400",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329A3064800",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329A306B400",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329A3064800",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329A306B400",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329A3064800",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329A306B400",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329A3064800",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329A306B400",
+        "num_active": 80
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329A3064800",
+        "num_active": 82
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329A306B400",
+        "num_active": 80
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329A3064800",
+        "num_active": 82
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329A306B400",
+        "num_active": 80
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329A3064800",
+        "num_active": 82
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329A306B400",
+        "num_active": 78
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329A3064800",
+        "num_active": 78
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329A306B400",
+        "num_active": 78
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329A3064800",
+        "num_active": 78
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329A306B400",
+        "num_active": 78
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329A3064800",
+        "num_active": 78
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_shard_buff_hands_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329A3066000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329AC11E800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329A3066000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329AC11E800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329A3066000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.04,
+        "ptr": "0x00000329AC11E800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329A3066000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329AC11E800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329A3066000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329AC11E800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329A3066000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329AC11E800",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329A3066000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329AC11E800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329A3066000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329AC11E800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329A3066000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329AC11E800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329A3066000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329AC11E800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329A3066000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329AC11E800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329A3066000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329AC11E800",
+        "num_active": 5
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_172156.json"
+    }
+   },
+   "particles": [
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_shard_buff.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_shard_buff_bodyspike.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_shard_buff_ground_spike.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_shard_buff_hands.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_shard_buff_hands_glow.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_black.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_blackb.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_e.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_f.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_g.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_glow_c.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_glowsoft.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_h.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_i.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_j.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_recipient.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_recipient_b.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_recipient_c.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_recipient_reduction.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_white.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_wave_off_terror_head_glow.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_wave_off_terror_smoke_swrl.vpcf"
+   ]
+  },
+  "both": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+      "particles/ui/hud/aghs_status_shard_start.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_shard_buff.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_shard_buff_bodyspike.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_shard_buff_ground_spike.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_shard_buff_hands.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_shard_buff_hands_glow.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_black.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_blackb.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_e.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_f.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_g.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_glow_c.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_glowsoft.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_h.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_i.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_j.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_recipient.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_recipient_b.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_recipient_c.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_recipient_reduction.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_white.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_wave_off_terror_head_glow.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_wave_off_terror_smoke_swrl.vpcf"
+     ],
+     "particle_count": 29,
+     "occurrences": {
+      "particles/ui/hud/aghs_status_shard_start.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.99,
+        "ptr": "0x00000329D13CBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.99,
+        "ptr": "0x00000329D13CBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.99,
+        "ptr": "0x00000329D13CBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.51,
+        "ptr": "0x00000329D13CBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.51,
+        "ptr": "0x00000329D13CBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.51,
+        "ptr": "0x00000329D13CBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329D13CBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329D13CBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329D13CBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.96,
+        "ptr": "0x00000329D13CBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.96,
+        "ptr": "0x00000329D13CBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.96,
+        "ptr": "0x00000329D13CBC00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_glowsoft.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329A3068400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329A3068400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329A3068400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329A3068400",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329A3068400",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329A3068400",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329A3068400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329A3068400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329A3068400",
+        "num_active": 2
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.99,
+        "ptr": "0x00000329D13CD400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.99,
+        "ptr": "0x00000329D13CD400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.99,
+        "ptr": "0x00000329D13CD400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.51,
+        "ptr": "0x00000329D13CD400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.51,
+        "ptr": "0x00000329D13CD400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.51,
+        "ptr": "0x00000329D13CD400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329D13CD400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329D13CD400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329D13CD400",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.96,
+        "ptr": "0x00000329D13CD400",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.96,
+        "ptr": "0x00000329D13CD400",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.96,
+        "ptr": "0x00000329D13CD400",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_g.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x0000032A05D4EC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x0000032A05D4EC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x0000032A05D4EC00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x0000032A05D4EC00",
+        "num_active": 43
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x0000032A05D4EC00",
+        "num_active": 43
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x0000032A05D4EC00",
+        "num_active": 43
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x0000032A05D4EC00",
+        "num_active": 36
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x0000032A05D4EC00",
+        "num_active": 36
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x0000032A05D4EC00",
+        "num_active": 36
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.99,
+        "ptr": "0x00000329D13CC800",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.99,
+        "ptr": "0x00000329D13CC800",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.99,
+        "ptr": "0x00000329D13CC800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.51,
+        "ptr": "0x00000329D13CC800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.51,
+        "ptr": "0x00000329D13CC800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.51,
+        "ptr": "0x00000329D13CC800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329D13CC800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329D13CC800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329D13CC800",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.96,
+        "ptr": "0x00000329D13CC800",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.96,
+        "ptr": "0x00000329D13CC800",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.96,
+        "ptr": "0x00000329D13CC800",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_wave_off_terror_smoke_swrl.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329A306F000",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329A306F000",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329A306F000",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329A306F000",
+        "num_active": 107
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329A306F000",
+        "num_active": 107
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329A306F000",
+        "num_active": 107
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329A306F000",
+        "num_active": 15
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329A306F000",
+        "num_active": 15
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329A306F000",
+        "num_active": 15
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_recipient_c.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329CF303400",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329CF30C400",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329CF303400",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329CF30C400",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329CF303400",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329CF30C400",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329CF303400",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329CF30C400",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329CF303400",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329CF30C400",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329CF303400",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329CF30C400",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329CF303400",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329CF30C400",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329CF303400",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329CF30C400",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329CF303400",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329CF30C400",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329CF303400",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329CF30C400",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329CF303400",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329CF30C400",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329CF303400",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329CF30C400",
+        "num_active": 12
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_j.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329A306CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329A306CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329A306CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329A306CC00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329A306CC00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329A306CC00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329A306CC00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329A306CC00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329A306CC00",
+        "num_active": 4
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_wave_off_terror_head_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329A306D800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329A306D800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329A306D800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329A306D800",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329A306D800",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329A306D800",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329A306D800",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329A306D800",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329A306D800",
+        "num_active": 3
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_f.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329D13CE000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329D13CE000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329D13CE000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329D13CE000",
+        "num_active": 43
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329D13CE000",
+        "num_active": 43
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329D13CE000",
+        "num_active": 43
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329D13CE000",
+        "num_active": 36
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329D13CE000",
+        "num_active": 36
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329D13CE000",
+        "num_active": 36
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_black.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329A3065400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329A3065400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329A3065400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329A3065400",
+        "num_active": 21
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329A3065400",
+        "num_active": 21
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329A3065400",
+        "num_active": 21
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329A3065400",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329A3065400",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329A3065400",
+        "num_active": 18
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_shard_buff_ground_spike.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329A3090000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329B5672C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329A3090000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329B5672C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329A3090000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329B5672C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329A3090000",
+        "num_active": 21
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329B5672C00",
+        "num_active": 21
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329A3090000",
+        "num_active": 21
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329B5672C00",
+        "num_active": 21
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329A3090000",
+        "num_active": 21
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329B5672C00",
+        "num_active": 21
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329A3090000",
+        "num_active": 48
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329B5672C00",
+        "num_active": 48
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329A3090000",
+        "num_active": 48
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329B5672C00",
+        "num_active": 48
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329A3090000",
+        "num_active": 48
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329B5672C00",
+        "num_active": 48
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329A3090000",
+        "num_active": 61
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329B5672C00",
+        "num_active": 60
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329A3090000",
+        "num_active": 61
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329B5672C00",
+        "num_active": 60
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329A3090000",
+        "num_active": 61
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329B5672C00",
+        "num_active": 60
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_acquired.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.99,
+        "ptr": "0x00000329D13CB000",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.99,
+        "ptr": "0x00000329D13CB000",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.99,
+        "ptr": "0x00000329D13CB000",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 1.51,
+        "ptr": "0x00000329D13CB000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.51,
+        "ptr": "0x00000329D13CB000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.51,
+        "ptr": "0x00000329D13CB000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329D13CB000",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329D13CB000",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329D13CB000",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 2.96,
+        "ptr": "0x00000329D13CB000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.96,
+        "ptr": "0x00000329D13CB000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.96,
+        "ptr": "0x00000329D13CB000",
+        "num_active": 1
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.99,
+        "ptr": "0x00000329D13C6800",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.99,
+        "ptr": "0x00000329D13C6800",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.99,
+        "ptr": "0x00000329D13C6800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.51,
+        "ptr": "0x00000329D13C6800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.51,
+        "ptr": "0x00000329D13C6800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.51,
+        "ptr": "0x00000329D13C6800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329D13C6800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329D13C6800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.19,
+        "ptr": "0x00000329D13C6800",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.96,
+        "ptr": "0x00000329D13C6800",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.96,
+        "ptr": "0x00000329D13C6800",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.96,
+        "ptr": "0x00000329D13C6800",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_shard_buff_bodyspike.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329A3093C00",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329B5678C00",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329A3093C00",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329B5678C00",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329A3093C00",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329B5678C00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329A3093C00",
+        "num_active": 78
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329B5678C00",
+        "num_active": 78
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329A3093C00",
+        "num_active": 78
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329B5678C00",
+        "num_active": 78
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329A3093C00",
+        "num_active": 78
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329B5678C00",
+        "num_active": 78
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329A3093C00",
+        "num_active": 77
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329B5678C00",
+        "num_active": 78
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329A3093C00",
+        "num_active": 77
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329B5678C00",
+        "num_active": 78
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329A3093C00",
+        "num_active": 77
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329B5678C00",
+        "num_active": 78
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329A3093C00",
+        "num_active": 77
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329B5678C00",
+        "num_active": 77
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329A3093C00",
+        "num_active": 77
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329B5678C00",
+        "num_active": 77
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329A3093C00",
+        "num_active": 77
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329B5678C00",
+        "num_active": 77
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_recipient_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329CF30F400",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329CF305800",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329CF30F400",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329CF305800",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329CF30F400",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329CF305800",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329CF30F400",
+        "num_active": 96
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329CF305800",
+        "num_active": 94
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329CF30F400",
+        "num_active": 96
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329CF305800",
+        "num_active": 94
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329CF30F400",
+        "num_active": 96
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329CF305800",
+        "num_active": 94
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329CF30F400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329CF305800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329CF30F400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329CF305800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329CF30F400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329CF305800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329CF30F400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329CF305800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329CF30F400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329CF305800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329CF30F400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329CF305800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329D13C1400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329D13C1400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329D13C1400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329D13C1400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329D13C1400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329D13C1400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329D13C1400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329D13C1400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329D13C1400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_i.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329A3067800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329A3067800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329A3067800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329A3067800",
+        "num_active": 43
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329A3067800",
+        "num_active": 43
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329A3067800",
+        "num_active": 43
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329A3067800",
+        "num_active": 36
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329A3067800",
+        "num_active": 36
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329A3067800",
+        "num_active": 36
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_shard_buff.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329B5677400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329B5675C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329B5677400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329B5675C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329B5677400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329B5675C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329B5677400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329B5675C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329B5677400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329B5675C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329B5677400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329B5675C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329B5677400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329B5675C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329B5677400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329B5675C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329B5677400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329B5675C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329B5677400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329B5675C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329B5677400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329B5675C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329B5677400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329B5675C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_blackb.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329A3066C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329A3066C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329A3066C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329A3066C00",
+        "num_active": 21
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329A3066C00",
+        "num_active": 21
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329A3066C00",
+        "num_active": 21
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329A3066C00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329A3066C00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329A3066C00",
+        "num_active": 8
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_h.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x0000032A05CFF400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x0000032A05CFF400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x0000032A05CFF400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x0000032A05CFF400",
+        "num_active": 43
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x0000032A05CFF400",
+        "num_active": 43
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x0000032A05CFF400",
+        "num_active": 43
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x0000032A05CFF400",
+        "num_active": 36
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x0000032A05CFF400",
+        "num_active": 36
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x0000032A05CFF400",
+        "num_active": 36
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329D13C3800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329D13C4400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329D13C3800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329D13C4400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329D13C3800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329D13C4400",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_e.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329D13C0800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329D13C0800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329D13C0800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329D13C0800",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329D13C0800",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329D13C0800",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329D13C0800",
+        "num_active": 26
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329D13C0800",
+        "num_active": 26
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329D13C0800",
+        "num_active": 26
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_recipient.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329CF30B800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329F20E0C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329CF30B800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329F20E0C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329CF30B800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329F20E0C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329CF30B800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329F20E0C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329CF30B800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329F20E0C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329CF30B800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329F20E0C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329CF30B800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329F20E0C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329CF30B800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329F20E0C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329CF30B800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329F20E0C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329CF30B800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329F20E0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329CF30B800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329F20E0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329CF30B800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329F20E0C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_shard_buff_hands.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329B567A400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329B5672000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329B567A400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329B5672000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329B567A400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329B5672000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329B567A400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329B5672000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329B567A400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329B5672000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329B567A400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329B5672000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329B567A400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329B5672000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329B567A400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329B5672000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329B567A400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329B5672000",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329B567A400",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329B5672000",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329B567A400",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329B5672000",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329B567A400",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329B5672000",
+        "num_active": 8
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_glow_c.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329A306E400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329A306E400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329A306E400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329A306E400",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329A306E400",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329A306E400",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329A306E400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329A306E400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329A306E400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_white.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329A306C000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329A306C000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329A306C000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329A306C000",
+        "num_active": 43
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329A306C000",
+        "num_active": 43
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329A306C000",
+        "num_active": 43
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329A306C000",
+        "num_active": 36
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329A306C000",
+        "num_active": 36
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329A306C000",
+        "num_active": 36
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_recipient_reduction.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329CF304000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329CF30D000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329CF304000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329CF30D000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329CF304000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329CF30D000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329CF304000",
+        "num_active": 54
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329CF30D000",
+        "num_active": 54
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329CF304000",
+        "num_active": 54
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329CF30D000",
+        "num_active": 54
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329CF304000",
+        "num_active": 54
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329CF30D000",
+        "num_active": 54
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329CF304000",
+        "num_active": 80
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329CF30D000",
+        "num_active": 81
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329CF304000",
+        "num_active": 80
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329CF30D000",
+        "num_active": 81
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329CF304000",
+        "num_active": 80
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329CF30D000",
+        "num_active": 81
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329CF304000",
+        "num_active": 80
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329CF30D000",
+        "num_active": 82
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329CF304000",
+        "num_active": 80
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329CF30D000",
+        "num_active": 82
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329CF304000",
+        "num_active": 80
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329CF30D000",
+        "num_active": 82
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_shard_buff_hands_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329B5676800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329B5673800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329B5676800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329B5673800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329B5676800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329B5673800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329B5676800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329B5673800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329B5676800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329B5673800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329B5676800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000329B5673800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329B5676800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329B5673800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329B5676800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329B5673800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329B5676800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329B5673800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329B5676800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329B5673800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329B5676800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329B5673800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329B5676800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 1.99,
+        "ptr": "0x00000329B5673800",
+        "num_active": 5
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_172156.json"
+    }
+   },
+   "particles": [
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+    "particles/ui/hud/aghs_status_shard_start.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_shard_buff.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_shard_buff_bodyspike.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_shard_buff_ground_spike.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_shard_buff_hands.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_shard_buff_hands_glow.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_black.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_blackb.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_e.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_f.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_g.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_glow_c.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_glowsoft.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_h.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_i.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_j.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_recipient.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_recipient_b.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_recipient_c.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_recipient_reduction.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_wave_of_terror_white.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_wave_off_terror_head_glow.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_wave_off_terror_smoke_swrl.vpcf"
+   ]
+  }
+ }
+}

@@ -1,0 +1,948 @@
+{
+ "hero": "npc_dota_hero_ursa",
+ "ability": "ursa_enrage",
+ "generated_at": "2026-12-27T17:51:53",
+ "source_probes": [
+  "logs\\probe_20261227_175117.json"
+ ],
+ "particle_count": 9,
+ "particles": [
+  "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+  "particles/ui/hud/aghs_status_shard_start.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+  "particles/units/heroes/hero_ursa/ursa_enrage_buff.vpcf",
+  "particles/units/heroes/hero_ursa/ursa_enrage_buff_glow.vpcf",
+  "particles/units/heroes/hero_ursa/ursa_enrage_hero_effect.vpcf",
+  "particles/units/heroes/hero_ursa/ursa_enrage_shell.vpcf"
+ ],
+ "modes": {
+  "base": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/units/heroes/hero_ursa/ursa_enrage_buff.vpcf",
+      "particles/units/heroes/hero_ursa/ursa_enrage_buff_glow.vpcf",
+      "particles/units/heroes/hero_ursa/ursa_enrage_hero_effect.vpcf",
+      "particles/units/heroes/hero_ursa/ursa_enrage_shell.vpcf"
+     ],
+     "particle_count": 4,
+     "occurrences": {
+      "particles/units/heroes/hero_ursa/ursa_enrage_hero_effect.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED192800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED192800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED192800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.01,
+        "ptr": "0x00000484ED192800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.01,
+        "ptr": "0x00000484ED192800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.01,
+        "ptr": "0x00000484ED192800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000484ED192800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000484ED192800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000484ED192800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED192800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED192800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED192800",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_ursa/ursa_enrage_buff.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED193400",
+        "num_active": 38
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED193400",
+        "num_active": 38
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED193400",
+        "num_active": 38
+       },
+       {
+        "at": "s1",
+        "age": 1.01,
+        "ptr": "0x00000484ED193400",
+        "num_active": 60
+       },
+       {
+        "at": "s1",
+        "age": 1.01,
+        "ptr": "0x00000484ED193400",
+        "num_active": 60
+       },
+       {
+        "at": "s1",
+        "age": 1.01,
+        "ptr": "0x00000484ED193400",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000484ED193400",
+        "num_active": 54
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000484ED193400",
+        "num_active": 54
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000484ED193400",
+        "num_active": 54
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED193400",
+        "num_active": 52
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED193400",
+        "num_active": 52
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED193400",
+        "num_active": 52
+       }
+      ],
+      "particles/units/heroes/hero_ursa/ursa_enrage_shell.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED194000",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED194000",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED194000",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 1.01,
+        "ptr": "0x00000484ED194000",
+        "num_active": 15
+       },
+       {
+        "at": "s1",
+        "age": 1.01,
+        "ptr": "0x00000484ED194000",
+        "num_active": 15
+       },
+       {
+        "at": "s1",
+        "age": 1.01,
+        "ptr": "0x00000484ED194000",
+        "num_active": 15
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000484ED194000",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000484ED194000",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000484ED194000",
+        "num_active": 18
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED194000",
+        "num_active": 18
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED194000",
+        "num_active": 18
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED194000",
+        "num_active": 18
+       }
+      ],
+      "particles/units/heroes/hero_ursa/ursa_enrage_buff_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED194C00",
+        "num_active": 22
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED194C00",
+        "num_active": 22
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484ED194C00",
+        "num_active": 22
+       },
+       {
+        "at": "s1",
+        "age": 1.01,
+        "ptr": "0x00000484ED194C00",
+        "num_active": 44
+       },
+       {
+        "at": "s1",
+        "age": 1.01,
+        "ptr": "0x00000484ED194C00",
+        "num_active": 44
+       },
+       {
+        "at": "s1",
+        "age": 1.01,
+        "ptr": "0x00000484ED194C00",
+        "num_active": 44
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000484ED194C00",
+        "num_active": 44
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000484ED194C00",
+        "num_active": 44
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000484ED194C00",
+        "num_active": 44
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED194C00",
+        "num_active": 44
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED194C00",
+        "num_active": 44
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED194C00",
+        "num_active": 44
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_175117.json"
+    }
+   },
+   "particles": [
+    "particles/units/heroes/hero_ursa/ursa_enrage_buff.vpcf",
+    "particles/units/heroes/hero_ursa/ursa_enrage_buff_glow.vpcf",
+    "particles/units/heroes/hero_ursa/ursa_enrage_hero_effect.vpcf",
+    "particles/units/heroes/hero_ursa/ursa_enrage_shell.vpcf"
+   ]
+  },
+  "both": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+      "particles/ui/hud/aghs_status_shard_start.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+      "particles/units/heroes/hero_ursa/ursa_enrage_buff.vpcf",
+      "particles/units/heroes/hero_ursa/ursa_enrage_buff_glow.vpcf",
+      "particles/units/heroes/hero_ursa/ursa_enrage_hero_effect.vpcf",
+      "particles/units/heroes/hero_ursa/ursa_enrage_shell.vpcf"
+     ],
+     "particle_count": 9,
+     "occurrences": {
+      "particles/ui/hud/aghs_status_shard_start.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.02,
+        "ptr": "0x00000484F5AE3000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 1.02,
+        "ptr": "0x00000484F5AE3000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 1.02,
+        "ptr": "0x00000484F5AE3000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.58,
+        "ptr": "0x00000484F5AE3000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.58,
+        "ptr": "0x00000484F5AE3000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.58,
+        "ptr": "0x00000484F5AE3000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.16,
+        "ptr": "0x00000484F5AE3000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.16,
+        "ptr": "0x00000484F5AE3000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.16,
+        "ptr": "0x00000484F5AE3000",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.02,
+        "ptr": "0x00000484F5AE5400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.02,
+        "ptr": "0x00000484F5AE5400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.02,
+        "ptr": "0x00000484F5AE5400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.58,
+        "ptr": "0x00000484F5AE5400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.58,
+        "ptr": "0x00000484F5AE5400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.58,
+        "ptr": "0x00000484F5AE5400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.16,
+        "ptr": "0x00000484F5AE5400",
+        "num_active": 17
+       },
+       {
+        "at": "s2",
+        "age": 2.16,
+        "ptr": "0x00000484F5AE5400",
+        "num_active": 17
+       },
+       {
+        "at": "s2",
+        "age": 2.16,
+        "ptr": "0x00000484F5AE5400",
+        "num_active": 17
+       }
+      ],
+      "particles/units/heroes/hero_ursa/ursa_enrage_hero_effect.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484ED289400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484ED289400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484ED289400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000484ED289400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000484ED289400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000484ED289400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484ED289400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484ED289400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484ED289400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x00000484ED289400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x00000484ED289400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x00000484ED289400",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_ursa/ursa_enrage_buff.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484ED288800",
+        "num_active": 35
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484ED288800",
+        "num_active": 35
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484ED288800",
+        "num_active": 35
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000484ED288800",
+        "num_active": 56
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000484ED288800",
+        "num_active": 56
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000484ED288800",
+        "num_active": 56
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484ED288800",
+        "num_active": 54
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484ED288800",
+        "num_active": 54
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484ED288800",
+        "num_active": 54
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x00000484ED288800",
+        "num_active": 52
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x00000484ED288800",
+        "num_active": 52
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x00000484ED288800",
+        "num_active": 52
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.02,
+        "ptr": "0x00000484F5AE4800",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.02,
+        "ptr": "0x00000484F5AE4800",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.02,
+        "ptr": "0x00000484F5AE4800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.58,
+        "ptr": "0x00000484F5AE4800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.58,
+        "ptr": "0x00000484F5AE4800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.58,
+        "ptr": "0x00000484F5AE4800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.16,
+        "ptr": "0x00000484F5AE4800",
+        "num_active": 17
+       },
+       {
+        "at": "s2",
+        "age": 2.16,
+        "ptr": "0x00000484F5AE4800",
+        "num_active": 17
+       },
+       {
+        "at": "s2",
+        "age": 2.16,
+        "ptr": "0x00000484F5AE4800",
+        "num_active": 17
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_acquired.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.02,
+        "ptr": "0x00000484F5AE2400",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 1.02,
+        "ptr": "0x00000484F5AE2400",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 1.02,
+        "ptr": "0x00000484F5AE2400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.58,
+        "ptr": "0x00000484F5AE2400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.58,
+        "ptr": "0x00000484F5AE2400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.58,
+        "ptr": "0x00000484F5AE2400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 2.16,
+        "ptr": "0x00000484F5AE2400",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 2.16,
+        "ptr": "0x00000484F5AE2400",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 2.16,
+        "ptr": "0x00000484F5AE2400",
+        "num_active": 7
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.02,
+        "ptr": "0x00000484F5AE3C00",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.02,
+        "ptr": "0x00000484F5AE3C00",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.02,
+        "ptr": "0x00000484F5AE3C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.58,
+        "ptr": "0x00000484F5AE3C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.58,
+        "ptr": "0x00000484F5AE3C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.58,
+        "ptr": "0x00000484F5AE3C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.16,
+        "ptr": "0x00000484F5AE3C00",
+        "num_active": 17
+       },
+       {
+        "at": "s2",
+        "age": 2.16,
+        "ptr": "0x00000484F5AE3C00",
+        "num_active": 17
+       },
+       {
+        "at": "s2",
+        "age": 2.16,
+        "ptr": "0x00000484F5AE3C00",
+        "num_active": 17
+       }
+      ],
+      "particles/units/heroes/hero_ursa/ursa_enrage_shell.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484ED287000",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484ED287000",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484ED287000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000484ED287000",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000484ED287000",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000484ED287000",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484ED287000",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484ED287000",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484ED287000",
+        "num_active": 18
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x00000484ED287000",
+        "num_active": 18
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x00000484ED287000",
+        "num_active": 18
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x00000484ED287000",
+        "num_active": 18
+       }
+      ],
+      "particles/units/heroes/hero_ursa/ursa_enrage_buff_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484ED285800",
+        "num_active": 19
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484ED285800",
+        "num_active": 19
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484ED285800",
+        "num_active": 19
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000484ED285800",
+        "num_active": 43
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000484ED285800",
+        "num_active": 43
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000484ED285800",
+        "num_active": 43
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484ED285800",
+        "num_active": 43
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484ED285800",
+        "num_active": 43
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484ED285800",
+        "num_active": 43
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x00000484ED285800",
+        "num_active": 43
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x00000484ED285800",
+        "num_active": 43
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x00000484ED285800",
+        "num_active": 43
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_175117.json"
+    }
+   },
+   "particles": [
+    "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+    "particles/ui/hud/aghs_status_shard_start.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+    "particles/units/heroes/hero_ursa/ursa_enrage_buff.vpcf",
+    "particles/units/heroes/hero_ursa/ursa_enrage_buff_glow.vpcf",
+    "particles/units/heroes/hero_ursa/ursa_enrage_hero_effect.vpcf",
+    "particles/units/heroes/hero_ursa/ursa_enrage_shell.vpcf"
+   ]
+  }
+ }
+}

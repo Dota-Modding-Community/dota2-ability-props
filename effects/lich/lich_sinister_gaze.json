@@ -1,0 +1,2966 @@
+{
+ "hero": "npc_dota_hero_lich",
+ "ability": "lich_sinister_gaze",
+ "generated_at": "2026-12-27T17:34:40",
+ "source_probes": [
+  "logs\\probe_20261227_173345.json"
+ ],
+ "particle_count": 13,
+ "particles": [
+  "particles/units/heroes/hero_lich/lich_gaze.vpcf",
+  "particles/units/heroes/hero_lich/lich_gaze_caster_ground.vpcf",
+  "particles/units/heroes/hero_lich/lich_gaze_cloud.vpcf",
+  "particles/units/heroes/hero_lich/lich_gaze_flek.vpcf",
+  "particles/units/heroes/hero_lich/lich_gaze_head.vpcf",
+  "particles/units/heroes/hero_lich/lich_gaze_head_eye.vpcf",
+  "particles/units/heroes/hero_lich/lich_gaze_head_eye_pupil.vpcf",
+  "particles/units/heroes/hero_lich/lich_gaze_head_rays.vpcf",
+  "particles/units/heroes/hero_lich/lich_gaze_head_spiral.vpcf",
+  "particles/units/heroes/hero_lich/lich_gaze_mist.vpcf",
+  "particles/units/heroes/hero_lich/lich_gaze_rings.vpcf",
+  "particles/units/heroes/hero_lich/lich_gaze_smoke.vpcf",
+  "particles/units/heroes/hero_lich/lich_gaze_tgt_start.vpcf"
+ ],
+ "modes": {
+  "base": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/units/heroes/hero_lich/lich_gaze.vpcf",
+      "particles/units/heroes/hero_lich/lich_gaze_caster_ground.vpcf",
+      "particles/units/heroes/hero_lich/lich_gaze_cloud.vpcf",
+      "particles/units/heroes/hero_lich/lich_gaze_flek.vpcf",
+      "particles/units/heroes/hero_lich/lich_gaze_head.vpcf",
+      "particles/units/heroes/hero_lich/lich_gaze_head_eye.vpcf",
+      "particles/units/heroes/hero_lich/lich_gaze_head_eye_pupil.vpcf",
+      "particles/units/heroes/hero_lich/lich_gaze_head_rays.vpcf",
+      "particles/units/heroes/hero_lich/lich_gaze_head_spiral.vpcf",
+      "particles/units/heroes/hero_lich/lich_gaze_mist.vpcf",
+      "particles/units/heroes/hero_lich/lich_gaze_rings.vpcf",
+      "particles/units/heroes/hero_lich/lich_gaze_smoke.vpcf",
+      "particles/units/heroes/hero_lich/lich_gaze_tgt_start.vpcf"
+     ],
+     "particle_count": 13,
+     "occurrences": {
+      "particles/units/heroes/hero_lich/lich_gaze_smoke.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x0000032991B49C00",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x0000032991B49C00",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x0000032991B49C00",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x0000032991B49C00",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x0000032991B49C00",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x0000032991B49C00",
+        "num_active": 20
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x0000032991B49C00",
+        "num_active": 26
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x0000032991B49C00",
+        "num_active": 26
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x0000032991B49C00",
+        "num_active": 26
+       },
+       {
+        "at": "s3",
+        "age": 2.36,
+        "ptr": "0x0000032991B49C00",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 2.36,
+        "ptr": "0x0000032991B49C00",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 2.36,
+        "ptr": "0x0000032991B49C00",
+        "num_active": 25
+       }
+      ],
+      "particles/units/heroes/hero_lich/lich_gaze_mist.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329A3342000",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329A3342000",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329A3342000",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000329A3342000",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000329A3342000",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000329A3342000",
+        "num_active": 20
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x00000329A3342000",
+        "num_active": 20
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x00000329A3342000",
+        "num_active": 20
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x00000329A3342000",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 2.36,
+        "ptr": "0x00000329A3342000",
+        "num_active": 11
+       },
+       {
+        "at": "s3",
+        "age": 2.36,
+        "ptr": "0x00000329A3342000",
+        "num_active": 11
+       },
+       {
+        "at": "s3",
+        "age": 2.36,
+        "ptr": "0x00000329A3342000",
+        "num_active": 11
+       }
+      ],
+      "particles/units/heroes/hero_lich/lich_gaze_head_eye.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x0000032991B4D800",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x0000032991B4D800",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x0000032991B4D800",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x0000032991B4D800",
+        "num_active": 9
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x0000032991B4D800",
+        "num_active": 9
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x0000032991B4D800",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x0000032991B4D800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x0000032991B4D800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x0000032991B4D800",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.36,
+        "ptr": "0x0000032991B4D800",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 2.36,
+        "ptr": "0x0000032991B4D800",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 2.36,
+        "ptr": "0x0000032991B4D800",
+        "num_active": 7
+       }
+      ],
+      "particles/units/heroes/hero_lich/lich_gaze_head_spiral.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x0000032991B4E400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x0000032991B4E400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x0000032991B4E400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x0000032991B4E400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x0000032991B4E400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x0000032991B4E400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x0000032991B4E400",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x0000032991B4E400",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x0000032991B4E400",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 2.36,
+        "ptr": "0x0000032991B4E400",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 2.36,
+        "ptr": "0x0000032991B4E400",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 2.36,
+        "ptr": "0x0000032991B4E400",
+        "num_active": 4
+       }
+      ],
+      "particles/units/heroes/hero_lich/lich_gaze_flek.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329A3342C00",
+        "num_active": 11
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329A3342C00",
+        "num_active": 11
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329A3342C00",
+        "num_active": 11
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000329A3342C00",
+        "num_active": 28
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000329A3342C00",
+        "num_active": 28
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000329A3342C00",
+        "num_active": 28
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x00000329A3342C00",
+        "num_active": 29
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x00000329A3342C00",
+        "num_active": 29
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x00000329A3342C00",
+        "num_active": 29
+       },
+       {
+        "at": "s3",
+        "age": 2.36,
+        "ptr": "0x00000329A3342C00",
+        "num_active": 26
+       },
+       {
+        "at": "s3",
+        "age": 2.36,
+        "ptr": "0x00000329A3342C00",
+        "num_active": 26
+       },
+       {
+        "at": "s3",
+        "age": 2.36,
+        "ptr": "0x00000329A3342C00",
+        "num_active": 26
+       }
+      ],
+      "particles/units/heroes/hero_lich/lich_gaze_head_eye_pupil.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329F6376C00",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329F6376C00",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329F6376C00",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000329F6376C00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000329F6376C00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000329F6376C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x00000329F6376C00",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x00000329F6376C00",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x00000329F6376C00",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 2.36,
+        "ptr": "0x00000329F6376C00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 2.36,
+        "ptr": "0x00000329F6376C00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 2.36,
+        "ptr": "0x00000329F6376C00",
+        "num_active": 4
+       }
+      ],
+      "particles/units/heroes/hero_lich/lich_gaze_caster_ground.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329A3340800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329A3340800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329A3340800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000329A3340800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000329A3340800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000329A3340800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x00000329A3340800",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x00000329A3340800",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x00000329A3340800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.36,
+        "ptr": "0x00000329A3340800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.36,
+        "ptr": "0x00000329A3340800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.36,
+        "ptr": "0x00000329A3340800",
+        "num_active": 3
+       }
+      ],
+      "particles/units/heroes/hero_lich/lich_gaze_tgt_start.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329A3343800",
+        "num_active": 12
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329A3343800",
+        "num_active": 12
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329A3343800",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000329A3343800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000329A3343800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000329A3343800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x00000329A3343800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x00000329A3343800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x00000329A3343800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.36,
+        "ptr": "0x00000329A3343800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.36,
+        "ptr": "0x00000329A3343800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.36,
+        "ptr": "0x00000329A3343800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_lich/lich_gaze_head.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x0000032991B4B400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x0000032991B4B400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x0000032991B4B400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x0000032991B4B400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x0000032991B4B400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x0000032991B4B400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x0000032991B4B400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x0000032991B4B400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x0000032991B4B400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.36,
+        "ptr": "0x0000032991B4B400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.36,
+        "ptr": "0x0000032991B4B400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.36,
+        "ptr": "0x0000032991B4B400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_lich/lich_gaze_rings.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329A3341400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329A3341400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x00000329A3341400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000329A3341400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000329A3341400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000329A3341400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x00000329A3341400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x00000329A3341400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x00000329A3341400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.36,
+        "ptr": "0x00000329A3341400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.36,
+        "ptr": "0x00000329A3341400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.36,
+        "ptr": "0x00000329A3341400",
+        "num_active": 5
+       }
+      ],
+      "particles/units/heroes/hero_lich/lich_gaze_head_rays.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x0000032991B4A800",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x0000032991B4A800",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x0000032991B4A800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x0000032991B4A800",
+        "num_active": 9
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x0000032991B4A800",
+        "num_active": 9
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x0000032991B4A800",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x0000032991B4A800",
+        "num_active": 14
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x0000032991B4A800",
+        "num_active": 14
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x0000032991B4A800",
+        "num_active": 14
+       },
+       {
+        "at": "s3",
+        "age": 2.36,
+        "ptr": "0x0000032991B4A800",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.36,
+        "ptr": "0x0000032991B4A800",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.36,
+        "ptr": "0x0000032991B4A800",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_lich/lich_gaze.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x0000032991B4F000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x0000032991B4F000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x0000032991B4F000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x0000032991B4F000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x0000032991B4F000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x0000032991B4F000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x0000032991B4F000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x0000032991B4F000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x0000032991B4F000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.36,
+        "ptr": "0x0000032991B4F000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.36,
+        "ptr": "0x0000032991B4F000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.36,
+        "ptr": "0x0000032991B4F000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_lich/lich_gaze_cloud.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x0000032991B4C000",
+        "num_active": 17
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x0000032991B4C000",
+        "num_active": 17
+       },
+       {
+        "at": "s0",
+        "age": 0.36,
+        "ptr": "0x0000032991B4C000",
+        "num_active": 17
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x0000032991B4C000",
+        "num_active": 52
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x0000032991B4C000",
+        "num_active": 52
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x0000032991B4C000",
+        "num_active": 52
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x0000032991B4C000",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x0000032991B4C000",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x0000032991B4C000",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 2.36,
+        "ptr": "0x0000032991B4C000",
+        "num_active": 55
+       },
+       {
+        "at": "s3",
+        "age": 2.36,
+        "ptr": "0x0000032991B4C000",
+        "num_active": 55
+       },
+       {
+        "at": "s3",
+        "age": 2.36,
+        "ptr": "0x0000032991B4C000",
+        "num_active": 55
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_173345.json"
+    }
+   },
+   "particles": [
+    "particles/units/heroes/hero_lich/lich_gaze.vpcf",
+    "particles/units/heroes/hero_lich/lich_gaze_caster_ground.vpcf",
+    "particles/units/heroes/hero_lich/lich_gaze_cloud.vpcf",
+    "particles/units/heroes/hero_lich/lich_gaze_flek.vpcf",
+    "particles/units/heroes/hero_lich/lich_gaze_head.vpcf",
+    "particles/units/heroes/hero_lich/lich_gaze_head_eye.vpcf",
+    "particles/units/heroes/hero_lich/lich_gaze_head_eye_pupil.vpcf",
+    "particles/units/heroes/hero_lich/lich_gaze_head_rays.vpcf",
+    "particles/units/heroes/hero_lich/lich_gaze_head_spiral.vpcf",
+    "particles/units/heroes/hero_lich/lich_gaze_mist.vpcf",
+    "particles/units/heroes/hero_lich/lich_gaze_rings.vpcf",
+    "particles/units/heroes/hero_lich/lich_gaze_smoke.vpcf",
+    "particles/units/heroes/hero_lich/lich_gaze_tgt_start.vpcf"
+   ]
+  },
+  "both": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/units/heroes/hero_lich/lich_gaze.vpcf",
+      "particles/units/heroes/hero_lich/lich_gaze_caster_ground.vpcf",
+      "particles/units/heroes/hero_lich/lich_gaze_cloud.vpcf",
+      "particles/units/heroes/hero_lich/lich_gaze_flek.vpcf",
+      "particles/units/heroes/hero_lich/lich_gaze_head.vpcf",
+      "particles/units/heroes/hero_lich/lich_gaze_head_eye.vpcf",
+      "particles/units/heroes/hero_lich/lich_gaze_head_eye_pupil.vpcf",
+      "particles/units/heroes/hero_lich/lich_gaze_head_rays.vpcf",
+      "particles/units/heroes/hero_lich/lich_gaze_head_spiral.vpcf",
+      "particles/units/heroes/hero_lich/lich_gaze_mist.vpcf",
+      "particles/units/heroes/hero_lich/lich_gaze_rings.vpcf",
+      "particles/units/heroes/hero_lich/lich_gaze_smoke.vpcf",
+      "particles/units/heroes/hero_lich/lich_gaze_tgt_start.vpcf"
+     ],
+     "particle_count": 13,
+     "occurrences": {
+      "particles/units/heroes/hero_lich/lich_gaze_smoke.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069EC400",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069E3400",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069EC400",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069E3400",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069EC400",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069E3400",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069EC400",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069E3400",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069EC400",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069E3400",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069EC400",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069E3400",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069EC400",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069E3400",
+        "num_active": 27
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069EC400",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069E3400",
+        "num_active": 27
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069EC400",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069E3400",
+        "num_active": 27
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069EC400",
+        "num_active": 21
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069E3400",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069EC400",
+        "num_active": 21
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069E3400",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069EC400",
+        "num_active": 21
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069E3400",
+        "num_active": 20
+       }
+      ],
+      "particles/units/heroes/hero_lich/lich_gaze_mist.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032991B49C00",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069E7000",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032991B49C00",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069E7000",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032991B49C00",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069E7000",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032991B49C00",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069E7000",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032991B49C00",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069E7000",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032991B49C00",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069E7000",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032991B49C00",
+        "num_active": 20
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069E7000",
+        "num_active": 19
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032991B49C00",
+        "num_active": 20
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069E7000",
+        "num_active": 19
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032991B49C00",
+        "num_active": 20
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069E7000",
+        "num_active": 19
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032991B49C00",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069E7000",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032991B49C00",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069E7000",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032991B49C00",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069E7000",
+        "num_active": 10
+       }
+      ],
+      "particles/units/heroes/hero_lich/lich_gaze_head_eye.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069EE800",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069E4C00",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069EE800",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069E4C00",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069EE800",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069E4C00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069EE800",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069E4C00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069EE800",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069E4C00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069EE800",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069E4C00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069EE800",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069E4C00",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069EE800",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069E4C00",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069EE800",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069E4C00",
+        "num_active": 9
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069EE800",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069E4C00",
+        "num_active": 9
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069EE800",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069E4C00",
+        "num_active": 9
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069EE800",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069E4C00",
+        "num_active": 9
+       }
+      ],
+      "particles/units/heroes/hero_lich/lich_gaze_head_spiral.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069EDC00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069E1000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069EDC00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069E1000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069EDC00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069E1000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069EDC00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069E1000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069EDC00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069E1000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069EDC00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069E1000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069EDC00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069E1000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069EDC00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069E1000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069EDC00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069E1000",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069EDC00",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069E1000",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069EDC00",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069E1000",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069EDC00",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069E1000",
+        "num_active": 3
+       }
+      ],
+      "particles/units/heroes/hero_lich/lich_gaze_flek.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032991B4F000",
+        "num_active": 11
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069E9400",
+        "num_active": 11
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032991B4F000",
+        "num_active": 11
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069E9400",
+        "num_active": 11
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032991B4F000",
+        "num_active": 11
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069E9400",
+        "num_active": 11
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032991B4F000",
+        "num_active": 26
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069E9400",
+        "num_active": 26
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032991B4F000",
+        "num_active": 26
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069E9400",
+        "num_active": 26
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032991B4F000",
+        "num_active": 26
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069E9400",
+        "num_active": 26
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032991B4F000",
+        "num_active": 28
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069E9400",
+        "num_active": 28
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032991B4F000",
+        "num_active": 28
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069E9400",
+        "num_active": 28
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032991B4F000",
+        "num_active": 28
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069E9400",
+        "num_active": 28
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032991B4F000",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069E9400",
+        "num_active": 19
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032991B4F000",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069E9400",
+        "num_active": 19
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032991B4F000",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069E9400",
+        "num_active": 19
+       }
+      ],
+      "particles/units/heroes/hero_lich/lich_gaze_head_eye_pupil.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000329F6376C00",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069E2800",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000329F6376C00",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069E2800",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000329F6376C00",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069E2800",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x00000329F6376C00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069E2800",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x00000329F6376C00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069E2800",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x00000329F6376C00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069E2800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x00000329F6376C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069E2800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x00000329F6376C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069E2800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x00000329F6376C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069E2800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x00000329F6376C00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069E2800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x00000329F6376C00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069E2800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x00000329F6376C00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069E2800",
+        "num_active": 4
+       }
+      ],
+      "particles/units/heroes/hero_lich/lich_gaze_caster_ground.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000329CBB83400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069E0400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000329CBB83400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069E0400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000329CBB83400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069E0400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x00000329CBB83400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069E0400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x00000329CBB83400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069E0400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x00000329CBB83400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069E0400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x00000329CBB83400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069E0400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x00000329CBB83400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069E0400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x00000329CBB83400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069E0400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x00000329CBB83400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069E0400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x00000329CBB83400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069E0400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x00000329CBB83400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069E0400",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_lich/lich_gaze_tgt_start.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032991B4E400",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069EA000",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032991B4E400",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069EA000",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032991B4E400",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069EA000",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032991B4E400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069EA000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032991B4E400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069EA000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032991B4E400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069EA000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032991B4E400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069EA000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032991B4E400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069EA000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032991B4E400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069EA000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032991B4E400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069EA000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032991B4E400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069EA000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032991B4E400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069EA000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_lich/lich_gaze_head.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069ED000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069E4000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069ED000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069E4000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069ED000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069E4000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069ED000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069E4000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069ED000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069E4000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069ED000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069E4000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069ED000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069E4000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069ED000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069E4000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069ED000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069E4000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069ED000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069E4000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069ED000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069E4000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069ED000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069E4000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_lich/lich_gaze_rings.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000329CBB8F400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069E6400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000329CBB8F400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069E6400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000329CBB8F400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069E6400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x00000329CBB8F400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069E6400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x00000329CBB8F400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069E6400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x00000329CBB8F400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069E6400",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x00000329CBB8F400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069E6400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x00000329CBB8F400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069E6400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x00000329CBB8F400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069E6400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x00000329CBB8F400",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069E6400",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x00000329CBB8F400",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069E6400",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x00000329CBB8F400",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069E6400",
+        "num_active": 4
+       }
+      ],
+      "particles/units/heroes/hero_lich/lich_gaze_head_rays.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069EF400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069E1C00",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069EF400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069E1C00",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069EF400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069E1C00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069EF400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069E1C00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069EF400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069E1C00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069EF400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069E1C00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069EF400",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069E1C00",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069EF400",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069E1C00",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069EF400",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069E1C00",
+        "num_active": 13
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069EF400",
+        "num_active": 14
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069E1C00",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069EF400",
+        "num_active": 14
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069E1C00",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069EF400",
+        "num_active": 14
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069E1C00",
+        "num_active": 12
+       }
+      ],
+      "particles/units/heroes/hero_lich/lich_gaze.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069EAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069E7C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069EAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069E7C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069EAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069E7C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069EAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069E7C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069EAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069E7C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069EAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069E7C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069EAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069E7C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069EAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069E7C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069EAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069E7C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069EAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069E7C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069EAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069E7C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069EAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069E7C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_lich/lich_gaze_cloud.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069EB800",
+        "num_active": 18
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069E8800",
+        "num_active": 18
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069EB800",
+        "num_active": 18
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069E8800",
+        "num_active": 18
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069EB800",
+        "num_active": 18
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x0000032A069E8800",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069EB800",
+        "num_active": 46
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069E8800",
+        "num_active": 46
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069EB800",
+        "num_active": 46
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069E8800",
+        "num_active": 46
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069EB800",
+        "num_active": 46
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x0000032A069E8800",
+        "num_active": 46
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069EB800",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069E8800",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069EB800",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069E8800",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069EB800",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.57,
+        "ptr": "0x0000032A069E8800",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069EB800",
+        "num_active": 52
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069E8800",
+        "num_active": 50
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069EB800",
+        "num_active": 52
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069E8800",
+        "num_active": 50
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069EB800",
+        "num_active": 52
+       },
+       {
+        "at": "s3",
+        "age": 2.54,
+        "ptr": "0x0000032A069E8800",
+        "num_active": 50
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_173345.json"
+    }
+   },
+   "particles": [
+    "particles/units/heroes/hero_lich/lich_gaze.vpcf",
+    "particles/units/heroes/hero_lich/lich_gaze_caster_ground.vpcf",
+    "particles/units/heroes/hero_lich/lich_gaze_cloud.vpcf",
+    "particles/units/heroes/hero_lich/lich_gaze_flek.vpcf",
+    "particles/units/heroes/hero_lich/lich_gaze_head.vpcf",
+    "particles/units/heroes/hero_lich/lich_gaze_head_eye.vpcf",
+    "particles/units/heroes/hero_lich/lich_gaze_head_eye_pupil.vpcf",
+    "particles/units/heroes/hero_lich/lich_gaze_head_rays.vpcf",
+    "particles/units/heroes/hero_lich/lich_gaze_head_spiral.vpcf",
+    "particles/units/heroes/hero_lich/lich_gaze_mist.vpcf",
+    "particles/units/heroes/hero_lich/lich_gaze_rings.vpcf",
+    "particles/units/heroes/hero_lich/lich_gaze_smoke.vpcf",
+    "particles/units/heroes/hero_lich/lich_gaze_tgt_start.vpcf"
+   ]
+  }
+ }
+}

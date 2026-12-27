@@ -1,0 +1,1716 @@
+{
+ "hero": "npc_dota_hero_vengefulspirit",
+ "ability": "__attack__",
+ "generated_at": "2026-12-27T17:22:33",
+ "source_probes": [
+  "logs\\probe_20261227_172156.json"
+ ],
+ "particle_count": 21,
+ "particles": [
+  "particles/generic_gameplay/damage_flash.vpcf",
+  "particles/generic_gameplay/generic_hit_blood.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+  "particles/msg_fx/msg_block.vpcf",
+  "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+  "particles/ui_mouseactions/hero_ring.vpcf",
+  "particles/ui_mouseactions/hero_ring_arrow.vpcf",
+  "particles/ui_mouseactions/hero_ring_arrowshadow.vpcf",
+  "particles/units/heroes/hero_vengeful/vengeful_projection_attack.vpcf",
+  "particles/units/heroes/hero_vengeful/vengeful_projection_attack_burst.vpcf",
+  "particles/units/heroes/hero_vengeful/vengeful_projection_attack_burst_embers.vpcf",
+  "particles/units/heroes/hero_vengeful/vengeful_projection_attack_embers.vpcf",
+  "particles/units/heroes/hero_vengeful/vengeful_projection_attack_groundhit.vpcf",
+  "particles/units/heroes/hero_vengeful/vengeful_projection_attack_launch.vpcf",
+  "particles/units/heroes/hero_vengeful/vengeful_projection_attack_model.vpcf",
+  "particles/units/heroes/hero_vengeful/vengeful_projection_attack_model_endcap.vpcf",
+  "particles/units/heroes/hero_vengeful/vengeful_projection_attack_smoke.vpcf",
+  "particles/units/heroes/hero_vengeful/vengeful_projection_attack_swipe.vpcf",
+  "particles/units/heroes/hero_vengeful/vengeful_projection_attack_trail.vpcf"
+ ],
+ "modes": {
+  "base": {
+   "scenarios": {
+    "normal_attack": {
+     "particles": [
+      "particles/generic_gameplay/damage_flash.vpcf",
+      "particles/generic_gameplay/generic_hit_blood.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+      "particles/msg_fx/msg_block.vpcf",
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/ui_mouseactions/hero_ring.vpcf",
+      "particles/ui_mouseactions/hero_ring_arrow.vpcf",
+      "particles/ui_mouseactions/hero_ring_arrowshadow.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_projection_attack.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_projection_attack_burst.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_projection_attack_burst_embers.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_projection_attack_embers.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_projection_attack_groundhit.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_projection_attack_launch.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_projection_attack_model.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_projection_attack_model_endcap.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_projection_attack_smoke.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_projection_attack_swipe.vpcf",
+      "particles/units/heroes/hero_vengeful/vengeful_projection_attack_trail.vpcf"
+     ],
+     "particle_count": 21,
+     "occurrences": {
+      "particles/units/heroes/hero_vengeful/vengeful_projection_attack_burst.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.16,
+        "ptr": "0x00000329E0F43400",
+        "num_active": 64
+       },
+       {
+        "at": "s0",
+        "age": 0.16,
+        "ptr": "0x00000329E0F43400",
+        "num_active": 64
+       },
+       {
+        "at": "s0",
+        "age": 0.16,
+        "ptr": "0x00000329E0F43400",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000329E0F43400",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000329E0F43400",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000329E0F43400",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329CF30AC00",
+        "num_active": 46
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329CF30AC00",
+        "num_active": 46
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329CF30AC00",
+        "num_active": 46
+       },
+       {
+        "at": "s3",
+        "age": 0.73,
+        "ptr": "0x00000329A3094800",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 0.73,
+        "ptr": "0x00000329A3094800",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 0.73,
+        "ptr": "0x00000329A3094800",
+        "num_active": 12
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_projection_attack_model.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000329E0F44C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000329E0F44C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000329E0F44C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.01,
+        "ptr": "0x00000329A3090000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000329E0F44C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.01,
+        "ptr": "0x00000329A3090000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000329E0F44C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.01,
+        "ptr": "0x00000329A3090000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000329E0F44C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329A3090000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329A3090000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329A3090000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.18,
+        "ptr": "0x0000032A05CFF400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.78,
+        "ptr": "0x00000329A3069000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.18,
+        "ptr": "0x0000032A05CFF400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.78,
+        "ptr": "0x00000329A3069000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.18,
+        "ptr": "0x0000032A05CFF400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.78,
+        "ptr": "0x00000329A3069000",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.16,
+        "ptr": "0x00000329CF308800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.16,
+        "ptr": "0x00000329CF308800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.16,
+        "ptr": "0x00000329CF308800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000329CF308800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000329CF308800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000329CF308800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329CF306400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329CF306400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329CF306400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.01,
+        "ptr": "0x00000329CF307000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.01,
+        "ptr": "0x00000329CF307000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.01,
+        "ptr": "0x00000329CF307000",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_projection_attack_trail.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000329E0F41C00",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000329E0F41C00",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000329E0F41C00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.01,
+        "ptr": "0x00000329CF30A000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000329E0F41C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.01,
+        "ptr": "0x00000329CF30A000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000329E0F41C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.01,
+        "ptr": "0x00000329CF30A000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000329E0F41C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329CF30A000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329CF30A000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329CF30A000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.18,
+        "ptr": "0x00000329E0F43400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.78,
+        "ptr": "0x00000329A3064800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.18,
+        "ptr": "0x00000329E0F43400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.78,
+        "ptr": "0x00000329A3064800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.18,
+        "ptr": "0x00000329E0F43400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.78,
+        "ptr": "0x00000329A3064800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_projection_attack_launch.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x0000032A05CFF400",
+        "num_active": 34
+       },
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x0000032A05CFF400",
+        "num_active": 34
+       },
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x0000032A05CFF400",
+        "num_active": 34
+       },
+       {
+        "at": "s1",
+        "age": 0.01,
+        "ptr": "0x00000329A3093C00",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x0000032A05CFF400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.01,
+        "ptr": "0x00000329A3093C00",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x0000032A05CFF400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.01,
+        "ptr": "0x00000329A3093C00",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x0000032A05CFF400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329A3093C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329A3093C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329A3093C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.18,
+        "ptr": "0x00000329CF304C00",
+        "num_active": 57
+       },
+       {
+        "at": "s3",
+        "age": 0.78,
+        "ptr": "0x00000329A3099C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.18,
+        "ptr": "0x00000329CF304C00",
+        "num_active": 57
+       },
+       {
+        "at": "s3",
+        "age": 0.78,
+        "ptr": "0x00000329A3099C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.18,
+        "ptr": "0x00000329CF304C00",
+        "num_active": 57
+       },
+       {
+        "at": "s3",
+        "age": 0.78,
+        "ptr": "0x00000329A3099C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_projection_attack_embers.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000329E0F40400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000329E0F40400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000329E0F40400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.01,
+        "ptr": "0x00000329F20E0C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000329E0F40400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.01,
+        "ptr": "0x00000329F20E0C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000329E0F40400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.01,
+        "ptr": "0x00000329F20E0C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000329E0F40400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329F20E0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329F20E0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329F20E0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.18,
+        "ptr": "0x0000032A05D4EC00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.78,
+        "ptr": "0x00000329A3063000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.18,
+        "ptr": "0x0000032A05D4EC00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.78,
+        "ptr": "0x00000329A3063000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.18,
+        "ptr": "0x0000032A05D4EC00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.78,
+        "ptr": "0x00000329A3063000",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.16,
+        "ptr": "0x00000329CF304C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.16,
+        "ptr": "0x00000329CF304C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.16,
+        "ptr": "0x00000329CF304C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000329CF304C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000329CF304C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000329CF304C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329CF307000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329CF307000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329CF307000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.01,
+        "ptr": "0x00000329B5673800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.01,
+        "ptr": "0x00000329B5673800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.01,
+        "ptr": "0x00000329B5673800",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_projection_attack_smoke.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000329E0F41000",
+        "num_active": 13
+       },
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000329E0F41000",
+        "num_active": 13
+       },
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000329E0F41000",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.01,
+        "ptr": "0x00000329A306C000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000329E0F41000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.01,
+        "ptr": "0x00000329A306C000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000329E0F41000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.01,
+        "ptr": "0x00000329A306C000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000329E0F41000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329A306C000",
+        "num_active": 15
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329A306C000",
+        "num_active": 15
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329A306C000",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 0.18,
+        "ptr": "0x00000329E0F4B800",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 0.78,
+        "ptr": "0x00000329A3063C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.18,
+        "ptr": "0x00000329E0F4B800",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 0.78,
+        "ptr": "0x00000329A3063C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.18,
+        "ptr": "0x00000329E0F4B800",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 0.78,
+        "ptr": "0x00000329A3063C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_projection_attack_groundhit.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.16,
+        "ptr": "0x0000032A05D4EC00",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.16,
+        "ptr": "0x0000032A05D4EC00",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.16,
+        "ptr": "0x0000032A05D4EC00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x0000032A05D4EC00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x0000032A05D4EC00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x0000032A05D4EC00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329A3093000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329A3093000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329A3093000",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.73,
+        "ptr": "0x00000329A3099000",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.73,
+        "ptr": "0x00000329A3099000",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.73,
+        "ptr": "0x00000329A3099000",
+        "num_active": 3
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.16,
+        "ptr": "0x00000329CF306400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.16,
+        "ptr": "0x00000329CF306400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.16,
+        "ptr": "0x00000329CF306400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000329CF306400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000329CF306400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000329CF306400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329A3095400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329A3095400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329A3095400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.01,
+        "ptr": "0x00000329CF306400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.01,
+        "ptr": "0x00000329CF306400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.01,
+        "ptr": "0x00000329CF306400",
+        "num_active": 1
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.16,
+        "ptr": "0x00000329CF307000",
+        "num_active": 23
+       },
+       {
+        "at": "s0",
+        "age": 0.16,
+        "ptr": "0x00000329CF307000",
+        "num_active": 23
+       },
+       {
+        "at": "s0",
+        "age": 0.16,
+        "ptr": "0x00000329CF307000",
+        "num_active": 23
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000329CF307000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000329CF307000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000329CF307000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329CF304C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329CF304C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329CF304C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.01,
+        "ptr": "0x00000329B5672000",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 0.01,
+        "ptr": "0x00000329B5672000",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 0.01,
+        "ptr": "0x00000329B5672000",
+        "num_active": 8
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_projection_attack_burst_embers.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.16,
+        "ptr": "0x00000329E0F42800",
+        "num_active": 102
+       },
+       {
+        "at": "s0",
+        "age": 0.16,
+        "ptr": "0x00000329E0F42800",
+        "num_active": 102
+       },
+       {
+        "at": "s0",
+        "age": 0.16,
+        "ptr": "0x00000329E0F42800",
+        "num_active": 102
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x00000329CF307C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000329E0F42800",
+        "num_active": 50
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x00000329CF307C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000329E0F42800",
+        "num_active": 50
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x00000329CF307C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000329E0F42800",
+        "num_active": 50
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329CF307C00",
+        "num_active": 102
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329CF307C00",
+        "num_active": 102
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329CF307C00",
+        "num_active": 102
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x00000329E0F42800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.73,
+        "ptr": "0x00000329A3062400",
+        "num_active": 9
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x00000329E0F42800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.73,
+        "ptr": "0x00000329A3062400",
+        "num_active": 9
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x00000329E0F42800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.73,
+        "ptr": "0x00000329A3062400",
+        "num_active": 9
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_projection_attack_model_endcap.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.16,
+        "ptr": "0x00000329E0F45800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.16,
+        "ptr": "0x00000329E0F45800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.16,
+        "ptr": "0x00000329E0F45800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000329E0F45800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000329E0F45800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000329E0F45800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329A3090C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329A3090C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329A3090C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.73,
+        "ptr": "0x00000329A306B400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.73,
+        "ptr": "0x00000329A306B400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.73,
+        "ptr": "0x00000329A306B400",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_projection_attack_swipe.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.16,
+        "ptr": "0x00000329E0F46400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.16,
+        "ptr": "0x00000329E0F46400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.16,
+        "ptr": "0x00000329E0F46400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000329E0F46400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000329E0F46400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000329E0F46400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329A3091800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329A3091800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329A3091800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.73,
+        "ptr": "0x00000329A306A800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.73,
+        "ptr": "0x00000329A306A800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.73,
+        "ptr": "0x00000329A306A800",
+        "num_active": 0
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.16,
+        "ptr": "0x00000329CF309400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.16,
+        "ptr": "0x00000329CF309400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.16,
+        "ptr": "0x00000329CF309400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329CF308800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329CF308800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329CF308800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.01,
+        "ptr": "0x00000329B5672C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.01,
+        "ptr": "0x00000329B5672C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.01,
+        "ptr": "0x00000329B5672C00",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_vengeful/vengeful_projection_attack.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000329E0F44000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000329E0F44000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000329E0F44000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.01,
+        "ptr": "0x00000329CF309400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000329E0F44000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.01,
+        "ptr": "0x00000329CF309400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000329E0F44000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.01,
+        "ptr": "0x00000329CF309400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000329E0F44000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329CF309400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329CF309400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.66,
+        "ptr": "0x00000329CF309400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.18,
+        "ptr": "0x00000329E0F46400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.78,
+        "ptr": "0x00000329A3096C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.18,
+        "ptr": "0x00000329E0F46400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.78,
+        "ptr": "0x00000329A3096C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.18,
+        "ptr": "0x00000329E0F46400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.78,
+        "ptr": "0x00000329A3096C00",
+        "num_active": 0
+       }
+      ],
+      "particles/msg_fx/msg_block.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.01,
+        "ptr": "0x00000329CF308800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.01,
+        "ptr": "0x00000329CF308800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.01,
+        "ptr": "0x00000329CF308800",
+        "num_active": 5
+       }
+      ],
+      "particles/ui_mouseactions/hero_ring_arrow.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.77,
+        "ptr": "0x00000329E0F44C00",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 0.77,
+        "ptr": "0x00000329A309E400",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 0.77,
+        "ptr": "0x00000329A309C000",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 0.77,
+        "ptr": "0x00000329E0F44C00",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 0.77,
+        "ptr": "0x00000329A309E400",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 0.77,
+        "ptr": "0x00000329A309C000",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 0.77,
+        "ptr": "0x00000329E0F44C00",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 0.77,
+        "ptr": "0x00000329A309E400",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 0.77,
+        "ptr": "0x00000329A309C000",
+        "num_active": 72
+       }
+      ],
+      "particles/ui_mouseactions/hero_ring.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.77,
+        "ptr": "0x00000329A309F000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.77,
+        "ptr": "0x00000329A309CC00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.77,
+        "ptr": "0x00000329A309A800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.77,
+        "ptr": "0x00000329A309F000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.77,
+        "ptr": "0x00000329A309CC00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.77,
+        "ptr": "0x00000329A309A800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.77,
+        "ptr": "0x00000329A309F000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.77,
+        "ptr": "0x00000329A309CC00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.77,
+        "ptr": "0x00000329A309A800",
+        "num_active": 1
+       }
+      ],
+      "particles/ui_mouseactions/hero_ring_arrowshadow.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.77,
+        "ptr": "0x00000329E0F44000",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 0.77,
+        "ptr": "0x00000329A309D800",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 0.77,
+        "ptr": "0x00000329A309B400",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 0.77,
+        "ptr": "0x00000329E0F44000",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 0.77,
+        "ptr": "0x00000329A309D800",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 0.77,
+        "ptr": "0x00000329A309B400",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 0.77,
+        "ptr": "0x00000329E0F44000",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 0.77,
+        "ptr": "0x00000329A309D800",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 0.77,
+        "ptr": "0x00000329A309B400",
+        "num_active": 72
+       }
+      ],
+      "particles/generic_gameplay/damage_flash.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.01,
+        "ptr": "0x00000329B5677400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.01,
+        "ptr": "0x00000329B5677400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.01,
+        "ptr": "0x00000329B5677400",
+        "num_active": 1
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_172156.json"
+    }
+   },
+   "particles": [
+    "particles/generic_gameplay/damage_flash.vpcf",
+    "particles/generic_gameplay/generic_hit_blood.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+    "particles/msg_fx/msg_block.vpcf",
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/ui_mouseactions/hero_ring.vpcf",
+    "particles/ui_mouseactions/hero_ring_arrow.vpcf",
+    "particles/ui_mouseactions/hero_ring_arrowshadow.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_projection_attack.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_projection_attack_burst.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_projection_attack_burst_embers.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_projection_attack_embers.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_projection_attack_groundhit.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_projection_attack_launch.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_projection_attack_model.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_projection_attack_model_endcap.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_projection_attack_smoke.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_projection_attack_swipe.vpcf",
+    "particles/units/heroes/hero_vengeful/vengeful_projection_attack_trail.vpcf"
+   ]
+  }
+ }
+}

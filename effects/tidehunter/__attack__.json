@@ -1,0 +1,314 @@
+{
+ "hero": "npc_dota_hero_tidehunter",
+ "ability": "__attack__",
+ "generated_at": "2026-12-27T17:28:42",
+ "source_probes": [
+  "logs\\probe_20261227_172753.json"
+ ],
+ "particle_count": 7,
+ "particles": [
+  "particles/generic_gameplay/damage_flash.vpcf",
+  "particles/generic_gameplay/generic_hit_blood.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+  "particles/msg_fx/msg_block.vpcf",
+  "particles/msg_fx/msg_damage_numbers_outgoing.vpcf"
+ ],
+ "modes": {
+  "base": {
+   "scenarios": {
+    "normal_attack": {
+     "particles": [
+      "particles/generic_gameplay/damage_flash.vpcf",
+      "particles/generic_gameplay/generic_hit_blood.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+      "particles/msg_fx/msg_block.vpcf",
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf"
+     ],
+     "particle_count": 7,
+     "occurrences": {
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.37,
+        "ptr": "0x0000032A04F54800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.37,
+        "ptr": "0x0000032A04F54800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.37,
+        "ptr": "0x0000032A04F54800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329F324A000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329F324A000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329F324A000",
+        "num_active": 2
+       }
+      ],
+      "particles/msg_fx/msg_block.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.37,
+        "ptr": "0x0000032A04F58400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.37,
+        "ptr": "0x0000032A04F58400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.37,
+        "ptr": "0x0000032A04F58400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329F324B800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329F324B800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329F324B800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.95,
+        "ptr": "0x00000329F324B800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.95,
+        "ptr": "0x00000329F324B800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.95,
+        "ptr": "0x00000329F324B800",
+        "num_active": 5
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.37,
+        "ptr": "0x0000032A04F55400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.37,
+        "ptr": "0x0000032A04F55400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.37,
+        "ptr": "0x0000032A04F55400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329F324C400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329F324C400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329F324C400",
+        "num_active": 1
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.37,
+        "ptr": "0x00000329F324DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.37,
+        "ptr": "0x00000329F324DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.37,
+        "ptr": "0x00000329F324DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329F324D000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329F324D000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329F324D000",
+        "num_active": 2
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.37,
+        "ptr": "0x00000329F324E800",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.37,
+        "ptr": "0x00000329F324E800",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.37,
+        "ptr": "0x00000329F324E800",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329F324AC00",
+        "num_active": 15
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329F324AC00",
+        "num_active": 15
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329F324AC00",
+        "num_active": 15
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.37,
+        "ptr": "0x00000329F324F400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.37,
+        "ptr": "0x00000329F324F400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.37,
+        "ptr": "0x00000329F324F400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329F324E800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329F324E800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329F324E800",
+        "num_active": 2
+       }
+      ],
+      "particles/generic_gameplay/damage_flash.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329F324DC00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329F324DC00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.09,
+        "ptr": "0x00000329F324DC00",
+        "num_active": 1
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_172753.json"
+    }
+   },
+   "particles": [
+    "particles/generic_gameplay/damage_flash.vpcf",
+    "particles/generic_gameplay/generic_hit_blood.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+    "particles/msg_fx/msg_block.vpcf",
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf"
+   ]
+  }
+ }
+}

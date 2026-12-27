@@ -1,0 +1,860 @@
+{
+ "hero": "npc_dota_hero_omniknight",
+ "abilities": {
+  "omniknight_purification": {
+   "ability": "omniknight_purification",
+   "modes": {
+    "base": {
+     "scenarios": {
+      "default": {
+       "particles": [
+        "particles/ui_mouseactions/tower_range_indicator_alt.vpcf",
+        "particles/ui_mouseactions/tower_range_indicator_alt_edge_sharp.vpcf",
+        "particles/ui_mouseactions/tower_range_indicator_alt_ground.vpcf",
+        "particles/ui_mouseactions/tower_range_indicator_alt_line.vpcf",
+        "particles/ui_mouseactions/tower_range_indicator_alt_target.vpcf",
+        "particles/ui_mouseactions/tower_range_indicator_alt_target_crosshair.vpcf"
+       ],
+       "particle_count": 6,
+       "occurrences": {
+        "particles/ui_mouseactions/tower_range_indicator_alt_target_crosshair.vpcf": [
+         {
+          "at": "s2",
+          "age": 0.03,
+          "ptr": "0x00000484F7939400",
+          "num_active": 1
+         },
+         {
+          "at": "s2",
+          "age": 0.03,
+          "ptr": "0x00000484F7933400",
+          "num_active": 1
+         },
+         {
+          "at": "s2",
+          "age": 0.03,
+          "ptr": "0x00000484F7939400",
+          "num_active": 1
+         },
+         {
+          "at": "s2",
+          "age": 0.03,
+          "ptr": "0x00000484F7933400",
+          "num_active": 1
+         },
+         {
+          "at": "s2",
+          "age": 0.03,
+          "ptr": "0x00000484F7939400",
+          "num_active": 1
+         },
+         {
+          "at": "s2",
+          "age": 0.03,
+          "ptr": "0x00000484F7933400",
+          "num_active": 1
+         }
+        ],
+        "particles/ui_mouseactions/tower_range_indicator_alt_ground.vpcf": [
+         {
+          "at": "s2",
+          "age": 0.03,
+          "ptr": "0x00000484F7937000",
+          "num_active": 1
+         },
+         {
+          "at": "s2",
+          "age": 0.03,
+          "ptr": "0x00000484F7938800",
+          "num_active": 1
+         },
+         {
+          "at": "s2",
+          "age": 0.03,
+          "ptr": "0x00000484F7937000",
+          "num_active": 1
+         },
+         {
+          "at": "s2",
+          "age": 0.03,
+          "ptr": "0x00000484F7938800",
+          "num_active": 1
+         },
+         {
+          "at": "s2",
+          "age": 0.03,
+          "ptr": "0x00000484F7937000",
+          "num_active": 1
+         },
+         {
+          "at": "s2",
+          "age": 0.03,
+          "ptr": "0x00000484F7938800",
+          "num_active": 1
+         }
+        ],
+        "particles/ui_mouseactions/tower_range_indicator_alt.vpcf": [
+         {
+          "at": "s2",
+          "age": 0.03,
+          "ptr": "0x00000484F7936400",
+          "num_active": 0
+         },
+         {
+          "at": "s2",
+          "age": 0.03,
+          "ptr": "0x00000484F7937C00",
+          "num_active": 0
+         },
+         {
+          "at": "s2",
+          "age": 0.03,
+          "ptr": "0x00000484F7936400",
+          "num_active": 0
+         },
+         {
+          "at": "s2",
+          "age": 0.03,
+          "ptr": "0x00000484F7937C00",
+          "num_active": 0
+         },
+         {
+          "at": "s2",
+          "age": 0.03,
+          "ptr": "0x00000484F7936400",
+          "num_active": 0
+         },
+         {
+          "at": "s2",
+          "age": 0.03,
+          "ptr": "0x00000484F7937C00",
+          "num_active": 0
+         }
+        ],
+        "particles/ui_mouseactions/tower_range_indicator_alt_target.vpcf": [
+         {
+          "at": "s2",
+          "age": 0.03,
+          "ptr": "0x00000484F7934000",
+          "num_active": 1
+         },
+         {
+          "at": "s2",
+          "age": 0.03,
+          "ptr": "0x00000484F7931C00",
+          "num_active": 1
+         },
+         {
+          "at": "s2",
+          "age": 0.03,
+          "ptr": "0x00000484F7934000",
+          "num_active": 1
+         },
+         {
+          "at": "s2",
+          "age": 0.03,
+          "ptr": "0x00000484F7931C00",
+          "num_active": 1
+         },
+         {
+          "at": "s2",
+          "age": 0.03,
+          "ptr": "0x00000484F7934000",
+          "num_active": 1
+         },
+         {
+          "at": "s2",
+          "age": 0.03,
+          "ptr": "0x00000484F7931C00",
+          "num_active": 1
+         }
+        ],
+        "particles/ui_mouseactions/tower_range_indicator_alt_edge_sharp.vpcf": [
+         {
+          "at": "s2",
+          "age": 0.03,
+          "ptr": "0x00000484F7935800",
+          "num_active": 23
+         },
+         {
+          "at": "s2",
+          "age": 0.03,
+          "ptr": "0x00000484F7932800",
+          "num_active": 23
+         },
+         {
+          "at": "s2",
+          "age": 0.03,
+          "ptr": "0x00000484F7935800",
+          "num_active": 23
+         },
+         {
+          "at": "s2",
+          "age": 0.03,
+          "ptr": "0x00000484F7932800",
+          "num_active": 23
+         },
+         {
+          "at": "s2",
+          "age": 0.03,
+          "ptr": "0x00000484F7935800",
+          "num_active": 23
+         },
+         {
+          "at": "s2",
+          "age": 0.03,
+          "ptr": "0x00000484F7932800",
+          "num_active": 23
+         }
+        ],
+        "particles/ui_mouseactions/tower_range_indicator_alt_line.vpcf": [
+         {
+          "at": "s2",
+          "age": 0.03,
+          "ptr": "0x00000484F7934C00",
+          "num_active": 20
+         },
+         {
+          "at": "s2",
+          "age": 0.03,
+          "ptr": "0x00000484F7930400",
+          "num_active": 20
+         },
+         {
+          "at": "s2",
+          "age": 0.03,
+          "ptr": "0x00000484F7934C00",
+          "num_active": 20
+         },
+         {
+          "at": "s2",
+          "age": 0.03,
+          "ptr": "0x00000484F7930400",
+          "num_active": 20
+         },
+         {
+          "at": "s2",
+          "age": 0.03,
+          "ptr": "0x00000484F7934C00",
+          "num_active": 20
+         },
+         {
+          "at": "s2",
+          "age": 0.03,
+          "ptr": "0x00000484F7930400",
+          "num_active": 20
+         }
+        ]
+       },
+       "source_probe": "logs\\probe_20261227_174540.json"
+      }
+     },
+     "particles": [
+      "particles/ui_mouseactions/tower_range_indicator_alt.vpcf",
+      "particles/ui_mouseactions/tower_range_indicator_alt_edge_sharp.vpcf",
+      "particles/ui_mouseactions/tower_range_indicator_alt_ground.vpcf",
+      "particles/ui_mouseactions/tower_range_indicator_alt_line.vpcf",
+      "particles/ui_mouseactions/tower_range_indicator_alt_target.vpcf",
+      "particles/ui_mouseactions/tower_range_indicator_alt_target_crosshair.vpcf"
+     ]
+    },
+    "both": {
+     "scenarios": {
+      "default": {
+       "particles": [],
+       "particle_count": 0,
+       "occurrences": {},
+       "source_probe": "logs\\probe_20261227_174540.json"
+      }
+     },
+     "particles": []
+    }
+   },
+   "particles": [
+    "particles/ui_mouseactions/tower_range_indicator_alt.vpcf",
+    "particles/ui_mouseactions/tower_range_indicator_alt_edge_sharp.vpcf",
+    "particles/ui_mouseactions/tower_range_indicator_alt_ground.vpcf",
+    "particles/ui_mouseactions/tower_range_indicator_alt_line.vpcf",
+    "particles/ui_mouseactions/tower_range_indicator_alt_target.vpcf",
+    "particles/ui_mouseactions/tower_range_indicator_alt_target_crosshair.vpcf"
+   ],
+   "particle_count": 6
+  },
+  "omniknight_martyr": {
+   "ability": "omniknight_martyr",
+   "modes": {
+    "base": {
+     "scenarios": {
+      "default": {
+       "particles": [],
+       "particle_count": 0,
+       "occurrences": {},
+       "source_probe": "logs\\probe_20261227_174540.json"
+      }
+     },
+     "particles": []
+    },
+    "both": {
+     "scenarios": {
+      "default": {
+       "particles": [
+        "particles/ui_mouseactions/tower_range_indicator_alt.vpcf",
+        "particles/ui_mouseactions/tower_range_indicator_alt_edge_sharp.vpcf",
+        "particles/ui_mouseactions/tower_range_indicator_alt_ground.vpcf",
+        "particles/ui_mouseactions/tower_range_indicator_alt_line.vpcf",
+        "particles/ui_mouseactions/tower_range_indicator_alt_target.vpcf",
+        "particles/ui_mouseactions/tower_range_indicator_alt_target_crosshair.vpcf"
+       ],
+       "particle_count": 6,
+       "occurrences": {
+        "particles/ui_mouseactions/tower_range_indicator_alt_target_crosshair.vpcf": [
+         {
+          "at": "s0",
+          "age": 0.4,
+          "ptr": "0x00000484F7930400",
+          "num_active": 1
+         },
+         {
+          "at": "s0",
+          "age": 0.4,
+          "ptr": "0x00000484F793A000",
+          "num_active": 1
+         },
+         {
+          "at": "s0",
+          "age": 0.4,
+          "ptr": "0x00000484F7930400",
+          "num_active": 1
+         },
+         {
+          "at": "s0",
+          "age": 0.4,
+          "ptr": "0x00000484F793A000",
+          "num_active": 1
+         },
+         {
+          "at": "s0",
+          "age": 0.4,
+          "ptr": "0x00000484F7930400",
+          "num_active": 1
+         },
+         {
+          "at": "s0",
+          "age": 0.4,
+          "ptr": "0x00000484F793A000",
+          "num_active": 1
+         },
+         {
+          "at": "s1",
+          "age": 0.93,
+          "ptr": "0x00000484F7930400",
+          "num_active": 1
+         },
+         {
+          "at": "s1",
+          "age": 0.93,
+          "ptr": "0x00000484F793A000",
+          "num_active": 1
+         },
+         {
+          "at": "s1",
+          "age": 0.93,
+          "ptr": "0x00000484F7930400",
+          "num_active": 1
+         },
+         {
+          "at": "s1",
+          "age": 0.93,
+          "ptr": "0x00000484F793A000",
+          "num_active": 1
+         },
+         {
+          "at": "s1",
+          "age": 0.93,
+          "ptr": "0x00000484F7930400",
+          "num_active": 1
+         },
+         {
+          "at": "s1",
+          "age": 0.93,
+          "ptr": "0x00000484F793A000",
+          "num_active": 1
+         }
+        ],
+        "particles/ui_mouseactions/tower_range_indicator_alt_ground.vpcf": [
+         {
+          "at": "s0",
+          "age": 0.4,
+          "ptr": "0x00000484F7935800",
+          "num_active": 1
+         },
+         {
+          "at": "s0",
+          "age": 0.4,
+          "ptr": "0x00000484F7932800",
+          "num_active": 1
+         },
+         {
+          "at": "s0",
+          "age": 0.4,
+          "ptr": "0x00000484F7935800",
+          "num_active": 1
+         },
+         {
+          "at": "s0",
+          "age": 0.4,
+          "ptr": "0x00000484F7932800",
+          "num_active": 1
+         },
+         {
+          "at": "s0",
+          "age": 0.4,
+          "ptr": "0x00000484F7935800",
+          "num_active": 1
+         },
+         {
+          "at": "s0",
+          "age": 0.4,
+          "ptr": "0x00000484F7932800",
+          "num_active": 1
+         },
+         {
+          "at": "s1",
+          "age": 0.93,
+          "ptr": "0x00000484F7935800",
+          "num_active": 1
+         },
+         {
+          "at": "s1",
+          "age": 0.93,
+          "ptr": "0x00000484F7932800",
+          "num_active": 1
+         },
+         {
+          "at": "s1",
+          "age": 0.93,
+          "ptr": "0x00000484F7935800",
+          "num_active": 1
+         },
+         {
+          "at": "s1",
+          "age": 0.93,
+          "ptr": "0x00000484F7932800",
+          "num_active": 1
+         },
+         {
+          "at": "s1",
+          "age": 0.93,
+          "ptr": "0x00000484F7935800",
+          "num_active": 1
+         },
+         {
+          "at": "s1",
+          "age": 0.93,
+          "ptr": "0x00000484F7932800",
+          "num_active": 1
+         }
+        ],
+        "particles/ui_mouseactions/tower_range_indicator_alt.vpcf": [
+         {
+          "at": "s0",
+          "age": 0.4,
+          "ptr": "0x00000484F7937000",
+          "num_active": 0
+         },
+         {
+          "at": "s0",
+          "age": 0.4,
+          "ptr": "0x00000484F7938800",
+          "num_active": 0
+         },
+         {
+          "at": "s0",
+          "age": 0.4,
+          "ptr": "0x00000484F7937000",
+          "num_active": 0
+         },
+         {
+          "at": "s0",
+          "age": 0.4,
+          "ptr": "0x00000484F7938800",
+          "num_active": 0
+         },
+         {
+          "at": "s0",
+          "age": 0.4,
+          "ptr": "0x00000484F7937000",
+          "num_active": 0
+         },
+         {
+          "at": "s0",
+          "age": 0.4,
+          "ptr": "0x00000484F7938800",
+          "num_active": 0
+         },
+         {
+          "at": "s1",
+          "age": 0.93,
+          "ptr": "0x00000484F7937000",
+          "num_active": 0
+         },
+         {
+          "at": "s1",
+          "age": 0.93,
+          "ptr": "0x00000484F7938800",
+          "num_active": 0
+         },
+         {
+          "at": "s1",
+          "age": 0.93,
+          "ptr": "0x00000484F7937000",
+          "num_active": 0
+         },
+         {
+          "at": "s1",
+          "age": 0.93,
+          "ptr": "0x00000484F7938800",
+          "num_active": 0
+         },
+         {
+          "at": "s1",
+          "age": 0.93,
+          "ptr": "0x00000484F7937000",
+          "num_active": 0
+         },
+         {
+          "at": "s1",
+          "age": 0.93,
+          "ptr": "0x00000484F7938800",
+          "num_active": 0
+         }
+        ],
+        "particles/ui_mouseactions/tower_range_indicator_alt_target.vpcf": [
+         {
+          "at": "s0",
+          "age": 0.4,
+          "ptr": "0x00000484F7939400",
+          "num_active": 1
+         },
+         {
+          "at": "s0",
+          "age": 0.4,
+          "ptr": "0x00000484F7933400",
+          "num_active": 1
+         },
+         {
+          "at": "s0",
+          "age": 0.4,
+          "ptr": "0x00000484F7939400",
+          "num_active": 1
+         },
+         {
+          "at": "s0",
+          "age": 0.4,
+          "ptr": "0x00000484F7933400",
+          "num_active": 1
+         },
+         {
+          "at": "s0",
+          "age": 0.4,
+          "ptr": "0x00000484F7939400",
+          "num_active": 1
+         },
+         {
+          "at": "s0",
+          "age": 0.4,
+          "ptr": "0x00000484F7933400",
+          "num_active": 1
+         },
+         {
+          "at": "s1",
+          "age": 0.93,
+          "ptr": "0x00000484F7939400",
+          "num_active": 1
+         },
+         {
+          "at": "s1",
+          "age": 0.93,
+          "ptr": "0x00000484F7933400",
+          "num_active": 1
+         },
+         {
+          "at": "s1",
+          "age": 0.93,
+          "ptr": "0x00000484F7939400",
+          "num_active": 1
+         },
+         {
+          "at": "s1",
+          "age": 0.93,
+          "ptr": "0x00000484F7933400",
+          "num_active": 1
+         },
+         {
+          "at": "s1",
+          "age": 0.93,
+          "ptr": "0x00000484F7939400",
+          "num_active": 1
+         },
+         {
+          "at": "s1",
+          "age": 0.93,
+          "ptr": "0x00000484F7933400",
+          "num_active": 1
+         }
+        ],
+        "particles/ui_mouseactions/tower_range_indicator_alt_edge_sharp.vpcf": [
+         {
+          "at": "s0",
+          "age": 0.4,
+          "ptr": "0x00000484F7937C00",
+          "num_active": 23
+         },
+         {
+          "at": "s0",
+          "age": 0.4,
+          "ptr": "0x00000484F7934C00",
+          "num_active": 23
+         },
+         {
+          "at": "s0",
+          "age": 0.4,
+          "ptr": "0x00000484F7937C00",
+          "num_active": 23
+         },
+         {
+          "at": "s0",
+          "age": 0.4,
+          "ptr": "0x00000484F7934C00",
+          "num_active": 23
+         },
+         {
+          "at": "s0",
+          "age": 0.4,
+          "ptr": "0x00000484F7937C00",
+          "num_active": 23
+         },
+         {
+          "at": "s0",
+          "age": 0.4,
+          "ptr": "0x00000484F7934C00",
+          "num_active": 23
+         },
+         {
+          "at": "s1",
+          "age": 0.93,
+          "ptr": "0x00000484F7937C00",
+          "num_active": 23
+         },
+         {
+          "at": "s1",
+          "age": 0.93,
+          "ptr": "0x00000484F7934C00",
+          "num_active": 23
+         },
+         {
+          "at": "s1",
+          "age": 0.93,
+          "ptr": "0x00000484F7937C00",
+          "num_active": 23
+         },
+         {
+          "at": "s1",
+          "age": 0.93,
+          "ptr": "0x00000484F7934C00",
+          "num_active": 23
+         },
+         {
+          "at": "s1",
+          "age": 0.93,
+          "ptr": "0x00000484F7937C00",
+          "num_active": 23
+         },
+         {
+          "at": "s1",
+          "age": 0.93,
+          "ptr": "0x00000484F7934C00",
+          "num_active": 23
+         }
+        ],
+        "particles/ui_mouseactions/tower_range_indicator_alt_line.vpcf": [
+         {
+          "at": "s0",
+          "age": 0.4,
+          "ptr": "0x00000484F7934000",
+          "num_active": 20
+         },
+         {
+          "at": "s0",
+          "age": 0.4,
+          "ptr": "0x00000484F7931C00",
+          "num_active": 20
+         },
+         {
+          "at": "s0",
+          "age": 0.4,
+          "ptr": "0x00000484F7934000",
+          "num_active": 20
+         },
+         {
+          "at": "s0",
+          "age": 0.4,
+          "ptr": "0x00000484F7931C00",
+          "num_active": 20
+         },
+         {
+          "at": "s0",
+          "age": 0.4,
+          "ptr": "0x00000484F7934000",
+          "num_active": 20
+         },
+         {
+          "at": "s0",
+          "age": 0.4,
+          "ptr": "0x00000484F7931C00",
+          "num_active": 20
+         },
+         {
+          "at": "s1",
+          "age": 0.93,
+          "ptr": "0x00000484F7934000",
+          "num_active": 20
+         },
+         {
+          "at": "s1",
+          "age": 0.93,
+          "ptr": "0x00000484F7931C00",
+          "num_active": 20
+         },
+         {
+          "at": "s1",
+          "age": 0.93,
+          "ptr": "0x00000484F7934000",
+          "num_active": 20
+         },
+         {
+          "at": "s1",
+          "age": 0.93,
+          "ptr": "0x00000484F7931C00",
+          "num_active": 20
+         },
+         {
+          "at": "s1",
+          "age": 0.93,
+          "ptr": "0x00000484F7934000",
+          "num_active": 20
+         },
+         {
+          "at": "s1",
+          "age": 0.93,
+          "ptr": "0x00000484F7931C00",
+          "num_active": 20
+         }
+        ]
+       },
+       "source_probe": "logs\\probe_20261227_174540.json"
+      }
+     },
+     "particles": [
+      "particles/ui_mouseactions/tower_range_indicator_alt.vpcf",
+      "particles/ui_mouseactions/tower_range_indicator_alt_edge_sharp.vpcf",
+      "particles/ui_mouseactions/tower_range_indicator_alt_ground.vpcf",
+      "particles/ui_mouseactions/tower_range_indicator_alt_line.vpcf",
+      "particles/ui_mouseactions/tower_range_indicator_alt_target.vpcf",
+      "particles/ui_mouseactions/tower_range_indicator_alt_target_crosshair.vpcf"
+     ]
+    }
+   },
+   "particles": [
+    "particles/ui_mouseactions/tower_range_indicator_alt.vpcf",
+    "particles/ui_mouseactions/tower_range_indicator_alt_edge_sharp.vpcf",
+    "particles/ui_mouseactions/tower_range_indicator_alt_ground.vpcf",
+    "particles/ui_mouseactions/tower_range_indicator_alt_line.vpcf",
+    "particles/ui_mouseactions/tower_range_indicator_alt_target.vpcf",
+    "particles/ui_mouseactions/tower_range_indicator_alt_target_crosshair.vpcf"
+   ],
+   "particle_count": 6
+  },
+  "omniknight_hammer_of_purity": {
+   "ability": "omniknight_hammer_of_purity",
+   "modes": {
+    "base": {
+     "scenarios": {
+      "default": {
+       "particles": [],
+       "particle_count": 0,
+       "occurrences": {},
+       "source_probe": "logs\\probe_20261227_174540.json"
+      }
+     },
+     "particles": []
+    },
+    "both": {
+     "scenarios": {
+      "default": {
+       "particles": [],
+       "particle_count": 0,
+       "occurrences": {},
+       "source_probe": "logs\\probe_20261227_174540.json"
+      }
+     },
+     "particles": []
+    }
+   },
+   "particles": [],
+   "particle_count": 0
+  },
+  "omniknight_guardian_angel": {
+   "ability": "omniknight_guardian_angel",
+   "modes": {
+    "base": {
+     "scenarios": {
+      "default": {
+       "particles": [],
+       "particle_count": 0,
+       "occurrences": {},
+       "source_probe": "logs\\probe_20261227_174540.json"
+      }
+     },
+     "particles": []
+    },
+    "both": {
+     "scenarios": {
+      "default": {
+       "particles": [],
+       "particle_count": 0,
+       "occurrences": {},
+       "source_probe": "logs\\probe_20261227_174540.json"
+      }
+     },
+     "particles": []
+    }
+   },
+   "particles": [],
+   "particle_count": 0
+  },
+  "__attack__": {
+   "ability": "__attack__",
+   "modes": {
+    "base": {
+     "scenarios": {
+      "normal_attack": {
+       "particles": [],
+       "particle_count": 0,
+       "occurrences": {},
+       "source_probe": "logs\\probe_20261227_174540.json"
+      }
+     },
+     "particles": []
+    }
+   },
+   "particles": [],
+   "particle_count": 0
+  }
+ },
+ "generated_at": "2026-12-27T17:46:23",
+ "source_probe": "logs\\probe_20261227_174540.json",
+ "probes": [
+  "logs\\probe_20261227_174540.json"
+ ]
+}

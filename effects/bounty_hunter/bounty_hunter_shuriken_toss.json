@@ -1,0 +1,2632 @@
+{
+ "hero": "npc_dota_hero_bounty_hunter",
+ "ability": "bounty_hunter_shuriken_toss",
+ "generated_at": "2026-12-27T17:48:07",
+ "source_probes": [
+  "logs\\probe_20261227_174719.json"
+ ],
+ "particle_count": 41,
+ "particles": [
+  "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+  "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+  "particles/ui/hud/aghs_status_shard_start.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+  "particles/ui_mouseactions/hero_ring.vpcf",
+  "particles/ui_mouseactions/hero_ring_arrow.vpcf",
+  "particles/ui_mouseactions/hero_ring_arrowshadow.vpcf",
+  "particles/ui_mouseactions/hero_underglow.vpcf",
+  "particles/ui_mouseactions/tower_range_indicator_alt.vpcf",
+  "particles/ui_mouseactions/tower_range_indicator_alt_edge_sharp.vpcf",
+  "particles/ui_mouseactions/tower_range_indicator_alt_ground.vpcf",
+  "particles/ui_mouseactions/tower_range_indicator_alt_line.vpcf",
+  "particles/ui_mouseactions/tower_range_indicator_alt_target.vpcf",
+  "particles/ui_mouseactions/tower_range_indicator_alt_target_crosshair.vpcf",
+  "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpurse.vpcf",
+  "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpursea.vpcf",
+  "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpursea0.vpcf",
+  "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpursea0a.vpcf",
+  "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpursea3.vpcf",
+  "particles/units/heroes/hero_bounty_hunter/bounty_hunter_jinada_sparks.vpcf",
+  "particles/units/heroes/hero_bounty_hunter/bounty_hunter_jinda_slow.vpcf",
+  "particles/units/heroes/hero_bounty_hunter/bounty_hunter_jinda_slow_flash.vpcf",
+  "particles/units/heroes/hero_bounty_hunter/bounty_hunter_jinda_slow_tgt.vpcf",
+  "particles/units/heroes/hero_bounty_hunter/bounty_hunter_jinda_slow_tgt_rope.vpcf",
+  "particles/units/heroes/hero_bounty_hunter/bounty_hunter_jinda_slow_trail.vpcf",
+  "particles/units/heroes/hero_bounty_hunter/bounty_hunter_shuriken_dummy.vpcf",
+  "particles/units/heroes/hero_bounty_hunter/bounty_hunter_shuriken_glow.vpcf",
+  "particles/units/heroes/hero_bounty_hunter/bounty_hunter_shuriken_glow_add.vpcf",
+  "particles/units/heroes/hero_bounty_hunter/bounty_hunter_shuriken_glow_gb.vpcf",
+  "particles/units/heroes/hero_bounty_hunter/bounty_hunter_shuriken_toss_main.vpcf",
+  "particles/units/heroes/hero_bounty_hunter/bounty_hunter_shuriken_trail.vpcf",
+  "particles/units/heroes/hero_bounty_hunter/bounty_hunter_suriken_impact.vpcf",
+  "particles/units/heroes/hero_bounty_hunter/bounty_hunter_suriken_impact_flash.vpcf",
+  "particles/units/heroes/hero_bounty_hunter/bounty_hunter_suriken_impact_flashb.vpcf",
+  "particles/units/heroes/hero_bounty_hunter/bounty_hunter_suriken_impact_sparks.vpcf",
+  "particles/units/heroes/hero_bounty_hunter/bounty_hunter_suriken_toss.vpcf",
+  "particles/units/heroes/hero_bounty_hunter/bounty_hunter_suriken_toss_traila.vpcf",
+  "particles/units/heroes/hero_bounty_hunter/bounty_hunter_suriken_toss_trailb.vpcf",
+  "particles/units/heroes/hero_bounty_hunter/status_effect_bounty_hunter_jinda_slow.vpcf"
+ ],
+ "modes": {
+  "base": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/ui_mouseactions/hero_ring.vpcf",
+      "particles/ui_mouseactions/hero_ring_arrow.vpcf",
+      "particles/ui_mouseactions/hero_ring_arrowshadow.vpcf",
+      "particles/ui_mouseactions/hero_underglow.vpcf",
+      "particles/ui_mouseactions/tower_range_indicator_alt.vpcf",
+      "particles/ui_mouseactions/tower_range_indicator_alt_edge_sharp.vpcf",
+      "particles/ui_mouseactions/tower_range_indicator_alt_ground.vpcf",
+      "particles/ui_mouseactions/tower_range_indicator_alt_line.vpcf",
+      "particles/ui_mouseactions/tower_range_indicator_alt_target.vpcf",
+      "particles/ui_mouseactions/tower_range_indicator_alt_target_crosshair.vpcf",
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_jinada_sparks.vpcf",
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_jinda_slow.vpcf",
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_jinda_slow_flash.vpcf",
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_jinda_slow_tgt.vpcf",
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_jinda_slow_tgt_rope.vpcf",
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_jinda_slow_trail.vpcf",
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_shuriken_dummy.vpcf",
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_shuriken_glow.vpcf",
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_shuriken_glow_add.vpcf",
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_shuriken_glow_gb.vpcf",
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_shuriken_toss_main.vpcf",
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_shuriken_trail.vpcf",
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_suriken_impact.vpcf",
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_suriken_impact_flash.vpcf",
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_suriken_impact_flashb.vpcf",
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_suriken_impact_sparks.vpcf",
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_suriken_toss.vpcf",
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_suriken_toss_traila.vpcf",
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_suriken_toss_trailb.vpcf",
+      "particles/units/heroes/hero_bounty_hunter/status_effect_bounty_hunter_jinda_slow.vpcf"
+     ],
+     "particle_count": 31,
+     "occurrences": {
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_shuriken_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000004850B14CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000004850B14CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000004850B14CC00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_jinda_slow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484CD880000",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484CD880000",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484CD880000",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484CD880000",
+        "num_active": 11
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484CD880000",
+        "num_active": 11
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484CD880000",
+        "num_active": 11
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484CD880000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484CD880000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484CD880000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000484CD880000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000484CD880000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000484CD880000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_suriken_toss.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484CD88D800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484CD88D800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484CD88D800",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_shuriken_toss_main.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484CD88E400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484CD88E400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484CD88E400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_suriken_impact_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484D09F4C00",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484D09F4C00",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484D09F4C00",
+        "num_active": 3
+       }
+      ],
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_shuriken_glow_gb.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000004850B14C000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000004850B14C000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000004850B14C000",
+        "num_active": 0
+       }
+      ],
+      "particles/ui_mouseactions/hero_ring_arrow.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.19,
+        "ptr": "0x00000484CD889C00",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 1.19,
+        "ptr": "0x00000484CD887800",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 1.19,
+        "ptr": "0x00000484CD885400",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 1.19,
+        "ptr": "0x00000484CD889C00",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 1.19,
+        "ptr": "0x00000484CD887800",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 1.19,
+        "ptr": "0x00000484CD885400",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 1.19,
+        "ptr": "0x00000484CD889C00",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 1.19,
+        "ptr": "0x00000484CD887800",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 1.19,
+        "ptr": "0x00000484CD885400",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.6,
+        "ptr": "0x00000484CD889C00",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.6,
+        "ptr": "0x00000484CD887800",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.6,
+        "ptr": "0x00000484CD885400",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.6,
+        "ptr": "0x00000484CD889C00",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.6,
+        "ptr": "0x00000484CD887800",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.6,
+        "ptr": "0x00000484CD885400",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.6,
+        "ptr": "0x00000484CD889C00",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.6,
+        "ptr": "0x00000484CD887800",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.6,
+        "ptr": "0x00000484CD885400",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.71,
+        "ptr": "0x00000484CD889C00",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.71,
+        "ptr": "0x00000484CD887800",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.71,
+        "ptr": "0x00000484CD885400",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.71,
+        "ptr": "0x00000484CD889C00",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.71,
+        "ptr": "0x00000484CD887800",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.71,
+        "ptr": "0x00000484CD885400",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.71,
+        "ptr": "0x00000484CD889C00",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.71,
+        "ptr": "0x00000484CD887800",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.71,
+        "ptr": "0x00000484CD885400",
+        "num_active": 72
+       }
+      ],
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_jinada_sparks.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484CD88C000",
+        "num_active": 15
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484CD88C000",
+        "num_active": 15
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484CD88C000",
+        "num_active": 15
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484CD88C000",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484CD88C000",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484CD88C000",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484CD88C000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484CD88C000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484CD88C000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000484CD88C000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000484CD88C000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000484CD88C000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_shuriken_glow_add.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000004850B148400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000004850B148400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000004850B148400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_suriken_impact_flashb.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000004850B149000",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000004850B149000",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000004850B149000",
+        "num_active": 32
+       }
+      ],
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_shuriken_dummy.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484CD88B400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484CD88B400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484CD88B400",
+        "num_active": 1
+       }
+      ],
+      "particles/ui_mouseactions/hero_ring.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.19,
+        "ptr": "0x00000484CD888400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 1.19,
+        "ptr": "0x00000484CD886000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 1.19,
+        "ptr": "0x00000484CD883C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 1.19,
+        "ptr": "0x00000484CD888400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 1.19,
+        "ptr": "0x00000484CD886000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 1.19,
+        "ptr": "0x00000484CD883C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 1.19,
+        "ptr": "0x00000484CD888400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 1.19,
+        "ptr": "0x00000484CD886000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 1.19,
+        "ptr": "0x00000484CD883C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.6,
+        "ptr": "0x00000484CD886C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.6,
+        "ptr": "0x00000484CD884800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.6,
+        "ptr": "0x00000484D09F4C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.6,
+        "ptr": "0x00000484CD886C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.6,
+        "ptr": "0x00000484CD884800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.6,
+        "ptr": "0x00000484D09F4C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.6,
+        "ptr": "0x00000484CD886C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.6,
+        "ptr": "0x00000484CD884800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.6,
+        "ptr": "0x00000484D09F4C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.71,
+        "ptr": "0x00000484CD886C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.71,
+        "ptr": "0x00000484CD884800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.71,
+        "ptr": "0x00000484D09F4C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.71,
+        "ptr": "0x00000484CD886C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.71,
+        "ptr": "0x00000484CD884800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.71,
+        "ptr": "0x00000484D09F4C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.71,
+        "ptr": "0x00000484CD886C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.71,
+        "ptr": "0x00000484CD884800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.71,
+        "ptr": "0x00000484D09F4C00",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_shuriken_trail.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000004850B14B400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000004850B14B400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000004850B14B400",
+        "num_active": 0
+       }
+      ],
+      "particles/ui_mouseactions/hero_ring_arrowshadow.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.19,
+        "ptr": "0x00000484CD889000",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 1.19,
+        "ptr": "0x00000484CD886C00",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 1.19,
+        "ptr": "0x00000484CD884800",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 1.19,
+        "ptr": "0x00000484CD889000",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 1.19,
+        "ptr": "0x00000484CD886C00",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 1.19,
+        "ptr": "0x00000484CD884800",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 1.19,
+        "ptr": "0x00000484CD889000",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 1.19,
+        "ptr": "0x00000484CD886C00",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 1.19,
+        "ptr": "0x00000484CD884800",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.6,
+        "ptr": "0x00000484CD888400",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.6,
+        "ptr": "0x00000484CD886000",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.6,
+        "ptr": "0x00000484CD883C00",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.6,
+        "ptr": "0x00000484CD888400",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.6,
+        "ptr": "0x00000484CD886000",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.6,
+        "ptr": "0x00000484CD883C00",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.6,
+        "ptr": "0x00000484CD888400",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.6,
+        "ptr": "0x00000484CD886000",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.6,
+        "ptr": "0x00000484CD883C00",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.71,
+        "ptr": "0x00000484CD888400",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.71,
+        "ptr": "0x00000484CD886000",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.71,
+        "ptr": "0x00000484CD883C00",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.71,
+        "ptr": "0x00000484CD888400",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.71,
+        "ptr": "0x00000484CD886000",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.71,
+        "ptr": "0x00000484CD883C00",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.71,
+        "ptr": "0x00000484CD888400",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.71,
+        "ptr": "0x00000484CD886000",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.71,
+        "ptr": "0x00000484CD883C00",
+        "num_active": 72
+       }
+      ],
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_suriken_impact.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484CD88F000",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484CD88F000",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484CD88F000",
+        "num_active": 3
+       }
+      ],
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_suriken_toss_trailb.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000004850B14A800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000004850B14A800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000004850B14A800",
+        "num_active": 0
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484CD88A800",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484CD88A800",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484CD88A800",
+        "num_active": 3
+       }
+      ],
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_suriken_toss_traila.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000004850B146C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000004850B146C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000004850B146C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_jinda_slow_trail.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484CD880C00",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484CD880C00",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484CD880C00",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484CD880C00",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484CD880C00",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484CD880C00",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484CD880C00",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484CD880C00",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484CD880C00",
+        "num_active": 32
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000484CD880C00",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000484CD880C00",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000484CD880C00",
+        "num_active": 10
+       }
+      ],
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_jinda_slow_tgt.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484CD881800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484CD881800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484CD881800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484CD881800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484CD881800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484CD881800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484CD881800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484CD881800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484CD881800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000484CD881800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000484CD881800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000484CD881800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_suriken_impact_sparks.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000004850B147800",
+        "num_active": 64
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000004850B147800",
+        "num_active": 64
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000004850B147800",
+        "num_active": 64
+       }
+      ],
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_jinda_slow_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484CD883000",
+        "num_active": 13
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484CD883000",
+        "num_active": 13
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484CD883000",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484CD883000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484CD883000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484CD883000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484CD883000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484CD883000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484CD883000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000484CD883000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000484CD883000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000484CD883000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_jinda_slow_tgt_rope.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484CD882400",
+        "num_active": 13
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484CD882400",
+        "num_active": 13
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484CD882400",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484CD882400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484CD882400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484CD882400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484CD882400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484CD882400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484CD882400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000484CD882400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000484CD882400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000484CD882400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_bounty_hunter/status_effect_bounty_hunter_jinda_slow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484CD88CC00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484CD88CC00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000484CD88CC00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484CD88CC00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484CD88CC00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484CD88CC00",
+        "num_active": 1
+       }
+      ],
+      "particles/ui_mouseactions/hero_underglow.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x00000484CD88B400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x00000484CD88F000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x00000484CD88E400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x00000484CD88B400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x00000484CD88F000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x00000484CD88E400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x00000484CD88B400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x00000484CD88F000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x00000484CD88E400",
+        "num_active": 1
+       }
+      ],
+      "particles/ui_mouseactions/tower_range_indicator_alt_target_crosshair.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x00000484CD88D800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x000004850B146C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x00000484CD88D800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x000004850B146C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x00000484CD88D800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x000004850B146C00",
+        "num_active": 1
+       }
+      ],
+      "particles/ui_mouseactions/tower_range_indicator_alt_ground.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x000004850B149000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x000004850B14B400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x000004850B149000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x000004850B14B400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x000004850B149000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x000004850B14B400",
+        "num_active": 1
+       }
+      ],
+      "particles/ui_mouseactions/tower_range_indicator_alt.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x000004850B148400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x000004850B149C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x000004850B148400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x000004850B149C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x000004850B148400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x000004850B149C00",
+        "num_active": 0
+       }
+      ],
+      "particles/ui_mouseactions/tower_range_indicator_alt_target.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x00000484CD88A800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x000004850B14A800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x00000484CD88A800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x000004850B14A800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x00000484CD88A800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x000004850B14A800",
+        "num_active": 1
+       }
+      ],
+      "particles/ui_mouseactions/tower_range_indicator_alt_edge_sharp.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x000004850B147800",
+        "num_active": 23
+       },
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x000004850B14CC00",
+        "num_active": 23
+       },
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x000004850B147800",
+        "num_active": 23
+       },
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x000004850B14CC00",
+        "num_active": 23
+       },
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x000004850B147800",
+        "num_active": 23
+       },
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x000004850B14CC00",
+        "num_active": 23
+       }
+      ],
+      "particles/ui_mouseactions/tower_range_indicator_alt_line.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x00000484DFBFC800",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x000004850B14C000",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x00000484DFBFC800",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x000004850B14C000",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x00000484DFBFC800",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x000004850B14C000",
+        "num_active": 20
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_174719.json"
+    }
+   },
+   "particles": [
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/ui_mouseactions/hero_ring.vpcf",
+    "particles/ui_mouseactions/hero_ring_arrow.vpcf",
+    "particles/ui_mouseactions/hero_ring_arrowshadow.vpcf",
+    "particles/ui_mouseactions/hero_underglow.vpcf",
+    "particles/ui_mouseactions/tower_range_indicator_alt.vpcf",
+    "particles/ui_mouseactions/tower_range_indicator_alt_edge_sharp.vpcf",
+    "particles/ui_mouseactions/tower_range_indicator_alt_ground.vpcf",
+    "particles/ui_mouseactions/tower_range_indicator_alt_line.vpcf",
+    "particles/ui_mouseactions/tower_range_indicator_alt_target.vpcf",
+    "particles/ui_mouseactions/tower_range_indicator_alt_target_crosshair.vpcf",
+    "particles/units/heroes/hero_bounty_hunter/bounty_hunter_jinada_sparks.vpcf",
+    "particles/units/heroes/hero_bounty_hunter/bounty_hunter_jinda_slow.vpcf",
+    "particles/units/heroes/hero_bounty_hunter/bounty_hunter_jinda_slow_flash.vpcf",
+    "particles/units/heroes/hero_bounty_hunter/bounty_hunter_jinda_slow_tgt.vpcf",
+    "particles/units/heroes/hero_bounty_hunter/bounty_hunter_jinda_slow_tgt_rope.vpcf",
+    "particles/units/heroes/hero_bounty_hunter/bounty_hunter_jinda_slow_trail.vpcf",
+    "particles/units/heroes/hero_bounty_hunter/bounty_hunter_shuriken_dummy.vpcf",
+    "particles/units/heroes/hero_bounty_hunter/bounty_hunter_shuriken_glow.vpcf",
+    "particles/units/heroes/hero_bounty_hunter/bounty_hunter_shuriken_glow_add.vpcf",
+    "particles/units/heroes/hero_bounty_hunter/bounty_hunter_shuriken_glow_gb.vpcf",
+    "particles/units/heroes/hero_bounty_hunter/bounty_hunter_shuriken_toss_main.vpcf",
+    "particles/units/heroes/hero_bounty_hunter/bounty_hunter_shuriken_trail.vpcf",
+    "particles/units/heroes/hero_bounty_hunter/bounty_hunter_suriken_impact.vpcf",
+    "particles/units/heroes/hero_bounty_hunter/bounty_hunter_suriken_impact_flash.vpcf",
+    "particles/units/heroes/hero_bounty_hunter/bounty_hunter_suriken_impact_flashb.vpcf",
+    "particles/units/heroes/hero_bounty_hunter/bounty_hunter_suriken_impact_sparks.vpcf",
+    "particles/units/heroes/hero_bounty_hunter/bounty_hunter_suriken_toss.vpcf",
+    "particles/units/heroes/hero_bounty_hunter/bounty_hunter_suriken_toss_traila.vpcf",
+    "particles/units/heroes/hero_bounty_hunter/bounty_hunter_suriken_toss_trailb.vpcf",
+    "particles/units/heroes/hero_bounty_hunter/status_effect_bounty_hunter_jinda_slow.vpcf"
+   ]
+  },
+  "both": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+      "particles/ui/hud/aghs_status_shard_start.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpurse.vpcf",
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpursea.vpcf",
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpursea0.vpcf",
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpursea0a.vpcf",
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpursea3.vpcf",
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_jinada_sparks.vpcf",
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_jinda_slow.vpcf",
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_jinda_slow_flash.vpcf",
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_jinda_slow_tgt.vpcf",
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_jinda_slow_tgt_rope.vpcf",
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_jinda_slow_trail.vpcf",
+      "particles/units/heroes/hero_bounty_hunter/status_effect_bounty_hunter_jinda_slow.vpcf"
+     ],
+     "particle_count": 17,
+     "occurrences": {
+      "particles/ui/hud/aghs_status_shard_start.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.97,
+        "ptr": "0x00000484DAC93000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.97,
+        "ptr": "0x00000484DAC93000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.97,
+        "ptr": "0x00000484DAC93000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.52,
+        "ptr": "0x00000484DAC93000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.52,
+        "ptr": "0x00000484DAC93000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.52,
+        "ptr": "0x00000484DAC93000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.21,
+        "ptr": "0x00000484DAC93000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.21,
+        "ptr": "0x00000484DAC93000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.21,
+        "ptr": "0x00000484DAC93000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.99,
+        "ptr": "0x00000484DAC93000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.99,
+        "ptr": "0x00000484DAC93000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.99,
+        "ptr": "0x00000484DAC93000",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.97,
+        "ptr": "0x00000484DAC95400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.97,
+        "ptr": "0x00000484DAC95400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.97,
+        "ptr": "0x00000484DAC95400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.52,
+        "ptr": "0x00000484DAC95400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.52,
+        "ptr": "0x00000484DAC95400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.52,
+        "ptr": "0x00000484DAC95400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.21,
+        "ptr": "0x00000484DAC95400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.21,
+        "ptr": "0x00000484DAC95400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.21,
+        "ptr": "0x00000484DAC95400",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.99,
+        "ptr": "0x00000484DAC95400",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.99,
+        "ptr": "0x00000484DAC95400",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.99,
+        "ptr": "0x00000484DAC95400",
+        "num_active": 16
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.97,
+        "ptr": "0x00000484DAC94800",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.97,
+        "ptr": "0x00000484DAC94800",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.97,
+        "ptr": "0x00000484DAC94800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.52,
+        "ptr": "0x00000484DAC94800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.52,
+        "ptr": "0x00000484DAC94800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.52,
+        "ptr": "0x00000484DAC94800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.21,
+        "ptr": "0x00000484DAC94800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.21,
+        "ptr": "0x00000484DAC94800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.21,
+        "ptr": "0x00000484DAC94800",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.99,
+        "ptr": "0x00000484DAC94800",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.99,
+        "ptr": "0x00000484DAC94800",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.99,
+        "ptr": "0x00000484DAC94800",
+        "num_active": 16
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_acquired.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.97,
+        "ptr": "0x00000484DAC92400",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.97,
+        "ptr": "0x00000484DAC92400",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.97,
+        "ptr": "0x00000484DAC92400",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 1.52,
+        "ptr": "0x00000484DAC92400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.52,
+        "ptr": "0x00000484DAC92400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.52,
+        "ptr": "0x00000484DAC92400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 2.21,
+        "ptr": "0x00000484DAC92400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 2.21,
+        "ptr": "0x00000484DAC92400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 2.21,
+        "ptr": "0x00000484DAC92400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.99,
+        "ptr": "0x00000484DAC92400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.99,
+        "ptr": "0x00000484DAC92400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.99,
+        "ptr": "0x00000484DAC92400",
+        "num_active": 1
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.97,
+        "ptr": "0x00000484DAC93C00",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.97,
+        "ptr": "0x00000484DAC93C00",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.97,
+        "ptr": "0x00000484DAC93C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.52,
+        "ptr": "0x00000484DAC93C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.52,
+        "ptr": "0x00000484DAC93C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.52,
+        "ptr": "0x00000484DAC93C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.21,
+        "ptr": "0x00000484DAC93C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.21,
+        "ptr": "0x00000484DAC93C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.21,
+        "ptr": "0x00000484DAC93C00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.99,
+        "ptr": "0x00000484DAC93C00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.99,
+        "ptr": "0x00000484DAC93C00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.99,
+        "ptr": "0x00000484DAC93C00",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_jinda_slow.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC99000",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC99000",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC99000",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DAC99000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DAC99000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DAC99000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.0,
+        "ptr": "0x00000484DAC99000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.0,
+        "ptr": "0x00000484DAC99000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.0,
+        "ptr": "0x00000484DAC99000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_jinada_sparks.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC9CC00",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC9CC00",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC9CC00",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DAC9CC00",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DAC9CC00",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DAC9CC00",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 2.0,
+        "ptr": "0x00000484DAC9CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.0,
+        "ptr": "0x00000484DAC9CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.0,
+        "ptr": "0x00000484DAC9CC00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpursea.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC9F000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC9F000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC9F000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DAC9F000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DAC9F000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DAC9F000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpursea3.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC81C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC81C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC81C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DAC81C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DAC81C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DAC81C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpursea0a.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC81000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC81000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC81000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DAC81000",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DAC81000",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DAC81000",
+        "num_active": 6
+       }
+      ],
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpurse.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC9E400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC9E400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC9E400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DAC9E400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DAC9E400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DAC9E400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_jinda_slow_trail.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC99C00",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC99C00",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC99C00",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DAC99C00",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DAC99C00",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DAC99C00",
+        "num_active": 32
+       },
+       {
+        "at": "s3",
+        "age": 2.0,
+        "ptr": "0x00000484DAC99C00",
+        "num_active": 32
+       },
+       {
+        "at": "s3",
+        "age": 2.0,
+        "ptr": "0x00000484DAC99C00",
+        "num_active": 32
+       },
+       {
+        "at": "s3",
+        "age": 2.0,
+        "ptr": "0x00000484DAC99C00",
+        "num_active": 32
+       }
+      ],
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_jinda_slow_tgt.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC9A800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC9A800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC9A800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DAC9A800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DAC9A800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DAC9A800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.0,
+        "ptr": "0x00000484DAC9A800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.0,
+        "ptr": "0x00000484DAC9A800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.0,
+        "ptr": "0x00000484DAC9A800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpursea0.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC80400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC80400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC80400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DAC80400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DAC80400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DAC80400",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_jinda_slow_flash.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC9C000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC9C000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC9C000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DAC9C000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DAC9C000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DAC9C000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.0,
+        "ptr": "0x00000484DAC9C000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.0,
+        "ptr": "0x00000484DAC9C000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.0,
+        "ptr": "0x00000484DAC9C000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_bounty_hunter/bounty_hunter_jinda_slow_tgt_rope.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC9B400",
+        "num_active": 60
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC9B400",
+        "num_active": 60
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC9B400",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DAC9B400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DAC9B400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484DAC9B400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.0,
+        "ptr": "0x00000484DAC9B400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.0,
+        "ptr": "0x00000484DAC9B400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.0,
+        "ptr": "0x00000484DAC9B400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_bounty_hunter/status_effect_bounty_hunter_jinda_slow.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC9D800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC9D800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484DAC9D800",
+        "num_active": 1
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_174719.json"
+    }
+   },
+   "particles": [
+    "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+    "particles/ui/hud/aghs_status_shard_start.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+    "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpurse.vpcf",
+    "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpursea.vpcf",
+    "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpursea0.vpcf",
+    "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpursea0a.vpcf",
+    "particles/units/heroes/hero_bounty_hunter/bounty_hunter_cutpursea3.vpcf",
+    "particles/units/heroes/hero_bounty_hunter/bounty_hunter_jinada_sparks.vpcf",
+    "particles/units/heroes/hero_bounty_hunter/bounty_hunter_jinda_slow.vpcf",
+    "particles/units/heroes/hero_bounty_hunter/bounty_hunter_jinda_slow_flash.vpcf",
+    "particles/units/heroes/hero_bounty_hunter/bounty_hunter_jinda_slow_tgt.vpcf",
+    "particles/units/heroes/hero_bounty_hunter/bounty_hunter_jinda_slow_tgt_rope.vpcf",
+    "particles/units/heroes/hero_bounty_hunter/bounty_hunter_jinda_slow_trail.vpcf",
+    "particles/units/heroes/hero_bounty_hunter/status_effect_bounty_hunter_jinda_slow.vpcf"
+   ]
+  }
+ }
+}

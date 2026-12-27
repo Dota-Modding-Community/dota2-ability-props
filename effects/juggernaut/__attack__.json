@@ -1,0 +1,2520 @@
+{
+ "hero": "npc_dota_hero_juggernaut",
+ "ability": "__attack__",
+ "generated_at": "2026-12-27T17:19:19",
+ "source_probes": [
+  "logs\\probe_20261227_171842.json"
+ ],
+ "particle_count": 15,
+ "particles": [
+  "particles/generic_gameplay/damage_flash.vpcf",
+  "particles/generic_gameplay/generic_hit_blood.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+  "particles/msg_fx/msg_block.vpcf",
+  "particles/msg_fx/msg_crit.vpcf",
+  "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+  "particles/units/heroes/hero_juggernaut/juggernaut_omni_slash_flash.vpcf",
+  "particles/units/heroes/hero_juggernaut/juggernaut_omni_slash_rope.vpcf",
+  "particles/units/heroes/hero_juggernaut/juggernaut_omni_slash_tgt.vpcf",
+  "particles/units/heroes/hero_juggernaut/juggernaut_omni_slash_trail.vpcf",
+  "particles/units/heroes/hero_juggernaut/juggernaut_omni_slash_trail_blur.vpcf",
+  "particles/units/heroes/hero_juggernaut/juggernaut_omni_slash_trail_glow.vpcf",
+  "particles/units/heroes/hero_juggernaut/juggernaut_omni_slash_trail_glow_b.vpcf"
+ ],
+ "modes": {
+  "base": {
+   "scenarios": {
+    "normal_attack": {
+     "particles": [
+      "particles/generic_gameplay/damage_flash.vpcf",
+      "particles/generic_gameplay/generic_hit_blood.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+      "particles/msg_fx/msg_block.vpcf",
+      "particles/msg_fx/msg_crit.vpcf",
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/units/heroes/hero_juggernaut/juggernaut_omni_slash_flash.vpcf",
+      "particles/units/heroes/hero_juggernaut/juggernaut_omni_slash_rope.vpcf",
+      "particles/units/heroes/hero_juggernaut/juggernaut_omni_slash_tgt.vpcf",
+      "particles/units/heroes/hero_juggernaut/juggernaut_omni_slash_trail.vpcf",
+      "particles/units/heroes/hero_juggernaut/juggernaut_omni_slash_trail_blur.vpcf",
+      "particles/units/heroes/hero_juggernaut/juggernaut_omni_slash_trail_glow.vpcf",
+      "particles/units/heroes/hero_juggernaut/juggernaut_omni_slash_trail_glow_b.vpcf"
+     ],
+     "particle_count": 15,
+     "occurrences": {
+      "particles/msg_fx/msg_block.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x0000032A06D0D400",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329D066B400",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.92,
+        "ptr": "0x00000329D0AB7800",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x0000032A06D0D400",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329D066B400",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.92,
+        "ptr": "0x00000329D0AB7800",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x0000032A06D0D400",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329D066B400",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.92,
+        "ptr": "0x00000329D0AB7800",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x0000032A06D0D400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000329D066B400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x0000032A06D0D400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000329D066B400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x0000032A06D0D400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000329D066B400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.22,
+        "ptr": "0x00000329D09C6000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.69,
+        "ptr": "0x00000329D0AB0C00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.22,
+        "ptr": "0x00000329D09C6000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.69,
+        "ptr": "0x00000329D0AB0C00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.22,
+        "ptr": "0x00000329D09C6000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.69,
+        "ptr": "0x00000329D0AB0C00",
+        "num_active": 5
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329D0AB8400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x0000032A06D42800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.62,
+        "ptr": "0x00000329D09C6000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329D0AB8400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x0000032A06D42800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.62,
+        "ptr": "0x00000329D09C6000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329D0AB8400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x0000032A06D42800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.62,
+        "ptr": "0x00000329D09C6000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329D099E400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329D0AB8400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329D099E400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329D0AB8400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329D099E400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329D0AB8400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.26,
+        "ptr": "0x00000329D099B400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.56,
+        "ptr": "0x00000329D0ABE400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.26,
+        "ptr": "0x00000329D099B400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.56,
+        "ptr": "0x00000329D0ABE400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.26,
+        "ptr": "0x00000329D099B400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.56,
+        "ptr": "0x00000329D0ABE400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.22,
+        "ptr": "0x00000329D09CA800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.69,
+        "ptr": "0x00000329D0AB8400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.22,
+        "ptr": "0x00000329D09CA800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.69,
+        "ptr": "0x00000329D0AB8400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.22,
+        "ptr": "0x00000329D09CA800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.69,
+        "ptr": "0x00000329D0AB8400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_juggernaut/juggernaut_omni_slash_trail.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329D0993C00",
+        "num_active": 12
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329D09C2400",
+        "num_active": 25
+       },
+       {
+        "at": "s0",
+        "age": 0.62,
+        "ptr": "0x00000329D099CC00",
+        "num_active": 25
+       },
+       {
+        "at": "s0",
+        "age": 0.92,
+        "ptr": "0x00000329D099C000",
+        "num_active": 25
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329D0993C00",
+        "num_active": 12
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329D09C2400",
+        "num_active": 25
+       },
+       {
+        "at": "s0",
+        "age": 0.62,
+        "ptr": "0x00000329D099CC00",
+        "num_active": 25
+       },
+       {
+        "at": "s0",
+        "age": 0.92,
+        "ptr": "0x00000329D099C000",
+        "num_active": 25
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329D0993C00",
+        "num_active": 12
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329D09C2400",
+        "num_active": 25
+       },
+       {
+        "at": "s0",
+        "age": 0.62,
+        "ptr": "0x00000329D099CC00",
+        "num_active": 25
+       },
+       {
+        "at": "s0",
+        "age": 0.92,
+        "ptr": "0x00000329D099C000",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329D09CF000",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329D0993C00",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000329D09C2400",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 1.16,
+        "ptr": "0x00000329D099CC00",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 1.46,
+        "ptr": "0x00000329D099C000",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329D09CF000",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329D0993C00",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000329D09C2400",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 1.16,
+        "ptr": "0x00000329D099CC00",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 1.46,
+        "ptr": "0x00000329D099C000",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329D09CF000",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329D0993C00",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000329D09C2400",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 1.16,
+        "ptr": "0x00000329D099CC00",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 1.46,
+        "ptr": "0x00000329D099C000",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 0.26,
+        "ptr": "0x00000329D09C0C00",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 0.56,
+        "ptr": "0x0000032A06D44C00",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 0.86,
+        "ptr": "0x00000329D09CF000",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329D0993C00",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329D09C2400",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.75,
+        "ptr": "0x00000329D099CC00",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 2.06,
+        "ptr": "0x00000329D099C000",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 0.26,
+        "ptr": "0x00000329D09C0C00",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 0.56,
+        "ptr": "0x0000032A06D44C00",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 0.86,
+        "ptr": "0x00000329D09CF000",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329D0993C00",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329D09C2400",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.75,
+        "ptr": "0x00000329D099CC00",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 2.06,
+        "ptr": "0x00000329D099C000",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 0.26,
+        "ptr": "0x00000329D09C0C00",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 0.56,
+        "ptr": "0x0000032A06D44C00",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 0.86,
+        "ptr": "0x00000329D09CF000",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329D0993C00",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329D09C2400",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.75,
+        "ptr": "0x00000329D099CC00",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 2.06,
+        "ptr": "0x00000329D099C000",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 1.09,
+        "ptr": "0x00000329D09C0C00",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 1.39,
+        "ptr": "0x0000032A06D44C00",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 1.69,
+        "ptr": "0x00000329D09CF000",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329D0993C00",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 2.28,
+        "ptr": "0x00000329D09C2400",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329D099CC00",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 2.88,
+        "ptr": "0x00000329D099C000",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 1.09,
+        "ptr": "0x00000329D09C0C00",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 1.39,
+        "ptr": "0x0000032A06D44C00",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 1.69,
+        "ptr": "0x00000329D09CF000",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329D0993C00",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 2.28,
+        "ptr": "0x00000329D09C2400",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329D099CC00",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 2.88,
+        "ptr": "0x00000329D099C000",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 1.09,
+        "ptr": "0x00000329D09C0C00",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 1.39,
+        "ptr": "0x0000032A06D44C00",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 1.69,
+        "ptr": "0x00000329D09CF000",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329D0993C00",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 2.28,
+        "ptr": "0x00000329D09C2400",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329D099CC00",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 2.88,
+        "ptr": "0x00000329D099C000",
+        "num_active": 25
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329D0ABA800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x0000032A06D44C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.62,
+        "ptr": "0x00000329D09C6C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329D0ABA800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x0000032A06D44C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.62,
+        "ptr": "0x00000329D09C6C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329D0ABA800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x0000032A06D44C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.62,
+        "ptr": "0x00000329D09C6C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329D099F000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329D0ABA800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329D099F000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329D0ABA800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329D099F000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329D0ABA800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.26,
+        "ptr": "0x00000329D0992400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.56,
+        "ptr": "0x00000329D0AB9C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.26,
+        "ptr": "0x00000329D0992400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.56,
+        "ptr": "0x00000329D0AB9C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.26,
+        "ptr": "0x00000329D0992400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.56,
+        "ptr": "0x00000329D0AB9C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.22,
+        "ptr": "0x00000329D09C8400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.69,
+        "ptr": "0x0000032A06D4A000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.22,
+        "ptr": "0x00000329D09C8400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.69,
+        "ptr": "0x0000032A06D4A000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.22,
+        "ptr": "0x00000329D09C8400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.69,
+        "ptr": "0x0000032A06D4A000",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x0000032A06D0E000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x0000032A06D41C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.62,
+        "ptr": "0x00000329D09C8400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x0000032A06D0E000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x0000032A06D41C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.62,
+        "ptr": "0x00000329D09C8400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329D099A800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x0000032A06D0E000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329D099A800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x0000032A06D0E000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329D099A800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x0000032A06D0E000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.56,
+        "ptr": "0x00000329D0ABD800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.56,
+        "ptr": "0x00000329D0ABD800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.56,
+        "ptr": "0x00000329D0ABD800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.22,
+        "ptr": "0x00000329D09C3000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.69,
+        "ptr": "0x00000329D0AB9000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.22,
+        "ptr": "0x00000329D09C3000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.69,
+        "ptr": "0x00000329D0AB9000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.22,
+        "ptr": "0x00000329D09C3000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.69,
+        "ptr": "0x00000329D0AB9000",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_juggernaut/juggernaut_omni_slash_rope.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329D0ABB400",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329D0996000",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.62,
+        "ptr": "0x00000329D099D800",
+        "num_active": 45
+       },
+       {
+        "at": "s0",
+        "age": 0.92,
+        "ptr": "0x00000329D0ABD800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329D0ABB400",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329D0996000",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.62,
+        "ptr": "0x00000329D099D800",
+        "num_active": 45
+       },
+       {
+        "at": "s0",
+        "age": 0.92,
+        "ptr": "0x00000329D0ABD800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329D09C7800",
+        "num_active": 60
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329D0ABB400",
+        "num_active": 60
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000329D0996000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329D09C7800",
+        "num_active": 60
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329D0ABB400",
+        "num_active": 60
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000329D0996000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329D09C7800",
+        "num_active": 60
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329D0ABB400",
+        "num_active": 60
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000329D0996000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.26,
+        "ptr": "0x0000032A06D40400",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 0.56,
+        "ptr": "0x00000329D09C6000",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 0.86,
+        "ptr": "0x00000329D09C7800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.26,
+        "ptr": "0x0000032A06D40400",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 0.56,
+        "ptr": "0x00000329D09C6000",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 0.86,
+        "ptr": "0x00000329D09C7800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.26,
+        "ptr": "0x0000032A06D40400",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 0.56,
+        "ptr": "0x00000329D09C6000",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 0.86,
+        "ptr": "0x00000329D09C7800",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329D0AB9C00",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x0000032A06D4A000",
+        "num_active": 13
+       },
+       {
+        "at": "s0",
+        "age": 0.62,
+        "ptr": "0x00000329D09C7800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329D0AB9C00",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x0000032A06D4A000",
+        "num_active": 13
+       },
+       {
+        "at": "s0",
+        "age": 0.62,
+        "ptr": "0x00000329D09C7800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329D0999000",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329D0AB9C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329D0999000",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329D0AB9C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.26,
+        "ptr": "0x00000329D0996C00",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 0.56,
+        "ptr": "0x00000329D0ABA800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.26,
+        "ptr": "0x00000329D0996C00",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 0.56,
+        "ptr": "0x00000329D0ABA800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.22,
+        "ptr": "0x00000329D09C7800",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 0.69,
+        "ptr": "0x00000329D09C9000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.22,
+        "ptr": "0x00000329D09C7800",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 0.69,
+        "ptr": "0x00000329D09C9000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.22,
+        "ptr": "0x00000329D09C7800",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 0.69,
+        "ptr": "0x00000329D09C9000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_juggernaut/juggernaut_omni_slash_trail_glow_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329D0995400",
+        "num_active": 49
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x0000032A06D0EC00",
+        "num_active": 100
+       },
+       {
+        "at": "s0",
+        "age": 0.62,
+        "ptr": "0x00000329D0ABF000",
+        "num_active": 100
+       },
+       {
+        "at": "s0",
+        "age": 0.92,
+        "ptr": "0x00000329D09CC000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329D0995400",
+        "num_active": 49
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x0000032A06D0EC00",
+        "num_active": 100
+       },
+       {
+        "at": "s0",
+        "age": 0.62,
+        "ptr": "0x00000329D0ABF000",
+        "num_active": 100
+       },
+       {
+        "at": "s0",
+        "age": 0.92,
+        "ptr": "0x00000329D09CC000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329D0AB7800",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329D0995400",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x0000032A06D0EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.16,
+        "ptr": "0x00000329D0ABF000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.46,
+        "ptr": "0x00000329D09CC000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329D0AB7800",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329D0995400",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x0000032A06D0EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.16,
+        "ptr": "0x00000329D0ABF000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.46,
+        "ptr": "0x00000329D09CC000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.26,
+        "ptr": "0x00000329D066B400",
+        "num_active": 100
+       },
+       {
+        "at": "s2",
+        "age": 0.56,
+        "ptr": "0x00000329D0999C00",
+        "num_active": 100
+       },
+       {
+        "at": "s2",
+        "age": 0.86,
+        "ptr": "0x00000329D0AB7800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329D0995400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x0000032A06D0EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.75,
+        "ptr": "0x00000329D0ABF000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.06,
+        "ptr": "0x00000329D09CC000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.26,
+        "ptr": "0x00000329D066B400",
+        "num_active": 100
+       },
+       {
+        "at": "s2",
+        "age": 0.56,
+        "ptr": "0x00000329D0999C00",
+        "num_active": 100
+       },
+       {
+        "at": "s2",
+        "age": 0.86,
+        "ptr": "0x00000329D0AB7800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329D0995400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x0000032A06D0EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.75,
+        "ptr": "0x00000329D0ABF000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.06,
+        "ptr": "0x00000329D09CC000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.09,
+        "ptr": "0x00000329D066B400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.39,
+        "ptr": "0x00000329D0999C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.69,
+        "ptr": "0x00000329D0AB7800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329D0995400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.28,
+        "ptr": "0x0000032A06D0EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329D0ABF000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.88,
+        "ptr": "0x00000329D09CC000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.09,
+        "ptr": "0x00000329D066B400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.39,
+        "ptr": "0x00000329D0999C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.69,
+        "ptr": "0x00000329D0AB7800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329D0995400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.28,
+        "ptr": "0x0000032A06D0EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329D0ABF000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.88,
+        "ptr": "0x00000329D09CC000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.09,
+        "ptr": "0x00000329D066B400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_juggernaut/juggernaut_omni_slash_tgt.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329D0AB0C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329D0996C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.62,
+        "ptr": "0x00000329D0999C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.92,
+        "ptr": "0x00000329D0ABCC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329D0AB0C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329D0996C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.62,
+        "ptr": "0x00000329D0999C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.92,
+        "ptr": "0x00000329D0ABCC00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329D09C8400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329D0AB0C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000329D0996C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329D09C8400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329D0AB0C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000329D0996C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.56,
+        "ptr": "0x00000329D066D800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.86,
+        "ptr": "0x00000329D09C8400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.56,
+        "ptr": "0x00000329D066D800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.86,
+        "ptr": "0x00000329D09C8400",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_juggernaut/juggernaut_omni_slash_trail_blur.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329D09CE400",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.62,
+        "ptr": "0x00000329D0990000",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.92,
+        "ptr": "0x00000329D09C5400",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329D09CE400",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.62,
+        "ptr": "0x00000329D0990000",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.92,
+        "ptr": "0x00000329D09C5400",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329D09C3C00",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000329D09CE400",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 1.16,
+        "ptr": "0x00000329D0990000",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 1.46,
+        "ptr": "0x00000329D09C5400",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329D09C3C00",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000329D09CE400",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 1.16,
+        "ptr": "0x00000329D0990000",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 1.46,
+        "ptr": "0x00000329D09C5400",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.26,
+        "ptr": "0x00000329D09C0000",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.56,
+        "ptr": "0x0000032A06D42800",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.86,
+        "ptr": "0x00000329D09C3C00",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329D09CE400",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.75,
+        "ptr": "0x00000329D0990000",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 2.06,
+        "ptr": "0x00000329D09C5400",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.26,
+        "ptr": "0x00000329D09C0000",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.56,
+        "ptr": "0x0000032A06D42800",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.86,
+        "ptr": "0x00000329D09C3C00",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329D09CE400",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.75,
+        "ptr": "0x00000329D0990000",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 2.06,
+        "ptr": "0x00000329D09C5400",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 1.09,
+        "ptr": "0x00000329D09C0000",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 1.39,
+        "ptr": "0x0000032A06D42800",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 1.69,
+        "ptr": "0x00000329D09C3C00",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 2.28,
+        "ptr": "0x00000329D09CE400",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329D0990000",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 2.88,
+        "ptr": "0x00000329D09C5400",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 1.09,
+        "ptr": "0x00000329D09C0000",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 1.39,
+        "ptr": "0x0000032A06D42800",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 1.69,
+        "ptr": "0x00000329D09C3C00",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 2.28,
+        "ptr": "0x00000329D09CE400",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329D0990000",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 2.88,
+        "ptr": "0x00000329D09C5400",
+        "num_active": 10
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329D0AB9000",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329D0999000",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329D0AB9000",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329D0999000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329D0992400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329D0992400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.26,
+        "ptr": "0x00000329D0996000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.26,
+        "ptr": "0x00000329D0996000",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.22,
+        "ptr": "0x00000329D09C6C00",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.22,
+        "ptr": "0x00000329D09C6C00",
+        "num_active": 3
+       }
+      ],
+      "particles/units/heroes/hero_juggernaut/juggernaut_omni_slash_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x0000032A06A1B800",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329D0991800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.62,
+        "ptr": "0x00000329D099B400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.92,
+        "ptr": "0x00000329D0ABE400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x0000032A06A1B800",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329D0991800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.62,
+        "ptr": "0x00000329D099B400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.92,
+        "ptr": "0x00000329D0ABE400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329D09C6C00",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x0000032A06A1B800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000329D0991800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329D09C6C00",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x0000032A06A1B800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000329D0991800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.26,
+        "ptr": "0x0000032A06D41000",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 0.56,
+        "ptr": "0x0000032A06D41C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.86,
+        "ptr": "0x00000329D09C6C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.26,
+        "ptr": "0x0000032A06D41000",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 0.56,
+        "ptr": "0x0000032A06D41C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.86,
+        "ptr": "0x00000329D09C6C00",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/damage_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329D0AB0000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329D0AB0000",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_juggernaut/juggernaut_omni_slash_trail_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329D0997800",
+        "num_active": 12
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329D09C4800",
+        "num_active": 25
+       },
+       {
+        "at": "s0",
+        "age": 0.62,
+        "ptr": "0x00000329D0ABC000",
+        "num_active": 25
+       },
+       {
+        "at": "s0",
+        "age": 0.92,
+        "ptr": "0x00000329D09CCC00",
+        "num_active": 25
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000329D0997800",
+        "num_active": 12
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x00000329D09C4800",
+        "num_active": 25
+       },
+       {
+        "at": "s0",
+        "age": 0.62,
+        "ptr": "0x00000329D0ABC000",
+        "num_active": 25
+       },
+       {
+        "at": "s0",
+        "age": 0.92,
+        "ptr": "0x00000329D09CCC00",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329D0AB0000",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329D0997800",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000329D09C4800",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 1.16,
+        "ptr": "0x00000329D0ABC000",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 1.46,
+        "ptr": "0x00000329D09CCC00",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000329D0AB0000",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.57,
+        "ptr": "0x00000329D0997800",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.87,
+        "ptr": "0x00000329D09C4800",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 1.16,
+        "ptr": "0x00000329D0ABC000",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 1.46,
+        "ptr": "0x00000329D09CCC00",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 0.26,
+        "ptr": "0x00000329D0669C00",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 0.56,
+        "ptr": "0x00000329D0994800",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 0.86,
+        "ptr": "0x00000329D0AB0000",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329D0997800",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329D09C4800",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.75,
+        "ptr": "0x00000329D0ABC000",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 2.06,
+        "ptr": "0x00000329D09CCC00",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 0.26,
+        "ptr": "0x00000329D0669C00",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 0.56,
+        "ptr": "0x00000329D0994800",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 0.86,
+        "ptr": "0x00000329D0AB0000",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329D0997800",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000329D09C4800",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.75,
+        "ptr": "0x00000329D0ABC000",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 2.06,
+        "ptr": "0x00000329D09CCC00",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 1.09,
+        "ptr": "0x00000329D0669C00",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 1.39,
+        "ptr": "0x00000329D0994800",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 1.69,
+        "ptr": "0x00000329D0AB0000",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329D0997800",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 2.28,
+        "ptr": "0x00000329D09C4800",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329D0ABC000",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 2.88,
+        "ptr": "0x00000329D09CCC00",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 1.09,
+        "ptr": "0x00000329D0669C00",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 1.39,
+        "ptr": "0x00000329D0994800",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 1.69,
+        "ptr": "0x00000329D0AB0000",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000329D0997800",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 2.28,
+        "ptr": "0x00000329D09C4800",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 2.58,
+        "ptr": "0x00000329D0ABC000",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 2.88,
+        "ptr": "0x00000329D09CCC00",
+        "num_active": 25
+       }
+      ],
+      "particles/msg_fx/msg_crit.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.56,
+        "ptr": "0x00000329D0ABCC00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.56,
+        "ptr": "0x00000329D0ABCC00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.22,
+        "ptr": "0x00000329D09C9C00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.69,
+        "ptr": "0x00000329D0ABB400",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 1.39,
+        "ptr": "0x00000329D0ABCC00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.22,
+        "ptr": "0x00000329D09C9C00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.69,
+        "ptr": "0x00000329D0ABB400",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 1.39,
+        "ptr": "0x00000329D0ABCC00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.22,
+        "ptr": "0x00000329D09C9C00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.69,
+        "ptr": "0x00000329D0ABB400",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 1.39,
+        "ptr": "0x00000329D0ABCC00",
+        "num_active": 4
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_171842.json"
+    }
+   },
+   "particles": [
+    "particles/generic_gameplay/damage_flash.vpcf",
+    "particles/generic_gameplay/generic_hit_blood.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+    "particles/msg_fx/msg_block.vpcf",
+    "particles/msg_fx/msg_crit.vpcf",
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/units/heroes/hero_juggernaut/juggernaut_omni_slash_flash.vpcf",
+    "particles/units/heroes/hero_juggernaut/juggernaut_omni_slash_rope.vpcf",
+    "particles/units/heroes/hero_juggernaut/juggernaut_omni_slash_tgt.vpcf",
+    "particles/units/heroes/hero_juggernaut/juggernaut_omni_slash_trail.vpcf",
+    "particles/units/heroes/hero_juggernaut/juggernaut_omni_slash_trail_blur.vpcf",
+    "particles/units/heroes/hero_juggernaut/juggernaut_omni_slash_trail_glow.vpcf",
+    "particles/units/heroes/hero_juggernaut/juggernaut_omni_slash_trail_glow_b.vpcf"
+   ]
+  }
+ }
+}

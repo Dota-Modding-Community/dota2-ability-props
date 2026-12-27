@@ -1,0 +1,1728 @@
+{
+ "hero": "npc_dota_hero_spirit_breaker",
+ "ability": "spirit_breaker_nether_strike",
+ "generated_at": "2026-12-27T17:55:49",
+ "source_probes": [
+  "logs\\probe_20261227_175508.json"
+ ],
+ "particle_count": 35,
+ "particles": [
+  "particles/generic_gameplay/generic_break.vpcf",
+  "particles/generic_gameplay/generic_break_dark.vpcf",
+  "particles/generic_gameplay/generic_break_glow.vpcf",
+  "particles/generic_gameplay/generic_break_model.vpcf",
+  "particles/generic_gameplay/generic_hit_blood.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+  "particles/generic_gameplay/generic_stunned.vpcf",
+  "particles/generic_gameplay/water_splash.vpcf",
+  "particles/generic_gameplay/water_splash_b.vpcf",
+  "particles/generic_gameplay/water_splash_d.vpcf",
+  "particles/items3_fx/silver_edge.vpcf",
+  "particles/items3_fx/silver_edge_b.vpcf",
+  "particles/items3_fx/silver_edge_c.vpcf",
+  "particles/items3_fx/silver_edge_d.vpcf",
+  "particles/items3_fx/silver_edge_slow.vpcf",
+  "particles/items3_fx/silver_edge_slow_b.vpcf",
+  "particles/items3_fx/silver_edge_slow_c.vpcf",
+  "particles/items3_fx/silver_edge_slow_d.vpcf",
+  "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+  "particles/units/heroes/hero_axe/axe_armor.vpcf",
+  "particles/units/heroes/hero_spirit_breaker/spirit_breaker_greater_bash.vpcf",
+  "particles/units/heroes/hero_spirit_breaker/spirit_breaker_greater_bash_energy.vpcf",
+  "particles/units/heroes/hero_spirit_breaker/spirit_breaker_greater_bash_flare.vpcf",
+  "particles/units/heroes/hero_spirit_breaker/spirit_breaker_greater_bash_flash.vpcf",
+  "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_begin.vpcf",
+  "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_begin_flash.vpcf",
+  "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_begin_smoke.vpcf",
+  "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_blur_b.vpcf",
+  "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_end.vpcf",
+  "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_glow.vpcf",
+  "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_start.vpcf",
+  "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_start_smoke.vpcf",
+  "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_start_smoke_2.vpcf"
+ ],
+ "modes": {
+  "base": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/generic_gameplay/generic_hit_blood.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+      "particles/generic_gameplay/generic_stunned.vpcf",
+      "particles/generic_gameplay/water_splash.vpcf",
+      "particles/generic_gameplay/water_splash_b.vpcf",
+      "particles/generic_gameplay/water_splash_d.vpcf",
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_greater_bash.vpcf",
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_greater_bash_energy.vpcf",
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_greater_bash_flare.vpcf",
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_greater_bash_flash.vpcf",
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_begin.vpcf",
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_begin_flash.vpcf",
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_begin_smoke.vpcf",
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_blur_b.vpcf",
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_end.vpcf",
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_glow.vpcf",
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_start.vpcf",
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_start_smoke.vpcf",
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_start_smoke_2.vpcf"
+     ],
+     "particle_count": 22,
+     "occurrences": {
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_greater_bash.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484E5265C00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484E5265C00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484E5265C00",
+        "num_active": 4
+       }
+      ],
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_greater_bash_flare.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484E5265000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484E5265000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484E5265000",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.16,
+        "ptr": "0x00000484F5BB2C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.16,
+        "ptr": "0x00000484F5BB2C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.16,
+        "ptr": "0x00000484F5BB2C00",
+        "num_active": 2
+       }
+      ],
+      "particles/generic_gameplay/generic_stunned.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484D8DC4C00",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484D8DC4C00",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484D8DC4C00",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 1.3,
+        "ptr": "0x00000484D8DC4C00",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 1.3,
+        "ptr": "0x00000484D8DC4C00",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 1.3,
+        "ptr": "0x00000484D8DC4C00",
+        "num_active": 24
+       }
+      ],
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_glow.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x00000484E526B000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x00000484E526B000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x00000484E526B000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.05,
+        "ptr": "0x00000484E526B000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.05,
+        "ptr": "0x00000484E526B000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.05,
+        "ptr": "0x00000484E526B000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_start_smoke.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484E5267400",
+        "num_active": 75
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484E5267400",
+        "num_active": 75
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484E5267400",
+        "num_active": 75
+       }
+      ],
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_start.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484E526A400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484E526A400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484E526A400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_blur_b.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484E5264400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484E5264400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484E5264400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.3,
+        "ptr": "0x00000484E5264400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.3,
+        "ptr": "0x00000484E5264400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.3,
+        "ptr": "0x00000484E5264400",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.16,
+        "ptr": "0x00000484F5BB3800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.16,
+        "ptr": "0x00000484F5BB3800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.16,
+        "ptr": "0x00000484F5BB3800",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.16,
+        "ptr": "0x00000484F5BB2000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.16,
+        "ptr": "0x00000484F5BB2000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.16,
+        "ptr": "0x00000484F5BB2000",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_begin_smoke.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484955C5800",
+        "num_active": 102
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484955C5800",
+        "num_active": 102
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484955C5800",
+        "num_active": 102
+       },
+       {
+        "at": "s3",
+        "age": 1.3,
+        "ptr": "0x00000484955C5800",
+        "num_active": 86
+       },
+       {
+        "at": "s3",
+        "age": 1.3,
+        "ptr": "0x00000484955C5800",
+        "num_active": 86
+       },
+       {
+        "at": "s3",
+        "age": 1.3,
+        "ptr": "0x00000484955C5800",
+        "num_active": 86
+       }
+      ],
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_begin_flash.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484E5268C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484E5263800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484E5268C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484E5263800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484E5268C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484E5263800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.3,
+        "ptr": "0x00000484E5263800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.3,
+        "ptr": "0x00000484E5263800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.3,
+        "ptr": "0x00000484E5263800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_start_smoke_2.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484E5266800",
+        "num_active": 134
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484E5269800",
+        "num_active": 146
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484E5266800",
+        "num_active": 134
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484E5269800",
+        "num_active": 146
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484E5266800",
+        "num_active": 134
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484E5269800",
+        "num_active": 146
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.16,
+        "ptr": "0x00000484F5BB4400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 0.16,
+        "ptr": "0x00000484F5BB4400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 0.16,
+        "ptr": "0x00000484F5BB4400",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_greater_bash_flash.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484F5BB0800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484F5BB0800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484F5BB0800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_end.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484E5268000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484E5268000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484E5268000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_greater_bash_energy.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484F5BB1400",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484F5BB1400",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484F5BB1400",
+        "num_active": 32
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.16,
+        "ptr": "0x00000484F5BB5000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.16,
+        "ptr": "0x00000484F5BB5000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.16,
+        "ptr": "0x00000484F5BB5000",
+        "num_active": 3
+       }
+      ],
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_begin.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484F2373800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484F2373800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484F2373800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.3,
+        "ptr": "0x00000484F2373800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.3,
+        "ptr": "0x00000484F2373800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.3,
+        "ptr": "0x00000484F2373800",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/water_splash.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.76,
+        "ptr": "0x00000484F5BB8000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.76,
+        "ptr": "0x00000484F5BB8000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.76,
+        "ptr": "0x00000484F5BB8000",
+        "num_active": 5
+       }
+      ],
+      "particles/generic_gameplay/water_splash_d.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.76,
+        "ptr": "0x00000484F5BB7400",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 0.76,
+        "ptr": "0x00000484F5BB7400",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 0.76,
+        "ptr": "0x00000484F5BB7400",
+        "num_active": 6
+       }
+      ],
+      "particles/generic_gameplay/water_splash_b.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.76,
+        "ptr": "0x00000484F5BB8C00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.76,
+        "ptr": "0x00000484F5BB8C00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.76,
+        "ptr": "0x00000484F5BB8C00",
+        "num_active": 5
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_175508.json"
+    }
+   },
+   "particles": [
+    "particles/generic_gameplay/generic_hit_blood.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+    "particles/generic_gameplay/generic_stunned.vpcf",
+    "particles/generic_gameplay/water_splash.vpcf",
+    "particles/generic_gameplay/water_splash_b.vpcf",
+    "particles/generic_gameplay/water_splash_d.vpcf",
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/units/heroes/hero_spirit_breaker/spirit_breaker_greater_bash.vpcf",
+    "particles/units/heroes/hero_spirit_breaker/spirit_breaker_greater_bash_energy.vpcf",
+    "particles/units/heroes/hero_spirit_breaker/spirit_breaker_greater_bash_flare.vpcf",
+    "particles/units/heroes/hero_spirit_breaker/spirit_breaker_greater_bash_flash.vpcf",
+    "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_begin.vpcf",
+    "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_begin_flash.vpcf",
+    "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_begin_smoke.vpcf",
+    "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_blur_b.vpcf",
+    "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_end.vpcf",
+    "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_glow.vpcf",
+    "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_start.vpcf",
+    "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_start_smoke.vpcf",
+    "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_start_smoke_2.vpcf"
+   ]
+  },
+  "both": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/generic_gameplay/generic_break.vpcf",
+      "particles/generic_gameplay/generic_break_dark.vpcf",
+      "particles/generic_gameplay/generic_break_glow.vpcf",
+      "particles/generic_gameplay/generic_break_model.vpcf",
+      "particles/generic_gameplay/generic_stunned.vpcf",
+      "particles/generic_gameplay/water_splash.vpcf",
+      "particles/generic_gameplay/water_splash_b.vpcf",
+      "particles/generic_gameplay/water_splash_d.vpcf",
+      "particles/items3_fx/silver_edge.vpcf",
+      "particles/items3_fx/silver_edge_b.vpcf",
+      "particles/items3_fx/silver_edge_c.vpcf",
+      "particles/items3_fx/silver_edge_d.vpcf",
+      "particles/items3_fx/silver_edge_slow.vpcf",
+      "particles/items3_fx/silver_edge_slow_b.vpcf",
+      "particles/items3_fx/silver_edge_slow_c.vpcf",
+      "particles/items3_fx/silver_edge_slow_d.vpcf",
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/units/heroes/hero_axe/axe_armor.vpcf",
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_greater_bash.vpcf",
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_greater_bash_energy.vpcf",
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_greater_bash_flare.vpcf",
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_greater_bash_flash.vpcf",
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_begin.vpcf",
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_begin_flash.vpcf",
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_begin_smoke.vpcf",
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_blur_b.vpcf",
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_end.vpcf",
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_glow.vpcf",
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_start.vpcf",
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_start_smoke.vpcf",
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_start_smoke_2.vpcf"
+     ],
+     "particle_count": 31,
+     "occurrences": {
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_greater_bash.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.32,
+        "ptr": "0x00000484DF026800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484DF021400",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.32,
+        "ptr": "0x00000484DF026800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484DF021400",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.32,
+        "ptr": "0x00000484DF026800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484DF021400",
+        "num_active": 4
+       }
+      ],
+      "particles/items3_fx/silver_edge_slow_c.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484E526A400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484E526A400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484E526A400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_greater_bash_flare.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.32,
+        "ptr": "0x00000484DF027400",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484DF022000",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 0.32,
+        "ptr": "0x00000484DF027400",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484DF022000",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 0.32,
+        "ptr": "0x00000484DF027400",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484DF022000",
+        "num_active": 64
+       }
+      ],
+      "particles/generic_gameplay/generic_break_glow.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484DF033400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484DF033400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484DF033400",
+        "num_active": 0
+       }
+      ],
+      "particles/items3_fx/silver_edge_b.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484DF034C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484DF034C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484DF034C00",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_stunned.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.32,
+        "ptr": "0x00000484DF025C00",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484E2F38800",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 0.32,
+        "ptr": "0x00000484DF025C00",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484E2F38800",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 0.32,
+        "ptr": "0x00000484DF025C00",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484E2F38800",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 1.25,
+        "ptr": "0x00000484DF025C00",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 1.28,
+        "ptr": "0x00000484E2F38800",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 1.25,
+        "ptr": "0x00000484DF025C00",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 1.28,
+        "ptr": "0x00000484E2F38800",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 1.25,
+        "ptr": "0x00000484DF025C00",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 1.28,
+        "ptr": "0x00000484E2F38800",
+        "num_active": 24
+       }
+      ],
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_glow.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.1,
+        "ptr": "0x00000484F26A5000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.1,
+        "ptr": "0x00000484F26A5000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.1,
+        "ptr": "0x00000484F26A5000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.03,
+        "ptr": "0x00000484F26A5000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.03,
+        "ptr": "0x00000484F26A5000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.03,
+        "ptr": "0x00000484F26A5000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_start_smoke.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484F26A5C00",
+        "num_active": 89
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484F26A5C00",
+        "num_active": 89
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484F26A5C00",
+        "num_active": 89
+       }
+      ],
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_start.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484F26A2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484F26A2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484F26A2C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_blur_b.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484E2F37000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484E2F37000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484E2F37000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.28,
+        "ptr": "0x00000484E2F37000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.28,
+        "ptr": "0x00000484E2F37000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.28,
+        "ptr": "0x00000484E2F37000",
+        "num_active": 0
+       }
+      ],
+      "particles/items3_fx/silver_edge.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484DF03A000",
+        "num_active": 27
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484DF03A000",
+        "num_active": 27
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484DF03A000",
+        "num_active": 27
+       }
+      ],
+      "particles/items3_fx/silver_edge_d.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484DF039400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484DF039400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484DF039400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_begin_smoke.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484E2F3F400",
+        "num_active": 68
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484E2F3F400",
+        "num_active": 68
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484E2F3F400",
+        "num_active": 68
+       },
+       {
+        "at": "s3",
+        "age": 1.28,
+        "ptr": "0x00000484E2F3F400",
+        "num_active": 101
+       },
+       {
+        "at": "s3",
+        "age": 1.28,
+        "ptr": "0x00000484E2F3F400",
+        "num_active": 101
+       },
+       {
+        "at": "s3",
+        "age": 1.28,
+        "ptr": "0x00000484E2F3F400",
+        "num_active": 101
+       }
+      ],
+      "particles/generic_gameplay/generic_break_dark.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484DF032800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484DF032800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484DF032800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_begin_flash.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484F26A4400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484E2F3E800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484F26A4400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484E2F3E800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484F26A4400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484E2F3E800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.28,
+        "ptr": "0x00000484E2F3E800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.28,
+        "ptr": "0x00000484E2F3E800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.28,
+        "ptr": "0x00000484E2F3E800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_start_smoke_2.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484DF020800",
+        "num_active": 181
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484F26A3800",
+        "num_active": 175
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484DF020800",
+        "num_active": 181
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484F26A3800",
+        "num_active": 175
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484DF020800",
+        "num_active": 181
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484F26A3800",
+        "num_active": 175
+       }
+      ],
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_greater_bash_flash.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.32,
+        "ptr": "0x00000484DF028000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484DF022C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.32,
+        "ptr": "0x00000484DF028000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484DF022C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.32,
+        "ptr": "0x00000484DF028000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484DF022C00",
+        "num_active": 0
+       }
+      ],
+      "particles/items3_fx/silver_edge_slow_b.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484E5267400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484E5268C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484E5267400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484E5268C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484E5267400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484E5268C00",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_break.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484DF031C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484DF031C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484DF031C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_end.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484F26A2000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484F26A2000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484F26A2000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_greater_bash_energy.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.32,
+        "ptr": "0x00000484DF028C00",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484DF023800",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 0.32,
+        "ptr": "0x00000484DF028C00",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484DF023800",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 0.32,
+        "ptr": "0x00000484DF028C00",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484DF023800",
+        "num_active": 32
+       }
+      ],
+      "particles/items3_fx/silver_edge_c.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484E5266800",
+        "num_active": 27
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484E5266800",
+        "num_active": 27
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484E5266800",
+        "num_active": 27
+       }
+      ],
+      "particles/generic_gameplay/generic_break_model.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484DF038800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484DF038800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484DF038800",
+        "num_active": 1
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.32,
+        "ptr": "0x00000484DF025000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.32,
+        "ptr": "0x00000484DF024400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484DF031000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484DF030400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.32,
+        "ptr": "0x00000484DF025000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.32,
+        "ptr": "0x00000484DF024400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484DF031000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484DF030400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.32,
+        "ptr": "0x00000484DF025000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.32,
+        "ptr": "0x00000484DF024400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484DF031000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484DF030400",
+        "num_active": 3
+       }
+      ],
+      "particles/items3_fx/silver_edge_slow.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484E5269800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484E5269800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484E5269800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_begin.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484E2F3B800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484E2F3B800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484E2F3B800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.28,
+        "ptr": "0x00000484E2F3B800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.28,
+        "ptr": "0x00000484E2F3B800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.28,
+        "ptr": "0x00000484E2F3B800",
+        "num_active": 0
+       }
+      ],
+      "particles/items3_fx/silver_edge_slow_d.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484955C5800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484955C5800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.35,
+        "ptr": "0x00000484955C5800",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/water_splash.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.72,
+        "ptr": "0x00000484DF02B000",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.72,
+        "ptr": "0x00000484DF02B000",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.72,
+        "ptr": "0x00000484DF02B000",
+        "num_active": 4
+       }
+      ],
+      "particles/units/heroes/hero_axe/axe_armor.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.78,
+        "ptr": "0x00000484DF02A400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.78,
+        "ptr": "0x00000484DF029800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.78,
+        "ptr": "0x00000484DF02A400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.78,
+        "ptr": "0x00000484DF029800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.78,
+        "ptr": "0x00000484DF02A400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.78,
+        "ptr": "0x00000484DF029800",
+        "num_active": 3
+       }
+      ],
+      "particles/generic_gameplay/water_splash_d.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.72,
+        "ptr": "0x00000484DF024400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.72,
+        "ptr": "0x00000484DF024400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.72,
+        "ptr": "0x00000484DF024400",
+        "num_active": 5
+       }
+      ],
+      "particles/generic_gameplay/water_splash_b.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.72,
+        "ptr": "0x00000484DF02BC00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.72,
+        "ptr": "0x00000484DF02BC00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.72,
+        "ptr": "0x00000484DF02BC00",
+        "num_active": 4
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_175508.json"
+    }
+   },
+   "particles": [
+    "particles/generic_gameplay/generic_break.vpcf",
+    "particles/generic_gameplay/generic_break_dark.vpcf",
+    "particles/generic_gameplay/generic_break_glow.vpcf",
+    "particles/generic_gameplay/generic_break_model.vpcf",
+    "particles/generic_gameplay/generic_stunned.vpcf",
+    "particles/generic_gameplay/water_splash.vpcf",
+    "particles/generic_gameplay/water_splash_b.vpcf",
+    "particles/generic_gameplay/water_splash_d.vpcf",
+    "particles/items3_fx/silver_edge.vpcf",
+    "particles/items3_fx/silver_edge_b.vpcf",
+    "particles/items3_fx/silver_edge_c.vpcf",
+    "particles/items3_fx/silver_edge_d.vpcf",
+    "particles/items3_fx/silver_edge_slow.vpcf",
+    "particles/items3_fx/silver_edge_slow_b.vpcf",
+    "particles/items3_fx/silver_edge_slow_c.vpcf",
+    "particles/items3_fx/silver_edge_slow_d.vpcf",
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/units/heroes/hero_axe/axe_armor.vpcf",
+    "particles/units/heroes/hero_spirit_breaker/spirit_breaker_greater_bash.vpcf",
+    "particles/units/heroes/hero_spirit_breaker/spirit_breaker_greater_bash_energy.vpcf",
+    "particles/units/heroes/hero_spirit_breaker/spirit_breaker_greater_bash_flare.vpcf",
+    "particles/units/heroes/hero_spirit_breaker/spirit_breaker_greater_bash_flash.vpcf",
+    "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_begin.vpcf",
+    "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_begin_flash.vpcf",
+    "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_begin_smoke.vpcf",
+    "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_blur_b.vpcf",
+    "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_end.vpcf",
+    "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_glow.vpcf",
+    "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_start.vpcf",
+    "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_start_smoke.vpcf",
+    "particles/units/heroes/hero_spirit_breaker/spirit_breaker_nether_strike_start_smoke_2.vpcf"
+   ]
+  }
+ }
+}

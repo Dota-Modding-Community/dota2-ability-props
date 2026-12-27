@@ -1,0 +1,2224 @@
+{
+ "hero": "npc_dota_hero_pugna",
+ "ability": "pugna_decrepify",
+ "generated_at": "2026-12-27T17:40:51",
+ "source_probes": [
+  "logs\\probe_20261227_174006.json"
+ ],
+ "particle_count": 23,
+ "particles": [
+  "particles/status_fx/status_effect_ghost.vpcf",
+  "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+  "particles/ui/hud/aghs_status_shard_start.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+  "particles/ui/hud/pugna_oblivion_savant_hud.vpcf",
+  "particles/ui/hud/pugna_oblivion_savant_hud_line.vpcf",
+  "particles/ui/hud/pugna_oblivion_savant_hud_line_glow.vpcf",
+  "particles/ui/hud/pugna_oblivion_savant_hud_sparks.vpcf",
+  "particles/ui_mouseactions/hero_ring.vpcf",
+  "particles/ui_mouseactions/hero_ring_arrow.vpcf",
+  "particles/ui_mouseactions/hero_ring_arrowshadow.vpcf",
+  "particles/ui_mouseactions/hero_underglow.vpcf",
+  "particles/ui_mouseactions/tower_range_indicator_alt.vpcf",
+  "particles/ui_mouseactions/tower_range_indicator_alt_edge_sharp.vpcf",
+  "particles/ui_mouseactions/tower_range_indicator_alt_ground.vpcf",
+  "particles/ui_mouseactions/tower_range_indicator_alt_line.vpcf",
+  "particles/ui_mouseactions/tower_range_indicator_alt_target.vpcf",
+  "particles/ui_mouseactions/tower_range_indicator_alt_target_crosshair.vpcf",
+  "particles/units/heroes/hero_pugna/pugna_decrepify.vpcf",
+  "particles/units/heroes/hero_pugna/pugna_decrepify_b.vpcf",
+  "particles/units/heroes/hero_pugna/pugna_decrepify_b_smoke.vpcf"
+ ],
+ "modes": {
+  "base": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/status_fx/status_effect_ghost.vpcf",
+      "particles/units/heroes/hero_pugna/pugna_decrepify.vpcf",
+      "particles/units/heroes/hero_pugna/pugna_decrepify_b.vpcf",
+      "particles/units/heroes/hero_pugna/pugna_decrepify_b_smoke.vpcf"
+     ],
+     "particle_count": 4,
+     "occurrences": {
+      "particles/units/heroes/hero_pugna/pugna_decrepify_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.15,
+        "ptr": "0x00000329B5A46400",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.15,
+        "ptr": "0x00000329B5A46400",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.15,
+        "ptr": "0x00000329B5A46400",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.86,
+        "ptr": "0x00000329B5A46400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.86,
+        "ptr": "0x00000329B5A46400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.86,
+        "ptr": "0x00000329B5A46400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.67,
+        "ptr": "0x00000329B5A46400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.67,
+        "ptr": "0x00000329B5A46400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.67,
+        "ptr": "0x00000329B5A46400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.67,
+        "ptr": "0x00000329B5A46400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.67,
+        "ptr": "0x00000329B5A46400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.67,
+        "ptr": "0x00000329B5A46400",
+        "num_active": 0
+       }
+      ],
+      "particles/status_fx/status_effect_ghost.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.15,
+        "ptr": "0x00000329B5A4A000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.15,
+        "ptr": "0x00000329B5A4A000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.15,
+        "ptr": "0x00000329B5A4A000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.86,
+        "ptr": "0x00000329B5A4A000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.86,
+        "ptr": "0x00000329B5A4A000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.86,
+        "ptr": "0x00000329B5A4A000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.67,
+        "ptr": "0x00000329B5A4A000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.67,
+        "ptr": "0x00000329B5A4A000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.67,
+        "ptr": "0x00000329B5A4A000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.67,
+        "ptr": "0x00000329B5A4A000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.67,
+        "ptr": "0x00000329B5A4A000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.67,
+        "ptr": "0x00000329B5A4A000",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_pugna/pugna_decrepify_b_smoke.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.15,
+        "ptr": "0x00000329B5A4E800",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.15,
+        "ptr": "0x00000329B5A4E800",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.15,
+        "ptr": "0x00000329B5A4E800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.86,
+        "ptr": "0x00000329B5A4E800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.86,
+        "ptr": "0x00000329B5A4E800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.86,
+        "ptr": "0x00000329B5A4E800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.67,
+        "ptr": "0x00000329B5A4E800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.67,
+        "ptr": "0x00000329B5A4E800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.67,
+        "ptr": "0x00000329B5A4E800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.67,
+        "ptr": "0x00000329B5A4E800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.67,
+        "ptr": "0x00000329B5A4E800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.67,
+        "ptr": "0x00000329B5A4E800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_pugna/pugna_decrepify.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.15,
+        "ptr": "0x00000329B5A4F400",
+        "num_active": 39
+       },
+       {
+        "at": "s0",
+        "age": 0.15,
+        "ptr": "0x00000329B5A4F400",
+        "num_active": 39
+       },
+       {
+        "at": "s0",
+        "age": 0.15,
+        "ptr": "0x00000329B5A4F400",
+        "num_active": 39
+       },
+       {
+        "at": "s1",
+        "age": 0.86,
+        "ptr": "0x00000329B5A4F400",
+        "num_active": 74
+       },
+       {
+        "at": "s1",
+        "age": 0.86,
+        "ptr": "0x00000329B5A4F400",
+        "num_active": 74
+       },
+       {
+        "at": "s1",
+        "age": 0.86,
+        "ptr": "0x00000329B5A4F400",
+        "num_active": 74
+       },
+       {
+        "at": "s2",
+        "age": 1.67,
+        "ptr": "0x00000329B5A4F400",
+        "num_active": 63
+       },
+       {
+        "at": "s2",
+        "age": 1.67,
+        "ptr": "0x00000329B5A4F400",
+        "num_active": 63
+       },
+       {
+        "at": "s2",
+        "age": 1.67,
+        "ptr": "0x00000329B5A4F400",
+        "num_active": 63
+       },
+       {
+        "at": "s3",
+        "age": 2.67,
+        "ptr": "0x00000329B5A4F400",
+        "num_active": 63
+       },
+       {
+        "at": "s3",
+        "age": 2.67,
+        "ptr": "0x00000329B5A4F400",
+        "num_active": 63
+       },
+       {
+        "at": "s3",
+        "age": 2.67,
+        "ptr": "0x00000329B5A4F400",
+        "num_active": 63
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_174006.json"
+    }
+   },
+   "particles": [
+    "particles/status_fx/status_effect_ghost.vpcf",
+    "particles/units/heroes/hero_pugna/pugna_decrepify.vpcf",
+    "particles/units/heroes/hero_pugna/pugna_decrepify_b.vpcf",
+    "particles/units/heroes/hero_pugna/pugna_decrepify_b_smoke.vpcf"
+   ]
+  },
+  "both": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/status_fx/status_effect_ghost.vpcf",
+      "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+      "particles/ui/hud/aghs_status_shard_start.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+      "particles/ui/hud/pugna_oblivion_savant_hud.vpcf",
+      "particles/ui/hud/pugna_oblivion_savant_hud_line.vpcf",
+      "particles/ui/hud/pugna_oblivion_savant_hud_line_glow.vpcf",
+      "particles/ui/hud/pugna_oblivion_savant_hud_sparks.vpcf",
+      "particles/ui_mouseactions/hero_ring.vpcf",
+      "particles/ui_mouseactions/hero_ring_arrow.vpcf",
+      "particles/ui_mouseactions/hero_ring_arrowshadow.vpcf",
+      "particles/ui_mouseactions/hero_underglow.vpcf",
+      "particles/ui_mouseactions/tower_range_indicator_alt.vpcf",
+      "particles/ui_mouseactions/tower_range_indicator_alt_edge_sharp.vpcf",
+      "particles/ui_mouseactions/tower_range_indicator_alt_ground.vpcf",
+      "particles/ui_mouseactions/tower_range_indicator_alt_line.vpcf",
+      "particles/ui_mouseactions/tower_range_indicator_alt_target.vpcf",
+      "particles/ui_mouseactions/tower_range_indicator_alt_target_crosshair.vpcf",
+      "particles/units/heroes/hero_pugna/pugna_decrepify.vpcf",
+      "particles/units/heroes/hero_pugna/pugna_decrepify_b.vpcf",
+      "particles/units/heroes/hero_pugna/pugna_decrepify_b_smoke.vpcf"
+     ],
+     "particle_count": 23,
+     "occurrences": {
+      "particles/ui/hud/aghs_status_shard_start.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.98,
+        "ptr": "0x0000032923EB7000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.98,
+        "ptr": "0x0000032923EB7000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.98,
+        "ptr": "0x0000032923EB7000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.56,
+        "ptr": "0x0000032923EB7000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.56,
+        "ptr": "0x0000032923EB7000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.56,
+        "ptr": "0x0000032923EB7000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.16,
+        "ptr": "0x0000032923EB7000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.16,
+        "ptr": "0x0000032923EB7000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.16,
+        "ptr": "0x0000032923EB7000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.99,
+        "ptr": "0x0000032923EB7000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.99,
+        "ptr": "0x0000032923EB7000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.99,
+        "ptr": "0x0000032923EB7000",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.98,
+        "ptr": "0x0000032923EB1C00",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.98,
+        "ptr": "0x0000032923EB1C00",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.98,
+        "ptr": "0x0000032923EB1C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.56,
+        "ptr": "0x0000032923EB1C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.56,
+        "ptr": "0x0000032923EB1C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.56,
+        "ptr": "0x0000032923EB1C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.16,
+        "ptr": "0x0000032923EB1C00",
+        "num_active": 17
+       },
+       {
+        "at": "s2",
+        "age": 2.16,
+        "ptr": "0x0000032923EB1C00",
+        "num_active": 17
+       },
+       {
+        "at": "s2",
+        "age": 2.16,
+        "ptr": "0x0000032923EB1C00",
+        "num_active": 17
+       },
+       {
+        "at": "s3",
+        "age": 2.99,
+        "ptr": "0x0000032923EB1C00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.99,
+        "ptr": "0x0000032923EB1C00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.99,
+        "ptr": "0x0000032923EB1C00",
+        "num_active": 16
+       }
+      ],
+      "particles/ui_mouseactions/hero_underglow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x000003299FFA8400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x000003299FFA6000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x000003299FFA7800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x000003299FFA8400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x000003299FFA6000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x000003299FFA7800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x000003299FFA8400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x000003299FFA6000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x000003299FFA7800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x000003299FFA8400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x000003299FFA6000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x000003299FFA7800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x000003299FFA8400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x000003299FFA6000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x000003299FFA7800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x000003299FFA8400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x000003299FFA6000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x000003299FFA7800",
+        "num_active": 1
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.98,
+        "ptr": "0x0000032923EB3400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.98,
+        "ptr": "0x0000032923EB3400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.98,
+        "ptr": "0x0000032923EB3400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.56,
+        "ptr": "0x0000032923EB3400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.56,
+        "ptr": "0x0000032923EB3400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.56,
+        "ptr": "0x0000032923EB3400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.16,
+        "ptr": "0x0000032923EB3400",
+        "num_active": 17
+       },
+       {
+        "at": "s2",
+        "age": 2.16,
+        "ptr": "0x0000032923EB3400",
+        "num_active": 17
+       },
+       {
+        "at": "s2",
+        "age": 2.16,
+        "ptr": "0x0000032923EB3400",
+        "num_active": 17
+       },
+       {
+        "at": "s3",
+        "age": 2.99,
+        "ptr": "0x0000032923EB3400",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.99,
+        "ptr": "0x0000032923EB3400",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.99,
+        "ptr": "0x0000032923EB3400",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_pugna/pugna_decrepify_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x000003299FFAA800",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x000003299FFAA800",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x000003299FFAA800",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x000003299FFAA800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x000003299FFAA800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x000003299FFAA800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299FFAA800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299FFAA800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299FFAA800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x000003299FFAA800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x000003299FFAA800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x000003299FFAA800",
+        "num_active": 0
+       }
+      ],
+      "particles/ui_mouseactions/tower_range_indicator_alt_target_crosshair.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x000003299FFA9C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x0000032923EBD000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x000003299FFA9C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x0000032923EBD000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x000003299FFA9C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x0000032923EBD000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x000003299FFA9C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x0000032923EBD000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x000003299FFA9C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x0000032923EBD000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x000003299FFA9C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x0000032923EBD000",
+        "num_active": 1
+       }
+      ],
+      "particles/ui_mouseactions/tower_range_indicator_alt_ground.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x0000032923EBE800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x0000032923EB1000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x0000032923EBE800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x0000032923EB1000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x0000032923EBE800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x0000032923EB1000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x0000032923EBE800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x0000032923EB1000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x0000032923EBE800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x0000032923EB1000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x0000032923EBE800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x0000032923EB1000",
+        "num_active": 1
+       }
+      ],
+      "particles/ui_mouseactions/tower_range_indicator_alt.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x0000032923EBDC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x0000032923EB0400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x0000032923EBDC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x0000032923EB0400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x0000032923EBDC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x0000032923EB0400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x0000032923EBDC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x0000032923EB0400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x0000032923EBDC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x0000032923EB0400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x0000032923EBDC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x0000032923EB0400",
+        "num_active": 0
+       }
+      ],
+      "particles/status_fx/status_effect_ghost.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329ACA14C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329ACA14C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329ACA14C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000329ACA14C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000329ACA14C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000329ACA14C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329ACA14C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329ACA14C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329ACA14C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000329ACA14C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000329ACA14C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000329ACA14C00",
+        "num_active": 1
+       }
+      ],
+      "particles/ui_mouseactions/tower_range_indicator_alt_target.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x000003299FFAB400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x0000032923EBC400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x000003299FFAB400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x0000032923EBC400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x000003299FFAB400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x0000032923EBC400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x000003299FFAB400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x0000032923EBC400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x000003299FFAB400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x0000032923EBC400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x000003299FFAB400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x0000032923EBC400",
+        "num_active": 1
+       }
+      ],
+      "particles/ui_mouseactions/tower_range_indicator_alt_edge_sharp.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x0000032923EBB800",
+        "num_active": 23
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x0000032923EB2800",
+        "num_active": 23
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x0000032923EBB800",
+        "num_active": 23
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x0000032923EB2800",
+        "num_active": 23
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x0000032923EBB800",
+        "num_active": 23
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x0000032923EB2800",
+        "num_active": 23
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x0000032923EBB800",
+        "num_active": 23
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x0000032923EB2800",
+        "num_active": 23
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x0000032923EBB800",
+        "num_active": 23
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x0000032923EB2800",
+        "num_active": 23
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x0000032923EBB800",
+        "num_active": 23
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x0000032923EB2800",
+        "num_active": 23
+       }
+      ],
+      "particles/units/heroes/hero_pugna/pugna_decrepify_b_smoke.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329ACA18800",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329ACA18800",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329ACA18800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000329ACA18800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000329ACA18800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000329ACA18800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329ACA18800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329ACA18800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329ACA18800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000329ACA18800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000329ACA18800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000329ACA18800",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_acquired.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.98,
+        "ptr": "0x0000032923EBA000",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.98,
+        "ptr": "0x0000032923EBA000",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.98,
+        "ptr": "0x0000032923EBA000",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 1.56,
+        "ptr": "0x0000032923EBA000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.56,
+        "ptr": "0x0000032923EBA000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.56,
+        "ptr": "0x0000032923EBA000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 2.16,
+        "ptr": "0x0000032923EBA000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 2.16,
+        "ptr": "0x0000032923EBA000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 2.16,
+        "ptr": "0x0000032923EBA000",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.99,
+        "ptr": "0x0000032923EBA000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.99,
+        "ptr": "0x0000032923EBA000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.99,
+        "ptr": "0x0000032923EBA000",
+        "num_active": 2
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.98,
+        "ptr": "0x0000032923EB4C00",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.98,
+        "ptr": "0x0000032923EB4C00",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.98,
+        "ptr": "0x0000032923EB4C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.56,
+        "ptr": "0x0000032923EB4C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.56,
+        "ptr": "0x0000032923EB4C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.56,
+        "ptr": "0x0000032923EB4C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.16,
+        "ptr": "0x0000032923EB4C00",
+        "num_active": 17
+       },
+       {
+        "at": "s2",
+        "age": 2.16,
+        "ptr": "0x0000032923EB4C00",
+        "num_active": 17
+       },
+       {
+        "at": "s2",
+        "age": 2.16,
+        "ptr": "0x0000032923EB4C00",
+        "num_active": 17
+       },
+       {
+        "at": "s3",
+        "age": 2.99,
+        "ptr": "0x0000032923EB4C00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.99,
+        "ptr": "0x0000032923EB4C00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.99,
+        "ptr": "0x0000032923EB4C00",
+        "num_active": 16
+       }
+      ],
+      "particles/ui_mouseactions/tower_range_indicator_alt_line.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x00000329B5A46400",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x0000032923EBAC00",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x00000329B5A46400",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x0000032923EBAC00",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x00000329B5A46400",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x0000032923EBAC00",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x00000329B5A46400",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x0000032923EBAC00",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x00000329B5A46400",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x0000032923EBAC00",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x00000329B5A46400",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 0.8,
+        "ptr": "0x0000032923EBAC00",
+        "num_active": 20
+       }
+      ],
+      "particles/units/heroes/hero_pugna/pugna_decrepify.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x000003299FFA0000",
+        "num_active": 34
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x000003299FFA0000",
+        "num_active": 34
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x000003299FFA0000",
+        "num_active": 34
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x000003299FFA0000",
+        "num_active": 63
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x000003299FFA0000",
+        "num_active": 63
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x000003299FFA0000",
+        "num_active": 63
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299FFA0000",
+        "num_active": 93
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299FFA0000",
+        "num_active": 93
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003299FFA0000",
+        "num_active": 93
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x000003299FFA0000",
+        "num_active": 62
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x000003299FFA0000",
+        "num_active": 62
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x000003299FFA0000",
+        "num_active": 62
+       }
+      ],
+      "particles/ui/hud/pugna_oblivion_savant_hud.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329ACA15800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329ACA15800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329ACA15800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.09,
+        "ptr": "0x00000329ACA15800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.09,
+        "ptr": "0x00000329ACA15800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.09,
+        "ptr": "0x00000329ACA15800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.93,
+        "ptr": "0x00000329ACA15800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.93,
+        "ptr": "0x00000329ACA15800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.93,
+        "ptr": "0x00000329ACA15800",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/pugna_oblivion_savant_hud_line.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329ACA17C00",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329ACA17C00",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329ACA17C00",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 1.09,
+        "ptr": "0x00000329ACA17C00",
+        "num_active": 20
+       },
+       {
+        "at": "s2",
+        "age": 1.09,
+        "ptr": "0x00000329ACA17C00",
+        "num_active": 20
+       },
+       {
+        "at": "s2",
+        "age": 1.09,
+        "ptr": "0x00000329ACA17C00",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 1.93,
+        "ptr": "0x00000329ACA17C00",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 1.93,
+        "ptr": "0x00000329ACA17C00",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 1.93,
+        "ptr": "0x00000329ACA17C00",
+        "num_active": 20
+       }
+      ],
+      "particles/ui/hud/pugna_oblivion_savant_hud_sparks.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329EEDB3000",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329ACA16400",
+        "num_active": 9
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329ACA17000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329EEDB3000",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329ACA16400",
+        "num_active": 9
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329ACA17000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329EEDB3000",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329ACA16400",
+        "num_active": 9
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329ACA17000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.09,
+        "ptr": "0x00000329EEDB3000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.09,
+        "ptr": "0x00000329ACA16400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.09,
+        "ptr": "0x00000329ACA17000",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 1.09,
+        "ptr": "0x00000329EEDB3000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.09,
+        "ptr": "0x00000329ACA16400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.09,
+        "ptr": "0x00000329ACA17000",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 1.09,
+        "ptr": "0x00000329EEDB3000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.09,
+        "ptr": "0x00000329ACA16400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.09,
+        "ptr": "0x00000329ACA17000",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 1.93,
+        "ptr": "0x00000329EEDB3000",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 1.93,
+        "ptr": "0x00000329ACA16400",
+        "num_active": 9
+       },
+       {
+        "at": "s3",
+        "age": 1.93,
+        "ptr": "0x00000329ACA17000",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 1.93,
+        "ptr": "0x00000329EEDB3000",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 1.93,
+        "ptr": "0x00000329ACA16400",
+        "num_active": 9
+       },
+       {
+        "at": "s3",
+        "age": 1.93,
+        "ptr": "0x00000329ACA17000",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 1.93,
+        "ptr": "0x00000329EEDB3000",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 1.93,
+        "ptr": "0x00000329ACA16400",
+        "num_active": 9
+       },
+       {
+        "at": "s3",
+        "age": 1.93,
+        "ptr": "0x00000329ACA17000",
+        "num_active": 8
+       }
+      ],
+      "particles/ui/hud/pugna_oblivion_savant_hud_line_glow.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329EE0D8000",
+        "num_active": 11
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329EE0D8000",
+        "num_active": 11
+       },
+       {
+        "at": "s1",
+        "age": 0.5,
+        "ptr": "0x00000329EE0D8000",
+        "num_active": 11
+       },
+       {
+        "at": "s2",
+        "age": 1.09,
+        "ptr": "0x00000329EE0D8000",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.09,
+        "ptr": "0x00000329EE0D8000",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.09,
+        "ptr": "0x00000329EE0D8000",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 1.93,
+        "ptr": "0x00000329EE0D8000",
+        "num_active": 9
+       },
+       {
+        "at": "s3",
+        "age": 1.93,
+        "ptr": "0x00000329EE0D8000",
+        "num_active": 9
+       },
+       {
+        "at": "s3",
+        "age": 1.93,
+        "ptr": "0x00000329EE0D8000",
+        "num_active": 9
+       }
+      ],
+      "particles/ui_mouseactions/hero_ring_arrow.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.43,
+        "ptr": "0x000003299FFAE400",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.43,
+        "ptr": "0x00000329B5A4E800",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.43,
+        "ptr": "0x00000329EE0D9800",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.43,
+        "ptr": "0x000003299FFAE400",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.43,
+        "ptr": "0x00000329B5A4E800",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.43,
+        "ptr": "0x00000329EE0D9800",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.43,
+        "ptr": "0x000003299FFAE400",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.43,
+        "ptr": "0x00000329B5A4E800",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.43,
+        "ptr": "0x00000329EE0D9800",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.26,
+        "ptr": "0x000003299FFAE400",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.26,
+        "ptr": "0x00000329B5A4E800",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.26,
+        "ptr": "0x00000329EE0D9800",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.26,
+        "ptr": "0x000003299FFAE400",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.26,
+        "ptr": "0x00000329B5A4E800",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.26,
+        "ptr": "0x00000329EE0D9800",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.26,
+        "ptr": "0x000003299FFAE400",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.26,
+        "ptr": "0x00000329B5A4E800",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.26,
+        "ptr": "0x00000329EE0D9800",
+        "num_active": 72
+       }
+      ],
+      "particles/ui_mouseactions/hero_ring.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.43,
+        "ptr": "0x00000329B5A4F400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.43,
+        "ptr": "0x00000329EE0DA400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.43,
+        "ptr": "0x00000329EE0D7400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.43,
+        "ptr": "0x00000329B5A4F400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.43,
+        "ptr": "0x00000329EE0DA400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.43,
+        "ptr": "0x00000329EE0D7400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.43,
+        "ptr": "0x00000329B5A4F400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.43,
+        "ptr": "0x00000329EE0DA400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.43,
+        "ptr": "0x00000329EE0D7400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.26,
+        "ptr": "0x00000329B5A4F400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.26,
+        "ptr": "0x00000329EE0DA400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.26,
+        "ptr": "0x00000329EE0D7400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.26,
+        "ptr": "0x00000329B5A4F400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.26,
+        "ptr": "0x00000329EE0DA400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.26,
+        "ptr": "0x00000329EE0D7400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.26,
+        "ptr": "0x00000329B5A4F400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.26,
+        "ptr": "0x00000329EE0DA400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.26,
+        "ptr": "0x00000329EE0D7400",
+        "num_active": 1
+       }
+      ],
+      "particles/ui_mouseactions/hero_ring_arrowshadow.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.43,
+        "ptr": "0x00000329EE0D6800",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.43,
+        "ptr": "0x00000329EE0D6800",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.43,
+        "ptr": "0x00000329EE0D6800",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.26,
+        "ptr": "0x00000329EE0D6800",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.26,
+        "ptr": "0x00000329EE0D6800",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.26,
+        "ptr": "0x00000329EE0D6800",
+        "num_active": 72
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_174006.json"
+    }
+   },
+   "particles": [
+    "particles/status_fx/status_effect_ghost.vpcf",
+    "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+    "particles/ui/hud/aghs_status_shard_start.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+    "particles/ui/hud/pugna_oblivion_savant_hud.vpcf",
+    "particles/ui/hud/pugna_oblivion_savant_hud_line.vpcf",
+    "particles/ui/hud/pugna_oblivion_savant_hud_line_glow.vpcf",
+    "particles/ui/hud/pugna_oblivion_savant_hud_sparks.vpcf",
+    "particles/ui_mouseactions/hero_ring.vpcf",
+    "particles/ui_mouseactions/hero_ring_arrow.vpcf",
+    "particles/ui_mouseactions/hero_ring_arrowshadow.vpcf",
+    "particles/ui_mouseactions/hero_underglow.vpcf",
+    "particles/ui_mouseactions/tower_range_indicator_alt.vpcf",
+    "particles/ui_mouseactions/tower_range_indicator_alt_edge_sharp.vpcf",
+    "particles/ui_mouseactions/tower_range_indicator_alt_ground.vpcf",
+    "particles/ui_mouseactions/tower_range_indicator_alt_line.vpcf",
+    "particles/ui_mouseactions/tower_range_indicator_alt_target.vpcf",
+    "particles/ui_mouseactions/tower_range_indicator_alt_target_crosshair.vpcf",
+    "particles/units/heroes/hero_pugna/pugna_decrepify.vpcf",
+    "particles/units/heroes/hero_pugna/pugna_decrepify_b.vpcf",
+    "particles/units/heroes/hero_pugna/pugna_decrepify_b_smoke.vpcf"
+   ]
+  }
+ }
+}

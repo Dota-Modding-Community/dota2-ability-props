@@ -1,0 +1,1853 @@
+{
+ "hero": "npc_dota_hero_morphling",
+ "ability": "__attack__",
+ "generated_at": "2026-12-27T17:21:09",
+ "source_probes": [
+  "logs\\probe_20261227_172014.json"
+ ],
+ "particle_count": 16,
+ "particles": [
+  "particles/generic_gameplay/damage_flash.vpcf",
+  "particles/generic_gameplay/generic_hit_blood.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+  "particles/msg_fx/msg_block.vpcf",
+  "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+  "particles/units/heroes/hero_morphling/morphling_base_attack.vpcf",
+  "particles/units/heroes/hero_morphling/morphling_base_attack_explosion.vpcf",
+  "particles/units/heroes/hero_morphling/morphling_base_attack_explosion_flash.vpcf",
+  "particles/units/heroes/hero_morphling/morphling_base_attack_explosion_splash.vpcf",
+  "particles/units/heroes/hero_morphling/morphling_base_attack_launch.vpcf",
+  "particles/units/heroes/hero_morphling/morphling_base_attack_launch_b.vpcf",
+  "particles/units/heroes/hero_morphling/morphling_base_attack_trail.vpcf",
+  "particles/units/heroes/hero_morphling/morphling_base_attack_trail_b.vpcf",
+  "particles/units/heroes/hero_morphling/morphling_base_attack_trail_d.vpcf"
+ ],
+ "modes": {
+  "base": {
+   "scenarios": {
+    "normal_attack": {
+     "particles": [
+      "particles/generic_gameplay/damage_flash.vpcf",
+      "particles/generic_gameplay/generic_hit_blood.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+      "particles/msg_fx/msg_block.vpcf",
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/units/heroes/hero_morphling/morphling_base_attack.vpcf",
+      "particles/units/heroes/hero_morphling/morphling_base_attack_explosion.vpcf",
+      "particles/units/heroes/hero_morphling/morphling_base_attack_explosion_flash.vpcf",
+      "particles/units/heroes/hero_morphling/morphling_base_attack_explosion_splash.vpcf",
+      "particles/units/heroes/hero_morphling/morphling_base_attack_launch.vpcf",
+      "particles/units/heroes/hero_morphling/morphling_base_attack_launch_b.vpcf",
+      "particles/units/heroes/hero_morphling/morphling_base_attack_trail.vpcf",
+      "particles/units/heroes/hero_morphling/morphling_base_attack_trail_b.vpcf",
+      "particles/units/heroes/hero_morphling/morphling_base_attack_trail_d.vpcf"
+     ],
+     "particle_count": 16,
+     "occurrences": {
+      "particles/msg_fx/msg_block.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000329AB409000",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000329AB409000",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000329AB409000",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000329AB409000",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000329AB409000",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000329AB409000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000329AB40E400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000329AB40E400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000329AB40E400",
+        "num_active": 5
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000329AB401800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000329AB401800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000329AB401800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1DFB800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000329AB401800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1DFB800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000329AB401800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1DFB800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000329AB401800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000329A82F6800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.61,
+        "ptr": "0x00000329D1DFB800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000329A82F6800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.61,
+        "ptr": "0x00000329D1DFB800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000329A82F6800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.61,
+        "ptr": "0x00000329D1DFB800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000329AB402400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000329AB402400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000329AB402400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_morphling/morphling_base_attack.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.19,
+        "ptr": "0x00000329E0FE5400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.19,
+        "ptr": "0x00000329E0FE5400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.19,
+        "ptr": "0x00000329E0FE5400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x00000329D1DF4C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000329E0FE5400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x00000329D1DF4C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000329E0FE5400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x00000329D1DF4C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000329E0FE5400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.25,
+        "ptr": "0x00000329D1DFE800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.78,
+        "ptr": "0x00000329D1DF4C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.25,
+        "ptr": "0x00000329D1DFE800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.78,
+        "ptr": "0x00000329D1DF4C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.25,
+        "ptr": "0x00000329D1DFE800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.78,
+        "ptr": "0x00000329D1DF4C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000329A82F1400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.05,
+        "ptr": "0x00000329D1DFE800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000329A82F1400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.05,
+        "ptr": "0x00000329D1DFE800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000329A82F1400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.05,
+        "ptr": "0x00000329D1DFE800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_morphling/morphling_base_attack_explosion.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000329E0FED800",
+        "num_active": 128
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000329E0FED800",
+        "num_active": 128
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000329E0FED800",
+        "num_active": 128
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1DF5800",
+        "num_active": 128
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000329E0FED800",
+        "num_active": 78
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1DF5800",
+        "num_active": 128
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000329E0FED800",
+        "num_active": 78
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1DF5800",
+        "num_active": 128
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000329E0FED800",
+        "num_active": 78
+       },
+       {
+        "at": "s2",
+        "age": 0.08,
+        "ptr": "0x00000329D1DFDC00",
+        "num_active": 128
+       },
+       {
+        "at": "s2",
+        "age": 0.6,
+        "ptr": "0x00000329D1DF5800",
+        "num_active": 95
+       },
+       {
+        "at": "s2",
+        "age": 0.08,
+        "ptr": "0x00000329D1DFDC00",
+        "num_active": 128
+       },
+       {
+        "at": "s2",
+        "age": 0.6,
+        "ptr": "0x00000329D1DF5800",
+        "num_active": 95
+       },
+       {
+        "at": "s2",
+        "age": 0.08,
+        "ptr": "0x00000329D1DFDC00",
+        "num_active": 128
+       },
+       {
+        "at": "s2",
+        "age": 0.6,
+        "ptr": "0x00000329D1DF5800",
+        "num_active": 95
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000329A82F0800",
+        "num_active": 128
+       },
+       {
+        "at": "s3",
+        "age": 0.88,
+        "ptr": "0x00000329D1DFDC00",
+        "num_active": 31
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000329A82F0800",
+        "num_active": 128
+       },
+       {
+        "at": "s3",
+        "age": 0.88,
+        "ptr": "0x00000329D1DFDC00",
+        "num_active": 31
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000329A82F0800",
+        "num_active": 128
+       },
+       {
+        "at": "s3",
+        "age": 0.88,
+        "ptr": "0x00000329D1DFDC00",
+        "num_active": 31
+       }
+      ],
+      "particles/units/heroes/hero_morphling/morphling_base_attack_launch.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.19,
+        "ptr": "0x00000329AB40CC00",
+        "num_active": 40
+       },
+       {
+        "at": "s0",
+        "age": 0.19,
+        "ptr": "0x00000329AB40CC00",
+        "num_active": 40
+       },
+       {
+        "at": "s0",
+        "age": 0.19,
+        "ptr": "0x00000329AB40CC00",
+        "num_active": 40
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x00000329D1DF9400",
+        "num_active": 40
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000329AB40CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x00000329D1DF9400",
+        "num_active": 40
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000329AB40CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x00000329D1DF9400",
+        "num_active": 40
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000329AB40CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.25,
+        "ptr": "0x00000329A82F4400",
+        "num_active": 40
+       },
+       {
+        "at": "s2",
+        "age": 0.78,
+        "ptr": "0x00000329D1DF9400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.25,
+        "ptr": "0x00000329A82F4400",
+        "num_active": 40
+       },
+       {
+        "at": "s2",
+        "age": 0.78,
+        "ptr": "0x00000329D1DF9400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.25,
+        "ptr": "0x00000329A82F4400",
+        "num_active": 40
+       },
+       {
+        "at": "s2",
+        "age": 0.78,
+        "ptr": "0x00000329D1DF9400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000329AB40D800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 1.05,
+        "ptr": "0x00000329A82F4400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000329AB40D800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 1.05,
+        "ptr": "0x00000329A82F4400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000329AB40D800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 1.05,
+        "ptr": "0x00000329A82F4400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_morphling/morphling_base_attack_explosion_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000329E0FEF000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000329E0FEF000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000329E0FEF000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1DF4000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000329E0FEF000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1DF4000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000329E0FEF000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1DF4000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000329E0FEF000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.08,
+        "ptr": "0x00000329D1DFF400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.6,
+        "ptr": "0x00000329D1DF4000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.08,
+        "ptr": "0x00000329D1DFF400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.6,
+        "ptr": "0x00000329D1DF4000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.08,
+        "ptr": "0x00000329D1DFF400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.6,
+        "ptr": "0x00000329D1DF4000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000329A82F2000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.88,
+        "ptr": "0x00000329D1DFF400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000329A82F2000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.88,
+        "ptr": "0x00000329D1DFF400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000329A82F2000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.88,
+        "ptr": "0x00000329D1DFF400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_morphling/morphling_base_attack_launch_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.19,
+        "ptr": "0x00000329AB40F000",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.19,
+        "ptr": "0x00000329AB40F000",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.19,
+        "ptr": "0x00000329AB40F000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x00000329D1DFA000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000329AB40F000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x00000329D1DFA000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000329AB40F000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x00000329D1DFA000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000329AB40F000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.25,
+        "ptr": "0x00000329A82F5000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.78,
+        "ptr": "0x00000329D1DFA000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.25,
+        "ptr": "0x00000329A82F5000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.78,
+        "ptr": "0x00000329D1DFA000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.25,
+        "ptr": "0x00000329A82F5000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.78,
+        "ptr": "0x00000329D1DFA000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000329AB40C000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.05,
+        "ptr": "0x00000329A82F5000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000329AB40C000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.05,
+        "ptr": "0x00000329A82F5000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000329AB40C000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.05,
+        "ptr": "0x00000329A82F5000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_morphling/morphling_base_attack_trail_d.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.19,
+        "ptr": "0x00000329AB40E400",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.19,
+        "ptr": "0x00000329AB40E400",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.19,
+        "ptr": "0x00000329AB40E400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x00000329D1DF7C00",
+        "num_active": 9
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000329AB40E400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x00000329D1DF7C00",
+        "num_active": 9
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000329AB40E400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x00000329D1DF7C00",
+        "num_active": 9
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000329AB40E400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.25,
+        "ptr": "0x00000329E8B3F400",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 0.78,
+        "ptr": "0x00000329D1DF7C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.25,
+        "ptr": "0x00000329E8B3F400",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 0.78,
+        "ptr": "0x00000329D1DF7C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.25,
+        "ptr": "0x00000329E8B3F400",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 0.78,
+        "ptr": "0x00000329D1DF7C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000329AB40CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.05,
+        "ptr": "0x00000329E8B3F400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000329AB40CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.05,
+        "ptr": "0x00000329E8B3F400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000329AB40CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.05,
+        "ptr": "0x00000329E8B3F400",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000329AB400000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000329AB400000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000329AB400000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1DF3400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000329AB400000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1DF3400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000329AB400000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1DF3400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000329AB400000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000329A82F7400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.61,
+        "ptr": "0x00000329D1DF3400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000329A82F7400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.61,
+        "ptr": "0x00000329D1DF3400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000329A82F7400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.61,
+        "ptr": "0x00000329D1DF3400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000329AB400C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000329AB400C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000329AB400C00",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000329AB402400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000329AB402400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000329AB402400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1DFAC00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000329AB402400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1DFAC00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000329AB402400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1DFAC00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000329AB402400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000329A82F5C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.61,
+        "ptr": "0x00000329D1DFAC00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000329A82F5C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.61,
+        "ptr": "0x00000329D1DFAC00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000329A82F5C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.61,
+        "ptr": "0x00000329D1DFAC00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000329AB409000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000329AB409000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000329AB409000",
+        "num_active": 1
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000329AB400C00",
+        "num_active": 15
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000329AB400C00",
+        "num_active": 15
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000329AB400C00",
+        "num_active": 15
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1DFC400",
+        "num_active": 11
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000329AB400C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1DFC400",
+        "num_active": 11
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000329AB400C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1DFC400",
+        "num_active": 11
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000329AB400C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000329A82F8000",
+        "num_active": 17
+       },
+       {
+        "at": "s2",
+        "age": 0.61,
+        "ptr": "0x00000329D1DFC400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000329A82F8000",
+        "num_active": 17
+       },
+       {
+        "at": "s2",
+        "age": 0.61,
+        "ptr": "0x00000329D1DFC400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000329A82F8000",
+        "num_active": 17
+       },
+       {
+        "at": "s2",
+        "age": 0.61,
+        "ptr": "0x00000329D1DFC400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000329AB400000",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000329AB400000",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000329AB400000",
+        "num_active": 7
+       }
+      ],
+      "particles/units/heroes/hero_morphling/morphling_base_attack_trail_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.19,
+        "ptr": "0x00000329AB40C000",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.19,
+        "ptr": "0x00000329AB40C000",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.19,
+        "ptr": "0x00000329AB40C000",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x00000329D1DF8800",
+        "num_active": 55
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000329AB40C000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x00000329D1DF8800",
+        "num_active": 55
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000329AB40C000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x00000329D1DF8800",
+        "num_active": 55
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000329AB40C000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.25,
+        "ptr": "0x00000329A82F3800",
+        "num_active": 49
+       },
+       {
+        "at": "s2",
+        "age": 0.78,
+        "ptr": "0x00000329D1DF8800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.25,
+        "ptr": "0x00000329A82F3800",
+        "num_active": 49
+       },
+       {
+        "at": "s2",
+        "age": 0.78,
+        "ptr": "0x00000329D1DF8800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.25,
+        "ptr": "0x00000329A82F3800",
+        "num_active": 49
+       },
+       {
+        "at": "s2",
+        "age": 0.78,
+        "ptr": "0x00000329D1DF8800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000329AB40F000",
+        "num_active": 32
+       },
+       {
+        "at": "s3",
+        "age": 1.05,
+        "ptr": "0x00000329A82F3800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000329AB40F000",
+        "num_active": 32
+       },
+       {
+        "at": "s3",
+        "age": 1.05,
+        "ptr": "0x00000329A82F3800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000329AB40F000",
+        "num_active": 32
+       },
+       {
+        "at": "s3",
+        "age": 1.05,
+        "ptr": "0x00000329A82F3800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_morphling/morphling_base_attack_trail.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.19,
+        "ptr": "0x00000329AB40D800",
+        "num_active": 69
+       },
+       {
+        "at": "s0",
+        "age": 0.19,
+        "ptr": "0x00000329AB40D800",
+        "num_active": 69
+       },
+       {
+        "at": "s0",
+        "age": 0.19,
+        "ptr": "0x00000329AB40D800",
+        "num_active": 69
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x00000329D1DF7000",
+        "num_active": 117
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000329AB40D800",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x00000329D1DF7000",
+        "num_active": 117
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000329AB40D800",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.21,
+        "ptr": "0x00000329D1DF7000",
+        "num_active": 117
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000329AB40D800",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 0.25,
+        "ptr": "0x00000329F20EE400",
+        "num_active": 106
+       },
+       {
+        "at": "s2",
+        "age": 0.78,
+        "ptr": "0x00000329D1DF7000",
+        "num_active": 11
+       },
+       {
+        "at": "s2",
+        "age": 0.25,
+        "ptr": "0x00000329F20EE400",
+        "num_active": 106
+       },
+       {
+        "at": "s2",
+        "age": 0.78,
+        "ptr": "0x00000329D1DF7000",
+        "num_active": 11
+       },
+       {
+        "at": "s2",
+        "age": 0.25,
+        "ptr": "0x00000329F20EE400",
+        "num_active": 106
+       },
+       {
+        "at": "s2",
+        "age": 0.78,
+        "ptr": "0x00000329D1DF7000",
+        "num_active": 11
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000329E1E5B400",
+        "num_active": 45
+       },
+       {
+        "at": "s3",
+        "age": 1.05,
+        "ptr": "0x00000329F20EE400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000329E1E5B400",
+        "num_active": 45
+       },
+       {
+        "at": "s3",
+        "age": 1.05,
+        "ptr": "0x00000329F20EE400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000329E1E5B400",
+        "num_active": 45
+       },
+       {
+        "at": "s3",
+        "age": 1.05,
+        "ptr": "0x00000329F20EE400",
+        "num_active": 0
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000329D1DF3400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000329D1DF3400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000329D1DF3400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1DFD000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1DFD000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1DFD000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000329A82F8C00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000329A82F8C00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000329A82F8C00",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000329AB401800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000329AB401800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000329AB401800",
+        "num_active": 3
+       }
+      ],
+      "particles/generic_gameplay/damage_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000329D1DF4000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000329D1DF4000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000329D1DF4000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1DFDC00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1DFDC00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1DFDC00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000329A82F2000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000329A82F2000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000329A82F2000",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_morphling/morphling_base_attack_explosion_splash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000329E0FEE400",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000329E0FEE400",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000329E0FEE400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1DF6400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000329E0FEE400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1DF6400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000329E0FEE400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.03,
+        "ptr": "0x00000329D1DF6400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.64,
+        "ptr": "0x00000329E0FEE400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.08,
+        "ptr": "0x000003299775A800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.6,
+        "ptr": "0x00000329D1DF6400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.08,
+        "ptr": "0x000003299775A800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.6,
+        "ptr": "0x00000329D1DF6400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.08,
+        "ptr": "0x000003299775A800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.6,
+        "ptr": "0x00000329D1DF6400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000329E1E5C000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.88,
+        "ptr": "0x000003299775A800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000329E1E5C000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.88,
+        "ptr": "0x000003299775A800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000329E1E5C000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.88,
+        "ptr": "0x000003299775A800",
+        "num_active": 0
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_172014.json"
+    }
+   },
+   "particles": [
+    "particles/generic_gameplay/damage_flash.vpcf",
+    "particles/generic_gameplay/generic_hit_blood.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+    "particles/msg_fx/msg_block.vpcf",
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/units/heroes/hero_morphling/morphling_base_attack.vpcf",
+    "particles/units/heroes/hero_morphling/morphling_base_attack_explosion.vpcf",
+    "particles/units/heroes/hero_morphling/morphling_base_attack_explosion_flash.vpcf",
+    "particles/units/heroes/hero_morphling/morphling_base_attack_explosion_splash.vpcf",
+    "particles/units/heroes/hero_morphling/morphling_base_attack_launch.vpcf",
+    "particles/units/heroes/hero_morphling/morphling_base_attack_launch_b.vpcf",
+    "particles/units/heroes/hero_morphling/morphling_base_attack_trail.vpcf",
+    "particles/units/heroes/hero_morphling/morphling_base_attack_trail_b.vpcf",
+    "particles/units/heroes/hero_morphling/morphling_base_attack_trail_d.vpcf"
+   ]
+  }
+ }
+}

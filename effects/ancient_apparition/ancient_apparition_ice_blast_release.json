@@ -1,0 +1,4935 @@
+{
+ "hero": "npc_dota_hero_ancient_apparition",
+ "ability": "ancient_apparition_ice_blast_release",
+ "generated_at": "2026-12-27T17:51:15",
+ "source_probes": [
+  "logs\\probe_20261227_175023.json"
+ ],
+ "particle_count": 32,
+ "particles": [
+  "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+  "particles/status_fx/status_effect_iceblast.vpcf",
+  "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+  "particles/ui/hud/aghs_status_shard_start.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_debuff.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_debuff_b.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_debuff_glow.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_explode.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_explode_b.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_explode_c.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_final.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_final_grid.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_final_grid_b.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_glow.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_glow_b.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_ice.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_ice_b.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_initial_explode.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_main.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_marker.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_marker_b.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere_b.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere_final_explosion_smoke.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere_final_glow.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere_final_glow_b.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere_final_smoke.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere_final_smoke_glow.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere_halo.vpcf"
+ ],
+ "modes": {
+  "base": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/status_fx/status_effect_iceblast.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_debuff.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_debuff_b.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_debuff_glow.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_explode.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_explode_b.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_explode_c.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_final.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_final_grid.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_final_grid_b.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_glow.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_glow_b.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_ice.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_ice_b.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_initial_explode.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_main.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_marker.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_marker_b.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere_b.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere_final_explosion_smoke.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere_final_glow.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere_final_glow_b.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere_final_smoke.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere_final_smoke_glow.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere_halo.vpcf"
+     ],
+     "particle_count": 27,
+     "occurrences": {
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_debuff.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484CD58CC00",
+        "num_active": 66
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484CD58E400",
+        "num_active": 68
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484CD58CC00",
+        "num_active": 66
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484CD58E400",
+        "num_active": 68
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484CD58CC00",
+        "num_active": 66
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484CD58E400",
+        "num_active": 68
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484CD58CC00",
+        "num_active": 79
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484CD58E400",
+        "num_active": 74
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484CD58CC00",
+        "num_active": 79
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484CD58E400",
+        "num_active": 74
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484CD58CC00",
+        "num_active": 79
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484CD58E400",
+        "num_active": 74
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484CD58CC00",
+        "num_active": 76
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484CD58E400",
+        "num_active": 74
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484CD58CC00",
+        "num_active": 76
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484CD58E400",
+        "num_active": 74
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484CD58CC00",
+        "num_active": 76
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484CD58E400",
+        "num_active": 74
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484CD58CC00",
+        "num_active": 78
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484CD58E400",
+        "num_active": 73
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484CD58CC00",
+        "num_active": 78
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484CD58E400",
+        "num_active": 73
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484CD58CC00",
+        "num_active": 78
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484CD58E400",
+        "num_active": 73
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_initial_explode.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484D53F3800",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484D53F3800",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484D53F3800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484D53F3800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484D53F3800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484D53F3800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484D53F3800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484D53F3800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484D53F3800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.62,
+        "ptr": "0x00000484D54BD400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484D53F3800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.62,
+        "ptr": "0x00000484D54BD400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484D53F3800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.62,
+        "ptr": "0x00000484D54BD400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484D53F3800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_ice.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484D53F2C00",
+        "num_active": 74
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484D53F2C00",
+        "num_active": 74
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484D53F2C00",
+        "num_active": 74
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484D53F2C00",
+        "num_active": 91
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484D53F2C00",
+        "num_active": 91
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484D53F2C00",
+        "num_active": 91
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484D53F2C00",
+        "num_active": 95
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484D53F2C00",
+        "num_active": 95
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484D53F2C00",
+        "num_active": 95
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484D53F2C00",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484D53F2C00",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484D53F2C00",
+        "num_active": 8
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_marker_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484E44AE400",
+        "num_active": 256
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484E44AE400",
+        "num_active": 256
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484E44AE400",
+        "num_active": 256
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484E44AE400",
+        "num_active": 256
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484E44AE400",
+        "num_active": 256
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484E44AE400",
+        "num_active": 256
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484E44AE400",
+        "num_active": 256
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484E44AE400",
+        "num_active": 256
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484E44AE400",
+        "num_active": 256
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_debuff_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484CD589C00",
+        "num_active": 69
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484CD586C00",
+        "num_active": 66
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484CD589C00",
+        "num_active": 69
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484CD586C00",
+        "num_active": 66
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484CD589C00",
+        "num_active": 69
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484CD586C00",
+        "num_active": 66
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484CD589C00",
+        "num_active": 73
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484CD586C00",
+        "num_active": 77
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484CD589C00",
+        "num_active": 73
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484CD586C00",
+        "num_active": 77
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484CD589C00",
+        "num_active": 73
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484CD586C00",
+        "num_active": 77
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484CD589C00",
+        "num_active": 77
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484CD586C00",
+        "num_active": 74
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484CD589C00",
+        "num_active": 77
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484CD586C00",
+        "num_active": 74
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484CD589C00",
+        "num_active": 77
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484CD586C00",
+        "num_active": 74
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484CD589C00",
+        "num_active": 79
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484CD586C00",
+        "num_active": 75
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484CD589C00",
+        "num_active": 79
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484CD586C00",
+        "num_active": 75
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484CD589C00",
+        "num_active": 79
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484CD586C00",
+        "num_active": 75
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_explode_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484D53F4400",
+        "num_active": 61
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484D53F4400",
+        "num_active": 61
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484D53F4400",
+        "num_active": 61
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484D53F4400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484D53F4400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484D53F4400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484D53F4400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484D53F4400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484D53F4400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.62,
+        "ptr": "0x00000484D54BE000",
+        "num_active": 26
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484D53F4400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.62,
+        "ptr": "0x00000484D54BE000",
+        "num_active": 26
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484D53F4400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.62,
+        "ptr": "0x00000484D54BE000",
+        "num_active": 26
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484D53F4400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere_final_glow_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484D53F5C00",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484D53F5C00",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484D53F5C00",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484D53F5C00",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484D53F5C00",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484D53F5C00",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484D53F5C00",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484D53F5C00",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484D53F5C00",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484D53F5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484D53F5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484D53F5C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_main.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484F758E400",
+        "num_active": 23
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484F758E400",
+        "num_active": 23
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484F758E400",
+        "num_active": 23
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484F758E400",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484F758E400",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484F758E400",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484F758E400",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484F758E400",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484F758E400",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484F758E400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484F758E400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484F758E400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere_final_smoke.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484D5468800",
+        "num_active": 15
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484D5468800",
+        "num_active": 15
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484D5468800",
+        "num_active": 15
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484D5468800",
+        "num_active": 34
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484D5468800",
+        "num_active": 34
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484D5468800",
+        "num_active": 34
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484D5468800",
+        "num_active": 33
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484D5468800",
+        "num_active": 33
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484D5468800",
+        "num_active": 33
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484D5468800",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484D5468800",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484D5468800",
+        "num_active": 12
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_debuff_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484CD58C000",
+        "num_active": 35
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484CD58F000",
+        "num_active": 35
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484CD58C000",
+        "num_active": 35
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484CD58F000",
+        "num_active": 35
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484CD58C000",
+        "num_active": 35
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484CD58F000",
+        "num_active": 35
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484CD58C000",
+        "num_active": 90
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484CD58F000",
+        "num_active": 90
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484CD58C000",
+        "num_active": 90
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484CD58F000",
+        "num_active": 90
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484CD58C000",
+        "num_active": 90
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484CD58F000",
+        "num_active": 90
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484CD58C000",
+        "num_active": 128
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484CD58F000",
+        "num_active": 127
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484CD58C000",
+        "num_active": 128
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484CD58F000",
+        "num_active": 127
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484CD58C000",
+        "num_active": 128
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484CD58F000",
+        "num_active": 127
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484CD58C000",
+        "num_active": 122
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484CD58F000",
+        "num_active": 123
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484CD58C000",
+        "num_active": 122
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484CD58F000",
+        "num_active": 123
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484CD58C000",
+        "num_active": 122
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484CD58F000",
+        "num_active": 123
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_final_grid.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484D53F7400",
+        "num_active": 128
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484D53F7400",
+        "num_active": 128
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484D53F7400",
+        "num_active": 128
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484D53F7400",
+        "num_active": 128
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484D53F7400",
+        "num_active": 128
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484D53F7400",
+        "num_active": 128
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484D53F7400",
+        "num_active": 128
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484D53F7400",
+        "num_active": 128
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484D53F7400",
+        "num_active": 128
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484D53F7400",
+        "num_active": 128
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484D53F7400",
+        "num_active": 128
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484D53F7400",
+        "num_active": 128
+       }
+      ],
+      "particles/status_fx/status_effect_iceblast.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484EA7A0C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484CD589000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484EA7A0C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484CD589000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484EA7A0C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484CD589000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484EA7A0C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484CD589000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484EA7A0C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484CD589000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484EA7A0C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484CD589000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484EA7A0C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484CD589000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484EA7A0C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484CD589000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484EA7A0C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484CD589000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484EA7A0C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484CD589000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484EA7A0C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484CD589000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484EA7A0C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484CD589000",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484D53F0800",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484D53F0800",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484D53F0800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484D53F0800",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484D53F0800",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484D53F0800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484D53F0800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484D53F0800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484D53F0800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484D53F0800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484D53F0800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484D53F0800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_ice_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484D546DC00",
+        "num_active": 79
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484D546DC00",
+        "num_active": 79
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484D546DC00",
+        "num_active": 79
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484D546DC00",
+        "num_active": 92
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484D546DC00",
+        "num_active": 92
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484D546DC00",
+        "num_active": 92
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484D546DC00",
+        "num_active": 91
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484D546DC00",
+        "num_active": 91
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484D546DC00",
+        "num_active": 91
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484D546DC00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484D546DC00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484D546DC00",
+        "num_active": 4
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere_halo.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484F758F000",
+        "num_active": 9
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484F758F000",
+        "num_active": 9
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484F758F000",
+        "num_active": 9
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484F758F000",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484F758F000",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484F758F000",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484F758F000",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484F758F000",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484F758F000",
+        "num_active": 9
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484F758F000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484F758F000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484F758F000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere_final_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484D53F8000",
+        "num_active": 9
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484D53F8000",
+        "num_active": 9
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484D53F8000",
+        "num_active": 9
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484D53F8000",
+        "num_active": 11
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484D53F8000",
+        "num_active": 11
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484D53F8000",
+        "num_active": 11
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484D53F8000",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484D53F8000",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484D53F8000",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484D53F8000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484D53F8000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484D53F8000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere_final_smoke_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484D53F6800",
+        "num_active": 15
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484D53F6800",
+        "num_active": 15
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484D53F6800",
+        "num_active": 15
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484D53F6800",
+        "num_active": 36
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484D53F6800",
+        "num_active": 36
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484D53F6800",
+        "num_active": 36
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484D53F6800",
+        "num_active": 34
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484D53F6800",
+        "num_active": 34
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484D53F6800",
+        "num_active": 34
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484D53F6800",
+        "num_active": 11
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484D53F6800",
+        "num_active": 11
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484D53F6800",
+        "num_active": 11
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484D53F1400",
+        "num_active": 18
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484D53F1400",
+        "num_active": 18
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484D53F1400",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484D53F1400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484D53F1400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484D53F1400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484D53F1400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484D53F1400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484D53F1400",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484D53F1400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484D53F1400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484D53F1400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_marker.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484F2941400",
+        "num_active": 256
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484F2941400",
+        "num_active": 256
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484F2941400",
+        "num_active": 256
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484F2941400",
+        "num_active": 256
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484F2941400",
+        "num_active": 256
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484F2941400",
+        "num_active": 256
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484F2941400",
+        "num_active": 256
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484F2941400",
+        "num_active": 256
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484F2941400",
+        "num_active": 256
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_final.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484D546A000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484D546A000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484D546A000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484D546A000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484D546A000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484D546A000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484D546A000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484D546A000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484D546A000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484D546A000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484D546A000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484D546A000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_final_grid_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484D546E800",
+        "num_active": 64
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484D546E800",
+        "num_active": 64
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484D546E800",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484D546E800",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484D546E800",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484D546E800",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484D546E800",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484D546E800",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484D546E800",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484D546E800",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484D546E800",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484D546E800",
+        "num_active": 64
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_glow_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484D53F2000",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484D53F2000",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484D53F2000",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484D53F2000",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484D53F2000",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484D53F2000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484D53F2000",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484D53F2000",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484D53F2000",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484D53F2000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484D53F2000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484D53F2000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484F758D800",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484F758D800",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484F758D800",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484F758D800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484F758D800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484F758D800",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484F758D800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484F758D800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484F758D800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484F758D800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484F758D800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484F758D800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_explode_c.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484D53F5000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484D53F5000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.35,
+        "ptr": "0x00000484D53F5000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484D53F5000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484D53F5000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x00000484D53F5000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484D53F5000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484D53F5000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484D53F5000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.62,
+        "ptr": "0x00000484D53F8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484D53F5000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.62,
+        "ptr": "0x00000484D53F8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484D53F5000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.62,
+        "ptr": "0x00000484D53F8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.35,
+        "ptr": "0x00000484D53F5000",
+        "num_active": 0
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.18,
+        "ptr": "0x00000484D54BE000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.18,
+        "ptr": "0x00000484D53F8C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.18,
+        "ptr": "0x00000484D54BE000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.18,
+        "ptr": "0x00000484D53F8C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.18,
+        "ptr": "0x00000484D54BE000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.18,
+        "ptr": "0x00000484D53F8C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000484D54BD400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000484D54BEC00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000484D54BD400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000484D54BEC00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000484D54BD400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.46,
+        "ptr": "0x00000484D54BEC00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.35,
+        "ptr": "0x00000484D5460400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.35,
+        "ptr": "0x00000484D5466400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.35,
+        "ptr": "0x00000484D5460400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.35,
+        "ptr": "0x00000484D5466400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.35,
+        "ptr": "0x00000484D5460400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.35,
+        "ptr": "0x00000484D5466400",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_explode.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.62,
+        "ptr": "0x00000484D54B2000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.62,
+        "ptr": "0x00000484D54B2000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.62,
+        "ptr": "0x00000484D54B2000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere_final_explosion_smoke.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.62,
+        "ptr": "0x00000484D54BEC00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 0.62,
+        "ptr": "0x00000484D54BEC00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 0.62,
+        "ptr": "0x00000484D54BEC00",
+        "num_active": 16
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_175023.json"
+    }
+   },
+   "particles": [
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/status_fx/status_effect_iceblast.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_debuff.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_debuff_b.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_debuff_glow.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_explode.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_explode_b.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_explode_c.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_final.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_final_grid.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_final_grid_b.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_glow.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_glow_b.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_ice.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_ice_b.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_initial_explode.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_main.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_marker.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_marker_b.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere_b.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere_final_explosion_smoke.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere_final_glow.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere_final_glow_b.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere_final_smoke.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere_final_smoke_glow.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere_halo.vpcf"
+   ]
+  },
+  "both": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/status_fx/status_effect_iceblast.vpcf",
+      "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+      "particles/ui/hud/aghs_status_shard_start.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_debuff.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_debuff_b.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_debuff_glow.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_explode.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_explode_b.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_explode_c.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_final.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_final_grid.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_final_grid_b.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_glow.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_glow_b.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_ice.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_ice_b.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_initial_explode.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_main.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_marker.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_marker_b.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere_b.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere_final_explosion_smoke.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere_final_glow.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere_final_glow_b.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere_final_smoke.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere_final_smoke_glow.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere_halo.vpcf"
+     ],
+     "particle_count": 32,
+     "occurrences": {
+      "particles/ui/hud/aghs_status_shard_start.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.18,
+        "ptr": "0x000004850D8F4000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 1.18,
+        "ptr": "0x000004850D8F4000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 1.18,
+        "ptr": "0x000004850D8F4000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.75,
+        "ptr": "0x000004850D8F4000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.75,
+        "ptr": "0x000004850D8F4000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.75,
+        "ptr": "0x000004850D8F4000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.45,
+        "ptr": "0x000004850D8F4000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.45,
+        "ptr": "0x000004850D8F4000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.45,
+        "ptr": "0x000004850D8F4000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_debuff.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D8FE800",
+        "num_active": 69
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D8FA000",
+        "num_active": 70
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D8FE800",
+        "num_active": 69
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D8FA000",
+        "num_active": 70
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D8FE800",
+        "num_active": 69
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D8FA000",
+        "num_active": 70
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D8FE800",
+        "num_active": 76
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D8FA000",
+        "num_active": 75
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D8FE800",
+        "num_active": 76
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D8FA000",
+        "num_active": 75
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D8FE800",
+        "num_active": 76
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D8FA000",
+        "num_active": 75
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D8FE800",
+        "num_active": 76
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D8FA000",
+        "num_active": 77
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D8FE800",
+        "num_active": 76
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D8FA000",
+        "num_active": 77
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D8FE800",
+        "num_active": 76
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D8FA000",
+        "num_active": 77
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D8FE800",
+        "num_active": 76
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D8FA000",
+        "num_active": 69
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D8FE800",
+        "num_active": 76
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D8FA000",
+        "num_active": 69
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D8FE800",
+        "num_active": 76
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D8FA000",
+        "num_active": 69
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_initial_explode.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D902400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D902400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D902400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D902400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D902400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D902400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D902400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D902400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D902400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.74,
+        "ptr": "0x00000484F758C000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D902400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.74,
+        "ptr": "0x00000484F758C000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D902400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.74,
+        "ptr": "0x00000484F758C000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D902400",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.18,
+        "ptr": "0x000004850D8F2800",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.18,
+        "ptr": "0x000004850D8F2800",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.18,
+        "ptr": "0x000004850D8F2800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.75,
+        "ptr": "0x000004850D8F2800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.75,
+        "ptr": "0x000004850D8F2800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.75,
+        "ptr": "0x000004850D8F2800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.45,
+        "ptr": "0x000004850D8F2800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.45,
+        "ptr": "0x000004850D8F2800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.45,
+        "ptr": "0x000004850D8F2800",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_ice.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D900C00",
+        "num_active": 79
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D900C00",
+        "num_active": 79
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D900C00",
+        "num_active": 79
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D900C00",
+        "num_active": 94
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D900C00",
+        "num_active": 94
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D900C00",
+        "num_active": 94
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D900C00",
+        "num_active": 95
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D900C00",
+        "num_active": 95
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D900C00",
+        "num_active": 95
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D900C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D900C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D900C00",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_marker_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D92B800",
+        "num_active": 256
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D92B800",
+        "num_active": 256
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D92B800",
+        "num_active": 256
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D92B800",
+        "num_active": 256
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D92B800",
+        "num_active": 256
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D92B800",
+        "num_active": 256
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D92B800",
+        "num_active": 256
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D92B800",
+        "num_active": 256
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D92B800",
+        "num_active": 256
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.18,
+        "ptr": "0x000004850D8F4C00",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.18,
+        "ptr": "0x000004850D8F4C00",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.18,
+        "ptr": "0x000004850D8F4C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.75,
+        "ptr": "0x000004850D8F4C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.75,
+        "ptr": "0x000004850D8F4C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.75,
+        "ptr": "0x000004850D8F4C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.45,
+        "ptr": "0x000004850D8F4C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.45,
+        "ptr": "0x000004850D8F4C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.45,
+        "ptr": "0x000004850D8F4C00",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_debuff_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D92E800",
+        "num_active": 68
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D8F3400",
+        "num_active": 65
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D92E800",
+        "num_active": 68
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D8F3400",
+        "num_active": 65
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D92E800",
+        "num_active": 68
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D8F3400",
+        "num_active": 65
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D92E800",
+        "num_active": 71
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D8F3400",
+        "num_active": 69
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D92E800",
+        "num_active": 71
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D8F3400",
+        "num_active": 69
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D92E800",
+        "num_active": 71
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D8F3400",
+        "num_active": 69
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D92E800",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D8F3400",
+        "num_active": 77
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D92E800",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D8F3400",
+        "num_active": 77
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D92E800",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D8F3400",
+        "num_active": 77
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D92E800",
+        "num_active": 74
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D8F3400",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D92E800",
+        "num_active": 74
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D8F3400",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D92E800",
+        "num_active": 74
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D8F3400",
+        "num_active": 72
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_explode_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D901800",
+        "num_active": 57
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D901800",
+        "num_active": 57
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D901800",
+        "num_active": 57
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D901800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D901800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D901800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D901800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D901800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D901800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.74,
+        "ptr": "0x00000484F758F000",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D901800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.74,
+        "ptr": "0x00000484F758F000",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D901800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.74,
+        "ptr": "0x00000484F758F000",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D901800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere_final_glow_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D90C000",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D90C000",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D90C000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D90C000",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D90C000",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D90C000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D90C000",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D90C000",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D90C000",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D90C000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D90C000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D90C000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_main.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D929400",
+        "num_active": 23
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D929400",
+        "num_active": 23
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D929400",
+        "num_active": 23
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D929400",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D929400",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D929400",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D929400",
+        "num_active": 26
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D929400",
+        "num_active": 26
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D929400",
+        "num_active": 26
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D929400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D929400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D929400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere_final_smoke.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D92A000",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D92A000",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D92A000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D92A000",
+        "num_active": 35
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D92A000",
+        "num_active": 35
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D92A000",
+        "num_active": 35
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D92A000",
+        "num_active": 34
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D92A000",
+        "num_active": 34
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D92A000",
+        "num_active": 34
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D92A000",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D92A000",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D92A000",
+        "num_active": 7
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_debuff_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484F2941400",
+        "num_active": 37
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D8F8800",
+        "num_active": 37
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484F2941400",
+        "num_active": 37
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D8F8800",
+        "num_active": 37
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484F2941400",
+        "num_active": 37
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D8F8800",
+        "num_active": 37
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484F2941400",
+        "num_active": 94
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D8F8800",
+        "num_active": 94
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484F2941400",
+        "num_active": 94
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D8F8800",
+        "num_active": 94
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x00000484F2941400",
+        "num_active": 94
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D8F8800",
+        "num_active": 94
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x00000484F2941400",
+        "num_active": 124
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D8F8800",
+        "num_active": 127
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x00000484F2941400",
+        "num_active": 124
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D8F8800",
+        "num_active": 127
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x00000484F2941400",
+        "num_active": 124
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D8F8800",
+        "num_active": 127
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x00000484F2941400",
+        "num_active": 126
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D8F8800",
+        "num_active": 120
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x00000484F2941400",
+        "num_active": 126
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D8F8800",
+        "num_active": 120
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x00000484F2941400",
+        "num_active": 126
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D8F8800",
+        "num_active": 120
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_final_grid.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D905400",
+        "num_active": 128
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D905400",
+        "num_active": 128
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D905400",
+        "num_active": 128
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D905400",
+        "num_active": 128
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D905400",
+        "num_active": 128
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D905400",
+        "num_active": 128
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D905400",
+        "num_active": 128
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D905400",
+        "num_active": 128
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D905400",
+        "num_active": 128
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D905400",
+        "num_active": 128
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D905400",
+        "num_active": 128
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D905400",
+        "num_active": 128
+       }
+      ],
+      "particles/status_fx/status_effect_iceblast.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D92DC00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D8F7000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D92DC00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D8F7000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D92DC00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D8F7000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D92DC00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D8F7000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D92DC00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D8F7000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D92DC00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D8F7000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D92DC00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D8F7000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D92DC00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D8F7000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D92DC00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D8F7000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D92DC00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D8F7000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D92DC00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D8F7000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D92DC00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D8F7000",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D900000",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D900000",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D900000",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D900000",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D900000",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D900000",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D900000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D900000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D900000",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D900000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D900000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D900000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_ice_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D92AC00",
+        "num_active": 78
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D92AC00",
+        "num_active": 78
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D92AC00",
+        "num_active": 78
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D92AC00",
+        "num_active": 95
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D92AC00",
+        "num_active": 95
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D92AC00",
+        "num_active": 95
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D92AC00",
+        "num_active": 89
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D92AC00",
+        "num_active": 89
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D92AC00",
+        "num_active": 89
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D92AC00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D92AC00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D92AC00",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere_halo.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D90CC00",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D90CC00",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D90CC00",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D90CC00",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D90CC00",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D90CC00",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D90CC00",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D90CC00",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D90CC00",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D90CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D90CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D90CC00",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_acquired.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.18,
+        "ptr": "0x000004850D8FAC00",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 1.18,
+        "ptr": "0x000004850D8FAC00",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 1.18,
+        "ptr": "0x000004850D8FAC00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.75,
+        "ptr": "0x000004850D8FAC00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.75,
+        "ptr": "0x000004850D8FAC00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.75,
+        "ptr": "0x000004850D8FAC00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 2.45,
+        "ptr": "0x000004850D8FAC00",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 2.45,
+        "ptr": "0x000004850D8FAC00",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 2.45,
+        "ptr": "0x000004850D8FAC00",
+        "num_active": 6
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere_final_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D904800",
+        "num_active": 9
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D904800",
+        "num_active": 9
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D904800",
+        "num_active": 9
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D904800",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D904800",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D904800",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D904800",
+        "num_active": 11
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D904800",
+        "num_active": 11
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D904800",
+        "num_active": 11
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D904800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D904800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D904800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere_final_smoke_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D903000",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D903000",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D903000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D903000",
+        "num_active": 34
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D903000",
+        "num_active": 34
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D903000",
+        "num_active": 34
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D903000",
+        "num_active": 35
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D903000",
+        "num_active": 35
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D903000",
+        "num_active": 35
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D903000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D903000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D903000",
+        "num_active": 5
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.18,
+        "ptr": "0x000004850D8F0400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.18,
+        "ptr": "0x000004850D8F0400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.18,
+        "ptr": "0x000004850D8F0400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.75,
+        "ptr": "0x000004850D8F0400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.75,
+        "ptr": "0x000004850D8F0400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.75,
+        "ptr": "0x000004850D8F0400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.45,
+        "ptr": "0x000004850D8F0400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.45,
+        "ptr": "0x000004850D8F0400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.45,
+        "ptr": "0x000004850D8F0400",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D90D800",
+        "num_active": 19
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D90D800",
+        "num_active": 19
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D90D800",
+        "num_active": 19
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D90D800",
+        "num_active": 17
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D90D800",
+        "num_active": 17
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D90D800",
+        "num_active": 17
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D90D800",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D90D800",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D90D800",
+        "num_active": 18
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D90D800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D90D800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D90D800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_marker.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D92F400",
+        "num_active": 256
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D92F400",
+        "num_active": 256
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D92F400",
+        "num_active": 256
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D92F400",
+        "num_active": 256
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D92F400",
+        "num_active": 256
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D92F400",
+        "num_active": 256
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D92F400",
+        "num_active": 256
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D92F400",
+        "num_active": 256
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D92F400",
+        "num_active": 256
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_final.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D92D000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D92D000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D92D000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D92D000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D92D000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D92D000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D92D000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D92D000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D92D000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D92D000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D92D000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D92D000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_final_grid_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D92C400",
+        "num_active": 64
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D92C400",
+        "num_active": 64
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D92C400",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D92C400",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D92C400",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D92C400",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D92C400",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D92C400",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D92C400",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D92C400",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D92C400",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D92C400",
+        "num_active": 64
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.44,
+        "ptr": "0x000004850D8FDC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.44,
+        "ptr": "0x000004850D8FC400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.44,
+        "ptr": "0x000004850D8FDC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.44,
+        "ptr": "0x000004850D8FC400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.44,
+        "ptr": "0x000004850D8FDC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.44,
+        "ptr": "0x000004850D8FC400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.01,
+        "ptr": "0x000004850D906000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.01,
+        "ptr": "0x000004850D903C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.01,
+        "ptr": "0x000004850D906000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.01,
+        "ptr": "0x000004850D903C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.01,
+        "ptr": "0x000004850D906000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.01,
+        "ptr": "0x000004850D903C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000484D546F400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000484D5462800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000484D546F400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000484D5462800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000484D546F400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.48,
+        "ptr": "0x00000484D5462800",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_glow_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D906C00",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D906C00",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D906C00",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D906C00",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D906C00",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D906C00",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D906C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D906C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D906C00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D906C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D906C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D906C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D90E400",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D90E400",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D90E400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D90E400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D90E400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D90E400",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D90E400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D90E400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D90E400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D90E400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D90E400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D90E400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_explode_c.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D90F000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D90F000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D90F000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D90F000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D90F000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.95,
+        "ptr": "0x000004850D90F000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D90F000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D90F000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.65,
+        "ptr": "0x000004850D90F000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.74,
+        "ptr": "0x00000484EA6D2800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D90F000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.74,
+        "ptr": "0x00000484EA6D2800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D90F000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.74,
+        "ptr": "0x00000484EA6D2800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000004850D90F000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_explode.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.74,
+        "ptr": "0x00000484F758D800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.74,
+        "ptr": "0x00000484F758D800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.74,
+        "ptr": "0x00000484F758D800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere_final_explosion_smoke.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.74,
+        "ptr": "0x00000484F758E400",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 0.74,
+        "ptr": "0x00000484F758E400",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 0.74,
+        "ptr": "0x00000484F758E400",
+        "num_active": 16
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_175023.json"
+    }
+   },
+   "particles": [
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/status_fx/status_effect_iceblast.vpcf",
+    "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+    "particles/ui/hud/aghs_status_shard_start.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_debuff.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_debuff_b.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_debuff_glow.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_explode.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_explode_b.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_explode_c.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_final.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_final_grid.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_final_grid_b.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_glow.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_glow_b.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_ice.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_ice_b.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_initial_explode.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_main.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_marker.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_marker_b.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere_b.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere_final_explosion_smoke.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere_final_glow.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere_final_glow_b.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere_final_smoke.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere_final_smoke_glow.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_ice_blast_sphere_halo.vpcf"
+   ]
+  }
+ }
+}

@@ -1,0 +1,2936 @@
+{
+ "hero": "npc_dota_hero_life_stealer",
+ "ability": "life_stealer_rage",
+ "generated_at": "2026-12-27T17:45:37",
+ "source_probes": [
+  "logs\\probe_20261227_174456.json"
+ ],
+ "particle_count": 19,
+ "particles": [
+  "particles/status_fx/status_effect_life_stealer_rage.vpcf",
+  "particles/ui_mouseactions/hero_ring.vpcf",
+  "particles/ui_mouseactions/hero_ring_arrow.vpcf",
+  "particles/ui_mouseactions/hero_ring_arrowshadow.vpcf",
+  "particles/units/heroes/hero_life_stealer/life_stealer_rage_body.vpcf",
+  "particles/units/heroes/hero_life_stealer/life_stealer_rage_cast_darkcore.vpcf",
+  "particles/units/heroes/hero_life_stealer/life_stealer_rage_cast_flashnoise.vpcf",
+  "particles/units/heroes/hero_life_stealer/life_stealer_rage_cast_ground.vpcf",
+  "particles/units/heroes/hero_life_stealer/life_stealer_rage_cast_mid.vpcf",
+  "particles/units/heroes/hero_life_stealer/life_stealer_rage_end_darkcore.vpcf",
+  "particles/units/heroes/hero_life_stealer/life_stealer_rage_end_flashnoise.vpcf",
+  "particles/units/heroes/hero_life_stealer/life_stealer_rage_end_ground.vpcf",
+  "particles/units/heroes/hero_life_stealer/life_stealer_rage_end_mid.vpcf",
+  "particles/units/heroes/hero_life_stealer/life_stealer_rage_left.vpcf",
+  "particles/units/heroes/hero_life_stealer/life_stealer_rage_mid.vpcf",
+  "particles/units/heroes/hero_life_stealer/life_stealer_rage_right.vpcf",
+  "particles/units/heroes/hero_life_stealer/life_stealer_rage_swirl.vpcf",
+  "particles/units/heroes/hero_life_stealer/life_stealer_rage_trail_left.vpcf",
+  "particles/units/heroes/hero_life_stealer/life_stealer_rage_trail_right.vpcf"
+ ],
+ "modes": {
+  "base": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/status_fx/status_effect_life_stealer_rage.vpcf",
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_body.vpcf",
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_cast_darkcore.vpcf",
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_cast_flashnoise.vpcf",
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_cast_ground.vpcf",
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_cast_mid.vpcf",
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_end_darkcore.vpcf",
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_end_flashnoise.vpcf",
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_end_ground.vpcf",
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_end_mid.vpcf",
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_left.vpcf",
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_mid.vpcf",
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_right.vpcf",
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_swirl.vpcf",
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_trail_left.vpcf",
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_trail_right.vpcf"
+     ],
+     "particle_count": 16,
+     "occurrences": {
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_end_flashnoise.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484F44E7000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484F44E7000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484F44E7000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.06,
+        "ptr": "0x00000484F44E7000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.06,
+        "ptr": "0x00000484F44E7000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.06,
+        "ptr": "0x00000484F44E7000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000484F44E7000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000484F44E7000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000484F44E7000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484F44E7000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484F44E7000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484F44E7000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_body.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484F44E4C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484F44E4C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484F44E4C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.06,
+        "ptr": "0x00000484F44E4C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.06,
+        "ptr": "0x00000484F44E4C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.06,
+        "ptr": "0x00000484F44E4C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000484F44E4C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000484F44E4C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000484F44E4C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484F44E4C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484F44E4C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484F44E4C00",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_trail_right.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484F44E1C00",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484F44E1C00",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484F44E1C00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.06,
+        "ptr": "0x00000484F44E1C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.06,
+        "ptr": "0x00000484F44E1C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.06,
+        "ptr": "0x00000484F44E1C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000484F44E1C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000484F44E1C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000484F44E1C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484F44E1C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484F44E1C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484F44E1C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_cast_flashnoise.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484F44E0400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484F44E0400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484F44E0400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 1.06,
+        "ptr": "0x00000484F44E0400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.06,
+        "ptr": "0x00000484F44E0400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.06,
+        "ptr": "0x00000484F44E0400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000484F44E0400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000484F44E0400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000484F44E0400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484F44E0400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484F44E0400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484F44E0400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_cast_darkcore.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484F44E4000",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484F44E4000",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484F44E4000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 1.06,
+        "ptr": "0x00000484F44E4000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.06,
+        "ptr": "0x00000484F44E4000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.06,
+        "ptr": "0x00000484F44E4000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000484F44E4000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000484F44E4000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000484F44E4000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484F44E4000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484F44E4000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484F44E4000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_right.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484F44E1000",
+        "num_active": 12
+       },
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484F44E1000",
+        "num_active": 12
+       },
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484F44E1000",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 1.06,
+        "ptr": "0x00000484F44E1000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.06,
+        "ptr": "0x00000484F44E1000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.06,
+        "ptr": "0x00000484F44E1000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000484F44E1000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000484F44E1000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000484F44E1000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484F44E1000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484F44E1000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484F44E1000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_end_ground.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484F44E6400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484F44E6400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484F44E6400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.06,
+        "ptr": "0x00000484F44E6400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.06,
+        "ptr": "0x00000484F44E6400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.06,
+        "ptr": "0x00000484F44E6400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000484F44E6400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000484F44E6400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000484F44E6400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484F44E6400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484F44E6400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484F44E6400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_end_mid.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484F44E5800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484F44E5800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484F44E5800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.06,
+        "ptr": "0x00000484F44E5800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.06,
+        "ptr": "0x00000484F44E5800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.06,
+        "ptr": "0x00000484F44E5800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000484F44E5800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000484F44E5800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000484F44E5800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484F44E5800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484F44E5800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484F44E5800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_cast_ground.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484955CA000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484955CA000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484955CA000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.06,
+        "ptr": "0x00000484955CA000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.06,
+        "ptr": "0x00000484955CA000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.06,
+        "ptr": "0x00000484955CA000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000484955CA000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000484955CA000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000484955CA000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484955CA000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484955CA000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484955CA000",
+        "num_active": 0
+       }
+      ],
+      "particles/status_fx/status_effect_life_stealer_rage.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484F44E9400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484F44E9400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484F44E9400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.06,
+        "ptr": "0x00000484F44E9400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.06,
+        "ptr": "0x00000484F44E9400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.06,
+        "ptr": "0x00000484F44E9400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000484F44E9400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000484F44E9400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000484F44E9400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484F44E9400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484F44E9400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484F44E9400",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_left.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484F44E2800",
+        "num_active": 12
+       },
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484F44E2800",
+        "num_active": 12
+       },
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484F44E2800",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 1.06,
+        "ptr": "0x00000484F44E2800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.06,
+        "ptr": "0x00000484F44E2800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.06,
+        "ptr": "0x00000484F44E2800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000484F44E2800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000484F44E2800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000484F44E2800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484F44E2800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484F44E2800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484F44E2800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_mid.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x000004849FD6F400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x000004849FD6F400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x000004849FD6F400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.06,
+        "ptr": "0x000004849FD6F400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.06,
+        "ptr": "0x000004849FD6F400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.06,
+        "ptr": "0x000004849FD6F400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x000004849FD6F400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x000004849FD6F400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x000004849FD6F400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x000004849FD6F400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x000004849FD6F400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x000004849FD6F400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_end_darkcore.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484F44E7C00",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484F44E7C00",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484F44E7C00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 1.06,
+        "ptr": "0x00000484F44E7C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.06,
+        "ptr": "0x00000484F44E7C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.06,
+        "ptr": "0x00000484F44E7C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000484F44E7C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000484F44E7C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000484F44E7C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484F44E7C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484F44E7C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484F44E7C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_cast_mid.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484955CE800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484955CE800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484955CE800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 1.06,
+        "ptr": "0x00000484955CE800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.06,
+        "ptr": "0x00000484955CE800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.06,
+        "ptr": "0x00000484955CE800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000484955CE800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000484955CE800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000484955CE800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484955CE800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484955CE800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484955CE800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_trail_left.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484F44E3400",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484F44E3400",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484F44E3400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.06,
+        "ptr": "0x00000484F44E3400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.06,
+        "ptr": "0x00000484F44E3400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.06,
+        "ptr": "0x00000484F44E3400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000484F44E3400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000484F44E3400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000484F44E3400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484F44E3400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484F44E3400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484F44E3400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_swirl.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484F44E8800",
+        "num_active": 73
+       },
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484F44E8800",
+        "num_active": 73
+       },
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484F44E8800",
+        "num_active": 73
+       },
+       {
+        "at": "s1",
+        "age": 1.06,
+        "ptr": "0x00000484F44E8800",
+        "num_active": 91
+       },
+       {
+        "at": "s1",
+        "age": 1.06,
+        "ptr": "0x00000484F44E8800",
+        "num_active": 91
+       },
+       {
+        "at": "s1",
+        "age": 1.06,
+        "ptr": "0x00000484F44E8800",
+        "num_active": 91
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000484F44E8800",
+        "num_active": 90
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000484F44E8800",
+        "num_active": 90
+       },
+       {
+        "at": "s2",
+        "age": 1.87,
+        "ptr": "0x00000484F44E8800",
+        "num_active": 90
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484F44E8800",
+        "num_active": 91
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484F44E8800",
+        "num_active": 91
+       },
+       {
+        "at": "s3",
+        "age": 2.95,
+        "ptr": "0x00000484F44E8800",
+        "num_active": 91
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_174456.json"
+    }
+   },
+   "particles": [
+    "particles/status_fx/status_effect_life_stealer_rage.vpcf",
+    "particles/units/heroes/hero_life_stealer/life_stealer_rage_body.vpcf",
+    "particles/units/heroes/hero_life_stealer/life_stealer_rage_cast_darkcore.vpcf",
+    "particles/units/heroes/hero_life_stealer/life_stealer_rage_cast_flashnoise.vpcf",
+    "particles/units/heroes/hero_life_stealer/life_stealer_rage_cast_ground.vpcf",
+    "particles/units/heroes/hero_life_stealer/life_stealer_rage_cast_mid.vpcf",
+    "particles/units/heroes/hero_life_stealer/life_stealer_rage_end_darkcore.vpcf",
+    "particles/units/heroes/hero_life_stealer/life_stealer_rage_end_flashnoise.vpcf",
+    "particles/units/heroes/hero_life_stealer/life_stealer_rage_end_ground.vpcf",
+    "particles/units/heroes/hero_life_stealer/life_stealer_rage_end_mid.vpcf",
+    "particles/units/heroes/hero_life_stealer/life_stealer_rage_left.vpcf",
+    "particles/units/heroes/hero_life_stealer/life_stealer_rage_mid.vpcf",
+    "particles/units/heroes/hero_life_stealer/life_stealer_rage_right.vpcf",
+    "particles/units/heroes/hero_life_stealer/life_stealer_rage_swirl.vpcf",
+    "particles/units/heroes/hero_life_stealer/life_stealer_rage_trail_left.vpcf",
+    "particles/units/heroes/hero_life_stealer/life_stealer_rage_trail_right.vpcf"
+   ]
+  },
+  "both": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/status_fx/status_effect_life_stealer_rage.vpcf",
+      "particles/ui_mouseactions/hero_ring.vpcf",
+      "particles/ui_mouseactions/hero_ring_arrow.vpcf",
+      "particles/ui_mouseactions/hero_ring_arrowshadow.vpcf",
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_body.vpcf",
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_cast_darkcore.vpcf",
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_cast_flashnoise.vpcf",
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_cast_ground.vpcf",
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_cast_mid.vpcf",
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_end_darkcore.vpcf",
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_end_flashnoise.vpcf",
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_end_ground.vpcf",
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_end_mid.vpcf",
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_left.vpcf",
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_mid.vpcf",
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_right.vpcf",
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_swirl.vpcf",
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_trail_left.vpcf",
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_trail_right.vpcf"
+     ],
+     "particle_count": 19,
+     "occurrences": {
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_end_flashnoise.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x000004849FD67000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x000004849FD67000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x000004849FD67000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x000004849FD67000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x000004849FD67000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x000004849FD67000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x000004849FD67000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x000004849FD67000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x000004849FD67000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x000004849FD67000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x000004849FD67000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x000004849FD67000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_body.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484F4C1F000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484F4C1F000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484F4C1F000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484F4C1F000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484F4C1F000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484F4C1F000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484F4C1F000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484F4C1F000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484F4C1F000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x00000484F4C1F000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x00000484F4C1F000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x00000484F4C1F000",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_trail_right.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484F4C1C000",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484F4C1C000",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484F4C1C000",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484F4C1C000",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484F4C1C000",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484F4C1C000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484F4C1C000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484F4C1C000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484F4C1C000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x00000484F4C1C000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x00000484F4C1C000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x00000484F4C1C000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_cast_flashnoise.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484F4C11800",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484F4C11800",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484F4C11800",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484F4C11800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484F4C11800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484F4C11800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484F4C11800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484F4C11800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484F4C11800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x00000484F4C11800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x00000484F4C11800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x00000484F4C11800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_cast_darkcore.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484F4C1E400",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484F4C1E400",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484F4C1E400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484F4C1E400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484F4C1E400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484F4C1E400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484F4C1E400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484F4C1E400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484F4C1E400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x00000484F4C1E400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x00000484F4C1E400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x00000484F4C1E400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_right.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484F4C10000",
+        "num_active": 13
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484F4C10000",
+        "num_active": 13
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484F4C10000",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484F4C10000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484F4C10000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484F4C10000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484F4C10000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484F4C10000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484F4C10000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x00000484F4C10000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x00000484F4C10000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x00000484F4C10000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_end_ground.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x000004849FD6A000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x000004849FD6A000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x000004849FD6A000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x000004849FD6A000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x000004849FD6A000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x000004849FD6A000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x000004849FD6A000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x000004849FD6A000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x000004849FD6A000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x000004849FD6A000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x000004849FD6A000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x000004849FD6A000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_end_mid.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484F44EE800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484F44EE800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484F44EE800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484F44EE800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484F44EE800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484F44EE800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484F44EE800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484F44EE800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484F44EE800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x00000484F44EE800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x00000484F44EE800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x00000484F44EE800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_cast_ground.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484F4C12400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484F4C12400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484F4C12400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484F4C12400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484F4C12400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484F4C12400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484F4C12400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484F4C12400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484F4C12400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x00000484F4C12400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x00000484F4C12400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x00000484F4C12400",
+        "num_active": 0
+       }
+      ],
+      "particles/status_fx/status_effect_life_stealer_rage.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484955CA000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484955CA000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484955CA000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484955CA000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484955CA000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484955CA000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484955CA000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484955CA000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484955CA000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x00000484955CA000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x00000484955CA000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x00000484955CA000",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_left.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484F4C1CC00",
+        "num_active": 13
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484F4C1CC00",
+        "num_active": 13
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484F4C1CC00",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484F4C1CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484F4C1CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484F4C1CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484F4C1CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484F4C1CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484F4C1CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x00000484F4C1CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x00000484F4C1CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x00000484F4C1CC00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_mid.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484F4C1B400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484F4C1B400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484F4C1B400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484F4C1B400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484F4C1B400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484F4C1B400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484F4C1B400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484F4C1B400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484F4C1B400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x00000484F4C1B400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x00000484F4C1B400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x00000484F4C1B400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_end_darkcore.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x000004849FD64C00",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x000004849FD64C00",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x000004849FD64C00",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x000004849FD64C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x000004849FD64C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x000004849FD64C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x000004849FD64C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x000004849FD64C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x000004849FD64C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x000004849FD64C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x000004849FD64C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x000004849FD64C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_cast_mid.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484F4C10C00",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484F4C10C00",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484F4C10C00",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484F4C10C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484F4C10C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484F4C10C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484F4C10C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484F4C10C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484F4C10C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x00000484F4C10C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x00000484F4C10C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x00000484F4C10C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_trail_left.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484F4C1D800",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484F4C1D800",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000484F4C1D800",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484F4C1D800",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484F4C1D800",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484F4C1D800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484F4C1D800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484F4C1D800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x00000484F4C1D800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x00000484F4C1D800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x00000484F4C1D800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x00000484F4C1D800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_life_stealer/life_stealer_rage_swirl.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x000004849FD67C00",
+        "num_active": 57
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x000004849FD67C00",
+        "num_active": 57
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x000004849FD67C00",
+        "num_active": 57
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x000004849FD67C00",
+        "num_active": 91
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x000004849FD67C00",
+        "num_active": 91
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x000004849FD67C00",
+        "num_active": 91
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x000004849FD67C00",
+        "num_active": 91
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x000004849FD67C00",
+        "num_active": 91
+       },
+       {
+        "at": "s2",
+        "age": 1.46,
+        "ptr": "0x000004849FD67C00",
+        "num_active": 91
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x000004849FD67C00",
+        "num_active": 91
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x000004849FD67C00",
+        "num_active": 91
+       },
+       {
+        "at": "s3",
+        "age": 2.32,
+        "ptr": "0x000004849FD67C00",
+        "num_active": 91
+       }
+      ],
+      "particles/ui_mouseactions/hero_ring_arrow.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000484F4B59000",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000484F4B56C00",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000484F4B59000",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000484F4B56C00",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000484F4B59000",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000484F4B56C00",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.78,
+        "ptr": "0x00000484F4B59000",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.78,
+        "ptr": "0x00000484F4B56C00",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.78,
+        "ptr": "0x00000484F4B59000",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.78,
+        "ptr": "0x00000484F4B56C00",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.78,
+        "ptr": "0x00000484F4B59000",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.78,
+        "ptr": "0x00000484F4B56C00",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.65,
+        "ptr": "0x00000484F4B59000",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.65,
+        "ptr": "0x00000484F4B56C00",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.65,
+        "ptr": "0x00000484F4B59000",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.65,
+        "ptr": "0x00000484F4B56C00",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.65,
+        "ptr": "0x00000484F4B59000",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.65,
+        "ptr": "0x00000484F4B56C00",
+        "num_active": 72
+       }
+      ],
+      "particles/ui_mouseactions/hero_ring.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000484F4B57800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000484F44E4000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000484F44E7000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000484F4B57800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000484F44E4000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000484F44E7000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000484F4B57800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000484F44E4000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000484F44E7000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.78,
+        "ptr": "0x00000484F4B57800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.78,
+        "ptr": "0x00000484F44E4000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.78,
+        "ptr": "0x00000484F44E7000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.78,
+        "ptr": "0x00000484F4B57800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.78,
+        "ptr": "0x00000484F44E4000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.78,
+        "ptr": "0x00000484F44E7000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.78,
+        "ptr": "0x00000484F4B57800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.78,
+        "ptr": "0x00000484F44E4000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.78,
+        "ptr": "0x00000484F44E7000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.65,
+        "ptr": "0x00000484F4B57800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.65,
+        "ptr": "0x00000484F44E4000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.65,
+        "ptr": "0x00000484F44E7000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.65,
+        "ptr": "0x00000484F4B57800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.65,
+        "ptr": "0x00000484F44E4000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.65,
+        "ptr": "0x00000484F44E7000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.65,
+        "ptr": "0x00000484F4B57800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.65,
+        "ptr": "0x00000484F44E4000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.65,
+        "ptr": "0x00000484F44E7000",
+        "num_active": 1
+       }
+      ],
+      "particles/ui_mouseactions/hero_ring_arrowshadow.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000484F4B58400",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000484F4B56000",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000484F44E4C00",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000484F4B58400",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000484F4B56000",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000484F44E4C00",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000484F4B58400",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000484F4B56000",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000484F44E4C00",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.78,
+        "ptr": "0x00000484F4B58400",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.78,
+        "ptr": "0x00000484F4B56000",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.78,
+        "ptr": "0x00000484F44E4C00",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.78,
+        "ptr": "0x00000484F4B58400",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.78,
+        "ptr": "0x00000484F4B56000",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.78,
+        "ptr": "0x00000484F44E4C00",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.78,
+        "ptr": "0x00000484F4B58400",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.78,
+        "ptr": "0x00000484F4B56000",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 0.78,
+        "ptr": "0x00000484F44E4C00",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.65,
+        "ptr": "0x00000484F4B58400",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.65,
+        "ptr": "0x00000484F4B56000",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.65,
+        "ptr": "0x00000484F44E4C00",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.65,
+        "ptr": "0x00000484F4B58400",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.65,
+        "ptr": "0x00000484F4B56000",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.65,
+        "ptr": "0x00000484F44E4C00",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.65,
+        "ptr": "0x00000484F4B58400",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.65,
+        "ptr": "0x00000484F4B56000",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 1.65,
+        "ptr": "0x00000484F44E4C00",
+        "num_active": 72
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_174456.json"
+    }
+   },
+   "particles": [
+    "particles/status_fx/status_effect_life_stealer_rage.vpcf",
+    "particles/ui_mouseactions/hero_ring.vpcf",
+    "particles/ui_mouseactions/hero_ring_arrow.vpcf",
+    "particles/ui_mouseactions/hero_ring_arrowshadow.vpcf",
+    "particles/units/heroes/hero_life_stealer/life_stealer_rage_body.vpcf",
+    "particles/units/heroes/hero_life_stealer/life_stealer_rage_cast_darkcore.vpcf",
+    "particles/units/heroes/hero_life_stealer/life_stealer_rage_cast_flashnoise.vpcf",
+    "particles/units/heroes/hero_life_stealer/life_stealer_rage_cast_ground.vpcf",
+    "particles/units/heroes/hero_life_stealer/life_stealer_rage_cast_mid.vpcf",
+    "particles/units/heroes/hero_life_stealer/life_stealer_rage_end_darkcore.vpcf",
+    "particles/units/heroes/hero_life_stealer/life_stealer_rage_end_flashnoise.vpcf",
+    "particles/units/heroes/hero_life_stealer/life_stealer_rage_end_ground.vpcf",
+    "particles/units/heroes/hero_life_stealer/life_stealer_rage_end_mid.vpcf",
+    "particles/units/heroes/hero_life_stealer/life_stealer_rage_left.vpcf",
+    "particles/units/heroes/hero_life_stealer/life_stealer_rage_mid.vpcf",
+    "particles/units/heroes/hero_life_stealer/life_stealer_rage_right.vpcf",
+    "particles/units/heroes/hero_life_stealer/life_stealer_rage_swirl.vpcf",
+    "particles/units/heroes/hero_life_stealer/life_stealer_rage_trail_left.vpcf",
+    "particles/units/heroes/hero_life_stealer/life_stealer_rage_trail_right.vpcf"
+   ]
+  }
+ }
+}

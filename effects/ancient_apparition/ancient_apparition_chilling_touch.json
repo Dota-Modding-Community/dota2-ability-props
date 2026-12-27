@@ -1,0 +1,6294 @@
+{
+ "hero": "npc_dota_hero_ancient_apparition",
+ "ability": "ancient_apparition_chilling_touch",
+ "generated_at": "2026-12-27T17:51:15",
+ "source_probes": [
+  "logs\\probe_20261227_175023.json"
+ ],
+ "particle_count": 49,
+ "particles": [
+  "particles/generic_gameplay/generic_hit_blood.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+  "particles/generic_gameplay/generic_slowed_cold.vpcf",
+  "particles/generic_gameplay/generic_slowed_cold_b.vpcf",
+  "particles/generic_gameplay/generic_slowed_cold_c.vpcf",
+  "particles/msg_fx/msg_block.vpcf",
+  "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+  "particles/msg_fx/msg_spell.vpcf",
+  "particles/status_fx/status_effect_frost.vpcf",
+  "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+  "particles/ui/hud/aghs_status_shard_start.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+  "particles/ui/hud/autocasting_child.vpcf",
+  "particles/ui/hud/autocasting_child_embers.vpcf",
+  "particles/ui/hud/autocasting_square.vpcf",
+  "particles/ui_mouseactions/hero_ring.vpcf",
+  "particles/ui_mouseactions/hero_ring_arrow.vpcf",
+  "particles/ui_mouseactions/hero_ring_arrowshadow.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_base_attack.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_base_attack_explosion.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_base_attack_explosion_b.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_base_attack_explosion_c.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_base_attack_explosion_d.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_base_attack_launch.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_base_attack_launch_b.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_base_attack_trail.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_base_attack_trail_b.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_base_attack_trail_c.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_base_attack_trail_ribbon.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_base_attack_trail_ribbon_b.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_energy.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_glow.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_hit.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_hit_debris.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_hit_ring.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_hit_smoke.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_launch.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_launch_smoke.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_trail.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_trail_debries.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_trail_rope.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_trail_snow.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_trail_sparks.vpcf",
+  "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_twirl.vpcf"
+ ],
+ "modes": {
+  "base": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/generic_gameplay/generic_hit_blood.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+      "particles/generic_gameplay/generic_slowed_cold.vpcf",
+      "particles/generic_gameplay/generic_slowed_cold_b.vpcf",
+      "particles/generic_gameplay/generic_slowed_cold_c.vpcf",
+      "particles/msg_fx/msg_block.vpcf",
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/msg_fx/msg_spell.vpcf",
+      "particles/status_fx/status_effect_frost.vpcf",
+      "particles/ui/hud/autocasting_child.vpcf",
+      "particles/ui/hud/autocasting_child_embers.vpcf",
+      "particles/ui/hud/autocasting_square.vpcf",
+      "particles/ui_mouseactions/hero_ring.vpcf",
+      "particles/ui_mouseactions/hero_ring_arrow.vpcf",
+      "particles/ui_mouseactions/hero_ring_arrowshadow.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_base_attack.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_base_attack_explosion.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_base_attack_explosion_b.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_base_attack_explosion_c.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_base_attack_explosion_d.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_base_attack_launch.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_base_attack_launch_b.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_base_attack_trail.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_base_attack_trail_b.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_base_attack_trail_c.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_base_attack_trail_ribbon.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_base_attack_trail_ribbon_b.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_energy.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_glow.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_hit.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_hit_debris.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_hit_ring.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_hit_smoke.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_launch.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_launch_smoke.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_trail.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_trail_debries.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_trail_rope.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_trail_snow.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_trail_sparks.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_twirl.vpcf"
+     ],
+     "particle_count": 44,
+     "occurrences": {
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_trail_rope.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484CD58D800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484CD58E400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484CD58D800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484CD58E400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484CD58D800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484CD58E400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484CD58D800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484CD58E400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484CD58D800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484CD58E400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484CD58D800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484CD58E400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484CD58D800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484CD58E400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484CD58D800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484CD58E400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484CD58D800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484CD58E400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.16,
+        "ptr": "0x00000484CD58D800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.16,
+        "ptr": "0x00000484CD58E400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.16,
+        "ptr": "0x00000484CD58D800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.16,
+        "ptr": "0x00000484CD58E400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.16,
+        "ptr": "0x00000484CD58D800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.16,
+        "ptr": "0x00000484CD58E400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484F758C000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484F758C000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484F758C000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484F758C000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484F758C000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484F758C000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484F758C000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484F758C000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484F758C000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.16,
+        "ptr": "0x00000484F758C000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.16,
+        "ptr": "0x00000484F758C000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.16,
+        "ptr": "0x00000484F758C000",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/autocasting_child_embers.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000484F758CC00",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000484F758CC00",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000484F758CC00",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x00000484F758CC00",
+        "num_active": 15
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x00000484F758CC00",
+        "num_active": 15
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x00000484F758CC00",
+        "num_active": 15
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000484F758CC00",
+        "num_active": 17
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000484F758CC00",
+        "num_active": 17
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000484F758CC00",
+        "num_active": 17
+       },
+       {
+        "at": "s3",
+        "age": 2.28,
+        "ptr": "0x00000484F758CC00",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 2.28,
+        "ptr": "0x00000484F758CC00",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 2.28,
+        "ptr": "0x00000484F758CC00",
+        "num_active": 15
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_launch.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484CD58C000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484CD58C000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484CD58C000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484CD58C000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484CD58C000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484CD58C000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484CD58C000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484CD58C000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484CD58C000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.16,
+        "ptr": "0x00000484CD58C000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.16,
+        "ptr": "0x00000484CD58C000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.16,
+        "ptr": "0x00000484CD58C000",
+        "num_active": 0
+       }
+      ],
+      "particles/ui_mouseactions/hero_ring_arrow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.96,
+        "ptr": "0x00000484D5461C00",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 0.96,
+        "ptr": "0x00000484D5465800",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 0.96,
+        "ptr": "0x00000484D546AC00",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 0.96,
+        "ptr": "0x00000484D5461C00",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 0.96,
+        "ptr": "0x00000484D5465800",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 0.96,
+        "ptr": "0x00000484D546AC00",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 0.96,
+        "ptr": "0x00000484D5461C00",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 0.96,
+        "ptr": "0x00000484D5465800",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 0.96,
+        "ptr": "0x00000484D546AC00",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.63,
+        "ptr": "0x00000484D5461C00",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.63,
+        "ptr": "0x00000484D5465800",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.63,
+        "ptr": "0x00000484D546AC00",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.63,
+        "ptr": "0x00000484D5461C00",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.63,
+        "ptr": "0x00000484D5465800",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.63,
+        "ptr": "0x00000484D546AC00",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.63,
+        "ptr": "0x00000484D5461C00",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.63,
+        "ptr": "0x00000484D5465800",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.63,
+        "ptr": "0x00000484D546AC00",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.22,
+        "ptr": "0x00000484D5461C00",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.22,
+        "ptr": "0x00000484D5465800",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.22,
+        "ptr": "0x00000484D546AC00",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.22,
+        "ptr": "0x00000484D5461C00",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.22,
+        "ptr": "0x00000484D5465800",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.22,
+        "ptr": "0x00000484D546AC00",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.22,
+        "ptr": "0x00000484D5461C00",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.22,
+        "ptr": "0x00000484D5465800",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.22,
+        "ptr": "0x00000484D546AC00",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 2.98,
+        "ptr": "0x00000484D5461C00",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 2.98,
+        "ptr": "0x00000484D5465800",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 2.98,
+        "ptr": "0x00000484D546AC00",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 2.98,
+        "ptr": "0x00000484D5461C00",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 2.98,
+        "ptr": "0x00000484D5465800",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 2.98,
+        "ptr": "0x00000484D546AC00",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 2.98,
+        "ptr": "0x00000484D5461C00",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 2.98,
+        "ptr": "0x00000484D5465800",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 2.98,
+        "ptr": "0x00000484D546AC00",
+        "num_active": 72
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_hit_smoke.vpcf": [
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000484CD589000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000484CD589000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000484CD589000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484CD589000",
+        "num_active": 49
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484CD589000",
+        "num_active": 49
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484CD589000",
+        "num_active": 49
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484CD589000",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484CD589000",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484CD589000",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000484CD589000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000484CD589000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000484CD589000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_hit_debris.vpcf": [
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000484CD58A800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000484CD58A800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000484CD58A800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484CD58A800",
+        "num_active": 132
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484CD58A800",
+        "num_active": 132
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484CD58A800",
+        "num_active": 132
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484CD58A800",
+        "num_active": 38
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484CD58A800",
+        "num_active": 38
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484CD58A800",
+        "num_active": 38
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000484CD58A800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000484CD58A800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000484CD58A800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_twirl.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484CD58F000",
+        "num_active": 38
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484CD58F000",
+        "num_active": 38
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484CD58F000",
+        "num_active": 38
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484CD58F000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484CD58F000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484CD58F000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484CD58F000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484CD58F000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484CD58F000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.16,
+        "ptr": "0x00000484CD58F000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.16,
+        "ptr": "0x00000484CD58F000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.16,
+        "ptr": "0x00000484CD58F000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484CD586C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484CD586C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484CD586C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484CD586C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484CD586C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484CD586C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484CD586C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484CD586C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484CD586C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.16,
+        "ptr": "0x00000484CD586C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.16,
+        "ptr": "0x00000484CD586C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.16,
+        "ptr": "0x00000484CD586C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_hit_ring.vpcf": [
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000484CD58B400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000484CD58B400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000484CD58B400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484CD58B400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484CD58B400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484CD58B400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484CD58B400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484CD58B400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484CD58B400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000484CD58B400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000484CD58B400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000484CD58B400",
+        "num_active": 0
+       }
+      ],
+      "particles/ui_mouseactions/hero_ring.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.96,
+        "ptr": "0x00000484D5462800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.96,
+        "ptr": "0x00000484D546C400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.96,
+        "ptr": "0x00000484CD588400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.96,
+        "ptr": "0x00000484D5462800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.96,
+        "ptr": "0x00000484D546C400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.96,
+        "ptr": "0x00000484CD588400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.96,
+        "ptr": "0x00000484D5462800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.96,
+        "ptr": "0x00000484D546C400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.96,
+        "ptr": "0x00000484CD588400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.63,
+        "ptr": "0x00000484D5462800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.63,
+        "ptr": "0x00000484D546C400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.63,
+        "ptr": "0x00000484CD588400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.63,
+        "ptr": "0x00000484D5462800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.63,
+        "ptr": "0x00000484D546C400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.63,
+        "ptr": "0x00000484CD588400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.63,
+        "ptr": "0x00000484D5462800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.63,
+        "ptr": "0x00000484D546C400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.63,
+        "ptr": "0x00000484CD588400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 2.22,
+        "ptr": "0x00000484D5462800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 2.22,
+        "ptr": "0x00000484D546C400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 2.22,
+        "ptr": "0x00000484CD588400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 2.22,
+        "ptr": "0x00000484D5462800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 2.22,
+        "ptr": "0x00000484D546C400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 2.22,
+        "ptr": "0x00000484CD588400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 2.22,
+        "ptr": "0x00000484D5462800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 2.22,
+        "ptr": "0x00000484D546C400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 2.22,
+        "ptr": "0x00000484CD588400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.98,
+        "ptr": "0x00000484D5462800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.98,
+        "ptr": "0x00000484D546C400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.98,
+        "ptr": "0x00000484CD588400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.98,
+        "ptr": "0x00000484D5462800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.98,
+        "ptr": "0x00000484D546C400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.98,
+        "ptr": "0x00000484CD588400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.98,
+        "ptr": "0x00000484D5462800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.98,
+        "ptr": "0x00000484D546C400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.98,
+        "ptr": "0x00000484CD588400",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_trail_debries.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484CD587800",
+        "num_active": 44
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484CD587800",
+        "num_active": 44
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484CD587800",
+        "num_active": 44
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484CD587800",
+        "num_active": 44
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484CD587800",
+        "num_active": 44
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484CD587800",
+        "num_active": 44
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484CD587800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484CD587800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484CD587800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.16,
+        "ptr": "0x00000484CD587800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.16,
+        "ptr": "0x00000484CD587800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.16,
+        "ptr": "0x00000484CD587800",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/autocasting_child.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000484F758B400",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000484F758B400",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000484F758B400",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x00000484F758B400",
+        "num_active": 22
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x00000484F758B400",
+        "num_active": 22
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x00000484F758B400",
+        "num_active": 22
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000484F758B400",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000484F758B400",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000484F758B400",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 2.28,
+        "ptr": "0x00000484F758B400",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 2.28,
+        "ptr": "0x00000484F758B400",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 2.28,
+        "ptr": "0x00000484F758B400",
+        "num_active": 24
+       }
+      ],
+      "particles/ui_mouseactions/hero_ring_arrowshadow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.96,
+        "ptr": "0x00000484D5461000",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 0.96,
+        "ptr": "0x00000484D5464C00",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 0.96,
+        "ptr": "0x00000484D5469400",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 0.96,
+        "ptr": "0x00000484D5461000",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 0.96,
+        "ptr": "0x00000484D5464C00",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 0.96,
+        "ptr": "0x00000484D5469400",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 0.96,
+        "ptr": "0x00000484D5461000",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 0.96,
+        "ptr": "0x00000484D5464C00",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 0.96,
+        "ptr": "0x00000484D5469400",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.63,
+        "ptr": "0x00000484D5461000",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.63,
+        "ptr": "0x00000484D5464C00",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.63,
+        "ptr": "0x00000484D5469400",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.63,
+        "ptr": "0x00000484D5461000",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.63,
+        "ptr": "0x00000484D5464C00",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.63,
+        "ptr": "0x00000484D5469400",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.63,
+        "ptr": "0x00000484D5461000",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.63,
+        "ptr": "0x00000484D5464C00",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.63,
+        "ptr": "0x00000484D5469400",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.22,
+        "ptr": "0x00000484D5461000",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.22,
+        "ptr": "0x00000484D5464C00",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.22,
+        "ptr": "0x00000484D5469400",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.22,
+        "ptr": "0x00000484D5461000",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.22,
+        "ptr": "0x00000484D5464C00",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.22,
+        "ptr": "0x00000484D5469400",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.22,
+        "ptr": "0x00000484D5461000",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.22,
+        "ptr": "0x00000484D5464C00",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.22,
+        "ptr": "0x00000484D5469400",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 2.98,
+        "ptr": "0x00000484D5461000",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 2.98,
+        "ptr": "0x00000484D5464C00",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 2.98,
+        "ptr": "0x00000484D5469400",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 2.98,
+        "ptr": "0x00000484D5461000",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 2.98,
+        "ptr": "0x00000484D5464C00",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 2.98,
+        "ptr": "0x00000484D5469400",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 2.98,
+        "ptr": "0x00000484D5461000",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 2.98,
+        "ptr": "0x00000484D5464C00",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 2.98,
+        "ptr": "0x00000484D5469400",
+        "num_active": 72
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_trail_sparks.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484F758F000",
+        "num_active": 25
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484F758F000",
+        "num_active": 25
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484F758F000",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484F758F000",
+        "num_active": 22
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484F758F000",
+        "num_active": 22
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484F758F000",
+        "num_active": 22
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484F758F000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484F758F000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484F758F000",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 2.16,
+        "ptr": "0x00000484F758F000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.16,
+        "ptr": "0x00000484F758F000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.16,
+        "ptr": "0x00000484F758F000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_energy.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484CD58CC00",
+        "num_active": 12
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484CD58CC00",
+        "num_active": 12
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484CD58CC00",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484CD58CC00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484CD58CC00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484CD58CC00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484CD58CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484CD58CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484CD58CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.16,
+        "ptr": "0x00000484CD58CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.16,
+        "ptr": "0x00000484CD58CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.16,
+        "ptr": "0x00000484CD58CC00",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/autocasting_square.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000484F7589C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000484F7589C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.26,
+        "ptr": "0x00000484F7589C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x00000484F7589C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x00000484F7589C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.93,
+        "ptr": "0x00000484F7589C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000484F7589C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000484F7589C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000484F7589C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.28,
+        "ptr": "0x00000484F7589C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.28,
+        "ptr": "0x00000484F7589C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.28,
+        "ptr": "0x00000484F7589C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_trail_snow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484F758E400",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484F758E400",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484F758E400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484F758E400",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484F758E400",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484F758E400",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484F758E400",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484F758E400",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484F758E400",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 2.16,
+        "ptr": "0x00000484F758E400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.16,
+        "ptr": "0x00000484F758E400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.16,
+        "ptr": "0x00000484F758E400",
+        "num_active": 3
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_trail.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484F758D800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484F758D800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484F758D800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484F758D800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484F758D800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484F758D800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484F758D800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484F758D800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484F758D800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.16,
+        "ptr": "0x00000484F758D800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.16,
+        "ptr": "0x00000484F758D800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.16,
+        "ptr": "0x00000484F758D800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_launch_smoke.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484EA7A0C00",
+        "num_active": 27
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484EA7A0C00",
+        "num_active": 27
+       },
+       {
+        "at": "s0",
+        "age": 0.13,
+        "ptr": "0x00000484EA7A0C00",
+        "num_active": 27
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484EA7A0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484EA7A0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.81,
+        "ptr": "0x00000484EA7A0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484EA7A0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484EA7A0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.39,
+        "ptr": "0x00000484EA7A0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.16,
+        "ptr": "0x00000484EA7A0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.16,
+        "ptr": "0x00000484EA7A0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.16,
+        "ptr": "0x00000484EA7A0C00",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_slowed_cold_b.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484D546DC00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484D546DC00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484D546DC00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484D546DC00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484D546DC00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484D546DC00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000484D546DC00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000484D546DC00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000484D546DC00",
+        "num_active": 5
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484F2941400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484F2941400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484F2941400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484D546D000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484D546D000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484D546D000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484D54BEC00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484D54BEC00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484D54BEC00",
+        "num_active": 2
+       }
+      ],
+      "particles/status_fx/status_effect_frost.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484D546A000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484D546A000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484D546A000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484D546A000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484D546A000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484D546A000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000484D546A000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000484D546A000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000484D546A000",
+        "num_active": 1
+       }
+      ],
+      "particles/msg_fx/msg_spell.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484D54BE000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484D54BE000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484D54BE000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484D54BE000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484D54BE000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484D54BE000",
+        "num_active": 4
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484E44AE400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484E44AE400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484E44AE400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484D5467C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484D5467C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484D5467C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484D546B800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484D546B800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484D546B800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_hit.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484CD589C00",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484CD589C00",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484CD589C00",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484CD589C00",
+        "num_active": 21
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484CD589C00",
+        "num_active": 21
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484CD589C00",
+        "num_active": 21
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000484CD589C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000484CD589C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000484CD589C00",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484D54BEC00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484D54BEC00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484D54BEC00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484EB7E5800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484EB7E5800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484EB7E5800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484D54BE000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484D54BE000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484D54BE000",
+        "num_active": 1
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484D546D000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484D546D000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484D546D000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484D546B800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484D546B800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484D546B800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484D5467C00",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484D5467C00",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484D5467C00",
+        "num_active": 12
+       }
+      ],
+      "particles/generic_gameplay/generic_slowed_cold_c.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484D5468800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484D5468800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484D5468800",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484D5468800",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484D5468800",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484D5468800",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000484D5468800",
+        "num_active": 11
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000484D5468800",
+        "num_active": 11
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000484D5468800",
+        "num_active": 11
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x00000484D546B800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x00000484D5467C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x00000484D546B800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x00000484D5467C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x00000484D546B800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x00000484D5467C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484EB7E6400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484EB7E6400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.38,
+        "ptr": "0x00000484EB7E6400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484D546D000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484D546D000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484D546D000",
+        "num_active": 2
+       }
+      ],
+      "particles/generic_gameplay/generic_slowed_cold.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484D546E800",
+        "num_active": 62
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484D546E800",
+        "num_active": 62
+       },
+       {
+        "at": "s1",
+        "age": 0.63,
+        "ptr": "0x00000484D546E800",
+        "num_active": 62
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484D546E800",
+        "num_active": 118
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484D546E800",
+        "num_active": 118
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000484D546E800",
+        "num_active": 118
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000484D546E800",
+        "num_active": 127
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000484D546E800",
+        "num_active": 127
+       },
+       {
+        "at": "s3",
+        "age": 1.98,
+        "ptr": "0x00000484D546E800",
+        "num_active": 127
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_base_attack_explosion.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.36,
+        "ptr": "0x00000484D546F400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.36,
+        "ptr": "0x00000484D546F400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.36,
+        "ptr": "0x00000484D546F400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484EB7E7000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484EB7E7000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484EB7E7000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_base_attack_trail.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484EB7E1C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484EB7E1C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484EB7E1C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000484EB7ED000",
+        "num_active": 23
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000484EB7ED000",
+        "num_active": 23
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000484EB7ED000",
+        "num_active": 23
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_base_attack_trail_c.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484EB7E3400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484EB7E3400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484EB7E3400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000484EB7EE800",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000484EB7EE800",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000484EB7EE800",
+        "num_active": 6
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_base_attack_explosion_c.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.36,
+        "ptr": "0x00000484EA6D2800",
+        "num_active": 47
+       },
+       {
+        "at": "s2",
+        "age": 0.36,
+        "ptr": "0x00000484EA6D2800",
+        "num_active": 47
+       },
+       {
+        "at": "s2",
+        "age": 0.36,
+        "ptr": "0x00000484EA6D2800",
+        "num_active": 47
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484EB7EA000",
+        "num_active": 73
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484EB7EA000",
+        "num_active": 73
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484EB7EA000",
+        "num_active": 73
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_base_attack_trail_b.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484EB7E2800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484EB7E2800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484EB7E2800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000484EB7EDC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000484EB7EDC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000484EB7EDC00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_base_attack_explosion_b.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.36,
+        "ptr": "0x00000484D5466400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.36,
+        "ptr": "0x00000484D5466400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.36,
+        "ptr": "0x00000484D5466400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484EB7E9400",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484EB7E9400",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484EB7E9400",
+        "num_active": 20
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_base_attack_trail_ribbon.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484EB7E4000",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484EB7E4000",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484EB7E4000",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000484EB7EF400",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000484EB7EF400",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000484EB7EF400",
+        "num_active": 10
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_base_attack_trail_ribbon_b.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484EB7E4C00",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484EB7E4C00",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484EB7E4C00",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000484F2941400",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000484F2941400",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000484F2941400",
+        "num_active": 10
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_base_attack_explosion_d.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.36,
+        "ptr": "0x00000484D54BD400",
+        "num_active": 45
+       },
+       {
+        "at": "s2",
+        "age": 0.36,
+        "ptr": "0x00000484D54BD400",
+        "num_active": 45
+       },
+       {
+        "at": "s2",
+        "age": 0.36,
+        "ptr": "0x00000484D54BD400",
+        "num_active": 45
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484EB7EAC00",
+        "num_active": 56
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484EB7EAC00",
+        "num_active": 56
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484EB7EAC00",
+        "num_active": 56
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_base_attack.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484D5460400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484D5460400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484D5460400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000484EB7E6400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000484EB7E6400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000484EB7E6400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_base_attack_launch_b.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484EB7E1000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484EB7E1000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484EB7E1000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000484EB7EC400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000484EB7EC400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000484EB7EC400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_base_attack_launch.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484EB7E0400",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484EB7E0400",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 0.53,
+        "ptr": "0x00000484EB7E0400",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000484EB7EB800",
+        "num_active": 28
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000484EB7EB800",
+        "num_active": 28
+       },
+       {
+        "at": "s3",
+        "age": 0.45,
+        "ptr": "0x00000484EB7EB800",
+        "num_active": 28
+       }
+      ],
+      "particles/msg_fx/msg_block.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484E44AE400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484E44AE400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484E44AE400",
+        "num_active": 5
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_175023.json"
+    }
+   },
+   "particles": [
+    "particles/generic_gameplay/generic_hit_blood.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+    "particles/generic_gameplay/generic_slowed_cold.vpcf",
+    "particles/generic_gameplay/generic_slowed_cold_b.vpcf",
+    "particles/generic_gameplay/generic_slowed_cold_c.vpcf",
+    "particles/msg_fx/msg_block.vpcf",
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/msg_fx/msg_spell.vpcf",
+    "particles/status_fx/status_effect_frost.vpcf",
+    "particles/ui/hud/autocasting_child.vpcf",
+    "particles/ui/hud/autocasting_child_embers.vpcf",
+    "particles/ui/hud/autocasting_square.vpcf",
+    "particles/ui_mouseactions/hero_ring.vpcf",
+    "particles/ui_mouseactions/hero_ring_arrow.vpcf",
+    "particles/ui_mouseactions/hero_ring_arrowshadow.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_base_attack.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_base_attack_explosion.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_base_attack_explosion_b.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_base_attack_explosion_c.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_base_attack_explosion_d.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_base_attack_launch.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_base_attack_launch_b.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_base_attack_trail.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_base_attack_trail_b.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_base_attack_trail_c.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_base_attack_trail_ribbon.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_base_attack_trail_ribbon_b.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_energy.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_glow.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_hit.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_hit_debris.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_hit_ring.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_hit_smoke.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_launch.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_launch_smoke.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_trail.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_trail_debries.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_trail_rope.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_trail_snow.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_trail_sparks.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_twirl.vpcf"
+   ]
+  },
+  "both": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/generic_gameplay/generic_hit_blood.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+      "particles/generic_gameplay/generic_slowed_cold.vpcf",
+      "particles/generic_gameplay/generic_slowed_cold_b.vpcf",
+      "particles/generic_gameplay/generic_slowed_cold_c.vpcf",
+      "particles/msg_fx/msg_block.vpcf",
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/msg_fx/msg_spell.vpcf",
+      "particles/status_fx/status_effect_frost.vpcf",
+      "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+      "particles/ui/hud/aghs_status_shard_start.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_energy.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_glow.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_hit.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_hit_debris.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_hit_ring.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_hit_smoke.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_launch.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_launch_smoke.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_trail.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_trail_debries.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_trail_rope.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_trail_snow.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_trail_sparks.vpcf",
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_twirl.vpcf"
+     ],
+     "particle_count": 31,
+     "occurrences": {
+      "particles/ui/hud/aghs_status_shard_start.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.05,
+        "ptr": "0x000004850D92C400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 1.05,
+        "ptr": "0x000004850D92C400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 1.05,
+        "ptr": "0x000004850D92C400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.65,
+        "ptr": "0x000004850D92C400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.65,
+        "ptr": "0x000004850D92C400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.65,
+        "ptr": "0x000004850D92C400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.3,
+        "ptr": "0x000004850D92C400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.3,
+        "ptr": "0x000004850D92C400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.3,
+        "ptr": "0x000004850D92C400",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.05,
+        "ptr": "0x000004850D8FE800",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.05,
+        "ptr": "0x000004850D8FE800",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.05,
+        "ptr": "0x000004850D8FE800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.65,
+        "ptr": "0x000004850D8FE800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.65,
+        "ptr": "0x000004850D8FE800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.65,
+        "ptr": "0x000004850D8FE800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.3,
+        "ptr": "0x000004850D8FE800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.3,
+        "ptr": "0x000004850D8FE800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.3,
+        "ptr": "0x000004850D8FE800",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_trail_rope.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000484E2ED3400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x000004850D8F4C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000484E2ED3400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x000004850D8F4C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000484E2ED3400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x000004850D8F4C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x00000484E2ED3400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x000004850D8F4C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x00000484E2ED3400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x000004850D8F4C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x00000484E2ED3400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x000004850D8F4C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000484F758F000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000484F758E400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000484E2ED3400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x000004850D8F4C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000484F758F000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000484F758E400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000484E2ED3400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x000004850D8F4C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000484F758F000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000484F758E400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000484E2ED3400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x000004850D8F4C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.66,
+        "ptr": "0x000004850D903C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.66,
+        "ptr": "0x000004850D906000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.49,
+        "ptr": "0x00000484F758F000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.49,
+        "ptr": "0x00000484F758E400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.66,
+        "ptr": "0x000004850D903C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.66,
+        "ptr": "0x000004850D906000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.49,
+        "ptr": "0x00000484F758F000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.49,
+        "ptr": "0x00000484F758E400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.66,
+        "ptr": "0x000004850D903C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.66,
+        "ptr": "0x000004850D906000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.49,
+        "ptr": "0x00000484F758F000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.49,
+        "ptr": "0x00000484F758E400",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.05,
+        "ptr": "0x000004850D8FD000",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.05,
+        "ptr": "0x000004850D8FD000",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.05,
+        "ptr": "0x000004850D8FD000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.65,
+        "ptr": "0x000004850D8FD000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.65,
+        "ptr": "0x000004850D8FD000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.65,
+        "ptr": "0x000004850D8FD000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.3,
+        "ptr": "0x000004850D8FD000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.3,
+        "ptr": "0x000004850D8FD000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.3,
+        "ptr": "0x000004850D8FD000",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x000004850D8F4000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x000004850D8F4000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x000004850D8F4000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x000004850D8F4000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x000004850D8F4000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x000004850D8F4000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000484F2941400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x000004850D8F4000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000484F2941400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x000004850D8F4000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000484F2941400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x000004850D8F4000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.66,
+        "ptr": "0x00000484CD587800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.49,
+        "ptr": "0x00000484F2941400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.66,
+        "ptr": "0x00000484CD587800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.49,
+        "ptr": "0x00000484F2941400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.66,
+        "ptr": "0x00000484CD587800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.49,
+        "ptr": "0x00000484F2941400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_launch.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000484E2EDB800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000484E2EDB800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000484E2EDB800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x00000484E2EDB800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x00000484E2EDB800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x00000484E2EDB800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000484E2ED1C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000484E2EDB800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000484E2ED1C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000484E2EDB800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000484E2ED1C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000484E2EDB800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.66,
+        "ptr": "0x00000484E2EA2800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.49,
+        "ptr": "0x00000484E2ED1C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.66,
+        "ptr": "0x00000484E2EA2800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.49,
+        "ptr": "0x00000484E2ED1C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.66,
+        "ptr": "0x00000484E2EA2800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.49,
+        "ptr": "0x00000484E2ED1C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_hit_smoke.vpcf": [
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000484E2ED9400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000484E2ED9400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000484E2ED9400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484E2ED9400",
+        "num_active": 49
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484E2ED9400",
+        "num_active": 49
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484E2ED9400",
+        "num_active": 49
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x00000484EB6B3800",
+        "num_active": 49
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484E2ED9400",
+        "num_active": 20
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x00000484EB6B3800",
+        "num_active": 49
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484E2ED9400",
+        "num_active": 20
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x00000484EB6B3800",
+        "num_active": 49
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484E2ED9400",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 0.5,
+        "ptr": "0x00000484E2EA0400",
+        "num_active": 49
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484EB6B3800",
+        "num_active": 14
+       },
+       {
+        "at": "s3",
+        "age": 0.5,
+        "ptr": "0x00000484E2EA0400",
+        "num_active": 49
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484EB6B3800",
+        "num_active": 14
+       },
+       {
+        "at": "s3",
+        "age": 0.5,
+        "ptr": "0x00000484E2EA0400",
+        "num_active": 49
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484EB6B3800",
+        "num_active": 14
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_hit_debris.vpcf": [
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000484E2EDA000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000484E2EDA000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000484E2EDA000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484E2EDA000",
+        "num_active": 154
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484E2EDA000",
+        "num_active": 154
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484E2EDA000",
+        "num_active": 154
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x00000484EB6B4400",
+        "num_active": 164
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484E2EDA000",
+        "num_active": 49
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x00000484EB6B4400",
+        "num_active": 164
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484E2EDA000",
+        "num_active": 49
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x00000484EB6B4400",
+        "num_active": 164
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484E2EDA000",
+        "num_active": 49
+       },
+       {
+        "at": "s3",
+        "age": 0.5,
+        "ptr": "0x00000484E2EA1000",
+        "num_active": 159
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484EB6B4400",
+        "num_active": 36
+       },
+       {
+        "at": "s3",
+        "age": 0.5,
+        "ptr": "0x00000484E2EA1000",
+        "num_active": 159
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484EB6B4400",
+        "num_active": 36
+       },
+       {
+        "at": "s3",
+        "age": 0.5,
+        "ptr": "0x00000484E2EA1000",
+        "num_active": 159
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484EB6B4400",
+        "num_active": 36
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_twirl.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000484E2ED7000",
+        "num_active": 22
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000484E2ED7000",
+        "num_active": 22
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000484E2ED7000",
+        "num_active": 22
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x00000484E2ED7000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x00000484E2ED7000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x00000484E2ED7000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000484D5461000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000484E2ED7000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000484D5461000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000484E2ED7000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000484D5461000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000484E2ED7000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.66,
+        "ptr": "0x000004850D903000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.49,
+        "ptr": "0x00000484D5461000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.66,
+        "ptr": "0x000004850D903000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.49,
+        "ptr": "0x00000484D5461000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.66,
+        "ptr": "0x000004850D903000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.49,
+        "ptr": "0x00000484D5461000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000484E2ED6400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000484E2ED6400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000484E2ED6400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x00000484E2ED6400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x00000484E2ED6400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x00000484E2ED6400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000484D5467C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000484E2ED6400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000484D5467C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000484E2ED6400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000484D5467C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000484E2ED6400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.66,
+        "ptr": "0x000004850D905400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.49,
+        "ptr": "0x00000484D5467C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.66,
+        "ptr": "0x000004850D905400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.49,
+        "ptr": "0x00000484D5467C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.66,
+        "ptr": "0x000004850D905400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.49,
+        "ptr": "0x00000484D5467C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_hit_ring.vpcf": [
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000484E2EDAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000484E2EDAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000484E2EDAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484E2EDAC00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484E2EDAC00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484E2EDAC00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x00000484E2EDE800",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484E2EDAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x00000484E2EDE800",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484E2EDAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x00000484E2EDE800",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484E2EDAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.5,
+        "ptr": "0x00000484E2EA1C00",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484E2EDE800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.5,
+        "ptr": "0x00000484E2EA1C00",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484E2EDE800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.5,
+        "ptr": "0x00000484E2EA1C00",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484E2EDE800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_trail_debries.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000484E2ED5800",
+        "num_active": 26
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000484E2ED5800",
+        "num_active": 26
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000484E2ED5800",
+        "num_active": 26
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x00000484E2ED5800",
+        "num_active": 42
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x00000484E2ED5800",
+        "num_active": 42
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x00000484E2ED5800",
+        "num_active": 42
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000484F758C000",
+        "num_active": 61
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000484E2ED5800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000484F758C000",
+        "num_active": 61
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000484E2ED5800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000484F758C000",
+        "num_active": 61
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000484E2ED5800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.66,
+        "ptr": "0x000004850D904800",
+        "num_active": 45
+       },
+       {
+        "at": "s3",
+        "age": 1.49,
+        "ptr": "0x00000484F758C000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.66,
+        "ptr": "0x000004850D904800",
+        "num_active": 45
+       },
+       {
+        "at": "s3",
+        "age": 1.49,
+        "ptr": "0x00000484F758C000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.66,
+        "ptr": "0x000004850D904800",
+        "num_active": 45
+       },
+       {
+        "at": "s3",
+        "age": 1.49,
+        "ptr": "0x00000484F758C000",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_acquired.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.05,
+        "ptr": "0x000004850D92B800",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 1.05,
+        "ptr": "0x000004850D92B800",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 1.05,
+        "ptr": "0x000004850D92B800",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.65,
+        "ptr": "0x000004850D92B800",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.65,
+        "ptr": "0x000004850D92B800",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.65,
+        "ptr": "0x000004850D92B800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 2.3,
+        "ptr": "0x000004850D92B800",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 2.3,
+        "ptr": "0x000004850D92B800",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 2.3,
+        "ptr": "0x000004850D92B800",
+        "num_active": 6
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.05,
+        "ptr": "0x000004850D92D000",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.05,
+        "ptr": "0x000004850D92D000",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.05,
+        "ptr": "0x000004850D92D000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.65,
+        "ptr": "0x000004850D92D000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.65,
+        "ptr": "0x000004850D92D000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.65,
+        "ptr": "0x000004850D92D000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.3,
+        "ptr": "0x000004850D92D000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.3,
+        "ptr": "0x000004850D92D000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.3,
+        "ptr": "0x000004850D92D000",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_trail_sparks.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x000004850D8F1C00",
+        "num_active": 14
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x000004850D8F1C00",
+        "num_active": 14
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x000004850D8F1C00",
+        "num_active": 14
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x000004850D8F1C00",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x000004850D8F1C00",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x000004850D8F1C00",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000484E44AE400",
+        "num_active": 35
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x000004850D8F1C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000484E44AE400",
+        "num_active": 35
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x000004850D8F1C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000484E44AE400",
+        "num_active": 35
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x000004850D8F1C00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.66,
+        "ptr": "0x000004850D8F3400",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 1.49,
+        "ptr": "0x00000484E44AE400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.66,
+        "ptr": "0x000004850D8F3400",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 1.49,
+        "ptr": "0x00000484E44AE400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.66,
+        "ptr": "0x000004850D8F3400",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 1.49,
+        "ptr": "0x00000484E44AE400",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_energy.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000484E2ED7C00",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000484E2ED7C00",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000484E2ED7C00",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x00000484E2ED7C00",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x00000484E2ED7C00",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x00000484E2ED7C00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000484D5461C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000484E2ED7C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000484D5461C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000484E2ED7C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000484D5461C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000484E2ED7C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.66,
+        "ptr": "0x000004850D90C000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 1.49,
+        "ptr": "0x00000484D5461C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.66,
+        "ptr": "0x000004850D90C000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 1.49,
+        "ptr": "0x00000484D5461C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.66,
+        "ptr": "0x000004850D90C000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 1.49,
+        "ptr": "0x00000484D5461C00",
+        "num_active": 0
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.11,
+        "ptr": "0x000004850D8F3400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.11,
+        "ptr": "0x000004850D8F1000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.11,
+        "ptr": "0x000004850D8F3400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.11,
+        "ptr": "0x000004850D8F1000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.11,
+        "ptr": "0x000004850D8F3400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.11,
+        "ptr": "0x000004850D8F1000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.25,
+        "ptr": "0x00000484D7AB9C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.25,
+        "ptr": "0x00000484D7ABE400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.25,
+        "ptr": "0x00000484D7AB9C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.25,
+        "ptr": "0x00000484D7ABE400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.25,
+        "ptr": "0x00000484D7AB9C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.25,
+        "ptr": "0x00000484D7ABE400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x000004850D90C000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x000004850D903000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.37,
+        "ptr": "0x000004850D8F8800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.37,
+        "ptr": "0x000004850D8F3400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x000004850D90C000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x000004850D903000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.37,
+        "ptr": "0x000004850D8F8800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.37,
+        "ptr": "0x000004850D8F3400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x000004850D90C000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x000004850D903000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.37,
+        "ptr": "0x000004850D8F8800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.37,
+        "ptr": "0x000004850D8F3400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000484E2EAB800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000484E2EAAC00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000484E2EAB800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000484E2EAAC00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000484E2EAB800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000484E2EAAC00",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_trail_snow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x000004850D8F0400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x000004850D8F0400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x000004850D8F0400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x000004850D8F0400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x000004850D8F0400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x000004850D8F0400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000484F758D800",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x000004850D8F0400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000484F758D800",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x000004850D8F0400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000484F758D800",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x000004850D8F0400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.66,
+        "ptr": "0x000004850D8F8800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 1.49,
+        "ptr": "0x00000484F758D800",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 0.66,
+        "ptr": "0x000004850D8F8800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 1.49,
+        "ptr": "0x00000484F758D800",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 0.66,
+        "ptr": "0x000004850D8F8800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 1.49,
+        "ptr": "0x00000484F758D800",
+        "num_active": 6
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_trail.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x000004850D8F2800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x000004850D8F2800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x000004850D8F2800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x000004850D8F2800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x000004850D8F2800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x000004850D8F2800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000484EA6D2800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x000004850D8F2800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000484EA6D2800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x000004850D8F2800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000484EA6D2800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x000004850D8F2800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.66,
+        "ptr": "0x00000484CD58D800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.49,
+        "ptr": "0x00000484EA6D2800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.66,
+        "ptr": "0x00000484CD58D800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.49,
+        "ptr": "0x00000484EA6D2800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.66,
+        "ptr": "0x00000484CD58D800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.49,
+        "ptr": "0x00000484EA6D2800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_launch_smoke.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000484E2EDC400",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000484E2EDC400",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000484E2EDC400",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x00000484E2EDC400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x00000484E2EDC400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.69,
+        "ptr": "0x00000484E2EDC400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x000004850D8F1000",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000484E2EDC400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x000004850D8F1000",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000484E2EDC400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x000004850D8F1000",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000484E2EDC400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.66,
+        "ptr": "0x00000484E2EA3400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.49,
+        "ptr": "0x000004850D8F1000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.66,
+        "ptr": "0x00000484E2EA3400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.49,
+        "ptr": "0x000004850D8F1000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.66,
+        "ptr": "0x00000484E2EA3400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.49,
+        "ptr": "0x000004850D8F1000",
+        "num_active": 0
+       }
+      ],
+      "particles/msg_fx/msg_block.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484CD58D800",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484CD58D800",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484CD58D800",
+        "num_active": 5
+       }
+      ],
+      "particles/generic_gameplay/generic_slowed_cold_b.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x000004850D901800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x000004850D901800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x000004850D901800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x000004850D90D800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.2,
+        "ptr": "0x000004850D901800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x000004850D90D800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.2,
+        "ptr": "0x000004850D901800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x000004850D90D800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.2,
+        "ptr": "0x000004850D901800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.52,
+        "ptr": "0x00000484E2EA7C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x000004850D90D800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x000004850D901800",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 0.52,
+        "ptr": "0x00000484E2EA7C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x000004850D90D800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x000004850D901800",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 0.52,
+        "ptr": "0x00000484E2EA7C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x000004850D90D800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x000004850D901800",
+        "num_active": 6
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x000004850D90D800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x000004850D90D800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x000004850D90D800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x000004850D905400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x000004850D905400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x000004850D905400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.52,
+        "ptr": "0x000004850D92DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.52,
+        "ptr": "0x000004850D92DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.52,
+        "ptr": "0x000004850D92DC00",
+        "num_active": 0
+       }
+      ],
+      "particles/status_fx/status_effect_frost.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x000004850D90E400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x000004850D90E400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x000004850D90E400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x000004850D90F000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.2,
+        "ptr": "0x000004850D90E400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x000004850D90F000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.2,
+        "ptr": "0x000004850D90E400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x000004850D90F000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.2,
+        "ptr": "0x000004850D90E400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.52,
+        "ptr": "0x00000484E2EA9400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x000004850D90F000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x000004850D90E400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.52,
+        "ptr": "0x00000484E2EA9400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x000004850D90F000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x000004850D90E400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.52,
+        "ptr": "0x00000484E2EA9400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x000004850D90F000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x000004850D90E400",
+        "num_active": 1
+       }
+      ],
+      "particles/msg_fx/msg_spell.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484E2EDF400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484E2EDF400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484E2EDF400",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x000004850D906C00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.2,
+        "ptr": "0x00000484E2EDF400",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x000004850D906C00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.2,
+        "ptr": "0x00000484E2EDF400",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x000004850D906C00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.2,
+        "ptr": "0x00000484E2EDF400",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.52,
+        "ptr": "0x00000484E2EA4C00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x000004850D906C00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.52,
+        "ptr": "0x00000484E2EA4C00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x000004850D906C00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.52,
+        "ptr": "0x00000484E2EA4C00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x000004850D906C00",
+        "num_active": 4
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x000004850D90CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x000004850D90CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x000004850D90CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x000004850D904800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x000004850D904800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x000004850D904800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.52,
+        "ptr": "0x000004850D92F400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.52,
+        "ptr": "0x000004850D92F400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.52,
+        "ptr": "0x000004850D92F400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_hit.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484E2ED8800",
+        "num_active": 78
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484E2ED8800",
+        "num_active": 78
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000484E2ED8800",
+        "num_active": 78
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x00000484EB6B5000",
+        "num_active": 80
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484E2ED8800",
+        "num_active": 21
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x00000484EB6B5000",
+        "num_active": 80
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484E2ED8800",
+        "num_active": 21
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x00000484EB6B5000",
+        "num_active": 80
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484E2ED8800",
+        "num_active": 21
+       },
+       {
+        "at": "s3",
+        "age": 0.5,
+        "ptr": "0x00000484E2EDF400",
+        "num_active": 78
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484EB6B5000",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 0.5,
+        "ptr": "0x00000484E2EDF400",
+        "num_active": 78
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484EB6B5000",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 0.5,
+        "ptr": "0x00000484E2EDF400",
+        "num_active": 78
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484EB6B5000",
+        "num_active": 10
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484CD587800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484CD587800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484CD587800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x000004850D906000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x000004850D906000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x000004850D906000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.52,
+        "ptr": "0x00000484E2EA5800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.52,
+        "ptr": "0x00000484E2EA5800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.52,
+        "ptr": "0x00000484E2EA5800",
+        "num_active": 1
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x000004850D90C000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x000004850D90C000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x000004850D90C000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x000004850D903C00",
+        "num_active": 14
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x000004850D903C00",
+        "num_active": 14
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x000004850D903C00",
+        "num_active": 14
+       },
+       {
+        "at": "s3",
+        "age": 0.52,
+        "ptr": "0x000004850D92E800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.52,
+        "ptr": "0x000004850D92E800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.52,
+        "ptr": "0x000004850D92E800",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_slowed_cold_c.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x000004850D902400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x000004850D902400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x000004850D902400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x000004850D900000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.2,
+        "ptr": "0x000004850D902400",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x000004850D900000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.2,
+        "ptr": "0x000004850D902400",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x000004850D900000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.2,
+        "ptr": "0x000004850D902400",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 0.52,
+        "ptr": "0x00000484E2EA8800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x000004850D900000",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x000004850D902400",
+        "num_active": 9
+       },
+       {
+        "at": "s3",
+        "age": 0.52,
+        "ptr": "0x00000484E2EA8800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x000004850D900000",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x000004850D902400",
+        "num_active": 9
+       },
+       {
+        "at": "s3",
+        "age": 0.52,
+        "ptr": "0x00000484E2EA8800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x000004850D900000",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x000004850D902400",
+        "num_active": 9
+       }
+      ],
+      "particles/generic_gameplay/generic_slowed_cold.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x000004850D900C00",
+        "num_active": 55
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x000004850D900C00",
+        "num_active": 55
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x000004850D900C00",
+        "num_active": 55
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x000004850D90CC00",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.2,
+        "ptr": "0x000004850D900C00",
+        "num_active": 118
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x000004850D90CC00",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.2,
+        "ptr": "0x000004850D900C00",
+        "num_active": 118
+       },
+       {
+        "at": "s2",
+        "age": 0.3,
+        "ptr": "0x000004850D90CC00",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.2,
+        "ptr": "0x000004850D900C00",
+        "num_active": 118
+       },
+       {
+        "at": "s3",
+        "age": 0.52,
+        "ptr": "0x00000484E2EA7000",
+        "num_active": 51
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x000004850D90CC00",
+        "num_active": 125
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x000004850D900C00",
+        "num_active": 115
+       },
+       {
+        "at": "s3",
+        "age": 0.52,
+        "ptr": "0x00000484E2EA7000",
+        "num_active": 51
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x000004850D90CC00",
+        "num_active": 125
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x000004850D900C00",
+        "num_active": 115
+       },
+       {
+        "at": "s3",
+        "age": 0.52,
+        "ptr": "0x00000484E2EA7000",
+        "num_active": 51
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x000004850D90CC00",
+        "num_active": 125
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x000004850D900C00",
+        "num_active": 115
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_175023.json"
+    }
+   },
+   "particles": [
+    "particles/generic_gameplay/generic_hit_blood.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+    "particles/generic_gameplay/generic_slowed_cold.vpcf",
+    "particles/generic_gameplay/generic_slowed_cold_b.vpcf",
+    "particles/generic_gameplay/generic_slowed_cold_c.vpcf",
+    "particles/msg_fx/msg_block.vpcf",
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/msg_fx/msg_spell.vpcf",
+    "particles/status_fx/status_effect_frost.vpcf",
+    "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+    "particles/ui/hud/aghs_status_shard_start.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_energy.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_glow.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_hit.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_hit_debris.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_hit_ring.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_hit_smoke.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_launch.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_launch_smoke.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_trail.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_trail_debries.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_trail_rope.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_trail_snow.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_trail_sparks.vpcf",
+    "particles/units/heroes/hero_ancient_apparition/ancient_apparition_chilling_touch_projectile_twirl.vpcf"
+   ]
+  }
+ }
+}

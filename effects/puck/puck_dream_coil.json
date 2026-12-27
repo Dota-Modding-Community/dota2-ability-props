@@ -1,0 +1,5116 @@
+{
+ "hero": "npc_dota_hero_puck",
+ "ability": "puck_dream_coil",
+ "generated_at": "2026-12-27T17:24:10",
+ "source_probes": [
+  "logs\\probe_20261227_172318.json"
+ ],
+ "particle_count": 33,
+ "particles": [
+  "particles/generic_gameplay/generic_hit_blood.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+  "particles/msg_fx/msg_block.vpcf",
+  "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+  "particles/units/heroes/hero_puck/puck_base_attack.vpcf",
+  "particles/units/heroes/hero_puck/puck_base_attack_explosion.vpcf",
+  "particles/units/heroes/hero_puck/puck_base_attack_explosion_b.vpcf",
+  "particles/units/heroes/hero_puck/puck_base_attack_explosion_c.vpcf",
+  "particles/units/heroes/hero_puck/puck_base_attack_explosion_e.vpcf",
+  "particles/units/heroes/hero_puck/puck_base_attack_explosion_flash.vpcf",
+  "particles/units/heroes/hero_puck/puck_base_attack_launch.vpcf",
+  "particles/units/heroes/hero_puck/puck_base_attack_launch_b.vpcf",
+  "particles/units/heroes/hero_puck/puck_base_attack_trail.vpcf",
+  "particles/units/heroes/hero_puck/puck_base_attack_trail_b.vpcf",
+  "particles/units/heroes/hero_puck/puck_base_attack_trail_c.vpcf",
+  "particles/units/heroes/hero_puck/puck_dreamcoil.vpcf",
+  "particles/units/heroes/hero_puck/puck_dreamcoil_b.vpcf",
+  "particles/units/heroes/hero_puck/puck_dreamcoil_glow.vpcf",
+  "particles/units/heroes/hero_puck/puck_dreamcoil_lines.vpcf",
+  "particles/units/heroes/hero_puck/puck_dreamcoil_magic.vpcf",
+  "particles/units/heroes/hero_puck/puck_dreamcoil_start.vpcf",
+  "particles/units/heroes/hero_puck/puck_dreamcoil_start_b.vpcf",
+  "particles/units/heroes/hero_puck/puck_dreamcoil_start_d.vpcf",
+  "particles/units/heroes/hero_puck/puck_dreamcoil_tether.vpcf",
+  "particles/units/heroes/hero_puck/puck_dreamcoil_tether_beam.vpcf",
+  "particles/units/heroes/hero_puck/puck_dreamcoil_tether_beam_2b.vpcf",
+  "particles/units/heroes/hero_puck/puck_dreamcoil_tether_beam_magic.vpcf",
+  "particles/units/heroes/hero_puck/puck_dreamcoil_tether_beam_stretch.vpcf",
+  "particles/units/heroes/hero_puck/puck_dreamcoil_tether_break_b.vpcf",
+  "particles/units/heroes/hero_puck/puck_dreamcoil_tether_head.vpcf",
+  "particles/units/heroes/hero_puck/puck_dreamcoil_waves.vpcf"
+ ],
+ "modes": {
+  "base": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/units/heroes/hero_puck/puck_dreamcoil.vpcf",
+      "particles/units/heroes/hero_puck/puck_dreamcoil_b.vpcf",
+      "particles/units/heroes/hero_puck/puck_dreamcoil_glow.vpcf",
+      "particles/units/heroes/hero_puck/puck_dreamcoil_lines.vpcf",
+      "particles/units/heroes/hero_puck/puck_dreamcoil_magic.vpcf",
+      "particles/units/heroes/hero_puck/puck_dreamcoil_start.vpcf",
+      "particles/units/heroes/hero_puck/puck_dreamcoil_start_b.vpcf",
+      "particles/units/heroes/hero_puck/puck_dreamcoil_start_d.vpcf",
+      "particles/units/heroes/hero_puck/puck_dreamcoil_tether.vpcf",
+      "particles/units/heroes/hero_puck/puck_dreamcoil_tether_beam.vpcf",
+      "particles/units/heroes/hero_puck/puck_dreamcoil_tether_beam_2b.vpcf",
+      "particles/units/heroes/hero_puck/puck_dreamcoil_tether_beam_magic.vpcf",
+      "particles/units/heroes/hero_puck/puck_dreamcoil_tether_beam_stretch.vpcf",
+      "particles/units/heroes/hero_puck/puck_dreamcoil_tether_break_b.vpcf",
+      "particles/units/heroes/hero_puck/puck_dreamcoil_tether_head.vpcf",
+      "particles/units/heroes/hero_puck/puck_dreamcoil_waves.vpcf"
+     ],
+     "particle_count": 17,
+     "occurrences": {
+      "particles/units/heroes/hero_puck/puck_dreamcoil_tether_beam_magic.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8B57400",
+        "num_active": 48
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8B50800",
+        "num_active": 48
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8B57400",
+        "num_active": 48
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8B50800",
+        "num_active": 48
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8B57400",
+        "num_active": 48
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8B50800",
+        "num_active": 48
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8B57400",
+        "num_active": 145
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8B50800",
+        "num_active": 145
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8B57400",
+        "num_active": 145
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8B50800",
+        "num_active": 145
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8B57400",
+        "num_active": 145
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8B50800",
+        "num_active": 145
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8B57400",
+        "num_active": 163
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8B50800",
+        "num_active": 163
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8B57400",
+        "num_active": 163
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8B50800",
+        "num_active": 163
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8B57400",
+        "num_active": 163
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8B50800",
+        "num_active": 163
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8B57400",
+        "num_active": 162
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8B50800",
+        "num_active": 162
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8B57400",
+        "num_active": 162
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8B50800",
+        "num_active": 162
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8B57400",
+        "num_active": 162
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8B50800",
+        "num_active": 162
+       }
+      ],
+      "particles/units/heroes/hero_puck/puck_dreamcoil_lines.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8AFA400",
+        "num_active": 12
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8AFA400",
+        "num_active": 12
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8AFA400",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8AFA400",
+        "num_active": 33
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8AFA400",
+        "num_active": 33
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8AFA400",
+        "num_active": 33
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8AFA400",
+        "num_active": 34
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8AFA400",
+        "num_active": 34
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8AFA400",
+        "num_active": 34
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8AFA400",
+        "num_active": 32
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8AFA400",
+        "num_active": 32
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8AFA400",
+        "num_active": 32
+       }
+      ],
+      "particles/units/heroes/hero_puck/puck_dreamcoil_tether.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8B52000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8AFC800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8B52000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8AFC800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8B52000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8AFC800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8B52000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8AFC800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8B52000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8AFC800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8B52000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8AFC800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8B52000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8AFC800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8B52000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8AFC800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8B52000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8AFC800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8B52000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8AFC800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8B52000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8AFC800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8B52000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8AFC800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_puck/puck_dreamcoil_tether_beam_stretch.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8B58000",
+        "num_active": 30
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8B56800",
+        "num_active": 30
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8B51400",
+        "num_active": 30
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329B5B8BC00",
+        "num_active": 30
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8B58000",
+        "num_active": 30
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8B56800",
+        "num_active": 30
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8B51400",
+        "num_active": 30
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329B5B8BC00",
+        "num_active": 30
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8B58000",
+        "num_active": 30
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8B56800",
+        "num_active": 30
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8B51400",
+        "num_active": 30
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329B5B8BC00",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8B58000",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8B56800",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8B51400",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329B5B8BC00",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8B58000",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8B56800",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8B51400",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329B5B8BC00",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8B58000",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8B56800",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8B51400",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329B5B8BC00",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8B58000",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8B56800",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8B51400",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329B5B8BC00",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8B58000",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8B56800",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8B51400",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329B5B8BC00",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8B58000",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8B56800",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8B51400",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329B5B8BC00",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8B58000",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8B56800",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8B51400",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329B5B8BC00",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8B58000",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8B56800",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8B51400",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329B5B8BC00",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8B58000",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8B56800",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8B51400",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329B5B8BC00",
+        "num_active": 30
+       }
+      ],
+      "particles/units/heroes/hero_puck/puck_dreamcoil_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8AF3800",
+        "num_active": 21
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8AF3800",
+        "num_active": 21
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8AF3800",
+        "num_active": 21
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8AF3800",
+        "num_active": 23
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8AF3800",
+        "num_active": 23
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8AF3800",
+        "num_active": 23
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8AF3800",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8AF3800",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8AF3800",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8AF3800",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8AF3800",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8AF3800",
+        "num_active": 25
+       }
+      ],
+      "particles/units/heroes/hero_puck/puck_dreamcoil.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8AF5000",
+        "num_active": 24
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8AF5000",
+        "num_active": 24
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8AF5000",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8AF5000",
+        "num_active": 21
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8AF5000",
+        "num_active": 21
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8AF5000",
+        "num_active": 21
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8AF5000",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8AF5000",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8AF5000",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8AF5000",
+        "num_active": 23
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8AF5000",
+        "num_active": 23
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8AF5000",
+        "num_active": 23
+       }
+      ],
+      "particles/units/heroes/hero_puck/puck_dreamcoil_tether_beam_2b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8B53800",
+        "num_active": 97
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8AF7400",
+        "num_active": 97
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8B53800",
+        "num_active": 97
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8AF7400",
+        "num_active": 97
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8B53800",
+        "num_active": 97
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8AF7400",
+        "num_active": 97
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8B53800",
+        "num_active": 164
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8AF7400",
+        "num_active": 164
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8B53800",
+        "num_active": 164
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8AF7400",
+        "num_active": 164
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8B53800",
+        "num_active": 164
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8AF7400",
+        "num_active": 164
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8B53800",
+        "num_active": 165
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8AF7400",
+        "num_active": 165
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8B53800",
+        "num_active": 165
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8AF7400",
+        "num_active": 165
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8B53800",
+        "num_active": 165
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8AF7400",
+        "num_active": 165
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8B53800",
+        "num_active": 164
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8AF7400",
+        "num_active": 164
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8B53800",
+        "num_active": 164
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8AF7400",
+        "num_active": 164
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8B53800",
+        "num_active": 164
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8AF7400",
+        "num_active": 164
+       }
+      ],
+      "particles/units/heroes/hero_puck/puck_dreamcoil_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8AFE000",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8AFE000",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8AFE000",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8AFE000",
+        "num_active": 125
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8AFE000",
+        "num_active": 125
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8AFE000",
+        "num_active": 125
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8AFE000",
+        "num_active": 125
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8AFE000",
+        "num_active": 125
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8AFE000",
+        "num_active": 125
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8AFE000",
+        "num_active": 126
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8AFE000",
+        "num_active": 126
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8AFE000",
+        "num_active": 126
+       }
+      ],
+      "particles/units/heroes/hero_puck/puck_dreamcoil_tether_beam.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8B52C00",
+        "num_active": 24
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8AFB000",
+        "num_active": 24
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8B52C00",
+        "num_active": 24
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8AFB000",
+        "num_active": 24
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8B52C00",
+        "num_active": 24
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8AFB000",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8B52C00",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8AFB000",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8B52C00",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8AFB000",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8B52C00",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8AFB000",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8B52C00",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8AFB000",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8B52C00",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8AFB000",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8B52C00",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8AFB000",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8B52C00",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8AFB000",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8B52C00",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8AFB000",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8B52C00",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8AFB000",
+        "num_active": 30
+       }
+      ],
+      "particles/units/heroes/hero_puck/puck_dreamcoil_tether_break_b.vpcf": [
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329E8B55C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329971DAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329E8B55C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329971DAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329E8B55C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329971DAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x00000329E8B55C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x00000329971DAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x00000329E8B55C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x00000329971DAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x00000329E8B55C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x00000329971DAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000329E8B55C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000329971DAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000329E8B55C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000329971DAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000329E8B55C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000329971DAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x00000329E8B55C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x00000329971DAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x00000329E8B55C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x00000329971DAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x00000329E8B55C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x00000329971DAC00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_puck/puck_dreamcoil_magic.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8AFBC00",
+        "num_active": 9
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8AFBC00",
+        "num_active": 9
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8AFBC00",
+        "num_active": 9
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8AFBC00",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8AFBC00",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8AFBC00",
+        "num_active": 20
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8AFBC00",
+        "num_active": 21
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8AFBC00",
+        "num_active": 21
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8AFBC00",
+        "num_active": 21
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8AFBC00",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8AFBC00",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8AFBC00",
+        "num_active": 20
+       }
+      ],
+      "particles/units/heroes/hero_puck/puck_dreamcoil_start_d.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8AF9800",
+        "num_active": 38
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8AF9800",
+        "num_active": 38
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8AF9800",
+        "num_active": 38
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8AF9800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8AF9800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8AF9800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8AF9800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8AF9800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8AF9800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8AF9800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8AF9800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8AF9800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_puck/puck_dreamcoil_start_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8AF8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8AF8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8AF8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8AF8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8AF8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8AF8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8AF8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8AF8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8AF8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8AF8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8AF8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8AF8C00",
+        "num_active": 0
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8AF4400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329D336B400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8AF4400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329D336B400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8AF4400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329D336B400",
+        "num_active": 3
+       }
+      ],
+      "particles/units/heroes/hero_puck/puck_dreamcoil_tether_head.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8B54400",
+        "num_active": 9
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8AF2C00",
+        "num_active": 9
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8B54400",
+        "num_active": 9
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8AF2C00",
+        "num_active": 9
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8B54400",
+        "num_active": 9
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8AF2C00",
+        "num_active": 9
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8B54400",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8AF2C00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8B54400",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8AF2C00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8B54400",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8AF2C00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8B54400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8AF2C00",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8B54400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8AF2C00",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8B54400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8AF2C00",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8B54400",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8AF2C00",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8B54400",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8AF2C00",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8B54400",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8AF2C00",
+        "num_active": 6
+       }
+      ],
+      "particles/units/heroes/hero_puck/puck_dreamcoil_start.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8AF6800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8AF6800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8AF6800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8AF6800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8AF6800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8AF6800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8AF6800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8AF6800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8AF6800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8AF6800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8AF6800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8AF6800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_puck/puck_dreamcoil_waves.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8AFEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8AFEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.24,
+        "ptr": "0x00000329E8AFEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8AFEC00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8AFEC00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E8AFEC00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8AFEC00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8AFEC00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.31,
+        "ptr": "0x00000329E8AFEC00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8AFEC00",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8AFEC00",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.21,
+        "ptr": "0x00000329E8AFEC00",
+        "num_active": 3
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_172318.json"
+    }
+   },
+   "particles": [
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/units/heroes/hero_puck/puck_dreamcoil.vpcf",
+    "particles/units/heroes/hero_puck/puck_dreamcoil_b.vpcf",
+    "particles/units/heroes/hero_puck/puck_dreamcoil_glow.vpcf",
+    "particles/units/heroes/hero_puck/puck_dreamcoil_lines.vpcf",
+    "particles/units/heroes/hero_puck/puck_dreamcoil_magic.vpcf",
+    "particles/units/heroes/hero_puck/puck_dreamcoil_start.vpcf",
+    "particles/units/heroes/hero_puck/puck_dreamcoil_start_b.vpcf",
+    "particles/units/heroes/hero_puck/puck_dreamcoil_start_d.vpcf",
+    "particles/units/heroes/hero_puck/puck_dreamcoil_tether.vpcf",
+    "particles/units/heroes/hero_puck/puck_dreamcoil_tether_beam.vpcf",
+    "particles/units/heroes/hero_puck/puck_dreamcoil_tether_beam_2b.vpcf",
+    "particles/units/heroes/hero_puck/puck_dreamcoil_tether_beam_magic.vpcf",
+    "particles/units/heroes/hero_puck/puck_dreamcoil_tether_beam_stretch.vpcf",
+    "particles/units/heroes/hero_puck/puck_dreamcoil_tether_break_b.vpcf",
+    "particles/units/heroes/hero_puck/puck_dreamcoil_tether_head.vpcf",
+    "particles/units/heroes/hero_puck/puck_dreamcoil_waves.vpcf"
+   ]
+  },
+  "both": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/generic_gameplay/generic_hit_blood.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+      "particles/msg_fx/msg_block.vpcf",
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/units/heroes/hero_puck/puck_base_attack.vpcf",
+      "particles/units/heroes/hero_puck/puck_base_attack_explosion.vpcf",
+      "particles/units/heroes/hero_puck/puck_base_attack_explosion_b.vpcf",
+      "particles/units/heroes/hero_puck/puck_base_attack_explosion_c.vpcf",
+      "particles/units/heroes/hero_puck/puck_base_attack_explosion_e.vpcf",
+      "particles/units/heroes/hero_puck/puck_base_attack_explosion_flash.vpcf",
+      "particles/units/heroes/hero_puck/puck_base_attack_launch.vpcf",
+      "particles/units/heroes/hero_puck/puck_base_attack_launch_b.vpcf",
+      "particles/units/heroes/hero_puck/puck_base_attack_trail.vpcf",
+      "particles/units/heroes/hero_puck/puck_base_attack_trail_b.vpcf",
+      "particles/units/heroes/hero_puck/puck_base_attack_trail_c.vpcf",
+      "particles/units/heroes/hero_puck/puck_dreamcoil.vpcf",
+      "particles/units/heroes/hero_puck/puck_dreamcoil_b.vpcf",
+      "particles/units/heroes/hero_puck/puck_dreamcoil_glow.vpcf",
+      "particles/units/heroes/hero_puck/puck_dreamcoil_lines.vpcf",
+      "particles/units/heroes/hero_puck/puck_dreamcoil_magic.vpcf",
+      "particles/units/heroes/hero_puck/puck_dreamcoil_start.vpcf",
+      "particles/units/heroes/hero_puck/puck_dreamcoil_start_b.vpcf",
+      "particles/units/heroes/hero_puck/puck_dreamcoil_start_d.vpcf",
+      "particles/units/heroes/hero_puck/puck_dreamcoil_tether.vpcf",
+      "particles/units/heroes/hero_puck/puck_dreamcoil_tether_beam.vpcf",
+      "particles/units/heroes/hero_puck/puck_dreamcoil_tether_beam_2b.vpcf",
+      "particles/units/heroes/hero_puck/puck_dreamcoil_tether_beam_magic.vpcf",
+      "particles/units/heroes/hero_puck/puck_dreamcoil_tether_beam_stretch.vpcf",
+      "particles/units/heroes/hero_puck/puck_dreamcoil_tether_break_b.vpcf",
+      "particles/units/heroes/hero_puck/puck_dreamcoil_tether_head.vpcf",
+      "particles/units/heroes/hero_puck/puck_dreamcoil_waves.vpcf"
+     ],
+     "particle_count": 33,
+     "occurrences": {
+      "particles/units/heroes/hero_puck/puck_dreamcoil_tether_beam_magic.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6D9B800",
+        "num_active": 56
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6D94C00",
+        "num_active": 56
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6D9B800",
+        "num_active": 56
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6D94C00",
+        "num_active": 56
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6D9B800",
+        "num_active": 56
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6D94C00",
+        "num_active": 56
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E6D9B800",
+        "num_active": 163
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E6D94C00",
+        "num_active": 163
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E6D9B800",
+        "num_active": 163
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E6D94C00",
+        "num_active": 163
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E6D9B800",
+        "num_active": 163
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E6D94C00",
+        "num_active": 163
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E6D9B800",
+        "num_active": 162
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E6D94C00",
+        "num_active": 162
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E6D9B800",
+        "num_active": 162
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E6D94C00",
+        "num_active": 162
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E6D9B800",
+        "num_active": 162
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E6D94C00",
+        "num_active": 162
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E6D9B800",
+        "num_active": 163
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E6D94C00",
+        "num_active": 163
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E6D9B800",
+        "num_active": 163
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E6D94C00",
+        "num_active": 163
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E6D9B800",
+        "num_active": 163
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E6D94C00",
+        "num_active": 163
+       }
+      ],
+      "particles/units/heroes/hero_puck/puck_dreamcoil_lines.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E8AFC800",
+        "num_active": 14
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E8AFC800",
+        "num_active": 14
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E8AFC800",
+        "num_active": 14
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E8AFC800",
+        "num_active": 34
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E8AFC800",
+        "num_active": 34
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E8AFC800",
+        "num_active": 34
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E8AFC800",
+        "num_active": 34
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E8AFC800",
+        "num_active": 34
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E8AFC800",
+        "num_active": 34
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E8AFC800",
+        "num_active": 33
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E8AFC800",
+        "num_active": 33
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E8AFC800",
+        "num_active": 33
+       }
+      ],
+      "particles/units/heroes/hero_puck/puck_dreamcoil_tether.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6D96400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329F20E0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6D96400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329F20E0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6D96400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329F20E0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E6D96400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329F20E0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E6D96400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329F20E0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E6D96400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329F20E0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E6D96400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329F20E0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E6D96400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329F20E0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E6D96400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329F20E0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E6D96400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329F20E0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E6D96400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329F20E0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E6D96400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329F20E0C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_puck/puck_dreamcoil_tether_beam_stretch.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6D9C400",
+        "num_active": 30
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6D9AC00",
+        "num_active": 30
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6D95800",
+        "num_active": 30
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6D94000",
+        "num_active": 30
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6D9C400",
+        "num_active": 30
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6D9AC00",
+        "num_active": 30
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6D95800",
+        "num_active": 30
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6D94000",
+        "num_active": 30
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6D9C400",
+        "num_active": 30
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6D9AC00",
+        "num_active": 30
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6D95800",
+        "num_active": 30
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6D94000",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E6D9C400",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E6D9AC00",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E6D95800",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E6D94000",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E6D9C400",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E6D9AC00",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E6D95800",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E6D94000",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E6D9C400",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E6D9AC00",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E6D95800",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E6D94000",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E6D9C400",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E6D9AC00",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E6D95800",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E6D94000",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E6D9C400",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E6D9AC00",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E6D95800",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E6D94000",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E6D9C400",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E6D9AC00",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E6D95800",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E6D94000",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E6D9C400",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E6D9AC00",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E6D95800",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E6D94000",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E6D9C400",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E6D9AC00",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E6D95800",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E6D94000",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E6D9C400",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E6D9AC00",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E6D95800",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E6D94000",
+        "num_active": 30
+       }
+      ],
+      "particles/units/heroes/hero_puck/puck_dreamcoil_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6D41800",
+        "num_active": 25
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6D41800",
+        "num_active": 25
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6D41800",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E6D41800",
+        "num_active": 21
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E6D41800",
+        "num_active": 21
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E6D41800",
+        "num_active": 21
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E6D41800",
+        "num_active": 23
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E6D41800",
+        "num_active": 23
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E6D41800",
+        "num_active": 23
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E6D41800",
+        "num_active": 23
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E6D41800",
+        "num_active": 23
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E6D41800",
+        "num_active": 23
+       }
+      ],
+      "particles/units/heroes/hero_puck/puck_dreamcoil.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6D4E400",
+        "num_active": 25
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6D4E400",
+        "num_active": 25
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6D4E400",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E6D4E400",
+        "num_active": 21
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E6D4E400",
+        "num_active": 21
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E6D4E400",
+        "num_active": 21
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E6D4E400",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E6D4E400",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E6D4E400",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E6D4E400",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E6D4E400",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E6D4E400",
+        "num_active": 24
+       }
+      ],
+      "particles/units/heroes/hero_puck/puck_dreamcoil_tether_beam_2b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6D97C00",
+        "num_active": 113
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6D91000",
+        "num_active": 113
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6D97C00",
+        "num_active": 113
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6D91000",
+        "num_active": 113
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6D97C00",
+        "num_active": 113
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6D91000",
+        "num_active": 113
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E6D97C00",
+        "num_active": 165
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E6D91000",
+        "num_active": 165
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E6D97C00",
+        "num_active": 165
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E6D91000",
+        "num_active": 165
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E6D97C00",
+        "num_active": 165
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E6D91000",
+        "num_active": 165
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E6D97C00",
+        "num_active": 165
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E6D91000",
+        "num_active": 165
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E6D97C00",
+        "num_active": 165
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E6D91000",
+        "num_active": 165
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E6D97C00",
+        "num_active": 165
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E6D91000",
+        "num_active": 165
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E6D97C00",
+        "num_active": 164
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E6D91000",
+        "num_active": 164
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E6D97C00",
+        "num_active": 164
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E6D91000",
+        "num_active": 164
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E6D97C00",
+        "num_active": 164
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E6D91000",
+        "num_active": 164
+       }
+      ],
+      "particles/units/heroes/hero_puck/puck_dreamcoil_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E8AFD400",
+        "num_active": 85
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E8AFD400",
+        "num_active": 85
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E8AFD400",
+        "num_active": 85
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E8AFD400",
+        "num_active": 123
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E8AFD400",
+        "num_active": 123
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E8AFD400",
+        "num_active": 123
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E8AFD400",
+        "num_active": 126
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E8AFD400",
+        "num_active": 126
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E8AFD400",
+        "num_active": 126
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E8AFD400",
+        "num_active": 127
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E8AFD400",
+        "num_active": 127
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E8AFD400",
+        "num_active": 127
+       }
+      ],
+      "particles/units/heroes/hero_puck/puck_dreamcoil_tether_beam.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6D97000",
+        "num_active": 28
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6D90400",
+        "num_active": 28
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6D97000",
+        "num_active": 28
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6D90400",
+        "num_active": 28
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6D97000",
+        "num_active": 28
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6D90400",
+        "num_active": 28
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E6D97000",
+        "num_active": 31
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E6D90400",
+        "num_active": 31
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E6D97000",
+        "num_active": 31
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E6D90400",
+        "num_active": 31
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E6D97000",
+        "num_active": 31
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E6D90400",
+        "num_active": 31
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E6D97000",
+        "num_active": 31
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E6D90400",
+        "num_active": 31
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E6D97000",
+        "num_active": 31
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E6D90400",
+        "num_active": 31
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E6D97000",
+        "num_active": 31
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E6D90400",
+        "num_active": 31
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E6D97000",
+        "num_active": 31
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E6D90400",
+        "num_active": 31
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E6D97000",
+        "num_active": 31
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E6D90400",
+        "num_active": 31
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E6D97000",
+        "num_active": 31
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E6D90400",
+        "num_active": 31
+       }
+      ],
+      "particles/units/heroes/hero_puck/puck_dreamcoil_tether_break_b.vpcf": [
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329E6D9A000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329E6D93400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329E6D9A000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329E6D93400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329E6D9A000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": -0.0,
+        "ptr": "0x00000329E6D93400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x00000329E6D9A000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x00000329E6D93400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x00000329E6D9A000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x00000329E6D93400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x00000329E6D9A000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x00000329E6D93400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000329E6D9A000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000329E6D93400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000329E6D9A000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000329E6D93400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000329E6D9A000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000329E6D93400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x00000329E6D9A000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x00000329E6D93400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x00000329E6D9A000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x00000329E6D93400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x00000329E6D9A000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x00000329E6D93400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_puck/puck_dreamcoil_magic.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E8AF8000",
+        "num_active": 11
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E8AF8000",
+        "num_active": 11
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E8AF8000",
+        "num_active": 11
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E8AF8000",
+        "num_active": 21
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E8AF8000",
+        "num_active": 21
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E8AF8000",
+        "num_active": 21
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E8AF8000",
+        "num_active": 20
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E8AF8000",
+        "num_active": 20
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E8AF8000",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E8AF8000",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E8AF8000",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E8AF8000",
+        "num_active": 20
+       }
+      ],
+      "particles/units/heroes/hero_puck/puck_dreamcoil_start_d.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329B4BC2C00",
+        "num_active": 15
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329B4BC2C00",
+        "num_active": 15
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329B4BC2C00",
+        "num_active": 15
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329B4BC2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329B4BC2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329B4BC2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329B4BC2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329B4BC2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329B4BC2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329B4BC2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329B4BC2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329B4BC2C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_puck/puck_dreamcoil_start_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329B4BC1400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329B4BC1400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329B4BC1400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329B4BC1400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329B4BC1400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329B4BC1400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329B4BC1400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329B4BC1400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329B4BC1400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329B4BC1400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329B4BC1400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329B4BC1400",
+        "num_active": 0
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6DB8C00",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6DBC800",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6DB8C00",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6DBC800",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6DB8C00",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6DBC800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329A2319C00",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329A2314800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329A2319C00",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329A2314800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329A2319C00",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329A2314800",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_puck/puck_dreamcoil_tether_head.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6D98800",
+        "num_active": 9
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6D91C00",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6D98800",
+        "num_active": 9
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6D91C00",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6D98800",
+        "num_active": 9
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6D91C00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E6D98800",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E6D91C00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E6D98800",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E6D91C00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E6D98800",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E6D91C00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E6D98800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E6D91C00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E6D98800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E6D91C00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E6D98800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E6D91C00",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E6D98800",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E6D91C00",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E6D98800",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E6D91C00",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E6D98800",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E6D91C00",
+        "num_active": 8
+       }
+      ],
+      "particles/units/heroes/hero_puck/puck_dreamcoil_start.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6D4F000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6D4F000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E6D4F000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E6D4F000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E6D4F000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E6D4F000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E6D4F000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E6D4F000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E6D4F000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E6D4F000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E6D4F000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E6D4F000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_puck/puck_dreamcoil_waves.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E8AF9800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E8AF9800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000329E8AF9800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E8AF9800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E8AF9800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000329E8AF9800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E8AF9800",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E8AF9800",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x00000329E8AF9800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E8AF9800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E8AF9800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.41,
+        "ptr": "0x00000329E8AF9800",
+        "num_active": 3
+       }
+      ],
+      "particles/msg_fx/msg_block.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000329A2310C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000329E6D9DC00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000329A2310C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000329E6D9DC00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000329A2310C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000329E6D9DC00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329A2311800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329A2311800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329A2311800",
+        "num_active": 5
+       }
+      ],
+      "particles/units/heroes/hero_puck/puck_base_attack_trail.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000329A231E400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000329A2316000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000329A231E400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000329A2316000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000329A231E400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000329A2316000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329E6DBC800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329A231C000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329E6DBC800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329A231C000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329E6DBC800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329A231C000",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000329A2312400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000329E6D9F400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000329A2312400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000329E6D9F400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000329A2312400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000329E6D9F400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329A231E400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329A2313000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329A231E400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329A2313000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329A231E400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329A2313000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_puck/puck_base_attack_launch_b.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000329E6E01800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000329A2319000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000329E6E01800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000329A2319000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000329E6E01800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000329A2319000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329E8AFB000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329A2319000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329E8AFB000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329A2319000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329E8AFB000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329A2319000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_puck/puck_base_attack_explosion_b.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329E6E03000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000329A231A800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329E6E03000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000329A231A800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329E6E03000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000329A231A800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000329E8AF5000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329A2317800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000329E8AF5000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329A2317800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000329E8AF5000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329A2317800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_puck/puck_base_attack_launch.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000329E6E00C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000329A2318400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000329E6E00C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000329A2318400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000329E6E00C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000329A2318400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329E8AF2C00",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329A2318400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329E8AF2C00",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329A2318400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329E8AF2C00",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329A2318400",
+        "num_active": 2
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000329A2313000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000329E6DBC800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000329A2313000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000329E6DBC800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000329A2313000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000329E6DBC800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329A231F000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329A2312400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329A231F000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329A2312400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329A231F000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329A2312400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_puck/puck_base_attack_trail_b.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000329E6E00000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000329A2317800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000329E6E00000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000329A2317800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000329E6E00000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000329A2317800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329E8AF7400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329A231A800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329E8AF7400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329A231A800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329E8AF7400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329A231A800",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000329A2311800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000329E6D9E800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000329A2311800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000329E6D9E800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000329A2311800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000329E6D9E800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329A231D800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329A2313C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329A231D800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329A2313C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329A231D800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329A2313C00",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_puck/puck_base_attack_explosion.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329E6E02400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000329A2319C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329E6E02400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000329A2319C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329E6E02400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000329A2319C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000329E8AF4400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329A2316000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000329E8AF4400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329A2316000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000329E8AF4400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329A2316000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_puck/puck_base_attack_explosion_e.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329E6E04800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000329A231C000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329E6E04800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000329A231C000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329E6E04800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000329A231C000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000329AC960C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329E6D9E800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000329AC960C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329E6D9E800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000329AC960C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329E6D9E800",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000329A2313C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000329E6DB8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000329A2313C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000329E6DB8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000329A2313C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000329E6DB8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329A2315400",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329A2310000",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329A2315400",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329A2310000",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329A2315400",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329A2310000",
+        "num_active": 3
+       }
+      ],
+      "particles/units/heroes/hero_puck/puck_base_attack_explosion_c.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329E6E03C00",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000329A231B400",
+        "num_active": 20
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329E6E03C00",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000329A231B400",
+        "num_active": 20
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329E6E03C00",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000329A231B400",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000329AC960000",
+        "num_active": 26
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329A2316C00",
+        "num_active": 21
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000329AC960000",
+        "num_active": 26
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329A2316C00",
+        "num_active": 21
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000329AC960000",
+        "num_active": 26
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329A2316C00",
+        "num_active": 21
+       }
+      ],
+      "particles/units/heroes/hero_puck/puck_base_attack_explosion_flash.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329E6E05400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000329A231CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329E6E05400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000329A231CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329E6E05400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000329A231CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000329AC961800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329E6D9F400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000329AC961800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329E6D9F400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.38,
+        "ptr": "0x00000329AC961800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.41,
+        "ptr": "0x00000329E6D9F400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_puck/puck_base_attack.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000329A231D800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000329A2315400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000329A231D800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000329A2315400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000329A231D800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000329A2315400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329E6DB8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329A231CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329E6DB8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329A231CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329E6DB8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329A231CC00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_puck/puck_base_attack_trail_c.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000329A231F000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000329A2316C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000329A231F000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000329A2316C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000329A231F000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000329A2316C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329E8AFBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329A231B400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329E8AFBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329A231B400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329E8AFBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.42,
+        "ptr": "0x00000329A231B400",
+        "num_active": 0
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_172318.json"
+    }
+   },
+   "particles": [
+    "particles/generic_gameplay/generic_hit_blood.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+    "particles/msg_fx/msg_block.vpcf",
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/units/heroes/hero_puck/puck_base_attack.vpcf",
+    "particles/units/heroes/hero_puck/puck_base_attack_explosion.vpcf",
+    "particles/units/heroes/hero_puck/puck_base_attack_explosion_b.vpcf",
+    "particles/units/heroes/hero_puck/puck_base_attack_explosion_c.vpcf",
+    "particles/units/heroes/hero_puck/puck_base_attack_explosion_e.vpcf",
+    "particles/units/heroes/hero_puck/puck_base_attack_explosion_flash.vpcf",
+    "particles/units/heroes/hero_puck/puck_base_attack_launch.vpcf",
+    "particles/units/heroes/hero_puck/puck_base_attack_launch_b.vpcf",
+    "particles/units/heroes/hero_puck/puck_base_attack_trail.vpcf",
+    "particles/units/heroes/hero_puck/puck_base_attack_trail_b.vpcf",
+    "particles/units/heroes/hero_puck/puck_base_attack_trail_c.vpcf",
+    "particles/units/heroes/hero_puck/puck_dreamcoil.vpcf",
+    "particles/units/heroes/hero_puck/puck_dreamcoil_b.vpcf",
+    "particles/units/heroes/hero_puck/puck_dreamcoil_glow.vpcf",
+    "particles/units/heroes/hero_puck/puck_dreamcoil_lines.vpcf",
+    "particles/units/heroes/hero_puck/puck_dreamcoil_magic.vpcf",
+    "particles/units/heroes/hero_puck/puck_dreamcoil_start.vpcf",
+    "particles/units/heroes/hero_puck/puck_dreamcoil_start_b.vpcf",
+    "particles/units/heroes/hero_puck/puck_dreamcoil_start_d.vpcf",
+    "particles/units/heroes/hero_puck/puck_dreamcoil_tether.vpcf",
+    "particles/units/heroes/hero_puck/puck_dreamcoil_tether_beam.vpcf",
+    "particles/units/heroes/hero_puck/puck_dreamcoil_tether_beam_2b.vpcf",
+    "particles/units/heroes/hero_puck/puck_dreamcoil_tether_beam_magic.vpcf",
+    "particles/units/heroes/hero_puck/puck_dreamcoil_tether_beam_stretch.vpcf",
+    "particles/units/heroes/hero_puck/puck_dreamcoil_tether_break_b.vpcf",
+    "particles/units/heroes/hero_puck/puck_dreamcoil_tether_head.vpcf",
+    "particles/units/heroes/hero_puck/puck_dreamcoil_waves.vpcf"
+   ]
+  }
+ }
+}

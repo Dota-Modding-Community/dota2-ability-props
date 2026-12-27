@@ -1,0 +1,7556 @@
+{
+ "hero": "npc_dota_hero_slark",
+ "ability": "slark_pounce",
+ "generated_at": "2026-12-27T17:57:20",
+ "source_probes": [
+  "logs\\probe_20261227_175631.json"
+ ],
+ "particle_count": 41,
+ "particles": [
+  "particles/generic_gameplay/damage_flash.vpcf",
+  "particles/generic_gameplay/generic_hit_blood.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+  "particles/msg_fx/msg_block.vpcf",
+  "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+  "particles/status_fx/status_effect_iceblast_half.vpcf",
+  "particles/units/heroes/hero_slark/slark_essence_shift.vpcf",
+  "particles/units/heroes/hero_slark/slark_essence_shift_hit_glow.vpcf",
+  "particles/units/heroes/hero_slark/slark_essence_shift_hit_spill.vpcf",
+  "particles/units/heroes/hero_slark/slark_essence_shift_hit_spill_streak.vpcf",
+  "particles/units/heroes/hero_slark/slark_pounce_caustic.vpcf",
+  "particles/units/heroes/hero_slark/slark_pounce_edge.vpcf",
+  "particles/units/heroes/hero_slark/slark_pounce_edge_lily.vpcf",
+  "particles/units/heroes/hero_slark/slark_pounce_edge_mist_inst.vpcf",
+  "particles/units/heroes/hero_slark/slark_pounce_ground.vpcf",
+  "particles/units/heroes/hero_slark/slark_pounce_leash.vpcf",
+  "particles/units/heroes/hero_slark/slark_pounce_leash_body.vpcf",
+  "particles/units/heroes/hero_slark/slark_pounce_leash_body_line.vpcf",
+  "particles/units/heroes/hero_slark/slark_pounce_leash_body_link_rope.vpcf",
+  "particles/units/heroes/hero_slark/slark_pounce_leash_body_smoke.vpcf",
+  "particles/units/heroes/hero_slark/slark_pounce_leash_body_src.vpcf",
+  "particles/units/heroes/hero_slark/slark_pounce_leash_rope.vpcf",
+  "particles/units/heroes/hero_slark/slark_pounce_leash_source.vpcf",
+  "particles/units/heroes/hero_slark/slark_pounce_leash_source_core.vpcf",
+  "particles/units/heroes/hero_slark/slark_pounce_outer_ring_thin.vpcf",
+  "particles/units/heroes/hero_slark/slark_pounce_projected.vpcf",
+  "particles/units/heroes/hero_slark/slark_pounce_puddle.vpcf",
+  "particles/units/heroes/hero_slark/slark_pounce_splash.vpcf",
+  "particles/units/heroes/hero_slark/slark_pounce_splash_flare.vpcf",
+  "particles/units/heroes/hero_slark/slark_pounce_splash_shockwave.vpcf",
+  "particles/units/heroes/hero_slark/slark_pounce_splash_water.vpcf",
+  "particles/units/heroes/hero_slark/slark_pounce_splash_water_drops.vpcf",
+  "particles/units/heroes/hero_slark/slark_pounce_start.vpcf",
+  "particles/units/heroes/hero_slark/slark_pounce_start_magic.vpcf",
+  "particles/units/heroes/hero_slark/slark_pounce_start_ring.vpcf",
+  "particles/units/heroes/hero_slark/slark_pounce_start_shock.vpcf",
+  "particles/units/heroes/hero_slark/slark_pounce_start_warp.vpcf",
+  "particles/units/heroes/hero_slark/slark_pounce_weapon.vpcf",
+  "particles/units/heroes/hero_slark/slark_pounce_weapon_beams.vpcf"
+ ],
+ "modes": {
+  "base": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/generic_gameplay/damage_flash.vpcf",
+      "particles/generic_gameplay/generic_hit_blood.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+      "particles/msg_fx/msg_block.vpcf",
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/status_fx/status_effect_iceblast_half.vpcf",
+      "particles/units/heroes/hero_slark/slark_essence_shift.vpcf",
+      "particles/units/heroes/hero_slark/slark_essence_shift_hit_glow.vpcf",
+      "particles/units/heroes/hero_slark/slark_essence_shift_hit_spill.vpcf",
+      "particles/units/heroes/hero_slark/slark_essence_shift_hit_spill_streak.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_caustic.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_edge.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_edge_lily.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_edge_mist_inst.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_ground.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_leash.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_leash_body.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_leash_body_line.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_leash_body_link_rope.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_leash_body_smoke.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_leash_body_src.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_leash_rope.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_leash_source.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_leash_source_core.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_outer_ring_thin.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_projected.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_puddle.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_splash.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_splash_flare.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_splash_shockwave.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_splash_water.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_splash_water_drops.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_start.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_start_magic.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_start_ring.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_start_shock.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_start_warp.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_weapon.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_weapon_beams.vpcf"
+     ],
+     "particle_count": 41,
+     "occurrences": {
+      "particles/units/heroes/hero_slark/slark_pounce_weapon.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0732400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0732400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0732400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A0732400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A0732400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A0732400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A0732400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A0732400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A0732400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A0732400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A0732400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A0732400",
+        "num_active": 1
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000484A075B800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000484A075B800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000484A075B800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.01,
+        "ptr": "0x00000484ED7A3C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.01,
+        "ptr": "0x00000484ED7A3C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.01,
+        "ptr": "0x00000484ED7A3C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484DBEA6800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484DBEA6800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484DBEA6800",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_outer_ring_thin.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A073D800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A073D800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A073D800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A073D800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A073D800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A073D800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A073D800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A073D800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A073D800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A073D800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A073D800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A073D800",
+        "num_active": 4
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_essence_shift_hit_spill.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000484DBEA9800",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0759400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0756400",
+        "num_active": 17
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0753400",
+        "num_active": 17
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0750400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000484DBEA9800",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0759400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0756400",
+        "num_active": 17
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0753400",
+        "num_active": 17
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0750400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000484DBEA9800",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0759400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0756400",
+        "num_active": 17
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0753400",
+        "num_active": 17
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0750400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 0.01,
+        "ptr": "0x00000484ED75EC00",
+        "num_active": 20
+       },
+       {
+        "at": "s2",
+        "age": 0.01,
+        "ptr": "0x00000484ED75EC00",
+        "num_active": 20
+       },
+       {
+        "at": "s2",
+        "age": 0.01,
+        "ptr": "0x00000484ED75EC00",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484DBEA2000",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484DBEA2000",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484DBEA2000",
+        "num_active": 20
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_weapon_beams.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A073B400",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A073B400",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A073B400",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A073B400",
+        "num_active": 21
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A073B400",
+        "num_active": 21
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A073B400",
+        "num_active": 21
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A073B400",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A073B400",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A073B400",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A073B400",
+        "num_active": 31
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A073B400",
+        "num_active": 31
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A073B400",
+        "num_active": 31
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_leash_rope.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0730000",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0730000",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0730000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A0730000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A0730000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A0730000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A0730000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A0730000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A0730000",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A0730000",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A0730000",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A0730000",
+        "num_active": 8
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_start_shock.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7A3000",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7A3000",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7A3000",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7A3000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7A3000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7A3000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_leash_body_link_rope.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7A6C00",
+        "num_active": 100
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7A6C00",
+        "num_active": 100
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7A6C00",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7A6C00",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7A6C00",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7A6C00",
+        "num_active": 100
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484ED7A6C00",
+        "num_active": 100
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484ED7A6C00",
+        "num_active": 100
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484ED7A6C00",
+        "num_active": 100
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484ED7A6C00",
+        "num_active": 100
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484ED7A6C00",
+        "num_active": 100
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484ED7A6C00",
+        "num_active": 100
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_leash_body_line.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7AF000",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7AE400",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7AD800",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7ACC00",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7AC000",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7AB400",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7AA800",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7A9C00",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7A9000",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7A8400",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7AF000",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7AE400",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7AD800",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7ACC00",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7AC000",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7AB400",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7AA800",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7A9C00",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7A9000",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7A8400",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7AF000",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7AE400",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7AD800",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7ACC00",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7AC000",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7AB400",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7AA800",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7A9C00",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7A9000",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7A8400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7AF000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7AE400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7AD800",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7ACC00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7AC000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7AB400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7AA800",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7A9C00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7A9000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7A8400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7AF000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7AE400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7AD800",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7ACC00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7AC000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7AB400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7AA800",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7A9C00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7A9000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7A8400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7AF000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7AE400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7AD800",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7ACC00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7AC000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7AB400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7AA800",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7A9C00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7A9000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7A8400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484ED7AF000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484ED7AE400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484ED7AD800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484ED7ACC00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484ED7AC000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484ED7AB400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484ED7AA800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484ED7A9C00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484ED7A9000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484ED7A8400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484ED7AF000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484ED7AE400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484ED7AD800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484ED7ACC00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484ED7AC000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484ED7AB400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484ED7AA800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484ED7A9C00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484ED7A9000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484ED7A8400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484ED7AF000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484ED7AE400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484ED7AD800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484ED7ACC00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484ED7AC000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484ED7AB400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484ED7AA800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484ED7A9C00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484ED7A9000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484ED7A8400",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484ED7AF000",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484ED7AE400",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484ED7AD800",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484ED7ACC00",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484ED7AC000",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484ED7AB400",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484ED7AA800",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484ED7A9C00",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484ED7A9000",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484ED7A8400",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484ED7AF000",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484ED7AE400",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484ED7AD800",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484ED7ACC00",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484ED7AC000",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484ED7AB400",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484ED7AA800",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484ED7A9C00",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484ED7A9000",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484ED7A8400",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484ED7AF000",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484ED7AE400",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484ED7AD800",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484ED7ACC00",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484ED7AC000",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484ED7AB400",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484ED7AA800",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484ED7A9C00",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484ED7A9000",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484ED7A8400",
+        "num_active": 8
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_splash_water.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0739000",
+        "num_active": 75
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0739000",
+        "num_active": 75
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0739000",
+        "num_active": 75
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A0739000",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A0739000",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A0739000",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A0739000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A0739000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A0739000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A0739000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A0739000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A0739000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_leash_source_core.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A073C000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A073C000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A073C000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A073C000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A073C000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A073C000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A073C000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A073C000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A073C000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A073C000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A073C000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A073C000",
+        "num_active": 5
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_start.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7A0C00",
+        "num_active": 50
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7A0C00",
+        "num_active": 50
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7A0C00",
+        "num_active": 50
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7A0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7A0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7A0C00",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000484A075C400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000484A075C400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000484A075C400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.01,
+        "ptr": "0x00000484ED7A3000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.01,
+        "ptr": "0x00000484ED7A3000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.01,
+        "ptr": "0x00000484ED7A3000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484DBEA5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484DBEA5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484DBEA5C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_essence_shift.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000484A075E800",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0757C00",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0754C00",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0751C00",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A073E400",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000484A075E800",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0757C00",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0754C00",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0751C00",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A073E400",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000484A075E800",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0757C00",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0754C00",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0751C00",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A073E400",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 0.01,
+        "ptr": "0x00000484ED7A0000",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 0.01,
+        "ptr": "0x00000484ED7A0000",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 0.01,
+        "ptr": "0x00000484ED7A0000",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484DBEA3800",
+        "num_active": 60
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484DBEA3800",
+        "num_active": 60
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484DBEA3800",
+        "num_active": 60
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_projected.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0731800",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0731800",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0731800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A0731800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A0731800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A0731800",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A0731800",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A0731800",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A0731800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A0731800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A0731800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A0731800",
+        "num_active": 3
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_splash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0736C00",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0736C00",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0736C00",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A0736C00",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A0736C00",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A0736C00",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A0736C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A0736C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A0736C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A0736C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A0736C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A0736C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_start_warp.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7A1800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7A1800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7A1800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7A1800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7A1800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7A1800",
+        "num_active": 0
+       }
+      ],
+      "particles/status_fx/status_effect_iceblast_half.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED75E000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED75E000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED75E000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED75E000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED75E000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED75E000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484ED75E000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484ED75E000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484ED75E000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484ED75E000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484ED75E000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484ED75E000",
+        "num_active": 1
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000484A075AC00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000484A075AC00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000484A075AC00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.01,
+        "ptr": "0x00000484ED7A0C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.01,
+        "ptr": "0x00000484ED7A0C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.01,
+        "ptr": "0x00000484ED7A0C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484DBEA9800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484DBEA9800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484DBEA9800",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_leash_body_src.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7A7800",
+        "num_active": 100
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7A7800",
+        "num_active": 100
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7A7800",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7A7800",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7A7800",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7A7800",
+        "num_active": 100
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484ED7A7800",
+        "num_active": 100
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484ED7A7800",
+        "num_active": 100
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484ED7A7800",
+        "num_active": 100
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484ED7A7800",
+        "num_active": 100
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484ED7A7800",
+        "num_active": 100
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484ED7A7800",
+        "num_active": 100
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_ground.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0730C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0730C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0730C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A0730C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A0730C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A0730C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A0730C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A0730C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A0730C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A0730C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A0730C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A0730C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_leash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7A4800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7A4800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7A4800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7A4800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7A4800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7A4800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484ED7A4800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484ED7A4800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484ED7A4800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484ED7A4800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484ED7A4800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484ED7A4800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_leash_body_smoke.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7A6000",
+        "num_active": 22
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7A6000",
+        "num_active": 22
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7A6000",
+        "num_active": 22
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7A6000",
+        "num_active": 63
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7A6000",
+        "num_active": 63
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7A6000",
+        "num_active": 63
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484ED7A6000",
+        "num_active": 79
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484ED7A6000",
+        "num_active": 79
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484ED7A6000",
+        "num_active": 79
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484ED7A6000",
+        "num_active": 81
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484ED7A6000",
+        "num_active": 81
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484ED7A6000",
+        "num_active": 81
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000484A075D000",
+        "num_active": 14
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000484A075D000",
+        "num_active": 14
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000484A075D000",
+        "num_active": 14
+       },
+       {
+        "at": "s2",
+        "age": 0.01,
+        "ptr": "0x00000484ED7A2400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 0.01,
+        "ptr": "0x00000484ED7A2400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 0.01,
+        "ptr": "0x00000484ED7A2400",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484DBEA5000",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484DBEA5000",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484DBEA5000",
+        "num_active": 15
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_leash_source.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A073A800",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A073A800",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A073A800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A073A800",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A073A800",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A073A800",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A073A800",
+        "num_active": 15
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A073A800",
+        "num_active": 15
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A073A800",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A073A800",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A073A800",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A073A800",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_essence_shift_hit_spill_streak.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x0000048494FDE400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A075A000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0757000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0754000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0751000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x0000048494FDE400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A075A000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0757000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0754000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0751000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x0000048494FDE400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A075A000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0757000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0754000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0751000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.01,
+        "ptr": "0x00000484ED75D400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 0.01,
+        "ptr": "0x00000484ED75D400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 0.01,
+        "ptr": "0x00000484ED75D400",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484DBEA1400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484DBEA1400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484DBEA1400",
+        "num_active": 3
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_edge_mist_inst.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0733C00",
+        "num_active": 40
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0733C00",
+        "num_active": 40
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0733C00",
+        "num_active": 40
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A0733C00",
+        "num_active": 40
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A0733C00",
+        "num_active": 40
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A0733C00",
+        "num_active": 40
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A0733C00",
+        "num_active": 40
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A0733C00",
+        "num_active": 40
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A0733C00",
+        "num_active": 40
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A0733C00",
+        "num_active": 40
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A0733C00",
+        "num_active": 40
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A0733C00",
+        "num_active": 40
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_edge_lily.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0734800",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0734800",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0734800",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A0734800",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A0734800",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A0734800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A0734800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A0734800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A0734800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A0734800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A0734800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A0734800",
+        "num_active": 4
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_leash_body.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7A5400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7A5400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7A5400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7A5400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7A5400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7A5400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484ED7A5400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484ED7A5400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484ED7A5400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484ED7A5400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484ED7A5400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484ED7A5400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_start_ring.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7A2400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7A2400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7A2400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7A2400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7A2400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7A2400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_edge.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0733000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0733000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0733000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A0733000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A0733000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A0733000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A0733000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A0733000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A0733000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A0733000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A0733000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A0733000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_essence_shift_hit_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000484A075F400",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0758800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0755800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0752800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A073F000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000484A075F400",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0758800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0755800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0752800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A073F000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000484A075F400",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0758800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0755800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0752800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A073F000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.01,
+        "ptr": "0x00000484B341DC00",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 0.01,
+        "ptr": "0x00000484B341DC00",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 0.01,
+        "ptr": "0x00000484B341DC00",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484DBEA2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484DBEA2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484DBEA2C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_splash_shockwave.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0738400",
+        "num_active": 18
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0738400",
+        "num_active": 18
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0738400",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A0738400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A0738400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A0738400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A0738400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A0738400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A0738400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A0738400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A0738400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A0738400",
+        "num_active": 0
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000484A075DC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000484A075DC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000484A075DC00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.01,
+        "ptr": "0x00000484ED7A1800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.01,
+        "ptr": "0x00000484ED7A1800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.01,
+        "ptr": "0x00000484ED7A1800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484DBEA4400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484DBEA4400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484DBEA4400",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_splash_flare.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0737800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0737800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0737800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A0737800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A0737800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A0737800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A0737800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A0737800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A0737800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A0737800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A0737800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A0737800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_caustic.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0736000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0736000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0736000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A0736000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A0736000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A0736000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A0736000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A0736000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A0736000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A0736000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A0736000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A0736000",
+        "num_active": 2
+       }
+      ],
+      "particles/generic_gameplay/damage_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000484F2375C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000484F2375C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.1,
+        "ptr": "0x00000484F2375C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.01,
+        "ptr": "0x00000484ED75C800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.01,
+        "ptr": "0x00000484ED75C800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.01,
+        "ptr": "0x00000484ED75C800",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_start_magic.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7A3C00",
+        "num_active": 50
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7A3C00",
+        "num_active": 50
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484ED7A3C00",
+        "num_active": 50
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7A3C00",
+        "num_active": 27
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7A3C00",
+        "num_active": 27
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484ED7A3C00",
+        "num_active": 27
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_splash_water_drops.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0739C00",
+        "num_active": 50
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0739C00",
+        "num_active": 50
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0739C00",
+        "num_active": 50
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A0739C00",
+        "num_active": 11
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A0739C00",
+        "num_active": 11
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A0739C00",
+        "num_active": 11
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A0739C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A0739C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A0739C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A0739C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A0739C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A0739C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_puddle.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0735400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0735400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.37,
+        "ptr": "0x00000484A0735400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A0735400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A0735400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 1.05,
+        "ptr": "0x00000484A0735400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A0735400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A0735400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.85,
+        "ptr": "0x00000484A0735400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A0735400",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A0735400",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 2.89,
+        "ptr": "0x00000484A0735400",
+        "num_active": 4
+       }
+      ],
+      "particles/msg_fx/msg_block.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.01,
+        "ptr": "0x0000048494FDE400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.01,
+        "ptr": "0x0000048494FDE400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.01,
+        "ptr": "0x0000048494FDE400",
+        "num_active": 5
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_175631.json"
+    }
+   },
+   "particles": [
+    "particles/generic_gameplay/damage_flash.vpcf",
+    "particles/generic_gameplay/generic_hit_blood.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+    "particles/msg_fx/msg_block.vpcf",
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/status_fx/status_effect_iceblast_half.vpcf",
+    "particles/units/heroes/hero_slark/slark_essence_shift.vpcf",
+    "particles/units/heroes/hero_slark/slark_essence_shift_hit_glow.vpcf",
+    "particles/units/heroes/hero_slark/slark_essence_shift_hit_spill.vpcf",
+    "particles/units/heroes/hero_slark/slark_essence_shift_hit_spill_streak.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_caustic.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_edge.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_edge_lily.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_edge_mist_inst.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_ground.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_leash.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_leash_body.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_leash_body_line.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_leash_body_link_rope.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_leash_body_smoke.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_leash_body_src.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_leash_rope.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_leash_source.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_leash_source_core.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_outer_ring_thin.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_projected.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_puddle.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_splash.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_splash_flare.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_splash_shockwave.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_splash_water.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_splash_water_drops.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_start.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_start_magic.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_start_ring.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_start_shock.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_start_warp.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_weapon.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_weapon_beams.vpcf"
+   ]
+  },
+  "both": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/generic_gameplay/damage_flash.vpcf",
+      "particles/generic_gameplay/generic_hit_blood.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+      "particles/msg_fx/msg_block.vpcf",
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/status_fx/status_effect_iceblast_half.vpcf",
+      "particles/units/heroes/hero_slark/slark_essence_shift.vpcf",
+      "particles/units/heroes/hero_slark/slark_essence_shift_hit_glow.vpcf",
+      "particles/units/heroes/hero_slark/slark_essence_shift_hit_spill.vpcf",
+      "particles/units/heroes/hero_slark/slark_essence_shift_hit_spill_streak.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_caustic.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_edge.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_edge_lily.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_edge_mist_inst.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_ground.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_leash.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_leash_body.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_leash_body_line.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_leash_body_link_rope.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_leash_body_smoke.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_leash_body_src.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_leash_rope.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_leash_source.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_leash_source_core.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_outer_ring_thin.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_projected.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_puddle.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_splash.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_splash_flare.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_splash_shockwave.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_splash_water.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_splash_water_drops.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_start.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_start_magic.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_start_ring.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_start_shock.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_start_warp.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_weapon.vpcf",
+      "particles/units/heroes/hero_slark/slark_pounce_weapon_beams.vpcf"
+     ],
+     "particle_count": 41,
+     "occurrences": {
+      "particles/units/heroes/hero_slark/slark_pounce_weapon.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7A7800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7A7800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7A7800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7A7800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7A7800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7A7800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7A7800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7A7800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7A7800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7A7800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7A7800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7A7800",
+        "num_active": 1
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484A072B800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484A072B800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484A072B800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.02,
+        "ptr": "0x00000484A0737800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.02,
+        "ptr": "0x00000484A0737800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.02,
+        "ptr": "0x00000484A0737800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.59,
+        "ptr": "0x00000484A0737800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.59,
+        "ptr": "0x00000484A0737800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.59,
+        "ptr": "0x00000484A0737800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484A0734800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484A0734800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484A0734800",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_outer_ring_thin.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484D3852400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484D3852400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484D3852400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484D3852400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484D3852400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484D3852400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484D3852400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484D3852400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484D3852400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484D3852400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484D3852400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484D3852400",
+        "num_active": 3
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_essence_shift_hit_spill.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484A073CC00",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A0729400",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A0726400",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A0723400",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A0720400",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484A073CC00",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A0729400",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A0726400",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A0723400",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A0720400",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484A073CC00",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A0729400",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A0726400",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A0723400",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A0720400",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 0.02,
+        "ptr": "0x00000484D3856C00",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000484A073CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.02,
+        "ptr": "0x00000484D3856C00",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000484A073CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.02,
+        "ptr": "0x00000484D3856C00",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000484A073CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.59,
+        "ptr": "0x00000484D3856C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.59,
+        "ptr": "0x00000484D3856C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.59,
+        "ptr": "0x00000484D3856C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484D3854800",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484D3854800",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484D3854800",
+        "num_active": 20
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_weapon_beams.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484D3851800",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484D3851800",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484D3851800",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484D3851800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484D3851800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484D3851800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484D3851800",
+        "num_active": 28
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484D3851800",
+        "num_active": 28
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484D3851800",
+        "num_active": 28
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484D3851800",
+        "num_active": 28
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484D3851800",
+        "num_active": 28
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484D3851800",
+        "num_active": 28
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_leash_rope.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7AF000",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7AF000",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7AF000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7AF000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7AF000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7AF000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7AF000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7AF000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7AF000",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7AF000",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7AF000",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7AF000",
+        "num_active": 8
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_start_shock.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A0733000",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A0733000",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A0733000",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484A0733000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484A0733000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484A0733000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_leash_body_link_rope.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7A4800",
+        "num_active": 100
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7A4800",
+        "num_active": 100
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7A4800",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7A4800",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7A4800",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7A4800",
+        "num_active": 100
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7A4800",
+        "num_active": 100
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7A4800",
+        "num_active": 100
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7A4800",
+        "num_active": 100
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7A4800",
+        "num_active": 100
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7A4800",
+        "num_active": 100
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7A4800",
+        "num_active": 100
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_leash_body_line.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7A2400",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7AC000",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7AB400",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7A6C00",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7A1800",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7A0000",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7A0C00",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7A9C00",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7ACC00",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7A9000",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7A2400",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7AC000",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7AB400",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7A6C00",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7A1800",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7A0000",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7A0C00",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7A9C00",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7ACC00",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7A9000",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7A2400",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7AC000",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7AB400",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7A6C00",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7A1800",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7A0000",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7A0C00",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7A9C00",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7ACC00",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7A9000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7A2400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7AC000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7AB400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7A6C00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7A1800",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7A0000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7A0C00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7A9C00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7ACC00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7A9000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7A2400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7AC000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7AB400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7A6C00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7A1800",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7A0000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7A0C00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7A9C00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7ACC00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7A9000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7A2400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7AC000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7AB400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7A6C00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7A1800",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7A0000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7A0C00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7A9C00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7ACC00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7A9000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7A2400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7AC000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7AB400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7A6C00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7A1800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7A0000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7A0C00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7A9C00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7ACC00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7A9000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7A2400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7AC000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7AB400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7A6C00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7A1800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7A0000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7A0C00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7A9C00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7ACC00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7A9000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7A2400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7AC000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7AB400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7A6C00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7A1800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7A0000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7A0C00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7A9C00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7ACC00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7A9000",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7A2400",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7AC000",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7AB400",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7A6C00",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7A1800",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7A0000",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7A0C00",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7A9C00",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7ACC00",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7A9000",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7A2400",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7AC000",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7AB400",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7A6C00",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7A1800",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7A0000",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7A0C00",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7A9C00",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7ACC00",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7A9000",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7A2400",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7AC000",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7AB400",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7A6C00",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7A1800",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7A0000",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7A0C00",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7A9C00",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7ACC00",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7A9000",
+        "num_active": 8
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_splash_water.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484B341DC00",
+        "num_active": 75
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484B341DC00",
+        "num_active": 75
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484B341DC00",
+        "num_active": 75
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484B341DC00",
+        "num_active": 67
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484B341DC00",
+        "num_active": 67
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484B341DC00",
+        "num_active": 67
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484B341DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484B341DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484B341DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484B341DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484B341DC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484B341DC00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_leash_source_core.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484D3853C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484D3853C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484D3853C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484D3853C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484D3853C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484D3853C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484D3853C00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484D3853C00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484D3853C00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484D3853C00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484D3853C00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484D3853C00",
+        "num_active": 4
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_start.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A073A800",
+        "num_active": 50
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A073A800",
+        "num_active": 50
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A073A800",
+        "num_active": 50
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484A073A800",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484A073A800",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484A073A800",
+        "num_active": 12
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484A072C400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484A072C400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484A072C400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.02,
+        "ptr": "0x00000484A0736C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.02,
+        "ptr": "0x00000484A0736C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.02,
+        "ptr": "0x00000484A0736C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.59,
+        "ptr": "0x00000484A0736C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.59,
+        "ptr": "0x00000484A0736C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.59,
+        "ptr": "0x00000484A0736C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484A0736C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484A0736C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484A0736C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_essence_shift.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484A072E800",
+        "num_active": 26
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A0727C00",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A0724C00",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A0721C00",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484D3850C00",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484A072E800",
+        "num_active": 26
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A0727C00",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A0724C00",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A0721C00",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484D3850C00",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484A072E800",
+        "num_active": 26
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A0727C00",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A0724C00",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A0721C00",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484D3850C00",
+        "num_active": 60
+       },
+       {
+        "at": "s1",
+        "age": 0.02,
+        "ptr": "0x00000484D3850000",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000484A072E800",
+        "num_active": 49
+       },
+       {
+        "at": "s1",
+        "age": 0.02,
+        "ptr": "0x00000484D3850000",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000484A072E800",
+        "num_active": 49
+       },
+       {
+        "at": "s1",
+        "age": 0.02,
+        "ptr": "0x00000484D3850000",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000484A072E800",
+        "num_active": 49
+       },
+       {
+        "at": "s2",
+        "age": 0.59,
+        "ptr": "0x00000484D3850000",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 0.59,
+        "ptr": "0x00000484D3850000",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 0.59,
+        "ptr": "0x00000484D3850000",
+        "num_active": 60
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484D3857800",
+        "num_active": 60
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484D3857800",
+        "num_active": 60
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484D3857800",
+        "num_active": 60
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_projected.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7AA800",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7AA800",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7AA800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7AA800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7AA800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7AA800",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7AA800",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7AA800",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7AA800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7AA800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7AA800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7AA800",
+        "num_active": 3
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_splash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484DBEA6800",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484DBEA6800",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484DBEA6800",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484DBEA6800",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484DBEA6800",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484DBEA6800",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484DBEA6800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484DBEA6800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484DBEA6800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484DBEA6800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484DBEA6800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484DBEA6800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_start_warp.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A073C000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A073C000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A073C000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484A073C000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484A073C000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484A073C000",
+        "num_active": 0
+       }
+      ],
+      "particles/status_fx/status_effect_iceblast_half.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A0739000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A0739000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A0739000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484A0739000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484A0739000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484A0739000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484A0739000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484A0739000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484A0739000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484A0739000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484A0739000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484A0739000",
+        "num_active": 1
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484A072AC00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484A072AC00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484A072AC00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.02,
+        "ptr": "0x00000484A0739C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.02,
+        "ptr": "0x00000484A0739C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.02,
+        "ptr": "0x00000484A0739C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.59,
+        "ptr": "0x00000484A0739C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.59,
+        "ptr": "0x00000484A0739C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.59,
+        "ptr": "0x00000484A0739C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484A0739C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484A0739C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484A0739C00",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_leash_body_src.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7A8400",
+        "num_active": 100
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7A8400",
+        "num_active": 100
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7A8400",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7A8400",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7A8400",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7A8400",
+        "num_active": 100
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7A8400",
+        "num_active": 100
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7A8400",
+        "num_active": 100
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7A8400",
+        "num_active": 100
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7A8400",
+        "num_active": 100
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7A8400",
+        "num_active": 100
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7A8400",
+        "num_active": 100
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_ground.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7A3C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7A3C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7A3C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7A3C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7A3C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7A3C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7A3C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7A3C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7A3C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7A3C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7A3C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7A3C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_leash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED75C800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED75C800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED75C800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED75C800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED75C800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED75C800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED75C800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED75C800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED75C800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED75C800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED75C800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED75C800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_leash_body_smoke.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7A3000",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7A3000",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7A3000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7A3000",
+        "num_active": 50
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7A3000",
+        "num_active": 50
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7A3000",
+        "num_active": 50
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7A3000",
+        "num_active": 80
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7A3000",
+        "num_active": 80
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7A3000",
+        "num_active": 80
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7A3000",
+        "num_active": 81
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7A3000",
+        "num_active": 81
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7A3000",
+        "num_active": 81
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484A072D000",
+        "num_active": 11
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484A072D000",
+        "num_active": 11
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484A072D000",
+        "num_active": 11
+       },
+       {
+        "at": "s1",
+        "age": 0.02,
+        "ptr": "0x00000484A0734800",
+        "num_active": 9
+       },
+       {
+        "at": "s1",
+        "age": 0.02,
+        "ptr": "0x00000484A0734800",
+        "num_active": 9
+       },
+       {
+        "at": "s1",
+        "age": 0.02,
+        "ptr": "0x00000484A0734800",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 0.59,
+        "ptr": "0x00000484A0734800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.59,
+        "ptr": "0x00000484A0734800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.59,
+        "ptr": "0x00000484A0734800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484A0737800",
+        "num_active": 17
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484A0737800",
+        "num_active": 17
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484A0737800",
+        "num_active": 17
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_leash_source.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A07AEC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A07AEC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A07AEC00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484A07AEC00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484A07AEC00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484A07AEC00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484A07AEC00",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484A07AEC00",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484A07AEC00",
+        "num_active": 13
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484A07AEC00",
+        "num_active": 13
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484A07AEC00",
+        "num_active": 13
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484A07AEC00",
+        "num_active": 13
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_essence_shift_hit_spill_streak.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484A073B400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A072A000",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A0727000",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A0724000",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A0721000",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484A073B400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A072A000",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A0727000",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A0724000",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A0721000",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484A073B400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A072A000",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A0727000",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A0724000",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A0721000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.02,
+        "ptr": "0x00000484D3857800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000484A073B400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.02,
+        "ptr": "0x00000484D3857800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000484A073B400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.02,
+        "ptr": "0x00000484D3857800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000484A073B400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.59,
+        "ptr": "0x00000484D3857800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.59,
+        "ptr": "0x00000484D3857800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.59,
+        "ptr": "0x00000484D3857800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484D3900400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484D3900400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484D3900400",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_edge_mist_inst.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484DBEA4400",
+        "num_active": 40
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484DBEA4400",
+        "num_active": 40
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484DBEA4400",
+        "num_active": 40
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484DBEA4400",
+        "num_active": 40
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484DBEA4400",
+        "num_active": 40
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484DBEA4400",
+        "num_active": 40
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484DBEA4400",
+        "num_active": 40
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484DBEA4400",
+        "num_active": 40
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484DBEA4400",
+        "num_active": 40
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484DBEA4400",
+        "num_active": 40
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484DBEA4400",
+        "num_active": 40
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484DBEA4400",
+        "num_active": 40
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_edge_lily.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484DBEA5C00",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484DBEA5C00",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484DBEA5C00",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484DBEA5C00",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484DBEA5C00",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484DBEA5C00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484DBEA5C00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484DBEA5C00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484DBEA5C00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484DBEA5C00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484DBEA5C00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484DBEA5C00",
+        "num_active": 4
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_leash_body.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7A5400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7A5400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED7A5400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7A5400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7A5400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED7A5400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7A5400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7A5400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484ED7A5400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7A5400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7A5400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484ED7A5400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_start_ring.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A0735400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A0735400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A0735400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484A0735400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484A0735400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484A0735400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_edge.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484DBEA0800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484DBEA0800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484DBEA0800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484DBEA0800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484DBEA0800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484DBEA0800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484DBEA0800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484DBEA0800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484DBEA0800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484DBEA0800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484DBEA0800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484DBEA0800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_essence_shift_hit_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484A072F400",
+        "num_active": 26
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A0728800",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A0725800",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A0722800",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484D3850000",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484A072F400",
+        "num_active": 26
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A0728800",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A0725800",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A0722800",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484D3850000",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484A072F400",
+        "num_active": 26
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A0728800",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A0725800",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A0722800",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484D3850000",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.02,
+        "ptr": "0x00000484D3854800",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000484A072F400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.02,
+        "ptr": "0x00000484D3854800",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000484A072F400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.02,
+        "ptr": "0x00000484D3854800",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.61,
+        "ptr": "0x00000484A072F400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.59,
+        "ptr": "0x00000484D3854800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.59,
+        "ptr": "0x00000484D3854800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.59,
+        "ptr": "0x00000484D3854800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484D3856C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484D3856C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484D3856C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_splash_shockwave.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484DBEA3800",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484DBEA3800",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484DBEA3800",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484DBEA3800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484DBEA3800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484DBEA3800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484DBEA3800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484DBEA3800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484DBEA3800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484DBEA3800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484DBEA3800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484DBEA3800",
+        "num_active": 0
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484A072DC00",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484A072DC00",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484A072DC00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.02,
+        "ptr": "0x00000484D3850C00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.02,
+        "ptr": "0x00000484D3850C00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.02,
+        "ptr": "0x00000484D3850C00",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484D3850000",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484D3850000",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484D3850000",
+        "num_active": 3
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_splash_flare.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484DBEA1400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484DBEA1400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484DBEA1400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484DBEA1400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484DBEA1400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484DBEA1400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484DBEA1400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484DBEA1400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484DBEA1400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484DBEA1400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484DBEA1400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484DBEA1400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_caustic.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484DBEA9800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484DBEA9800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484DBEA9800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484DBEA9800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484DBEA9800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484DBEA9800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484DBEA9800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484DBEA9800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484DBEA9800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484DBEA9800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484DBEA9800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484DBEA9800",
+        "num_active": 2
+       }
+      ],
+      "particles/generic_gameplay/damage_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484A0734800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484A0734800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484A0734800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.02,
+        "ptr": "0x00000484D3856000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.02,
+        "ptr": "0x00000484D3856000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.02,
+        "ptr": "0x00000484D3856000",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_start_magic.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED75E000",
+        "num_active": 50
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED75E000",
+        "num_active": 50
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484ED75E000",
+        "num_active": 50
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED75E000",
+        "num_active": 50
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED75E000",
+        "num_active": 50
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484ED75E000",
+        "num_active": 50
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_splash_water_drops.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A07AE000",
+        "num_active": 50
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A07AE000",
+        "num_active": 50
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484A07AE000",
+        "num_active": 50
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484A07AE000",
+        "num_active": 44
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484A07AE000",
+        "num_active": 44
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484A07AE000",
+        "num_active": 44
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484A07AE000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484A07AE000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484A07AE000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484A07AE000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484A07AE000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484A07AE000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_slark/slark_pounce_puddle.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484DBEA5000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484DBEA5000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.27,
+        "ptr": "0x00000484DBEA5000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484DBEA5000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484DBEA5000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.85,
+        "ptr": "0x00000484DBEA5000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484DBEA5000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484DBEA5000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.42,
+        "ptr": "0x00000484DBEA5000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484DBEA5000",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484DBEA5000",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 2.29,
+        "ptr": "0x00000484DBEA5000",
+        "num_active": 4
+       }
+      ],
+      "particles/msg_fx/msg_block.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484A0735400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.86,
+        "ptr": "0x00000484D3855400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484A0735400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.86,
+        "ptr": "0x00000484D3855400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.28,
+        "ptr": "0x00000484A0735400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.86,
+        "ptr": "0x00000484D3855400",
+        "num_active": 5
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_175631.json"
+    }
+   },
+   "particles": [
+    "particles/generic_gameplay/damage_flash.vpcf",
+    "particles/generic_gameplay/generic_hit_blood.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+    "particles/msg_fx/msg_block.vpcf",
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/status_fx/status_effect_iceblast_half.vpcf",
+    "particles/units/heroes/hero_slark/slark_essence_shift.vpcf",
+    "particles/units/heroes/hero_slark/slark_essence_shift_hit_glow.vpcf",
+    "particles/units/heroes/hero_slark/slark_essence_shift_hit_spill.vpcf",
+    "particles/units/heroes/hero_slark/slark_essence_shift_hit_spill_streak.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_caustic.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_edge.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_edge_lily.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_edge_mist_inst.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_ground.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_leash.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_leash_body.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_leash_body_line.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_leash_body_link_rope.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_leash_body_smoke.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_leash_body_src.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_leash_rope.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_leash_source.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_leash_source_core.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_outer_ring_thin.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_projected.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_puddle.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_splash.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_splash_flare.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_splash_shockwave.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_splash_water.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_splash_water_drops.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_start.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_start_magic.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_start_ring.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_start_shock.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_start_warp.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_weapon.vpcf",
+    "particles/units/heroes/hero_slark/slark_pounce_weapon_beams.vpcf"
+   ]
+  }
+ }
+}

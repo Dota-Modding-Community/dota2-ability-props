@@ -1,0 +1,6969 @@
+{
+ "hero": "npc_dota_hero_meepo",
+ "ability": "meepo_poof",
+ "generated_at": "2026-12-27T17:56:29",
+ "source_probes": [
+  "logs\\probe_20261227_175551.json"
+ ],
+ "particle_count": 30,
+ "particles": [
+  "particles/generic_gameplay/damage_flash.vpcf",
+  "particles/generic_gameplay/generic_hit_blood.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+  "particles/msg_fx/msg_block.vpcf",
+  "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+  "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+  "particles/ui/hud/aghs_status_shard_start.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+  "particles/units/heroes/hero_meepo/meepo_poof_debris.vpcf",
+  "particles/units/heroes/hero_meepo/meepo_poof_debris_b.vpcf",
+  "particles/units/heroes/hero_meepo/meepo_poof_debris_c.vpcf",
+  "particles/units/heroes/hero_meepo/meepo_poof_dirt.vpcf",
+  "particles/units/heroes/hero_meepo/meepo_poof_dirt_b.vpcf",
+  "particles/units/heroes/hero_meepo/meepo_poof_dust.vpcf",
+  "particles/units/heroes/hero_meepo/meepo_poof_dust_b.vpcf",
+  "particles/units/heroes/hero_meepo/meepo_poof_dust_ring.vpcf",
+  "particles/units/heroes/hero_meepo/meepo_poof_end.vpcf",
+  "particles/units/heroes/hero_meepo/meepo_poof_glow.vpcf",
+  "particles/units/heroes/hero_meepo/meepo_poof_shock.vpcf",
+  "particles/units/heroes/hero_meepo/meepo_poof_soil.vpcf",
+  "particles/units/heroes/hero_meepo/meepo_poof_sparks.vpcf",
+  "particles/units/heroes/hero_meepo/meepo_poof_sphere.vpcf",
+  "particles/units/heroes/hero_meepo/meepo_poof_start.vpcf",
+  "particles/units/heroes/hero_meepo/meepo_poof_start_ring.vpcf",
+  "particles/units/heroes/hero_meepo/meepo_poof_start_ring_c.vpcf",
+  "particles/units/heroes/hero_meepo/meepo_poof_start_sparks.vpcf"
+ ],
+ "modes": {
+  "base": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/generic_gameplay/damage_flash.vpcf",
+      "particles/generic_gameplay/generic_hit_blood.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+      "particles/msg_fx/msg_block.vpcf",
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/units/heroes/hero_meepo/meepo_poof_debris.vpcf",
+      "particles/units/heroes/hero_meepo/meepo_poof_debris_b.vpcf",
+      "particles/units/heroes/hero_meepo/meepo_poof_debris_c.vpcf",
+      "particles/units/heroes/hero_meepo/meepo_poof_dirt.vpcf",
+      "particles/units/heroes/hero_meepo/meepo_poof_dirt_b.vpcf",
+      "particles/units/heroes/hero_meepo/meepo_poof_dust.vpcf",
+      "particles/units/heroes/hero_meepo/meepo_poof_dust_b.vpcf",
+      "particles/units/heroes/hero_meepo/meepo_poof_dust_ring.vpcf",
+      "particles/units/heroes/hero_meepo/meepo_poof_end.vpcf",
+      "particles/units/heroes/hero_meepo/meepo_poof_glow.vpcf",
+      "particles/units/heroes/hero_meepo/meepo_poof_shock.vpcf",
+      "particles/units/heroes/hero_meepo/meepo_poof_soil.vpcf",
+      "particles/units/heroes/hero_meepo/meepo_poof_sparks.vpcf",
+      "particles/units/heroes/hero_meepo/meepo_poof_sphere.vpcf",
+      "particles/units/heroes/hero_meepo/meepo_poof_start.vpcf",
+      "particles/units/heroes/hero_meepo/meepo_poof_start_ring.vpcf",
+      "particles/units/heroes/hero_meepo/meepo_poof_start_ring_c.vpcf",
+      "particles/units/heroes/hero_meepo/meepo_poof_start_sparks.vpcf"
+     ],
+     "particle_count": 25,
+     "occurrences": {
+      "particles/units/heroes/hero_meepo/meepo_poof_start_ring.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000483F5D06000",
+        "num_active": 30
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000483F5D06000",
+        "num_active": 30
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000483F5D06000",
+        "num_active": 30
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000004850DD36800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x000004849522E000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.42,
+        "ptr": "0x00000484A1C5A000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.55,
+        "ptr": "0x00000484F29F6C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000004850DD36800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x000004849522E000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.42,
+        "ptr": "0x00000484A1C5A000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.55,
+        "ptr": "0x00000484F29F6C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000004850DD36800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x000004849522E000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.42,
+        "ptr": "0x00000484A1C5A000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.55,
+        "ptr": "0x00000484F29F6C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.2,
+        "ptr": "0x00000484A1C3C000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x00000484A1C5A000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.2,
+        "ptr": "0x00000484A1C3C000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x00000484A1C5A000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.2,
+        "ptr": "0x00000484A1C3C000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x00000484A1C5A000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.56,
+        "ptr": "0x000004850DD36800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.56,
+        "ptr": "0x000004850DD36800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.56,
+        "ptr": "0x000004850DD36800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.1,
+        "ptr": "0x00000484A1C54000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x000004850DD37400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x000004850DD3B000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.1,
+        "ptr": "0x00000484A1C54000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x000004850DD37400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x000004850DD3B000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.1,
+        "ptr": "0x00000484A1C54000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x000004850DD37400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x000004850DD3B000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_meepo/meepo_poof_start_sparks.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000483F5D08400",
+        "num_active": 31
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000483F5D08400",
+        "num_active": 31
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000483F5D08400",
+        "num_active": 31
+       }
+      ],
+      "particles/units/heroes/hero_meepo/meepo_poof_start.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x000004850DD38C00",
+        "num_active": 14
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x000004850DD38C00",
+        "num_active": 14
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x000004850DD38C00",
+        "num_active": 14
+       }
+      ],
+      "particles/units/heroes/hero_meepo/meepo_poof_debris.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x000004850DD38000",
+        "num_active": 31
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x000004850DD38000",
+        "num_active": 31
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x000004850DD38000",
+        "num_active": 31
+       }
+      ],
+      "particles/units/heroes/hero_meepo/meepo_poof_start_ring_c.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000483F5D07800",
+        "num_active": 30
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000483F5D07800",
+        "num_active": 30
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x00000483F5D07800",
+        "num_active": 30
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000004850DD3B000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x000004850DD3EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.42,
+        "ptr": "0x00000484A1C54000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.55,
+        "ptr": "0x00000484F29FA800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000004850DD3B000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x000004850DD3EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.42,
+        "ptr": "0x00000484A1C54000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.55,
+        "ptr": "0x00000484F29FA800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000004850DD3B000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x000004850DD3EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.42,
+        "ptr": "0x00000484A1C54000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.55,
+        "ptr": "0x00000484F29FA800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.2,
+        "ptr": "0x00000484A1C3CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x00000484A1C5AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.2,
+        "ptr": "0x00000484A1C3CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x00000484A1C5AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.2,
+        "ptr": "0x00000484A1C3CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x00000484A1C5AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.1,
+        "ptr": "0x00000484A1C5F400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.33,
+        "ptr": "0x000004849522C800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.56,
+        "ptr": "0x000004850DD3C800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.1,
+        "ptr": "0x00000484A1C5F400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.33,
+        "ptr": "0x000004849522C800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.56,
+        "ptr": "0x000004850DD3C800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.1,
+        "ptr": "0x00000484A1C5F400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.33,
+        "ptr": "0x000004849522C800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.56,
+        "ptr": "0x000004850DD3C800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.1,
+        "ptr": "0x00000484A1C5F400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x000004850DD38000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x000004850DD3C800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.1,
+        "ptr": "0x00000484A1C5F400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x000004850DD38000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x000004850DD3C800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.1,
+        "ptr": "0x00000484A1C5F400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x000004850DD38000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x000004850DD3C800",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000004850DD3C800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x00000484F29F9000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.42,
+        "ptr": "0x00000484A1C3F000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.55,
+        "ptr": "0x00000484F29F8400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000004850DD3C800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x00000484F29F9000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.42,
+        "ptr": "0x00000484A1C3F000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.55,
+        "ptr": "0x00000484F29F8400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000004850DD3C800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x00000484F29F9000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.42,
+        "ptr": "0x00000484A1C3F000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.55,
+        "ptr": "0x00000484F29F8400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.2,
+        "ptr": "0x00000484A1C3B400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x00000484A1C54000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.2,
+        "ptr": "0x00000484A1C3B400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x00000484A1C54000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.2,
+        "ptr": "0x00000484A1C3B400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x00000484A1C54000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.1,
+        "ptr": "0x00000484F29F9C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.33,
+        "ptr": "0x00000483F5D08400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.56,
+        "ptr": "0x000004850DD3B000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.1,
+        "ptr": "0x00000484F29F9C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.33,
+        "ptr": "0x00000483F5D08400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.56,
+        "ptr": "0x000004850DD3B000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.1,
+        "ptr": "0x00000484F29F9C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.33,
+        "ptr": "0x00000483F5D08400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.56,
+        "ptr": "0x000004850DD3B000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.1,
+        "ptr": "0x00000484A1C5E800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x000004850DD38C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x000004850DD3E000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.1,
+        "ptr": "0x00000484A1C5E800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x000004850DD38C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x000004850DD3E000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.1,
+        "ptr": "0x00000484A1C5E800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x000004850DD38C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x000004850DD3E000",
+        "num_active": 1
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000004850DD3BC00",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x000004850DD3E000",
+        "num_active": 13
+       },
+       {
+        "at": "s0",
+        "age": 0.42,
+        "ptr": "0x000004850DD3D400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.55,
+        "ptr": "0x000004849522A400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000004850DD3BC00",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x000004850DD3E000",
+        "num_active": 13
+       },
+       {
+        "at": "s0",
+        "age": 0.42,
+        "ptr": "0x000004850DD3D400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.55,
+        "ptr": "0x000004849522A400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x000004850DD3BC00",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x000004850DD3E000",
+        "num_active": 13
+       },
+       {
+        "at": "s0",
+        "age": 0.42,
+        "ptr": "0x000004850DD3D400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.55,
+        "ptr": "0x000004849522A400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.2,
+        "ptr": "0x00000484A1C3D800",
+        "num_active": 14
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x00000484A1C5B800",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.2,
+        "ptr": "0x00000484A1C3D800",
+        "num_active": 14
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x00000484A1C5B800",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.2,
+        "ptr": "0x00000484A1C3D800",
+        "num_active": 14
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x00000484A1C5B800",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 0.1,
+        "ptr": "0x00000484A1C54000",
+        "num_active": 14
+       },
+       {
+        "at": "s2",
+        "age": 0.33,
+        "ptr": "0x000004849522E000",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 0.56,
+        "ptr": "0x00000483F5D09C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.1,
+        "ptr": "0x00000484A1C54000",
+        "num_active": 14
+       },
+       {
+        "at": "s2",
+        "age": 0.33,
+        "ptr": "0x000004849522E000",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 0.56,
+        "ptr": "0x00000483F5D09C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.1,
+        "ptr": "0x00000484A1C54000",
+        "num_active": 14
+       },
+       {
+        "at": "s2",
+        "age": 0.33,
+        "ptr": "0x000004849522E000",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 0.56,
+        "ptr": "0x00000483F5D09C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.1,
+        "ptr": "0x00000484A1C5B800",
+        "num_active": 14
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x000004850DD36800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.1,
+        "ptr": "0x00000484A1C5B800",
+        "num_active": 14
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x000004850DD36800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.1,
+        "ptr": "0x00000484A1C5B800",
+        "num_active": 14
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x000004850DD36800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_meepo/meepo_poof_dust.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x000004850DD3A400",
+        "num_active": 23
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x000004850DD3A400",
+        "num_active": 23
+       },
+       {
+        "at": "s0",
+        "age": 0.32,
+        "ptr": "0x000004850DD3A400",
+        "num_active": 23
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000483F5D0A800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x000004850DD39800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.42,
+        "ptr": "0x000004850DD37400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000483F5D0A800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x000004850DD39800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.42,
+        "ptr": "0x000004850DD37400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000483F5D0A800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.22,
+        "ptr": "0x000004850DD39800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.42,
+        "ptr": "0x000004850DD37400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.2,
+        "ptr": "0x00000484A1C3E400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484F29F8400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C5C400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C5D000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C5DC00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x00000484A1C5E800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.2,
+        "ptr": "0x00000484A1C3E400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484F29F8400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C5C400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C5D000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C5DC00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x00000484A1C5E800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.2,
+        "ptr": "0x00000484A1C3E400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484F29F8400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C5C400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C5D000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C5DC00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.33,
+        "ptr": "0x00000484A1C5E800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.1,
+        "ptr": "0x00000484A1C5B800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.33,
+        "ptr": "0x00000484F29F9000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.1,
+        "ptr": "0x00000484A1C5B800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.33,
+        "ptr": "0x00000484F29F9000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.1,
+        "ptr": "0x00000484A1C5B800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.33,
+        "ptr": "0x00000484F29F9000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.1,
+        "ptr": "0x00000484A1C5AC00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x00000484A1C5C400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x000004850DD3EC00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.1,
+        "ptr": "0x00000484A1C5AC00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x00000484A1C5C400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x000004850DD3EC00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.1,
+        "ptr": "0x00000484A1C5AC00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x00000484A1C5C400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x000004850DD3EC00",
+        "num_active": 2
+       }
+      ],
+      "particles/generic_gameplay/damage_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000483F5D09C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000483F5D09C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.02,
+        "ptr": "0x00000483F5D09C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.1,
+        "ptr": "0x00000484A1C5AC00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.1,
+        "ptr": "0x00000484A1C5AC00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.1,
+        "ptr": "0x00000484A1C5AC00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.1,
+        "ptr": "0x00000484A1C5DC00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.1,
+        "ptr": "0x00000484A1C5DC00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.1,
+        "ptr": "0x00000484A1C5DC00",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_meepo/meepo_poof_dust_ring.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C35400",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x000004849522A400",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C35400",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x000004849522A400",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C35400",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x000004849522A400",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484A1C35400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x000004849522A400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484A1C35400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x000004849522A400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484A1C35400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x000004849522A400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484A1C35400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x000004849522A400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484A1C35400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x000004849522A400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484A1C35400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x000004849522A400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_meepo/meepo_poof_soil.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C39000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C30000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C39000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C30000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C39000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C30000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484A1C39000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484A1C30000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484A1C39000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484A1C30000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484A1C39000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484A1C30000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484A1C39000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484A1C30000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484A1C39000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484A1C30000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484A1C39000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484A1C30000",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_meepo/meepo_poof_glow.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C38400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x000004850DD39800",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C38400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x000004850DD39800",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C38400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x000004850DD39800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484A1C38400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x000004850DD39800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484A1C38400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x000004850DD39800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484A1C38400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x000004850DD39800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484A1C38400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x000004850DD39800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484A1C38400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x000004850DD39800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484A1C38400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x000004850DD39800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_meepo/meepo_poof_sphere.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C39C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C30C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C39C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C30C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C39C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C30C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484A1C39C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484A1C30C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484A1C39C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484A1C30C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484A1C39C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484A1C30C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484A1C39C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484A1C30C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484A1C39C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484A1C30C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484A1C39C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484A1C30C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_meepo/meepo_poof_debris_b.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C36C00",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000483F5D09000",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C36C00",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000483F5D09000",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C36C00",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000483F5D09000",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484A1C36C00",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000483F5D09000",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484A1C36C00",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000483F5D09000",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484A1C36C00",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000483F5D09000",
+        "num_active": 18
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484A1C36C00",
+        "num_active": 17
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000483F5D09000",
+        "num_active": 18
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484A1C36C00",
+        "num_active": 17
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000483F5D09000",
+        "num_active": 18
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484A1C36C00",
+        "num_active": 17
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000483F5D09000",
+        "num_active": 18
+       }
+      ],
+      "particles/units/heroes/hero_meepo/meepo_poof_end.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C32400",
+        "num_active": 39
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484F29FA800",
+        "num_active": 40
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C32400",
+        "num_active": 39
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484F29FA800",
+        "num_active": 40
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C32400",
+        "num_active": 39
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484F29FA800",
+        "num_active": 40
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484A1C32400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484F29FA800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484A1C32400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484F29FA800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484A1C32400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484F29FA800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484A1C32400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484F29FA800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484A1C32400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484F29FA800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484A1C32400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484F29FA800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_meepo/meepo_poof_sparks.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C3A800",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C31800",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C3A800",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C31800",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C3A800",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C31800",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484A1C3A800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484A1C31800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484A1C3A800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484A1C31800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484A1C3A800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484A1C31800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484A1C3A800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484A1C31800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484A1C3A800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484A1C31800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484A1C3A800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484A1C31800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_meepo/meepo_poof_shock.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C34800",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484F29FB400",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C34800",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484F29FB400",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C34800",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484F29FB400",
+        "num_active": 20
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484A1C34800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484F29FB400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484A1C34800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484F29FB400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484A1C34800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484F29FB400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484A1C34800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484F29FB400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484A1C34800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484F29FB400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484A1C34800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484F29FB400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_meepo/meepo_poof_dust_b.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C36000",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x000004849522D400",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C36000",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x000004849522D400",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C36000",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x000004849522D400",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484A1C36000",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x000004849522D400",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484A1C36000",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x000004849522D400",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484A1C36000",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x000004849522D400",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484A1C36000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x000004849522D400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484A1C36000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x000004849522D400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484A1C36000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x000004849522D400",
+        "num_active": 5
+       }
+      ],
+      "particles/units/heroes/hero_meepo/meepo_poof_dirt_b.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C33000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484F29F6C00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C33000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484F29F6C00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C33000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484F29F6C00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484A1C33000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484F29F6C00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484A1C33000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484F29F6C00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484A1C33000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484F29F6C00",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484A1C33000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484F29F6C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484A1C33000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484F29F6C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484A1C33000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484F29F6C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_meepo/meepo_poof_debris_c.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C37800",
+        "num_active": 48
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x000004850DD3D400",
+        "num_active": 48
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C37800",
+        "num_active": 48
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x000004850DD3D400",
+        "num_active": 48
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C37800",
+        "num_active": 48
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x000004850DD3D400",
+        "num_active": 48
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484A1C37800",
+        "num_active": 48
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x000004850DD3D400",
+        "num_active": 48
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484A1C37800",
+        "num_active": 48
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x000004850DD3D400",
+        "num_active": 48
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484A1C37800",
+        "num_active": 48
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x000004850DD3D400",
+        "num_active": 48
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484A1C37800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x000004850DD3D400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484A1C37800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x000004850DD3D400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484A1C37800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x000004850DD3D400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_meepo/meepo_poof_dirt.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C33C00",
+        "num_active": 53
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484F29FCC00",
+        "num_active": 53
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C33C00",
+        "num_active": 53
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484F29FCC00",
+        "num_active": 53
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484A1C33C00",
+        "num_active": 53
+       },
+       {
+        "at": "s1",
+        "age": 0.27,
+        "ptr": "0x00000484F29FCC00",
+        "num_active": 53
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484A1C33C00",
+        "num_active": 15
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484F29FCC00",
+        "num_active": 11
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484A1C33C00",
+        "num_active": 15
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484F29FCC00",
+        "num_active": 11
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484A1C33C00",
+        "num_active": 15
+       },
+       {
+        "at": "s2",
+        "age": 1.03,
+        "ptr": "0x00000484F29FCC00",
+        "num_active": 11
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484A1C33C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484F29FCC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484A1C33C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484F29FCC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484A1C33C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.1,
+        "ptr": "0x00000484F29FCC00",
+        "num_active": 0
+       }
+      ],
+      "particles/msg_fx/msg_block.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.33,
+        "ptr": "0x00000483F5D06000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.56,
+        "ptr": "0x000004850DD3BC00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.77,
+        "ptr": "0x000004850DD3E000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.33,
+        "ptr": "0x00000483F5D06000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.56,
+        "ptr": "0x000004850DD3BC00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.77,
+        "ptr": "0x000004850DD3E000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.33,
+        "ptr": "0x00000483F5D06000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.56,
+        "ptr": "0x000004850DD3BC00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.77,
+        "ptr": "0x000004850DD3E000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x000004850DD3A400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x000004850DD3BC00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x00000484F6F2A800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x000004850DD3A400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x000004850DD3BC00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x00000484F6F2A800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x000004850DD3A400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x000004850DD3BC00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x00000484F6F2A800",
+        "num_active": 5
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_175551.json"
+    }
+   },
+   "particles": [
+    "particles/generic_gameplay/damage_flash.vpcf",
+    "particles/generic_gameplay/generic_hit_blood.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+    "particles/msg_fx/msg_block.vpcf",
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/units/heroes/hero_meepo/meepo_poof_debris.vpcf",
+    "particles/units/heroes/hero_meepo/meepo_poof_debris_b.vpcf",
+    "particles/units/heroes/hero_meepo/meepo_poof_debris_c.vpcf",
+    "particles/units/heroes/hero_meepo/meepo_poof_dirt.vpcf",
+    "particles/units/heroes/hero_meepo/meepo_poof_dirt_b.vpcf",
+    "particles/units/heroes/hero_meepo/meepo_poof_dust.vpcf",
+    "particles/units/heroes/hero_meepo/meepo_poof_dust_b.vpcf",
+    "particles/units/heroes/hero_meepo/meepo_poof_dust_ring.vpcf",
+    "particles/units/heroes/hero_meepo/meepo_poof_end.vpcf",
+    "particles/units/heroes/hero_meepo/meepo_poof_glow.vpcf",
+    "particles/units/heroes/hero_meepo/meepo_poof_shock.vpcf",
+    "particles/units/heroes/hero_meepo/meepo_poof_soil.vpcf",
+    "particles/units/heroes/hero_meepo/meepo_poof_sparks.vpcf",
+    "particles/units/heroes/hero_meepo/meepo_poof_sphere.vpcf",
+    "particles/units/heroes/hero_meepo/meepo_poof_start.vpcf",
+    "particles/units/heroes/hero_meepo/meepo_poof_start_ring.vpcf",
+    "particles/units/heroes/hero_meepo/meepo_poof_start_ring_c.vpcf",
+    "particles/units/heroes/hero_meepo/meepo_poof_start_sparks.vpcf"
+   ]
+  },
+  "both": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/generic_gameplay/damage_flash.vpcf",
+      "particles/generic_gameplay/generic_hit_blood.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+      "particles/msg_fx/msg_block.vpcf",
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+      "particles/ui/hud/aghs_status_shard_start.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+      "particles/units/heroes/hero_meepo/meepo_poof_debris.vpcf",
+      "particles/units/heroes/hero_meepo/meepo_poof_debris_b.vpcf",
+      "particles/units/heroes/hero_meepo/meepo_poof_debris_c.vpcf",
+      "particles/units/heroes/hero_meepo/meepo_poof_dirt.vpcf",
+      "particles/units/heroes/hero_meepo/meepo_poof_dirt_b.vpcf",
+      "particles/units/heroes/hero_meepo/meepo_poof_dust.vpcf",
+      "particles/units/heroes/hero_meepo/meepo_poof_dust_b.vpcf",
+      "particles/units/heroes/hero_meepo/meepo_poof_dust_ring.vpcf",
+      "particles/units/heroes/hero_meepo/meepo_poof_end.vpcf",
+      "particles/units/heroes/hero_meepo/meepo_poof_glow.vpcf",
+      "particles/units/heroes/hero_meepo/meepo_poof_shock.vpcf",
+      "particles/units/heroes/hero_meepo/meepo_poof_soil.vpcf",
+      "particles/units/heroes/hero_meepo/meepo_poof_sparks.vpcf",
+      "particles/units/heroes/hero_meepo/meepo_poof_sphere.vpcf",
+      "particles/units/heroes/hero_meepo/meepo_poof_start.vpcf",
+      "particles/units/heroes/hero_meepo/meepo_poof_start_ring.vpcf",
+      "particles/units/heroes/hero_meepo/meepo_poof_start_ring_c.vpcf",
+      "particles/units/heroes/hero_meepo/meepo_poof_start_sparks.vpcf"
+     ],
+     "particle_count": 30,
+     "occurrences": {
+      "particles/ui/hud/aghs_status_shard_start.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.98,
+        "ptr": "0x00000483F4774800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.98,
+        "ptr": "0x00000483F4774800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.98,
+        "ptr": "0x00000483F4774800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.47,
+        "ptr": "0x00000483F4774800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.47,
+        "ptr": "0x00000483F4774800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.47,
+        "ptr": "0x00000483F4774800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.11,
+        "ptr": "0x00000483F4774800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.11,
+        "ptr": "0x00000483F4774800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.11,
+        "ptr": "0x00000483F4774800",
+        "num_active": 0
+       }
+      ],
+      "particles/msg_fx/msg_block.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000484A1872400",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.34,
+        "ptr": "0x00000484A0E45800",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000484A07DB000",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.78,
+        "ptr": "0x00000483F477CC00",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.95,
+        "ptr": "0x00000483F4778400",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000484A1872400",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.34,
+        "ptr": "0x00000484A0E45800",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000484A07DB000",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.78,
+        "ptr": "0x00000483F477CC00",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.95,
+        "ptr": "0x00000483F4778400",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000484A1872400",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.34,
+        "ptr": "0x00000484A0E45800",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000484A07DB000",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.78,
+        "ptr": "0x00000483F477CC00",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.95,
+        "ptr": "0x00000483F4778400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000484A1873C00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.17,
+        "ptr": "0x00000483F45F6C00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.23,
+        "ptr": "0x00000484A07D2C00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.23,
+        "ptr": "0x00000484A07DE000",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.3,
+        "ptr": "0x00000484A07D5000",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000484A18A8400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.77,
+        "ptr": "0x00000484A1872400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.84,
+        "ptr": "0x00000484A0E45800",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.97,
+        "ptr": "0x00000484A07DB000",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000484A1873C00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.17,
+        "ptr": "0x00000483F45F6C00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.23,
+        "ptr": "0x00000484A07D2C00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.23,
+        "ptr": "0x00000484A07DE000",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.3,
+        "ptr": "0x00000484A07D5000",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000484A18A8400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.77,
+        "ptr": "0x00000484A1872400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.84,
+        "ptr": "0x00000484A0E45800",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.97,
+        "ptr": "0x00000484A07DB000",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000484A1873C00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.17,
+        "ptr": "0x00000483F45F6C00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.23,
+        "ptr": "0x00000484A07D2C00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.23,
+        "ptr": "0x00000484A07DE000",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.3,
+        "ptr": "0x00000484A07D5000",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000484A18A8400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.77,
+        "ptr": "0x00000484A1872400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.84,
+        "ptr": "0x00000484A0E45800",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.97,
+        "ptr": "0x00000484A07DB000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000483F4779000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x00000483F4D49C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.55,
+        "ptr": "0x00000483F4D26800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.55,
+        "ptr": "0x00000483F4D22000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.55,
+        "ptr": "0x00000484A1877800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.61,
+        "ptr": "0x00000483F5D09000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.77,
+        "ptr": "0x00000484A1873C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.81,
+        "ptr": "0x00000483F45F6C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000484A07D2C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000484A07DE000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.94,
+        "ptr": "0x00000484A07D5000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000483F4779000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x00000483F4D49C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.55,
+        "ptr": "0x00000483F4D26800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.55,
+        "ptr": "0x00000483F4D22000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.55,
+        "ptr": "0x00000484A1877800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.61,
+        "ptr": "0x00000483F5D09000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.77,
+        "ptr": "0x00000484A1873C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.81,
+        "ptr": "0x00000483F45F6C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000484A07D2C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000484A07DE000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.94,
+        "ptr": "0x00000484A07D5000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000483F4779000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x00000483F4D49C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.55,
+        "ptr": "0x00000483F4D26800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.55,
+        "ptr": "0x00000483F4D22000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.55,
+        "ptr": "0x00000484A1877800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.61,
+        "ptr": "0x00000483F5D09000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.77,
+        "ptr": "0x00000484A1873C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.81,
+        "ptr": "0x00000483F45F6C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000484A07D2C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000484A07DE000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 0.94,
+        "ptr": "0x00000484A07D5000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x00000484A135DC00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x00000484A0E49400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000483F4D41800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000483F4D4A800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x00000483F45FA800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.67,
+        "ptr": "0x00000484F5D17C00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.77,
+        "ptr": "0x00000483F4D20800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.83,
+        "ptr": "0x00000484A07D1400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x00000484A135DC00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x00000484A0E49400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000483F4D41800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000483F4D4A800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x00000483F45FA800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.67,
+        "ptr": "0x00000484F5D17C00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.77,
+        "ptr": "0x00000483F4D20800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.83,
+        "ptr": "0x00000484A07D1400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x00000484A135DC00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x00000484A0E49400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000483F4D41800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000483F4D4A800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x00000483F45FA800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.67,
+        "ptr": "0x00000484F5D17C00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.77,
+        "ptr": "0x00000483F4D20800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.83,
+        "ptr": "0x00000484A07D1400",
+        "num_active": 5
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.98,
+        "ptr": "0x00000483F4777800",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.98,
+        "ptr": "0x00000483F4777800",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.98,
+        "ptr": "0x00000483F4777800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.47,
+        "ptr": "0x00000483F4777800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.47,
+        "ptr": "0x00000483F4777800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.47,
+        "ptr": "0x00000483F4777800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.11,
+        "ptr": "0x00000483F4777800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.11,
+        "ptr": "0x00000483F4777800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.11,
+        "ptr": "0x00000483F4777800",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_meepo/meepo_poof_start_ring.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000484A1879000",
+        "num_active": 30
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000484A1879000",
+        "num_active": 30
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000484A1879000",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.77,
+        "ptr": "0x00000484A1879000",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.77,
+        "ptr": "0x00000484A1879000",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.77,
+        "ptr": "0x00000484A1879000",
+        "num_active": 30
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000483F45FE400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484A1871800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000484A1873C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.34,
+        "ptr": "0x00000484A07D2000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000483F45F7800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484F29FCC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484A0E44C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000484A07DD400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.58,
+        "ptr": "0x000004850D42F000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000483F45FE400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484A1871800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000484A1873C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.34,
+        "ptr": "0x00000484A07D2000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000483F45F7800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484F29FCC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484A0E44C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000484A07DD400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.58,
+        "ptr": "0x000004850D42F000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000483F45FE400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484A1871800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000484A1873C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.34,
+        "ptr": "0x00000484A07D2000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000483F45F7800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484F29FCC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484A0E44C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000484A07DD400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.58,
+        "ptr": "0x000004850D42F000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.1,
+        "ptr": "0x000004850D3EF400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000484A1870C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.17,
+        "ptr": "0x00000483F45F7800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.23,
+        "ptr": "0x00000484F5D1B800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.23,
+        "ptr": "0x00000484A07DD400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.3,
+        "ptr": "0x00000484A07D5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000483F477B400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000484A18A6000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.1,
+        "ptr": "0x000004850D3EF400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000484A1870C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.17,
+        "ptr": "0x00000483F45F7800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.23,
+        "ptr": "0x00000484F5D1B800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.23,
+        "ptr": "0x00000484A07DD400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.3,
+        "ptr": "0x00000484A07D5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000483F477B400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000484A18A6000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.1,
+        "ptr": "0x000004850D3EF400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000484A1870C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.17,
+        "ptr": "0x00000483F45F7800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.23,
+        "ptr": "0x00000484F5D1B800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.23,
+        "ptr": "0x00000484A07DD400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.3,
+        "ptr": "0x00000484A07D5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000483F477B400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000484A18A6000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000484A1874800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000483F477B400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x00000483F4D49000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.34,
+        "ptr": "0x00000483F4D43C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.41,
+        "ptr": "0x00000483F4D45400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000483F4D40000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.55,
+        "ptr": "0x00000483F4D28000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.55,
+        "ptr": "0x00000484A07D6800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000484A1874800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000483F477B400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x00000483F4D49000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.34,
+        "ptr": "0x00000483F4D43C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.41,
+        "ptr": "0x00000483F4D45400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000483F4D40000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.55,
+        "ptr": "0x00000483F4D28000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.55,
+        "ptr": "0x00000484A07D6800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000484A1874800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000483F477B400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x00000483F4D49000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.34,
+        "ptr": "0x00000483F4D43C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.41,
+        "ptr": "0x00000483F4D45400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000483F4D40000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.55,
+        "ptr": "0x00000483F4D28000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.55,
+        "ptr": "0x00000484A07D6800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x00000484A135F400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x00000484A0E40400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.17,
+        "ptr": "0x00000484A1878400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x00000484A1876C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484A1879C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000484A18A4800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000483F4D45400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000483F4D40000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000483F4D4C000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.5,
+        "ptr": "0x000004850D42CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.57,
+        "ptr": "0x00000483F45FE400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x00000483F45F1800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.67,
+        "ptr": "0x00000484F5D16400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x00000484A135F400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x00000484A0E40400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.17,
+        "ptr": "0x00000484A1878400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x00000484A1876C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484A1879C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000484A18A4800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000483F4D45400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000483F4D40000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000483F4D4C000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.5,
+        "ptr": "0x000004850D42CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.57,
+        "ptr": "0x00000483F45FE400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x00000483F45F1800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.67,
+        "ptr": "0x00000484F5D16400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x00000484A135F400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x00000484A0E40400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.17,
+        "ptr": "0x00000484A1878400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x00000484A1876C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484A1879C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000484A18A4800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000483F4D45400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000483F4D40000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000483F4D4C000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.5,
+        "ptr": "0x000004850D42CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.57,
+        "ptr": "0x00000483F45FE400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x00000483F45F1800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.67,
+        "ptr": "0x00000484F5D16400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_meepo/meepo_poof_start_sparks.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000484A1879C00",
+        "num_active": 27
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000484A1879C00",
+        "num_active": 27
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000484A1879C00",
+        "num_active": 27
+       },
+       {
+        "at": "s1",
+        "age": 0.77,
+        "ptr": "0x00000484A1879C00",
+        "num_active": 77
+       },
+       {
+        "at": "s1",
+        "age": 0.77,
+        "ptr": "0x00000484A1879C00",
+        "num_active": 77
+       },
+       {
+        "at": "s1",
+        "age": 0.77,
+        "ptr": "0x00000484A1879C00",
+        "num_active": 77
+       }
+      ],
+      "particles/units/heroes/hero_meepo/meepo_poof_start.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000484A1876C00",
+        "num_active": 13
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000484A1876C00",
+        "num_active": 13
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000484A1876C00",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.77,
+        "ptr": "0x00000484A1876C00",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.77,
+        "ptr": "0x00000484A1876C00",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.77,
+        "ptr": "0x00000484A1876C00",
+        "num_active": 32
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.98,
+        "ptr": "0x00000483F4776C00",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.98,
+        "ptr": "0x00000483F4776C00",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.98,
+        "ptr": "0x00000483F4776C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.47,
+        "ptr": "0x00000483F4776C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.47,
+        "ptr": "0x00000483F4776C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.47,
+        "ptr": "0x00000483F4776C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.11,
+        "ptr": "0x00000483F4776C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.11,
+        "ptr": "0x00000483F4776C00",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_meepo/meepo_poof_debris.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000484A1877800",
+        "num_active": 27
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000484A1877800",
+        "num_active": 27
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000484A1877800",
+        "num_active": 27
+       },
+       {
+        "at": "s1",
+        "age": 0.77,
+        "ptr": "0x00000484A1877800",
+        "num_active": 73
+       },
+       {
+        "at": "s1",
+        "age": 0.77,
+        "ptr": "0x00000484A1877800",
+        "num_active": 73
+       },
+       {
+        "at": "s1",
+        "age": 0.77,
+        "ptr": "0x00000484A1877800",
+        "num_active": 73
+       }
+      ],
+      "particles/units/heroes/hero_meepo/meepo_poof_start_ring_c.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000484A187A800",
+        "num_active": 30
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000484A187A800",
+        "num_active": 30
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000484A187A800",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.77,
+        "ptr": "0x00000484A187A800",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.77,
+        "ptr": "0x00000484A187A800",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.77,
+        "ptr": "0x00000484A187A800",
+        "num_active": 30
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000484A13D1400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484A187E400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000484A1874800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.34,
+        "ptr": "0x00000483F477C000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000483F45F6000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484F29FA800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000484A18A4800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.58,
+        "ptr": "0x00000484A07D1400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.58,
+        "ptr": "0x000004850D42E400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000484A13D1400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484A187E400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000484A1874800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.34,
+        "ptr": "0x00000483F477C000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000483F45F6000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484F29FA800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000484A18A4800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.58,
+        "ptr": "0x00000484A07D1400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.58,
+        "ptr": "0x000004850D42E400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.1,
+        "ptr": "0x000004850D3EAC00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000484A187F000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.17,
+        "ptr": "0x00000483F45F6000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.23,
+        "ptr": "0x00000484F5D16400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.23,
+        "ptr": "0x00000484A07D8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000483F477A800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000483F477E400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.1,
+        "ptr": "0x000004850D3EAC00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000484A187F000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.17,
+        "ptr": "0x00000483F45F6000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.23,
+        "ptr": "0x00000484F5D16400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.23,
+        "ptr": "0x00000484A07D8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000483F477A800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000483F477E400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000484A1872400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000483F477A800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x00000483F4D4C000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.34,
+        "ptr": "0x00000483F4D46000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.41,
+        "ptr": "0x00000483F4D2B000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000483F4D40C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.55,
+        "ptr": "0x00000483F4D28C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.55,
+        "ptr": "0x00000483F477D800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000484A1872400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000483F477A800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x00000483F4D4C000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.34,
+        "ptr": "0x00000483F4D46000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.41,
+        "ptr": "0x00000483F4D2B000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000483F4D40C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.55,
+        "ptr": "0x00000483F4D28C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.55,
+        "ptr": "0x00000483F477D800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x00000484A135D000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x00000484A0E41000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.17,
+        "ptr": "0x00000484A187A800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x00000484A1873C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484A1876000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000484A18AA800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000483F4D43C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000483F4D42400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000483F4D49000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.5,
+        "ptr": "0x000004850D42E400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.57,
+        "ptr": "0x00000483F45FCC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x00000483F45F0000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.67,
+        "ptr": "0x00000484F5D1B800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x00000484A135D000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x00000484A0E41000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.17,
+        "ptr": "0x00000484A187A800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x00000484A1873C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484A1876000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000484A18AA800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000483F4D43C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000483F4D42400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000483F4D49000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.5,
+        "ptr": "0x000004850D42E400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.57,
+        "ptr": "0x00000483F45FCC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x00000483F45F0000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.67,
+        "ptr": "0x00000484F5D1B800",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000483F45F9000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484A187D800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000484A1873000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.34,
+        "ptr": "0x000004850D42CC00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000483F45F8400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484F29FB400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484A0E44000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000484A07D8C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.58,
+        "ptr": "0x000004850D42C000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000483F45F9000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484A187D800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000484A1873000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.34,
+        "ptr": "0x000004850D42CC00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000483F45F8400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484F29FB400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.41,
+        "ptr": "0x00000484A0E44000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000484A07D8C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.58,
+        "ptr": "0x000004850D42C000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.1,
+        "ptr": "0x000004850D3E9400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000484A1876000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.17,
+        "ptr": "0x00000483F45FCC00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.23,
+        "ptr": "0x000004850DD72800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.23,
+        "ptr": "0x00000484A07DC800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.3,
+        "ptr": "0x00000484A07DA400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000483F4779000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000484A18A9000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.1,
+        "ptr": "0x000004850D3E9400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000484A1876000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.17,
+        "ptr": "0x00000483F45FCC00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.23,
+        "ptr": "0x000004850DD72800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.23,
+        "ptr": "0x00000484A07DC800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.3,
+        "ptr": "0x00000484A07DA400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000483F4779000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000484A18A9000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000483F477F000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000483F4779C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x00000483F4D4A800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.34,
+        "ptr": "0x00000483F4D43000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.41,
+        "ptr": "0x00000483F4D44800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000483F4D2EC00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.55,
+        "ptr": "0x00000483F4D27400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000483F477F000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000483F4779C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x00000483F4D4A800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.34,
+        "ptr": "0x00000483F4D43000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.41,
+        "ptr": "0x00000483F4D44800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000483F4D2EC00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.55,
+        "ptr": "0x00000483F4D27400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x00000484A135E800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x00000484A0E43400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.17,
+        "ptr": "0x00000484A187B400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x00000484A1877800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484A1879000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000484A18A8400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000483F4D4B400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000483F4D40C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000483F4D4CC00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.5,
+        "ptr": "0x000004850D42C000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.57,
+        "ptr": "0x00000483F45F9000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x00000483F45F3000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.67,
+        "ptr": "0x00000484F5D18800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x00000484A135E800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x00000484A0E43400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.17,
+        "ptr": "0x00000484A187B400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x00000484A1877800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484A1879000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000484A18A8400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000483F4D4B400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000483F4D40C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000483F4D4CC00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.5,
+        "ptr": "0x000004850D42C000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.57,
+        "ptr": "0x00000483F45F9000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x00000483F45F3000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.67,
+        "ptr": "0x00000484F5D18800",
+        "num_active": 1
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000484A13D3800",
+        "num_active": 12
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484A187C000",
+        "num_active": 13
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000484A1875400",
+        "num_active": 13
+       },
+       {
+        "at": "s0",
+        "age": 0.34,
+        "ptr": "0x00000484A1870000",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D3EAC00",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000483F45F5400",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000484A18AA800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.58,
+        "ptr": "0x00000484A07D6800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000484A13D3800",
+        "num_active": 12
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484A187C000",
+        "num_active": 13
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000484A1875400",
+        "num_active": 13
+       },
+       {
+        "at": "s0",
+        "age": 0.34,
+        "ptr": "0x00000484A1870000",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x000004850D3EAC00",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000483F45F5400",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000484A18AA800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.58,
+        "ptr": "0x00000484A07D6800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.1,
+        "ptr": "0x000004850D42CC00",
+        "num_active": 14
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000484A187CC00",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.17,
+        "ptr": "0x00000483F45F8400",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.23,
+        "ptr": "0x00000484F5D18800",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.3,
+        "ptr": "0x00000484A07D8000",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000483F4779C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000483F477F000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.1,
+        "ptr": "0x000004850D42CC00",
+        "num_active": 14
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000484A187CC00",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.17,
+        "ptr": "0x00000483F45F8400",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.23,
+        "ptr": "0x00000484F5D18800",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.3,
+        "ptr": "0x00000484A07D8000",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000483F4779C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000483F477F000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000484A187B400",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000483F477C000",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x00000483F4D4CC00",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 0.34,
+        "ptr": "0x00000483F4D46C00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 0.41,
+        "ptr": "0x00000483F4D2BC00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000483F4D41800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.55,
+        "ptr": "0x00000483F4D29800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.55,
+        "ptr": "0x00000483F4D20800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000484A187B400",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000483F477C000",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x00000483F4D4CC00",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 0.34,
+        "ptr": "0x00000483F4D46C00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 0.41,
+        "ptr": "0x00000483F4D2BC00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.51,
+        "ptr": "0x00000483F4D41800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.55,
+        "ptr": "0x00000483F4D29800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.55,
+        "ptr": "0x00000483F4D20800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x00000484EDAB0800",
+        "num_active": 11
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x00000484A0E45800",
+        "num_active": 11
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x00000484A1870C00",
+        "num_active": 13
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484A187CC00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000484A18ACC00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000483F4D46000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000483F4D4E400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000483F4D4D800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.5,
+        "ptr": "0x00000483F4D4F000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.57,
+        "ptr": "0x00000483F45F8400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x00000483F45F4800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.67,
+        "ptr": "0x00000483F45F5400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x00000484EDAB0800",
+        "num_active": 11
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x00000484A0E45800",
+        "num_active": 11
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x00000484A1870C00",
+        "num_active": 13
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484A187CC00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000484A18ACC00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000483F4D46000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000483F4D4E400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000483F4D4D800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.5,
+        "ptr": "0x00000483F4D4F000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.57,
+        "ptr": "0x00000483F45F8400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.63,
+        "ptr": "0x00000483F45F4800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.67,
+        "ptr": "0x00000483F45F5400",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_acquired.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.98,
+        "ptr": "0x00000483F4775400",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.98,
+        "ptr": "0x00000483F4775400",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 1.47,
+        "ptr": "0x00000483F4775400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.47,
+        "ptr": "0x00000483F4775400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 2.11,
+        "ptr": "0x00000483F4775400",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 2.11,
+        "ptr": "0x00000483F4775400",
+        "num_active": 7
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.98,
+        "ptr": "0x00000483F4776000",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.98,
+        "ptr": "0x00000483F4776000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.47,
+        "ptr": "0x00000483F4776000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.47,
+        "ptr": "0x00000483F4776000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.11,
+        "ptr": "0x00000483F4776000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.11,
+        "ptr": "0x00000483F4776000",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_meepo/meepo_poof_dust.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000484A1878400",
+        "num_active": 22
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000484A1878400",
+        "num_active": 22
+       },
+       {
+        "at": "s1",
+        "age": 0.77,
+        "ptr": "0x00000484A1878400",
+        "num_active": 35
+       },
+       {
+        "at": "s1",
+        "age": 0.77,
+        "ptr": "0x00000484A1878400",
+        "num_active": 35
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484A187CC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000484A1876000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.34,
+        "ptr": "0x00000484A1870C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484A07DC800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000483F45F6C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000484A18A9000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.14,
+        "ptr": "0x00000484A187CC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.28,
+        "ptr": "0x00000484A1876000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.34,
+        "ptr": "0x00000484A1870C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000484A07DC800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.38,
+        "ptr": "0x00000483F45F6C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000484A18A9000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.1,
+        "ptr": "0x000004850D42C000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000484A1874800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.17,
+        "ptr": "0x00000483F45F5400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.23,
+        "ptr": "0x00000484F5D17C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.23,
+        "ptr": "0x00000484A07D1400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000484A07D6800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000483F477D800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.1,
+        "ptr": "0x000004850D42C000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.13,
+        "ptr": "0x00000484A1874800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.17,
+        "ptr": "0x00000483F45F5400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.23,
+        "ptr": "0x00000484F5D17C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.23,
+        "ptr": "0x00000484A07D1400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000484A07D6800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x00000483F477D800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000484A1876C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000483F477E400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x00000483F4D4D800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.34,
+        "ptr": "0x00000483F4D47800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.41,
+        "ptr": "0x00000483F4D2C800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000484A1876C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000483F477E400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x00000483F4D4D800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.34,
+        "ptr": "0x00000483F4D47800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.41,
+        "ptr": "0x00000483F4D2C800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x00000484EDABEC00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x00000484A135C400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.17,
+        "ptr": "0x00000484A13D3800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x00000484A1874800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484A187F000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000484A18A6000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000484A18A9000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000483F4D48400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000483F4D47800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x00000484EDABEC00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x00000484A135C400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.17,
+        "ptr": "0x00000484A13D3800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.23,
+        "ptr": "0x00000484A1874800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.37,
+        "ptr": "0x00000484A187F000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000484A18A6000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000484A18A9000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.43,
+        "ptr": "0x00000483F4D48400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.47,
+        "ptr": "0x00000483F4D47800",
+        "num_active": 2
+       }
+      ],
+      "particles/generic_gameplay/damage_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000484A18ACC00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.08,
+        "ptr": "0x00000484A18ACC00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.1,
+        "ptr": "0x000004850D42E400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.1,
+        "ptr": "0x000004850D42E400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000484A07DA400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000484A0E45800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000484A07DA400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.11,
+        "ptr": "0x00000484A0E45800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x00000484EDAB1400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x00000484EDABE000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x00000484EDAB1400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.07,
+        "ptr": "0x00000484EDABE000",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_meepo/meepo_poof_dust_ring.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x00000484A1873000",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x00000484F29FB400",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x00000484A1873000",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x00000484F29FB400",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x00000484A1873000",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x00000484F29FB400",
+        "num_active": 32
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x00000484A1873000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x00000484F29FB400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x00000484A1873000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x00000484F29FB400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x00000484A1873000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x00000484F29FB400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_meepo/meepo_poof_soil.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x00000484A1870000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x00000484A0E44000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x00000484A1870000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x00000484A0E44000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x00000484A1870000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x00000484A0E44000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x00000484A1870000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x00000484A0E44000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x00000484A1870000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x00000484A0E44000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x00000484A1870000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x00000484A0E44000",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_meepo/meepo_poof_glow.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x00000484A1871800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x000004850DD38C00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x00000484A1871800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x000004850DD38C00",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x00000484A1871800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x000004850DD38C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x00000484A1871800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x000004850DD38C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x00000484A1871800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x000004850DD38C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_meepo/meepo_poof_sphere.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x00000484F5D15800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x00000484A0E4A000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x00000484F5D15800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x00000484A0E4A000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x00000484F5D15800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x00000484A0E4A000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x00000484F5D15800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x00000484A0E4A000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_meepo/meepo_poof_debris_b.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x00000484A187C000",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x00000484F29FCC00",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x00000484A187C000",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x00000484F29FCC00",
+        "num_active": 18
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x00000484A187C000",
+        "num_active": 18
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x00000484F29FCC00",
+        "num_active": 18
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x00000484A187C000",
+        "num_active": 18
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x00000484F29FCC00",
+        "num_active": 18
+       }
+      ],
+      "particles/units/heroes/hero_meepo/meepo_poof_end.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x00000484A0E44C00",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x00000483F477CC00",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x00000484A0E44C00",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x00000483F477CC00",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x00000484A0E44C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x00000483F477CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x00000484A0E44C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x00000483F477CC00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_meepo/meepo_poof_sparks.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x000004850D42F000",
+        "num_active": 41
+       },
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x00000484A0E4F400",
+        "num_active": 38
+       },
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x000004850D42F000",
+        "num_active": 41
+       },
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x00000484A0E4F400",
+        "num_active": 38
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x000004850D42F000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x00000484A0E4F400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x000004850D42F000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x00000484A0E4F400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_meepo/meepo_poof_shock.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x00000484A1875400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x00000484F29F6C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x00000484A1875400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x00000484F29F6C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x00000484A1875400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x00000484F29F6C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x00000484A1875400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x00000484F29F6C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_meepo/meepo_poof_dust_b.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x00000484A187D800",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x00000484F29FA800",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x00000484A187D800",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x00000484F29FA800",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x00000484A187D800",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x00000484F29FA800",
+        "num_active": 11
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x00000484A187D800",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x00000484F29FA800",
+        "num_active": 11
+       }
+      ],
+      "particles/units/heroes/hero_meepo/meepo_poof_dirt_b.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x00000484A07D2000",
+        "num_active": 11
+       },
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x00000483F4778400",
+        "num_active": 11
+       },
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x00000484A07D2000",
+        "num_active": 11
+       },
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x00000483F4778400",
+        "num_active": 11
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x00000484A07D2000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x00000483F4778400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x00000484A07D2000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x00000483F4778400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_meepo/meepo_poof_debris_c.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x00000484A187E400",
+        "num_active": 48
+       },
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x000004850DD38000",
+        "num_active": 48
+       },
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x00000484A187E400",
+        "num_active": 48
+       },
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x000004850DD38000",
+        "num_active": 48
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x00000484A187E400",
+        "num_active": 48
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x000004850DD38000",
+        "num_active": 48
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x00000484A187E400",
+        "num_active": 48
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x000004850DD38000",
+        "num_active": 48
+       }
+      ],
+      "particles/units/heroes/hero_meepo/meepo_poof_dirt.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x00000484A07DBC00",
+        "num_active": 70
+       },
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x00000484A07A7400",
+        "num_active": 70
+       },
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x00000484A07DBC00",
+        "num_active": 70
+       },
+       {
+        "at": "s2",
+        "age": 0.64,
+        "ptr": "0x00000484A07A7400",
+        "num_active": 70
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x00000484A07DBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x00000484A07A7400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x00000484A07DBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.53,
+        "ptr": "0x00000484A07A7400",
+        "num_active": 0
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_175551.json"
+    }
+   },
+   "particles": [
+    "particles/generic_gameplay/damage_flash.vpcf",
+    "particles/generic_gameplay/generic_hit_blood.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+    "particles/msg_fx/msg_block.vpcf",
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+    "particles/ui/hud/aghs_status_shard_start.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+    "particles/units/heroes/hero_meepo/meepo_poof_debris.vpcf",
+    "particles/units/heroes/hero_meepo/meepo_poof_debris_b.vpcf",
+    "particles/units/heroes/hero_meepo/meepo_poof_debris_c.vpcf",
+    "particles/units/heroes/hero_meepo/meepo_poof_dirt.vpcf",
+    "particles/units/heroes/hero_meepo/meepo_poof_dirt_b.vpcf",
+    "particles/units/heroes/hero_meepo/meepo_poof_dust.vpcf",
+    "particles/units/heroes/hero_meepo/meepo_poof_dust_b.vpcf",
+    "particles/units/heroes/hero_meepo/meepo_poof_dust_ring.vpcf",
+    "particles/units/heroes/hero_meepo/meepo_poof_end.vpcf",
+    "particles/units/heroes/hero_meepo/meepo_poof_glow.vpcf",
+    "particles/units/heroes/hero_meepo/meepo_poof_shock.vpcf",
+    "particles/units/heroes/hero_meepo/meepo_poof_soil.vpcf",
+    "particles/units/heroes/hero_meepo/meepo_poof_sparks.vpcf",
+    "particles/units/heroes/hero_meepo/meepo_poof_sphere.vpcf",
+    "particles/units/heroes/hero_meepo/meepo_poof_start.vpcf",
+    "particles/units/heroes/hero_meepo/meepo_poof_start_ring.vpcf",
+    "particles/units/heroes/hero_meepo/meepo_poof_start_ring_c.vpcf",
+    "particles/units/heroes/hero_meepo/meepo_poof_start_sparks.vpcf"
+   ]
+  }
+ }
+}

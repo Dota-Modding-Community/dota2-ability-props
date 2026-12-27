@@ -1,0 +1,2082 @@
+{
+ "hero": "npc_dota_hero_kunkka",
+ "ability": "kunkka_torrent",
+ "generated_at": "2026-12-27T17:38:33",
+ "source_probes": [
+  "logs\\probe_20261227_173744.json"
+ ],
+ "particle_count": 35,
+ "particles": [
+  "particles/generic_gameplay/generic_stunned.vpcf",
+  "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+  "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+  "particles/ui/hud/aghs_status_shard_start.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+  "particles/units/heroes/hero_bloodseeker/kunkka_spell_torrent_bubbles_2.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_bubbles.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_bubbles_b.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_pool.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_b.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_group_a.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_group_b.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_group_c.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water11.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water2.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water2_light.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water3.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water3b.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water3c.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water4.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water4b.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water4c.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water5.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water6.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water7.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water8.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water9.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water9b.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_wave.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_wave_b.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_wave_c.vpcf"
+ ],
+ "modes": {
+  "base": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/generic_gameplay/generic_stunned.vpcf",
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/units/heroes/hero_bloodseeker/kunkka_spell_torrent_bubbles_2.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_bubbles.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_bubbles_b.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_pool.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_b.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_group_a.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_group_b.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_group_c.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water11.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water2.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water2_light.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water3.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water3b.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water3c.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water4.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water4b.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water4c.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water5.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water6.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water7.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water8.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water9.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water9b.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_wave.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_wave_b.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_wave_c.vpcf"
+     ],
+     "particle_count": 30,
+     "occurrences": {
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_bubbles.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x000003299EAE6800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x000003299EAE6800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x000003299EAE6800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.45,
+        "ptr": "0x000003299EAE6800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.45,
+        "ptr": "0x000003299EAE6800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.45,
+        "ptr": "0x000003299EAE6800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000003299EAE6800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000003299EAE6800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000003299EAE6800",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_bloodseeker/kunkka_spell_torrent_bubbles_2.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x000003299EAE9800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x000003299EAE9800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x000003299EAE9800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.45,
+        "ptr": "0x000003299EAE9800",
+        "num_active": 89
+       },
+       {
+        "at": "s2",
+        "age": 1.45,
+        "ptr": "0x000003299EAE9800",
+        "num_active": 89
+       },
+       {
+        "at": "s2",
+        "age": 1.45,
+        "ptr": "0x000003299EAE9800",
+        "num_active": 89
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000003299EAE9800",
+        "num_active": 88
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000003299EAE9800",
+        "num_active": 88
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000003299EAE9800",
+        "num_active": 88
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_bubbles_b.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x000003299EAE8000",
+        "num_active": 178
+       },
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x000003299EAE8000",
+        "num_active": 178
+       },
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x000003299EAE8000",
+        "num_active": 178
+       },
+       {
+        "at": "s2",
+        "age": 1.45,
+        "ptr": "0x000003299EAE8000",
+        "num_active": 296
+       },
+       {
+        "at": "s2",
+        "age": 1.45,
+        "ptr": "0x000003299EAE8000",
+        "num_active": 296
+       },
+       {
+        "at": "s2",
+        "age": 1.45,
+        "ptr": "0x000003299EAE8000",
+        "num_active": 296
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000003299EAE8000",
+        "num_active": 297
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000003299EAE8000",
+        "num_active": 297
+       },
+       {
+        "at": "s3",
+        "age": 2.49,
+        "ptr": "0x000003299EAE8000",
+        "num_active": 297
+       }
+      ],
+      "particles/generic_gameplay/generic_stunned.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x000003299EAEC800",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x000003299EAEBC00",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x000003299EAEC800",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x000003299EAEBC00",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x000003299EAEC800",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x000003299EAEBC00",
+        "num_active": 24
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x000003299EAED400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x000003299EAED400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x000003299EAED400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_group_c.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913AC800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913AC800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913AC800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water6.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913A7400",
+        "num_active": 125
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913A7400",
+        "num_active": 125
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913A7400",
+        "num_active": 125
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water9.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913A8C00",
+        "num_active": 90
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913A8C00",
+        "num_active": 90
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913A8C00",
+        "num_active": 90
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water7.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913A8000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913A8000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913A8000",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_wave.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329D367C800",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329D367C800",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329D367C800",
+        "num_active": 6
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water2_light.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913AE000",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913AE000",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913AE000",
+        "num_active": 4
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water3b.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913A9800",
+        "num_active": 58
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913A9800",
+        "num_active": 58
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913A9800",
+        "num_active": 58
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water4b.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913A4400",
+        "num_active": 26
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913A4400",
+        "num_active": 26
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913A4400",
+        "num_active": 26
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water4c.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913A5000",
+        "num_active": 26
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913A5000",
+        "num_active": 26
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913A5000",
+        "num_active": 26
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water3c.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913AB000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913AB000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913AB000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_group_b.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913A2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913A2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913A2C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_pool.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x000003299EAEEC00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x000003299EAEEC00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x000003299EAEEC00",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water11.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913AD400",
+        "num_active": 35
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913AD400",
+        "num_active": 35
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913AD400",
+        "num_active": 35
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_b.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913A5C00",
+        "num_active": 87
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913A5C00",
+        "num_active": 87
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913A5C00",
+        "num_active": 87
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water5.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913A6800",
+        "num_active": 77
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913A6800",
+        "num_active": 77
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913A6800",
+        "num_active": 77
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_wave_c.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329CBB82800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329CBB82800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329CBB82800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913A1400",
+        "num_active": 60
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913A1400",
+        "num_active": 60
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913A1400",
+        "num_active": 60
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water9b.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913ABC00",
+        "num_active": 26
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913ABC00",
+        "num_active": 26
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913ABC00",
+        "num_active": 26
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_group_a.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x000003299EAEE000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x000003299EAEE000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x000003299EAEE000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_wave_b.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329CBB8B800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329CBB8B800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329CBB8B800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water3.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913AA400",
+        "num_active": 59
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913AA400",
+        "num_active": 59
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913AA400",
+        "num_active": 59
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water4.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913A3800",
+        "num_active": 26
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913A3800",
+        "num_active": 26
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913A3800",
+        "num_active": 26
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.06,
+        "ptr": "0x00000329D0384C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.06,
+        "ptr": "0x00000329D0384000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.26,
+        "ptr": "0x00000329D0383400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.26,
+        "ptr": "0x00000329D0382800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.46,
+        "ptr": "0x00000329D0381C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.46,
+        "ptr": "0x00000329D0381000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.06,
+        "ptr": "0x00000329D0384C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.06,
+        "ptr": "0x00000329D0384000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.26,
+        "ptr": "0x00000329D0383400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.26,
+        "ptr": "0x00000329D0382800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.46,
+        "ptr": "0x00000329D0381C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.46,
+        "ptr": "0x00000329D0381000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.06,
+        "ptr": "0x00000329D0384C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.06,
+        "ptr": "0x00000329D0384000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.26,
+        "ptr": "0x00000329D0383400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.26,
+        "ptr": "0x00000329D0382800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.46,
+        "ptr": "0x00000329D0381C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.46,
+        "ptr": "0x00000329D0381000",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water2.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913A2000",
+        "num_active": 71
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913A2000",
+        "num_active": 71
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913A2000",
+        "num_active": 71
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water8.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913A0800",
+        "num_active": 94
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913A0800",
+        "num_active": 94
+       },
+       {
+        "at": "s3",
+        "age": 0.89,
+        "ptr": "0x00000329913A0800",
+        "num_active": 94
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_173744.json"
+    }
+   },
+   "particles": [
+    "particles/generic_gameplay/generic_stunned.vpcf",
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/units/heroes/hero_bloodseeker/kunkka_spell_torrent_bubbles_2.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_bubbles.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_bubbles_b.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_pool.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_b.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_group_a.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_group_b.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_group_c.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water11.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water2.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water2_light.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water3.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water3b.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water3c.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water4.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water4b.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water4c.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water5.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water6.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water7.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water8.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water9.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water9b.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_wave.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_wave_b.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_wave_c.vpcf"
+   ]
+  },
+  "both": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/generic_gameplay/generic_stunned.vpcf",
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+      "particles/ui/hud/aghs_status_shard_start.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+      "particles/units/heroes/hero_bloodseeker/kunkka_spell_torrent_bubbles_2.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_bubbles.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_bubbles_b.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_pool.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_b.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_group_a.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_group_b.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_group_c.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water11.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water2.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water2_light.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water3.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water3b.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water3c.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water4.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water4b.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water4c.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water5.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water6.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water7.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water8.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water9.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water9b.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_wave.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_wave_b.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_wave_c.vpcf"
+     ],
+     "particle_count": 35,
+     "occurrences": {
+      "particles/ui/hud/aghs_status_shard_start.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.02,
+        "ptr": "0x0000032923CE1800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 1.02,
+        "ptr": "0x0000032923CE1800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 1.02,
+        "ptr": "0x0000032923CE1800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.57,
+        "ptr": "0x0000032923CE1800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.57,
+        "ptr": "0x0000032923CE1800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.57,
+        "ptr": "0x0000032923CE1800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.17,
+        "ptr": "0x0000032923CE1800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.17,
+        "ptr": "0x0000032923CE1800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.17,
+        "ptr": "0x0000032923CE1800",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.02,
+        "ptr": "0x0000032923CE7800",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.02,
+        "ptr": "0x0000032923CE7800",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.02,
+        "ptr": "0x0000032923CE7800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.57,
+        "ptr": "0x0000032923CE7800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.57,
+        "ptr": "0x0000032923CE7800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.57,
+        "ptr": "0x0000032923CE7800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.17,
+        "ptr": "0x0000032923CE7800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.17,
+        "ptr": "0x0000032923CE7800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.17,
+        "ptr": "0x0000032923CE7800",
+        "num_active": 16
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.02,
+        "ptr": "0x0000032923CE2400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.02,
+        "ptr": "0x0000032923CE2400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.02,
+        "ptr": "0x0000032923CE2400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.57,
+        "ptr": "0x0000032923CE2400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.57,
+        "ptr": "0x0000032923CE2400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.57,
+        "ptr": "0x0000032923CE2400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.17,
+        "ptr": "0x0000032923CE2400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.17,
+        "ptr": "0x0000032923CE2400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.17,
+        "ptr": "0x0000032923CE2400",
+        "num_active": 16
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_acquired.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.02,
+        "ptr": "0x0000032923CE6C00",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 1.02,
+        "ptr": "0x0000032923CE6C00",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 1.02,
+        "ptr": "0x0000032923CE6C00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.57,
+        "ptr": "0x0000032923CE6C00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.57,
+        "ptr": "0x0000032923CE6C00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.57,
+        "ptr": "0x0000032923CE6C00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 2.17,
+        "ptr": "0x0000032923CE6C00",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 2.17,
+        "ptr": "0x0000032923CE6C00",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 2.17,
+        "ptr": "0x0000032923CE6C00",
+        "num_active": 7
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.02,
+        "ptr": "0x0000032923CE0C00",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.02,
+        "ptr": "0x0000032923CE0C00",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.02,
+        "ptr": "0x0000032923CE0C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.57,
+        "ptr": "0x0000032923CE0C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.57,
+        "ptr": "0x0000032923CE0C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.57,
+        "ptr": "0x0000032923CE0C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.17,
+        "ptr": "0x0000032923CE0C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.17,
+        "ptr": "0x0000032923CE0C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.17,
+        "ptr": "0x0000032923CE0C00",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_bubbles.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329A8FB6800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329A8FB6800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329A8FB6800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.08,
+        "ptr": "0x00000329A8FB6800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.08,
+        "ptr": "0x00000329A8FB6800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.08,
+        "ptr": "0x00000329A8FB6800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.92,
+        "ptr": "0x00000329A8FB6800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.92,
+        "ptr": "0x00000329A8FB6800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.92,
+        "ptr": "0x00000329A8FB6800",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_bloodseeker/kunkka_spell_torrent_bubbles_2.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329A8FB8000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329A8FB8000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329A8FB8000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.08,
+        "ptr": "0x00000329A8FB8000",
+        "num_active": 22
+       },
+       {
+        "at": "s2",
+        "age": 1.08,
+        "ptr": "0x00000329A8FB8000",
+        "num_active": 22
+       },
+       {
+        "at": "s2",
+        "age": 1.08,
+        "ptr": "0x00000329A8FB8000",
+        "num_active": 22
+       },
+       {
+        "at": "s3",
+        "age": 1.92,
+        "ptr": "0x00000329A8FB8000",
+        "num_active": 81
+       },
+       {
+        "at": "s3",
+        "age": 1.92,
+        "ptr": "0x00000329A8FB8000",
+        "num_active": 81
+       },
+       {
+        "at": "s3",
+        "age": 1.92,
+        "ptr": "0x00000329A8FB8000",
+        "num_active": 81
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_bubbles_b.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329A8FB7400",
+        "num_active": 142
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329A8FB7400",
+        "num_active": 142
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329A8FB7400",
+        "num_active": 142
+       },
+       {
+        "at": "s2",
+        "age": 1.08,
+        "ptr": "0x00000329A8FB7400",
+        "num_active": 298
+       },
+       {
+        "at": "s2",
+        "age": 1.08,
+        "ptr": "0x00000329A8FB7400",
+        "num_active": 298
+       },
+       {
+        "at": "s2",
+        "age": 1.08,
+        "ptr": "0x00000329A8FB7400",
+        "num_active": 298
+       },
+       {
+        "at": "s3",
+        "age": 1.92,
+        "ptr": "0x00000329A8FB7400",
+        "num_active": 297
+       },
+       {
+        "at": "s3",
+        "age": 1.92,
+        "ptr": "0x00000329A8FB7400",
+        "num_active": 297
+       },
+       {
+        "at": "s3",
+        "age": 1.92,
+        "ptr": "0x00000329A8FB7400",
+        "num_active": 297
+       }
+      ],
+      "particles/generic_gameplay/generic_stunned.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FBB000",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FBA400",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FBB000",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FBA400",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FBB000",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FBA400",
+        "num_active": 24
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FBBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FBBC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FBBC00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_group_c.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FCC400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FCC400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FCC400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water6.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FC7000",
+        "num_active": 150
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FC7000",
+        "num_active": 150
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FC7000",
+        "num_active": 150
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water9.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FC8800",
+        "num_active": 44
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FC8800",
+        "num_active": 44
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FC8800",
+        "num_active": 44
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water7.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FC7C00",
+        "num_active": 45
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FC7C00",
+        "num_active": 45
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FC7C00",
+        "num_active": 45
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_wave.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FBE000",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FBE000",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FBE000",
+        "num_active": 4
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water2_light.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FCDC00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FCDC00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FCDC00",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water3b.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FC9400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FC9400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FC9400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water4b.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FC4000",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FC4000",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FC4000",
+        "num_active": 12
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water4c.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FC4C00",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FC4C00",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FC4C00",
+        "num_active": 12
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water3c.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FCAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FCAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FCAC00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_group_b.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FC2800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FC2800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FC2800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_pool.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FBD400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FBD400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FBD400",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water11.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FCD000",
+        "num_active": 18
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FCD000",
+        "num_active": 18
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FCD000",
+        "num_active": 18
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_b.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FC5800",
+        "num_active": 17
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FC5800",
+        "num_active": 17
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FC5800",
+        "num_active": 17
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water5.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FC6400",
+        "num_active": 26
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FC6400",
+        "num_active": 26
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FC6400",
+        "num_active": 26
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_wave_c.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x000003299EAE2000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x000003299EAE2000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x000003299EAE2000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FC1000",
+        "num_active": 36
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FC1000",
+        "num_active": 36
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FC1000",
+        "num_active": 36
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water9b.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FCB800",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FCB800",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FCB800",
+        "num_active": 12
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_group_a.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FBC800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FBC800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FBC800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_wave_b.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FBEC00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FBEC00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FBEC00",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water3.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FCA000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FCA000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FCA000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water4.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FC3400",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FC3400",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FC3400",
+        "num_active": 12
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.08,
+        "ptr": "0x00000329A8FCF400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.08,
+        "ptr": "0x00000329A8FCE800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FB9800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FB8C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.08,
+        "ptr": "0x00000329A8FCF400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.08,
+        "ptr": "0x00000329A8FCE800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FB9800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FB8C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.08,
+        "ptr": "0x00000329A8FCF400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.08,
+        "ptr": "0x00000329A8FCE800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FB9800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FB8C00",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water2.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FC1C00",
+        "num_active": 36
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FC1C00",
+        "num_active": 36
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FC1C00",
+        "num_active": 36
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water8.vpcf": [
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FC0400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FC0400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.32,
+        "ptr": "0x00000329A8FC0400",
+        "num_active": 0
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_173744.json"
+    }
+   },
+   "particles": [
+    "particles/generic_gameplay/generic_stunned.vpcf",
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+    "particles/ui/hud/aghs_status_shard_start.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+    "particles/units/heroes/hero_bloodseeker/kunkka_spell_torrent_bubbles_2.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_bubbles.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_bubbles_b.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_pool.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_b.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_group_a.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_group_b.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_group_c.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water11.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water2.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water2_light.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water3.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water3b.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water3c.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water4.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water4b.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water4c.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water5.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water6.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water7.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water8.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water9.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_splash_water9b.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_wave.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_wave_b.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_spell_torrent_wave_c.vpcf"
+   ]
+  }
+ }
+}

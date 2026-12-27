@@ -1,0 +1,4275 @@
+{
+ "hero": "npc_dota_hero_oracle",
+ "ability": "oracle_fates_edict",
+ "generated_at": "2026-12-27T17:30:19",
+ "source_probes": [
+  "logs\\probe_20261227_172930.json"
+ ],
+ "particle_count": 38,
+ "particles": [
+  "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+  "particles/ui/hud/aghs_status_shard_start.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+  "particles/units/heroes/hero_oracle/oracle_false_promise_break_heal.vpcf",
+  "particles/units/heroes/hero_oracle/oracle_false_promise_heal.vpcf",
+  "particles/units/heroes/hero_oracle/oracle_false_promise_heal_core.vpcf",
+  "particles/units/heroes/hero_oracle/oracle_fatesedict.vpcf",
+  "particles/units/heroes/hero_oracle/oracle_fatesedict_arc.vpcf",
+  "particles/units/heroes/hero_oracle/oracle_fatesedict_arc_glow.vpcf",
+  "particles/units/heroes/hero_oracle/oracle_fatesedict_arc_gold.vpcf",
+  "particles/units/heroes/hero_oracle/oracle_fatesedict_arc_goldb.vpcf",
+  "particles/units/heroes/hero_oracle/oracle_fatesedict_arc_pnt.vpcf",
+  "particles/units/heroes/hero_oracle/oracle_fatesedict_body_glow.vpcf",
+  "particles/units/heroes/hero_oracle/oracle_fatesedict_cast.vpcf",
+  "particles/units/heroes/hero_oracle/oracle_fatesedict_cast_magic.vpcf",
+  "particles/units/heroes/hero_oracle/oracle_fatesedict_cast_sun.vpcf",
+  "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm.vpcf",
+  "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_debuff.vpcf",
+  "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_debuff_core.vpcf",
+  "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_debuff_mod.vpcf",
+  "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_glow.vpcf",
+  "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_impact.vpcf",
+  "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead.vpcf",
+  "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_burst.vpcf",
+  "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_burst_ember.vpcf",
+  "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_burst_flare.vpcf",
+  "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_burst_glow.vpcf",
+  "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_glint.vpcf",
+  "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_glow.vpcf",
+  "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_halo.vpcf",
+  "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_light.vpcf",
+  "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_model.vpcf",
+  "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_ring.vpcf",
+  "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_swirl.vpcf",
+  "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_rope.vpcf",
+  "particles/units/heroes/hero_oracle/oracle_fatesedict_ring_base.vpcf"
+ ],
+ "modes": {
+  "base": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/units/heroes/hero_oracle/oracle_fatesedict.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_arc.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_arc_glow.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_arc_gold.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_arc_goldb.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_arc_pnt.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_body_glow.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_cast.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_cast_magic.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_cast_sun.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_debuff.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_debuff_core.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_debuff_mod.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_glow.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_impact.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_burst.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_burst_ember.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_burst_flare.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_burst_glow.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_glint.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_glow.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_halo.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_light.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_model.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_ring.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_swirl.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_rope.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_ring_base.vpcf"
+     ],
+     "particle_count": 30,
+     "occurrences": {
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_burst.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000328EFBF0400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000328EFBF0400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000328EFBF0400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000328EFBF0400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000328EFBF0400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000328EFBF0400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000328EFBF0400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000328EFBF0400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000328EFBF0400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000328EFBF0400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000328EFBF0400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000328EFBF0400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329CBB87000",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329CBB87000",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329CBB87000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000329CBB87000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000329CBB87000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000329CBB87000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329CBB87000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329CBB87000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329CBB87000",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329CBB87000",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329CBB87000",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329CBB87000",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_body_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329F00DE400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329F00DE400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329F00DE400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000329F00DE400",
+        "num_active": 22
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000329F00DE400",
+        "num_active": 22
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000329F00DE400",
+        "num_active": 22
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329F00DE400",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329F00DE400",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329F00DE400",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329F00DE400",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329F00DE400",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329F00DE400",
+        "num_active": 30
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_glint.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x0000032997629400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x0000032997629400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x0000032997629400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x0000032997629400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x0000032997629400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x0000032997629400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x0000032997629400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x0000032997629400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x0000032997629400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x0000032997629400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x0000032997629400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x0000032997629400",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_halo.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x000003299762B800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x000003299762B800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x000003299762B800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x000003299762B800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x000003299762B800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x000003299762B800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x000003299762B800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x000003299762B800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x000003299762B800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x000003299762B800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x000003299762B800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x000003299762B800",
+        "num_active": 3
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_arc_pnt.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000328EFBF4000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000328EFBF4000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000328EFBF4000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000328EFBF4000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000328EFBF4000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000328EFBF4000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000328EFBF4000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000328EFBF4000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000328EFBF4000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000328EFBF4000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000328EFBF4000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000328EFBF4000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_ring_base.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000328EFBF4C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000328EFBF4C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000328EFBF4C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000328EFBF4C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000328EFBF4C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000328EFBF4C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000328EFBF4C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000328EFBF4C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000328EFBF4C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000328EFBF4C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000328EFBF4C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000328EFBF4C00",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_cast.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000328EFD80000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000328EFD80000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000328EFD80000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000328EFD80000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000328EFD80000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000328EFD80000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000328EFD80000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000328EFD80000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000328EFD80000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x000003299762F400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x000003299762F400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x000003299762F400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x000003299762F400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x000003299762F400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x000003299762F400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x000003299762F400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x000003299762F400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x000003299762F400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x000003299762F400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x000003299762F400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x000003299762F400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_debuff_mod.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x0000032997627000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x0000032997627000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x0000032997627000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x0000032997627000",
+        "num_active": 11
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x0000032997627000",
+        "num_active": 11
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x0000032997627000",
+        "num_active": 11
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x0000032997627000",
+        "num_active": 15
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x0000032997627000",
+        "num_active": 15
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x0000032997627000",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x0000032997627000",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x0000032997627000",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x0000032997627000",
+        "num_active": 15
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_burst_flare.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000328EFBF7000",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000328EFBF7000",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000328EFBF7000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000328EFBF7000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000328EFBF7000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000328EFBF7000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000328EFBF7000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000328EFBF7000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000328EFBF7000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000328EFBF7000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000328EFBF7000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000328EFBF7000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_impact.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329F38D1C00",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329F38D1C00",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329F38D1C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000329F38D1C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000329F38D1C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000329F38D1C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329F38D1C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329F38D1C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000329F38D1C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329F38D1C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329F38D1C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000329F38D1C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_swirl.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x000003299762C400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x000003299762C400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x000003299762C400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x000003299762C400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x000003299762C400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x000003299762C400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x000003299762C400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x000003299762C400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x000003299762C400",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x000003299762C400",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x000003299762C400",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x000003299762C400",
+        "num_active": 8
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_debuff_core.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x000003299762A000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x000003299762A000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x000003299762A000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x000003299762A000",
+        "num_active": 11
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x000003299762A000",
+        "num_active": 11
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x000003299762A000",
+        "num_active": 11
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x000003299762A000",
+        "num_active": 15
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x000003299762A000",
+        "num_active": 15
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x000003299762A000",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x000003299762A000",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x000003299762A000",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x000003299762A000",
+        "num_active": 15
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_cast_magic.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000328EFD81800",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000328EFD81800",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000328EFD81800",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000328EFD81800",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000328EFD81800",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000328EFD81800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000328EFD81800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000328EFD81800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000328EFD81800",
+        "num_active": 8
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_burst_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000328EFBF6400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000328EFBF6400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000328EFBF6400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000328EFBF6400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000328EFBF6400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000328EFBF6400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000328EFBF6400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000328EFBF6400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000328EFBF6400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000328EFBF6400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000328EFBF6400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000328EFBF6400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_rope.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000328EFC9F000",
+        "num_active": 64
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000328EFC9F000",
+        "num_active": 64
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000328EFC9F000",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000328EFC9F000",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000328EFC9F000",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000328EFC9F000",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000328EFC9F000",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000328EFC9F000",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000328EFC9F000",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000328EFC9F000",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000328EFC9F000",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000328EFC9F000",
+        "num_active": 64
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_arc_gold.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000328EFBF1C00",
+        "num_active": 15
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000328EFBF1C00",
+        "num_active": 15
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000328EFBF1C00",
+        "num_active": 15
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000328EFBF1C00",
+        "num_active": 28
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000328EFBF1C00",
+        "num_active": 28
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000328EFBF1C00",
+        "num_active": 28
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000328EFBF1C00",
+        "num_active": 42
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000328EFBF1C00",
+        "num_active": 42
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000328EFBF1C00",
+        "num_active": 42
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000328EFBF1C00",
+        "num_active": 36
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000328EFBF1C00",
+        "num_active": 36
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000328EFBF1C00",
+        "num_active": 36
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_arc.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000328EFBF3400",
+        "num_active": 15
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000328EFBF3400",
+        "num_active": 15
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000328EFBF3400",
+        "num_active": 15
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000328EFBF3400",
+        "num_active": 28
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000328EFBF3400",
+        "num_active": 28
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000328EFBF3400",
+        "num_active": 28
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000328EFBF3400",
+        "num_active": 42
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000328EFBF3400",
+        "num_active": 42
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000328EFBF3400",
+        "num_active": 42
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000328EFBF3400",
+        "num_active": 36
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000328EFBF3400",
+        "num_active": 36
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000328EFBF3400",
+        "num_active": 36
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_model.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x0000032997628800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x0000032997628800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x0000032997628800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x0000032997628800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x0000032997628800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x0000032997628800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x0000032997628800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x0000032997628800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x0000032997628800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x0000032997628800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x0000032997628800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x0000032997628800",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_light.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x000003299762D000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x000003299762D000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x000003299762D000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x000003299762D000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x000003299762D000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x000003299762D000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x000003299762D000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x000003299762D000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x000003299762D000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x000003299762D000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x000003299762D000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x000003299762D000",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000328EFBF5800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000328EFBF5800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000328EFBF5800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000328EFBF5800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000328EFBF5800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000328EFBF5800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000328EFBF5800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000328EFBF5800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000328EFBF5800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000328EFBF5800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000328EFBF5800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000328EFBF5800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x000003299762AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x000003299762AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x000003299762AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x000003299762AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x000003299762AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x000003299762AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x000003299762AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x000003299762AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x000003299762AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x000003299762AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x000003299762AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x000003299762AC00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x000003299762E800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x000003299762E800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x000003299762E800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x000003299762E800",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x000003299762E800",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x000003299762E800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x000003299762E800",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x000003299762E800",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x000003299762E800",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x000003299762E800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x000003299762E800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x000003299762E800",
+        "num_active": 5
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_ring.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x000003299762DC00",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x000003299762DC00",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x000003299762DC00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x000003299762DC00",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x000003299762DC00",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x000003299762DC00",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x000003299762DC00",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x000003299762DC00",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x000003299762DC00",
+        "num_active": 9
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x000003299762DC00",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x000003299762DC00",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x000003299762DC00",
+        "num_active": 12
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_burst_ember.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000328EFBF7C00",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000328EFBF7C00",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000328EFBF7C00",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000328EFBF7C00",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000328EFBF7C00",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000328EFBF7C00",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000328EFBF7C00",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000328EFBF7C00",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000328EFBF7C00",
+        "num_active": 32
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000328EFBF7C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000328EFBF7C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000328EFBF7C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_arc_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000328EFBF2800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000328EFBF2800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000328EFBF2800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000328EFBF2800",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000328EFBF2800",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000328EFBF2800",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000328EFBF2800",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000328EFBF2800",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000328EFBF2800",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000328EFBF2800",
+        "num_active": 21
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000328EFBF2800",
+        "num_active": 21
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000328EFBF2800",
+        "num_active": 21
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_arc_goldb.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000328EFBF1000",
+        "num_active": 15
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000328EFBF1000",
+        "num_active": 15
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000328EFBF1000",
+        "num_active": 15
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000328EFBF1000",
+        "num_active": 28
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000328EFBF1000",
+        "num_active": 28
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000328EFBF1000",
+        "num_active": 28
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000328EFBF1000",
+        "num_active": 42
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000328EFBF1000",
+        "num_active": 42
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000328EFBF1000",
+        "num_active": 42
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000328EFBF1000",
+        "num_active": 36
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000328EFBF1000",
+        "num_active": 36
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x00000328EFBF1000",
+        "num_active": 36
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_debuff.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x0000032997627C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x0000032997627C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x0000032997627C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x0000032997627C00",
+        "num_active": 15
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x0000032997627C00",
+        "num_active": 15
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x0000032997627C00",
+        "num_active": 15
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x0000032997627C00",
+        "num_active": 20
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x0000032997627C00",
+        "num_active": 20
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x0000032997627C00",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x0000032997627C00",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x0000032997627C00",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 2.63,
+        "ptr": "0x0000032997627C00",
+        "num_active": 20
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_cast_sun.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000328EFD80C00",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000328EFD80C00",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000328EFD80C00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000328EFD80C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000328EFD80C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.75,
+        "ptr": "0x00000328EFD80C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000328EFD80C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000328EFD80C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.52,
+        "ptr": "0x00000328EFD80C00",
+        "num_active": 0
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_172930.json"
+    }
+   },
+   "particles": [
+    "particles/units/heroes/hero_oracle/oracle_fatesedict.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_arc.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_arc_glow.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_arc_gold.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_arc_goldb.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_arc_pnt.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_body_glow.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_cast.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_cast_magic.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_cast_sun.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_debuff.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_debuff_core.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_debuff_mod.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_glow.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_impact.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_burst.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_burst_ember.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_burst_flare.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_burst_glow.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_glint.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_glow.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_halo.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_light.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_model.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_ring.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_swirl.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_rope.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_ring_base.vpcf"
+   ]
+  },
+  "both": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+      "particles/ui/hud/aghs_status_shard_start.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_false_promise_break_heal.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_false_promise_heal.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_false_promise_heal_core.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_arc.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_arc_glow.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_arc_gold.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_arc_goldb.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_arc_pnt.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_body_glow.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_cast.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_cast_magic.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_cast_sun.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_debuff.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_debuff_core.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_debuff_mod.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_glow.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_impact.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_burst.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_burst_ember.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_burst_flare.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_burst_glow.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_glint.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_glow.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_halo.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_light.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_model.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_ring.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_swirl.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_rope.vpcf",
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_ring_base.vpcf"
+     ],
+     "particle_count": 38,
+     "occurrences": {
+      "particles/ui/hud/aghs_status_shard_start.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.04,
+        "ptr": "0x00000329F00D9000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 1.04,
+        "ptr": "0x00000329F00D9000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.62,
+        "ptr": "0x00000329F00D9000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.62,
+        "ptr": "0x00000329F00D9000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.62,
+        "ptr": "0x00000329F00D9000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.15,
+        "ptr": "0x00000329F00D9000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.15,
+        "ptr": "0x00000329F00D9000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.15,
+        "ptr": "0x00000329F00D9000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_burst.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFE24400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFE24400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFE24400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFE24400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFE24400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFE24400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFE24400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFE24400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFE24400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFE24400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFE24400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFE2C800",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFE2C800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFE2C800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFE2C800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFE2C800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFE2C800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFE2C800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFE2C800",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFE2C800",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFE2C800",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFE2C800",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_body_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFF32400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFF32400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFF32400",
+        "num_active": 17
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFF32400",
+        "num_active": 17
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFF32400",
+        "num_active": 17
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFF32400",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFF32400",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFF32400",
+        "num_active": 32
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFF32400",
+        "num_active": 29
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFF32400",
+        "num_active": 29
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFF32400",
+        "num_active": 29
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_glint.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFE21400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFE21400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFE21400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFE21400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFE21400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFE21400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFE21400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFE21400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFE21400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFE21400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFE21400",
+        "num_active": 1
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.04,
+        "ptr": "0x00000329F00D8400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.04,
+        "ptr": "0x00000329F00D8400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.62,
+        "ptr": "0x00000329F00D8400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.62,
+        "ptr": "0x00000329F00D8400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.62,
+        "ptr": "0x00000329F00D8400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.15,
+        "ptr": "0x00000329F00D8400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.15,
+        "ptr": "0x00000329F00D8400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.15,
+        "ptr": "0x00000329F00D8400",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_halo.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFE25000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFE25000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFE25000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFE25000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFE25000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFE25000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFE25000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFE25000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFE25000",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFE25000",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFE25000",
+        "num_active": 3
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_arc_pnt.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFF36C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFF36C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFF36C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFF36C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFF36C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFF36C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFF36C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFF36C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFF36C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFF36C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFF36C00",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.04,
+        "ptr": "0x00000328EFE2EC00",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.04,
+        "ptr": "0x00000328EFE2EC00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.62,
+        "ptr": "0x00000328EFE2EC00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.62,
+        "ptr": "0x00000328EFE2EC00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.15,
+        "ptr": "0x00000328EFE2EC00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.15,
+        "ptr": "0x00000328EFE2EC00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.15,
+        "ptr": "0x00000328EFE2EC00",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_ring_base.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFF37800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFF37800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFF37800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFF37800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFF37800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFF37800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFF37800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFF37800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFF37800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFF37800",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_cast.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFF31800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFF31800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFF31800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFF31800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFF31800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFF31800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFE27400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFE27400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFE27400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFE27400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFE27400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFE27400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFE27400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFE27400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFE27400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_debuff_mod.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFE29800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFE29800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFE29800",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFE29800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFE29800",
+        "num_active": 15
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFE29800",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFE29800",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFE29800",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFE29800",
+        "num_active": 15
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_burst_flare.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFF38400",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFF38400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFF38400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFF38400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFF38400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFF38400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFF38400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFF38400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_impact.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFE2D400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFE2D400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFE2D400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFE2D400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFE2D400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFE2D400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFE2D400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFE2D400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_swirl.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFE23800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFE23800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFE23800",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFE23800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFE23800",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFE23800",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFE23800",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFE23800",
+        "num_active": 6
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_debuff_core.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFE2B000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFE2B000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFE2B000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFE2B000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFE2B000",
+        "num_active": 15
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFE2B000",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFE2B000",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFE2B000",
+        "num_active": 15
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_cast_magic.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329F20E6000",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000329F20E6000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000329F20E6000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000329F20E6000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000329F20E6000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000329F20E6000",
+        "num_active": 8
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_burst_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFF34800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFF34800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFF34800",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFF34800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFF34800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFF34800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFF34800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFF34800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_rope.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFE2BC00",
+        "num_active": 64
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFE2BC00",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFE2BC00",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFE2BC00",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFE2BC00",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFE2BC00",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFE2BC00",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFE2BC00",
+        "num_active": 64
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_acquired.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.04,
+        "ptr": "0x00000329F00D2400",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 1.04,
+        "ptr": "0x00000329F00D2400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.62,
+        "ptr": "0x00000329F00D2400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.62,
+        "ptr": "0x00000329F00D2400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 2.15,
+        "ptr": "0x00000329F00D2400",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 2.15,
+        "ptr": "0x00000329F00D2400",
+        "num_active": 6
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_arc_gold.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFF33C00",
+        "num_active": 15
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFF33C00",
+        "num_active": 15
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFF33C00",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFF33C00",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFF33C00",
+        "num_active": 35
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFF33C00",
+        "num_active": 35
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFF33C00",
+        "num_active": 36
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFF33C00",
+        "num_active": 36
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_arc.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFF36000",
+        "num_active": 15
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFF36000",
+        "num_active": 15
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFF36000",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFF36000",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFF36000",
+        "num_active": 35
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFF36000",
+        "num_active": 35
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFF36000",
+        "num_active": 36
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFF36000",
+        "num_active": 36
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_model.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFE22000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFE22000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFE22000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFE22000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFE22000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFE22000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFE22000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFE22000",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_light.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFE22C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFE22C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFE22C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFE22C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFE22C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFE22C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFE22C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFE22C00",
+        "num_active": 2
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.04,
+        "ptr": "0x00000329F00D1800",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.04,
+        "ptr": "0x00000329F00D1800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.62,
+        "ptr": "0x00000329F00D1800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.62,
+        "ptr": "0x00000329F00D1800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.15,
+        "ptr": "0x00000329F00D1800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.15,
+        "ptr": "0x00000329F00D1800",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFF39000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFF39000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFF39000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFF39000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFF39000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFF39000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFF39000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFF39000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFE28000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFE28000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFE28000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFE28000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFE28000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFE28000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFE28000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFE28000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFE26800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFE26800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFE26800",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFE26800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFE26800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFE26800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFE26800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFE26800",
+        "num_active": 5
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_ring.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFE20800",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFE20800",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFE20800",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFE20800",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFE20800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFE20800",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFE20800",
+        "num_active": 11
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFE20800",
+        "num_active": 11
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_burst_ember.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFF35400",
+        "num_active": 32
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFF35400",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFF35400",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFF35400",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFF35400",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFF35400",
+        "num_active": 32
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFF35400",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFF35400",
+        "num_active": 15
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_arc_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFF30000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFF30000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFF30000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFF30000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFF30000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFF30000",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFF30000",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFF30000",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_arc_goldb.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFF33000",
+        "num_active": 15
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFF33000",
+        "num_active": 15
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFF33000",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFF33000",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFF33000",
+        "num_active": 35
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFF33000",
+        "num_active": 35
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFF33000",
+        "num_active": 36
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFF33000",
+        "num_active": 36
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_debuff.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFE25C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFE25C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFE25C00",
+        "num_active": 11
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFE25C00",
+        "num_active": 11
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFE25C00",
+        "num_active": 20
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFE25C00",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFE25C00",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 2.01,
+        "ptr": "0x00000328EFE25C00",
+        "num_active": 20
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_fatesedict_cast_sun.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFF30C00",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x00000328EFF30C00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFF30C00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.58,
+        "ptr": "0x00000328EFF30C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFF30C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.12,
+        "ptr": "0x00000328EFF30C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_false_promise_heal_core.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.05,
+        "ptr": "0x00000328EFC5D000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.05,
+        "ptr": "0x00000328EFC5D000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.94,
+        "ptr": "0x00000328EFC5D000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.94,
+        "ptr": "0x00000328EFC5D000",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_false_promise_break_heal.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.05,
+        "ptr": "0x00000328EFC5DC00",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 0.05,
+        "ptr": "0x00000328EFC5DC00",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 0.94,
+        "ptr": "0x00000328EFC5DC00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.94,
+        "ptr": "0x00000328EFC5DC00",
+        "num_active": 5
+       }
+      ],
+      "particles/units/heroes/hero_oracle/oracle_false_promise_heal.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.05,
+        "ptr": "0x00000328EFC58800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.05,
+        "ptr": "0x00000328EFC58800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.94,
+        "ptr": "0x00000328EFC58800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.94,
+        "ptr": "0x00000328EFC58800",
+        "num_active": 0
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_172930.json"
+    }
+   },
+   "particles": [
+    "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+    "particles/ui/hud/aghs_status_shard_start.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_false_promise_break_heal.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_false_promise_heal.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_false_promise_heal_core.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_arc.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_arc_glow.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_arc_gold.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_arc_goldb.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_arc_pnt.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_body_glow.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_cast.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_cast_magic.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_cast_sun.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_debuff.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_debuff_core.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_debuff_mod.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_glow.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_impact.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_burst.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_burst_ember.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_burst_flare.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_burst_glow.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_glint.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_glow.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_halo.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_light.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_model.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_ring.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_ovrhead_swirl.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_disarm_rope.vpcf",
+    "particles/units/heroes/hero_oracle/oracle_fatesedict_ring_base.vpcf"
+   ]
+  }
+ }
+}

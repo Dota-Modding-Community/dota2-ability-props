@@ -1,0 +1,5162 @@
+{
+ "hero": "npc_dota_hero_jakiro",
+ "ability": "jakiro_ice_path",
+ "generated_at": "2026-12-27T17:47:18",
+ "source_probes": [
+  "logs\\probe_20261227_174625.json"
+ ],
+ "particle_count": 25,
+ "particles": [
+  "particles/generic_gameplay/generic_stunned.vpcf",
+  "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+  "particles/msg_fx/msg_spell.vpcf",
+  "particles/ui_mouseactions/hero_ring.vpcf",
+  "particles/ui_mouseactions/hero_ring_arrow.vpcf",
+  "particles/ui_mouseactions/hero_ring_arrowshadow.vpcf",
+  "particles/units/heroes/hero_jakiro/jakiro_ice_path.vpcf",
+  "particles/units/heroes/hero_jakiro/jakiro_ice_path_blobs.vpcf",
+  "particles/units/heroes/hero_jakiro/jakiro_ice_path_energy.vpcf",
+  "particles/units/heroes/hero_jakiro/jakiro_ice_path_fleks.vpcf",
+  "particles/units/heroes/hero_jakiro/jakiro_ice_path_ground.vpcf",
+  "particles/units/heroes/hero_jakiro/jakiro_ice_path_ground_debris.vpcf",
+  "particles/units/heroes/hero_jakiro/jakiro_ice_path_ground_debris_rocks.vpcf",
+  "particles/units/heroes/hero_jakiro/jakiro_ice_path_ground_debris_water.vpcf",
+  "particles/units/heroes/hero_jakiro/jakiro_ice_path_ground_ice.vpcf",
+  "particles/units/heroes/hero_jakiro/jakiro_ice_path_ground_snow.vpcf",
+  "particles/units/heroes/hero_jakiro/jakiro_ice_path_shards_endcap_glow.vpcf",
+  "particles/units/heroes/hero_jakiro/jakiro_ice_path_shards_ice_blocks.vpcf",
+  "particles/units/heroes/hero_jakiro/jakiro_ice_path_smoke.vpcf",
+  "particles/units/heroes/hero_jakiro/jakiro_ice_path_smoke_cast.vpcf",
+  "particles/units/heroes/hero_jakiro/jakiro_ice_path_smoke_continuous.vpcf",
+  "particles/units/heroes/hero_jakiro/jakiro_icepath_debuff.vpcf",
+  "particles/units/heroes/hero_jakiro/jakiro_icepath_debuff_b.vpcf",
+  "particles/units/heroes/hero_jakiro/jakiro_icepath_debuff_d.vpcf",
+  "particles/units/heroes/hero_jakiro/jakiro_icepath_debuff_e.vpcf"
+ ],
+ "modes": {
+  "base": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/generic_gameplay/generic_stunned.vpcf",
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/msg_fx/msg_spell.vpcf",
+      "particles/ui_mouseactions/hero_ring.vpcf",
+      "particles/ui_mouseactions/hero_ring_arrow.vpcf",
+      "particles/ui_mouseactions/hero_ring_arrowshadow.vpcf",
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path.vpcf",
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_blobs.vpcf",
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_energy.vpcf",
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_fleks.vpcf",
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_ground.vpcf",
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_ground_debris.vpcf",
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_ground_debris_rocks.vpcf",
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_ground_debris_water.vpcf",
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_ground_ice.vpcf",
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_ground_snow.vpcf",
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_shards_endcap_glow.vpcf",
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_shards_ice_blocks.vpcf",
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_smoke.vpcf",
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_smoke_cast.vpcf",
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_smoke_continuous.vpcf",
+      "particles/units/heroes/hero_jakiro/jakiro_icepath_debuff.vpcf",
+      "particles/units/heroes/hero_jakiro/jakiro_icepath_debuff_b.vpcf",
+      "particles/units/heroes/hero_jakiro/jakiro_icepath_debuff_d.vpcf",
+      "particles/units/heroes/hero_jakiro/jakiro_icepath_debuff_e.vpcf"
+     ],
+     "particle_count": 25,
+     "occurrences": {
+      "particles/msg_fx/msg_spell.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.46,
+        "ptr": "0x00000484EBBC2C00",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.46,
+        "ptr": "0x00000484EBBC4400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.95,
+        "ptr": "0x00000484EB946000",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.95,
+        "ptr": "0x00000484EB948400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.46,
+        "ptr": "0x00000484EBBC2C00",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.46,
+        "ptr": "0x00000484EBBC4400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.95,
+        "ptr": "0x00000484EB946000",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.95,
+        "ptr": "0x00000484EB948400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.46,
+        "ptr": "0x00000484EBBC2C00",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.46,
+        "ptr": "0x00000484EBBC4400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.95,
+        "ptr": "0x00000484EB946000",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.95,
+        "ptr": "0x00000484EB948400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.09,
+        "ptr": "0x00000484EBFA0C00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.09,
+        "ptr": "0x00000484EBFDCC00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x00000484EBFDE400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x00000484EBFD3C00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 1.1,
+        "ptr": "0x00000484EBBC2C00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 1.1,
+        "ptr": "0x00000484EBBC4400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.09,
+        "ptr": "0x00000484EBFA0C00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.09,
+        "ptr": "0x00000484EBFDCC00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x00000484EBFDE400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x00000484EBFD3C00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 1.1,
+        "ptr": "0x00000484EBBC2C00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 1.1,
+        "ptr": "0x00000484EBBC4400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.09,
+        "ptr": "0x00000484EBFA0C00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.09,
+        "ptr": "0x00000484EBFDCC00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x00000484EBFDE400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x00000484EBFD3C00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 1.1,
+        "ptr": "0x00000484EBBC2C00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 1.1,
+        "ptr": "0x00000484EBBC4400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.9,
+        "ptr": "0x00000484EBFA0C00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.9,
+        "ptr": "0x00000484EBFDCC00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.4,
+        "ptr": "0x00000484EBFDE400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.4,
+        "ptr": "0x00000484EBFD3C00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.9,
+        "ptr": "0x00000484EBFA0C00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.9,
+        "ptr": "0x00000484EBFDCC00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.4,
+        "ptr": "0x00000484EBFDE400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.4,
+        "ptr": "0x00000484EBFD3C00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.9,
+        "ptr": "0x00000484EBFA0C00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.9,
+        "ptr": "0x00000484EBFDCC00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.4,
+        "ptr": "0x00000484EBFDE400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.4,
+        "ptr": "0x00000484EBFD3C00",
+        "num_active": 3
+       }
+      ],
+      "particles/ui_mouseactions/hero_ring_arrow.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.09,
+        "ptr": "0x00000484EB94E400",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 1.09,
+        "ptr": "0x00000484F5417C00",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 1.09,
+        "ptr": "0x00000484F541AC00",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 1.09,
+        "ptr": "0x00000484EB94E400",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 1.09,
+        "ptr": "0x00000484F5417C00",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 1.09,
+        "ptr": "0x00000484F541AC00",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 1.09,
+        "ptr": "0x00000484EB94E400",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 1.09,
+        "ptr": "0x00000484F5417C00",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 1.09,
+        "ptr": "0x00000484F541AC00",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.72,
+        "ptr": "0x00000484EB94E400",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.72,
+        "ptr": "0x00000484F5417C00",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.72,
+        "ptr": "0x00000484F541AC00",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.72,
+        "ptr": "0x00000484EB94E400",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.72,
+        "ptr": "0x00000484F5417C00",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.72,
+        "ptr": "0x00000484F541AC00",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.72,
+        "ptr": "0x00000484EB94E400",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.72,
+        "ptr": "0x00000484F5417C00",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.72,
+        "ptr": "0x00000484F541AC00",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.53,
+        "ptr": "0x00000484EB94E400",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.53,
+        "ptr": "0x00000484F5417C00",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.53,
+        "ptr": "0x00000484F541AC00",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.53,
+        "ptr": "0x00000484EB94E400",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.53,
+        "ptr": "0x00000484F5417C00",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.53,
+        "ptr": "0x00000484F541AC00",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.53,
+        "ptr": "0x00000484EB94E400",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.53,
+        "ptr": "0x00000484F5417C00",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.53,
+        "ptr": "0x00000484F541AC00",
+        "num_active": 72
+       }
+      ],
+      "particles/ui_mouseactions/hero_ring.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.09,
+        "ptr": "0x00000484EB94D800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 1.09,
+        "ptr": "0x00000484F5419400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 1.09,
+        "ptr": "0x00000484F541C400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 1.09,
+        "ptr": "0x00000484EB94D800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 1.09,
+        "ptr": "0x00000484F5419400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 1.09,
+        "ptr": "0x00000484F541C400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 1.09,
+        "ptr": "0x00000484EB94D800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 1.09,
+        "ptr": "0x00000484F5419400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 1.09,
+        "ptr": "0x00000484F541C400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.72,
+        "ptr": "0x00000484EB94D800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.72,
+        "ptr": "0x00000484F5419400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.72,
+        "ptr": "0x00000484F541C400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.72,
+        "ptr": "0x00000484EB94D800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.72,
+        "ptr": "0x00000484F5419400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.72,
+        "ptr": "0x00000484F541C400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.72,
+        "ptr": "0x00000484EB94D800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.72,
+        "ptr": "0x00000484F5419400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.72,
+        "ptr": "0x00000484F541C400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 2.53,
+        "ptr": "0x00000484EB94D800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 2.53,
+        "ptr": "0x00000484F5419400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 2.53,
+        "ptr": "0x00000484F541C400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 2.53,
+        "ptr": "0x00000484EB94D800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 2.53,
+        "ptr": "0x00000484F5419400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 2.53,
+        "ptr": "0x00000484F541C400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 2.53,
+        "ptr": "0x00000484EB94D800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 2.53,
+        "ptr": "0x00000484F5419400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 2.53,
+        "ptr": "0x00000484F541C400",
+        "num_active": 1
+       }
+      ],
+      "particles/ui_mouseactions/hero_ring_arrowshadow.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.09,
+        "ptr": "0x00000484EB94C000",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 1.09,
+        "ptr": "0x00000484F5410400",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 1.09,
+        "ptr": "0x00000484F5411000",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 1.09,
+        "ptr": "0x00000484EB94C000",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 1.09,
+        "ptr": "0x00000484F5410400",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 1.09,
+        "ptr": "0x00000484F5411000",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 1.09,
+        "ptr": "0x00000484EB94C000",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 1.09,
+        "ptr": "0x00000484F5410400",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 1.09,
+        "ptr": "0x00000484F5411000",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.72,
+        "ptr": "0x00000484EB94C000",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.72,
+        "ptr": "0x00000484F5410400",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.72,
+        "ptr": "0x00000484F5411000",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.72,
+        "ptr": "0x00000484EB94C000",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.72,
+        "ptr": "0x00000484F5410400",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.72,
+        "ptr": "0x00000484F5411000",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.72,
+        "ptr": "0x00000484EB94C000",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.72,
+        "ptr": "0x00000484F5410400",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.72,
+        "ptr": "0x00000484F5411000",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.53,
+        "ptr": "0x00000484EB94C000",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.53,
+        "ptr": "0x00000484F5410400",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.53,
+        "ptr": "0x00000484F5411000",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.53,
+        "ptr": "0x00000484EB94C000",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.53,
+        "ptr": "0x00000484F5410400",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.53,
+        "ptr": "0x00000484F5411000",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.53,
+        "ptr": "0x00000484EB94C000",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.53,
+        "ptr": "0x00000484F5410400",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 2.53,
+        "ptr": "0x00000484F5411000",
+        "num_active": 72
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.46,
+        "ptr": "0x00000484EBBC2000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.46,
+        "ptr": "0x00000484EBBC2000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.46,
+        "ptr": "0x00000484EBBC2000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.09,
+        "ptr": "0x00000484EBFA0000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.09,
+        "ptr": "0x00000484EBFDF000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484F5264C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484F5267000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.09,
+        "ptr": "0x00000484EBFA0000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.09,
+        "ptr": "0x00000484EBFDF000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484F5264C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484F5267000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.09,
+        "ptr": "0x00000484EBFA0000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.09,
+        "ptr": "0x00000484EBFDF000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484F5264C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484F5267000",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_smoke_continuous.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000484F541F400",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000484F541F400",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000484F541F400",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484F541F400",
+        "num_active": 34
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484F541F400",
+        "num_active": 34
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484F541F400",
+        "num_active": 34
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x00000484F541F400",
+        "num_active": 60
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x00000484F541F400",
+        "num_active": 60
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x00000484F541F400",
+        "num_active": 60
+       }
+      ],
+      "particles/generic_gameplay/generic_stunned.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484EB945400",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484F526F400",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484EB945400",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484F526F400",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484EB945400",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484F526F400",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484EB945400",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484F526F400",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484EB945400",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484F526F400",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484EB945400",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484F526F400",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484EB945400",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484F526F400",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484EB945400",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484F526F400",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484EB945400",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484F526F400",
+        "num_active": 24
+       }
+      ],
+      "particles/units/heroes/hero_jakiro/jakiro_icepath_debuff_b.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484EBBC1400",
+        "num_active": 11
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484EB94B400",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484F526C400",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484F5265800",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484EBBC1400",
+        "num_active": 11
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484EB94B400",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484F526C400",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484F5265800",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484EBBC1400",
+        "num_active": 11
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484EB94B400",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484F526C400",
+        "num_active": 12
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484F5265800",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484EBBC1400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484EB94B400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484F526C400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484F5265800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484EBBC1400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484EB94B400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484F526C400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484F5265800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484EBBC1400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484EB94B400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484F526C400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484F5265800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484EBBC1400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484EB94B400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484F526C400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484F5265800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484EBBC1400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484EB94B400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484F526C400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484F5265800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484EBBC1400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484EB94B400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484F526C400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484F5265800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000484F5411C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000484F5411C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000484F5411C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484F5411C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484F5411C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484F5411C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x00000484F5411C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x00000484F5411C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x00000484F5411C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_smoke.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000484F541DC00",
+        "num_active": 60
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000484F541DC00",
+        "num_active": 60
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000484F541DC00",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484F541DC00",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484F541DC00",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484F541DC00",
+        "num_active": 60
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x00000484F541DC00",
+        "num_active": 38
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x00000484F541DC00",
+        "num_active": 38
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x00000484F541DC00",
+        "num_active": 38
+       }
+      ],
+      "particles/units/heroes/hero_jakiro/jakiro_icepath_debuff_d.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484EB8CEC00",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x0000048495F46800",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484F5268800",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484F526D000",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484EB8CEC00",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x0000048495F46800",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484F5268800",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484F526D000",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484EB8CEC00",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x0000048495F46800",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484F5268800",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484F526D000",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484EB8CEC00",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x0000048495F46800",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484F5268800",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484F526D000",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484EB8CEC00",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x0000048495F46800",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484F5268800",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484F526D000",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484EB8CEC00",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x0000048495F46800",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484F5268800",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484F526D000",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484EB8CEC00",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x0000048495F46800",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484F5268800",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484F526D000",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484EB8CEC00",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x0000048495F46800",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484F5268800",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484F526D000",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484EB8CEC00",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x0000048495F46800",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484F5268800",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484F526D000",
+        "num_active": 64
+       }
+      ],
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_ground_ice.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000484F541A000",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000484F541A000",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000484F541A000",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484F541A000",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484F541A000",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484F541A000",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x00000484F541A000",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x00000484F541A000",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x00000484F541A000",
+        "num_active": 30
+       }
+      ],
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_shards_ice_blocks.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000484F526A000",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000484F526A000",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000484F526A000",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484F526A000",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484F526A000",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484F526A000",
+        "num_active": 32
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x00000484F526A000",
+        "num_active": 32
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x00000484F526A000",
+        "num_active": 32
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x00000484F526A000",
+        "num_active": 32
+       }
+      ],
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_ground_debris.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000484F5412800",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000484F5412800",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000484F5412800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484F5412800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484F5412800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484F5412800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x00000484F5412800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x00000484F5412800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x00000484F5412800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_ground.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000484F5417000",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000484F5417000",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000484F5417000",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484F5417000",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484F5417000",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484F5417000",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x00000484F5417000",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x00000484F5417000",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x00000484F5417000",
+        "num_active": 30
+       }
+      ],
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_fleks.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000484F541E800",
+        "num_active": 120
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000484F541E800",
+        "num_active": 120
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000484F541E800",
+        "num_active": 120
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484F541E800",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484F541E800",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484F541E800",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x00000484F541E800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x00000484F541E800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x00000484F541E800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_ground_snow.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000484F5415800",
+        "num_active": 15
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000484F5415800",
+        "num_active": 15
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000484F5415800",
+        "num_active": 15
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484F5415800",
+        "num_active": 48
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484F5415800",
+        "num_active": 48
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484F5415800",
+        "num_active": 48
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x00000484F5415800",
+        "num_active": 85
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x00000484F5415800",
+        "num_active": 85
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x00000484F5415800",
+        "num_active": 85
+       }
+      ],
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_energy.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000484F5263400",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000484F5263400",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000484F5263400",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484F5263400",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484F5263400",
+        "num_active": 25
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484F5263400",
+        "num_active": 25
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x00000484F5263400",
+        "num_active": 46
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x00000484F5263400",
+        "num_active": 46
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x00000484F5263400",
+        "num_active": 46
+       }
+      ],
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_ground_debris_rocks.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000484F541B800",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000484F541B800",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000484F541B800",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484F541B800",
+        "num_active": 20
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484F541B800",
+        "num_active": 20
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484F541B800",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x00000484F541B800",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x00000484F541B800",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x00000484F541B800",
+        "num_active": 20
+       }
+      ],
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_ground_debris_water.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000484F5414C00",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000484F5414C00",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000484F5414C00",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484F5414C00",
+        "num_active": 20
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484F5414C00",
+        "num_active": 20
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484F5414C00",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x00000484F5414C00",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x00000484F5414C00",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x00000484F5414C00",
+        "num_active": 20
+       }
+      ],
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_blobs.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000484F5416400",
+        "num_active": 60
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000484F5416400",
+        "num_active": 60
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000484F5416400",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484F5416400",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484F5416400",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484F5416400",
+        "num_active": 60
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x00000484F5416400",
+        "num_active": 60
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x00000484F5416400",
+        "num_active": 60
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x00000484F5416400",
+        "num_active": 60
+       }
+      ],
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_shards_endcap_glow.vpcf": [
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x00000484F5414000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x00000484F5414000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x00000484F5414000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000484F5414000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000484F5414000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000484F5414000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x00000484F5414000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x00000484F5414000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x00000484F5414000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_jakiro/jakiro_icepath_debuff_e.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484EBFDD800",
+        "num_active": 19
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484EBBC5000",
+        "num_active": 19
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484F5269400",
+        "num_active": 19
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484F526DC00",
+        "num_active": 19
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484EBFDD800",
+        "num_active": 19
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484EBBC5000",
+        "num_active": 19
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484F5269400",
+        "num_active": 19
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484F526DC00",
+        "num_active": 19
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484EBFDD800",
+        "num_active": 19
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484EBBC5000",
+        "num_active": 19
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484F5269400",
+        "num_active": 19
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484F526DC00",
+        "num_active": 19
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484EBFDD800",
+        "num_active": 99
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484EBBC5000",
+        "num_active": 99
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484F5269400",
+        "num_active": 99
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484F526DC00",
+        "num_active": 99
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484EBFDD800",
+        "num_active": 99
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484EBBC5000",
+        "num_active": 99
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484F5269400",
+        "num_active": 99
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484F526DC00",
+        "num_active": 99
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484EBFDD800",
+        "num_active": 99
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484EBBC5000",
+        "num_active": 99
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484F5269400",
+        "num_active": 99
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484F526DC00",
+        "num_active": 99
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484EBFDD800",
+        "num_active": 125
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484EBBC5000",
+        "num_active": 128
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484F5269400",
+        "num_active": 127
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484F526DC00",
+        "num_active": 122
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484EBFDD800",
+        "num_active": 125
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484EBBC5000",
+        "num_active": 128
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484F5269400",
+        "num_active": 127
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484F526DC00",
+        "num_active": 122
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484EBFDD800",
+        "num_active": 125
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484EBBC5000",
+        "num_active": 128
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484F5269400",
+        "num_active": 127
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484F526DC00",
+        "num_active": 122
+       }
+      ],
+      "particles/units/heroes/hero_jakiro/jakiro_icepath_debuff.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484EBBC5C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484EB947800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484F526E800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484F5266400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484EBBC5C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484EB947800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484F526E800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484F5266400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484EBBC5C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484EB947800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484F526E800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.19,
+        "ptr": "0x00000484F5266400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484EBBC5C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484EB947800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484F526E800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484F5266400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484EBBC5C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484EB947800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484F526E800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484F5266400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484EBBC5C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484EB947800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484F526E800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.0,
+        "ptr": "0x00000484F5266400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484EBBC5C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484EB947800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484F526E800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484F5266400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484EBBC5C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484EB947800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484F526E800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484F5266400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484EBBC5C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484EB947800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484F526E800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.06,
+        "ptr": "0x00000484F5266400",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_smoke_cast.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000484F5413400",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000484F5413400",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 0.36,
+        "ptr": "0x00000484F5413400",
+        "num_active": 20
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484F5413400",
+        "num_active": 20
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484F5413400",
+        "num_active": 20
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000484F5413400",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x00000484F5413400",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x00000484F5413400",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 2.22,
+        "ptr": "0x00000484F5413400",
+        "num_active": 12
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_174625.json"
+    }
+   },
+   "particles": [
+    "particles/generic_gameplay/generic_stunned.vpcf",
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/msg_fx/msg_spell.vpcf",
+    "particles/ui_mouseactions/hero_ring.vpcf",
+    "particles/ui_mouseactions/hero_ring_arrow.vpcf",
+    "particles/ui_mouseactions/hero_ring_arrowshadow.vpcf",
+    "particles/units/heroes/hero_jakiro/jakiro_ice_path.vpcf",
+    "particles/units/heroes/hero_jakiro/jakiro_ice_path_blobs.vpcf",
+    "particles/units/heroes/hero_jakiro/jakiro_ice_path_energy.vpcf",
+    "particles/units/heroes/hero_jakiro/jakiro_ice_path_fleks.vpcf",
+    "particles/units/heroes/hero_jakiro/jakiro_ice_path_ground.vpcf",
+    "particles/units/heroes/hero_jakiro/jakiro_ice_path_ground_debris.vpcf",
+    "particles/units/heroes/hero_jakiro/jakiro_ice_path_ground_debris_rocks.vpcf",
+    "particles/units/heroes/hero_jakiro/jakiro_ice_path_ground_debris_water.vpcf",
+    "particles/units/heroes/hero_jakiro/jakiro_ice_path_ground_ice.vpcf",
+    "particles/units/heroes/hero_jakiro/jakiro_ice_path_ground_snow.vpcf",
+    "particles/units/heroes/hero_jakiro/jakiro_ice_path_shards_endcap_glow.vpcf",
+    "particles/units/heroes/hero_jakiro/jakiro_ice_path_shards_ice_blocks.vpcf",
+    "particles/units/heroes/hero_jakiro/jakiro_ice_path_smoke.vpcf",
+    "particles/units/heroes/hero_jakiro/jakiro_ice_path_smoke_cast.vpcf",
+    "particles/units/heroes/hero_jakiro/jakiro_ice_path_smoke_continuous.vpcf",
+    "particles/units/heroes/hero_jakiro/jakiro_icepath_debuff.vpcf",
+    "particles/units/heroes/hero_jakiro/jakiro_icepath_debuff_b.vpcf",
+    "particles/units/heroes/hero_jakiro/jakiro_icepath_debuff_d.vpcf",
+    "particles/units/heroes/hero_jakiro/jakiro_icepath_debuff_e.vpcf"
+   ]
+  },
+  "both": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/generic_gameplay/generic_stunned.vpcf",
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/msg_fx/msg_spell.vpcf",
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path.vpcf",
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_blobs.vpcf",
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_energy.vpcf",
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_fleks.vpcf",
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_ground.vpcf",
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_ground_debris.vpcf",
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_ground_debris_rocks.vpcf",
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_ground_debris_water.vpcf",
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_ground_ice.vpcf",
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_ground_snow.vpcf",
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_shards_endcap_glow.vpcf",
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_shards_ice_blocks.vpcf",
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_smoke.vpcf",
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_smoke_cast.vpcf",
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_smoke_continuous.vpcf",
+      "particles/units/heroes/hero_jakiro/jakiro_icepath_debuff.vpcf",
+      "particles/units/heroes/hero_jakiro/jakiro_icepath_debuff_b.vpcf",
+      "particles/units/heroes/hero_jakiro/jakiro_icepath_debuff_d.vpcf",
+      "particles/units/heroes/hero_jakiro/jakiro_icepath_debuff_e.vpcf"
+     ],
+     "particle_count": 22,
+     "occurrences": {
+      "particles/msg_fx/msg_spell.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484F53D8000",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484F53DBC00",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000484F53D4400",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000484F4ABF400",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.53,
+        "ptr": "0x00000484F4ABD000",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.53,
+        "ptr": "0x00000484F4AB2800",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.73,
+        "ptr": "0x00000484F4AB5800",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.73,
+        "ptr": "0x00000484F53C6000",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484F53D8000",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484F53DBC00",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000484F53D4400",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000484F4ABF400",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.53,
+        "ptr": "0x00000484F4ABD000",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.53,
+        "ptr": "0x00000484F4AB2800",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.73,
+        "ptr": "0x00000484F4AB5800",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.73,
+        "ptr": "0x00000484F53C6000",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484F53D8000",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484F53DBC00",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000484F53D4400",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000484F4ABF400",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.53,
+        "ptr": "0x00000484F4ABD000",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.53,
+        "ptr": "0x00000484F4AB2800",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.73,
+        "ptr": "0x00000484F4AB5800",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.73,
+        "ptr": "0x00000484F53C6000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x00000484EB946C00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x00000484F5261C00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.24,
+        "ptr": "0x00000484F53D2000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.24,
+        "ptr": "0x00000484F53D9800",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484F53D8000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484F53DBC00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484F53D4400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484F4ABF400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 1.04,
+        "ptr": "0x00000484F4ABD000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 1.04,
+        "ptr": "0x00000484F4AB2800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 1.24,
+        "ptr": "0x00000484F4AB5800",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 1.24,
+        "ptr": "0x00000484F53C6000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x00000484EB946C00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x00000484F5261C00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.24,
+        "ptr": "0x00000484F53D2000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.24,
+        "ptr": "0x00000484F53D9800",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484F53D8000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484F53DBC00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484F53D4400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484F4ABF400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 1.04,
+        "ptr": "0x00000484F4ABD000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 1.04,
+        "ptr": "0x00000484F4AB2800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 1.24,
+        "ptr": "0x00000484F4AB5800",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 1.24,
+        "ptr": "0x00000484F53C6000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x00000484EB946C00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x00000484F5261C00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.24,
+        "ptr": "0x00000484F53D2000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.24,
+        "ptr": "0x00000484F53D9800",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484F53D8000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.54,
+        "ptr": "0x00000484F53DBC00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484F53D4400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.74,
+        "ptr": "0x00000484F4ABF400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 1.04,
+        "ptr": "0x00000484F4ABD000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 1.04,
+        "ptr": "0x00000484F4AB2800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 1.24,
+        "ptr": "0x00000484F4AB5800",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 1.24,
+        "ptr": "0x00000484F53C6000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x00000484F53DA400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x00000484F53DD400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.37,
+        "ptr": "0x00000484F53D1400",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.37,
+        "ptr": "0x00000484EBBC5000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x00000484EB946C00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x00000484F5261C00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000484F53D2000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000484F53D9800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484F53D8000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484F53DBC00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x00000484F53D4400",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x00000484F4ABF400",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x00000484F53DA400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x00000484F53DD400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.37,
+        "ptr": "0x00000484F53D1400",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.37,
+        "ptr": "0x00000484EBBC5000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x00000484EB946C00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x00000484F5261C00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000484F53D2000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000484F53D9800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484F53D8000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484F53DBC00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x00000484F53D4400",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x00000484F4ABF400",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x00000484F53DA400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x00000484F53DD400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.37,
+        "ptr": "0x00000484F53D1400",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.37,
+        "ptr": "0x00000484EBBC5000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x00000484EB946C00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.67,
+        "ptr": "0x00000484F5261C00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000484F53D2000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.87,
+        "ptr": "0x00000484F53D9800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484F53D8000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.17,
+        "ptr": "0x00000484F53DBC00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x00000484F53D4400",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x00000484F4ABF400",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.49,
+        "ptr": "0x00000484F4ABA000",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.49,
+        "ptr": "0x00000484F53C9C00",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.99,
+        "ptr": "0x00000484F53DA400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.99,
+        "ptr": "0x00000484F53DD400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 1.19,
+        "ptr": "0x00000484F53D1400",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 1.19,
+        "ptr": "0x00000484EBBC5000",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 1.5,
+        "ptr": "0x00000484EB946C00",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 1.5,
+        "ptr": "0x00000484F5261C00",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.49,
+        "ptr": "0x00000484F4ABA000",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.49,
+        "ptr": "0x00000484F53C9C00",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.99,
+        "ptr": "0x00000484F53DA400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.99,
+        "ptr": "0x00000484F53DD400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 1.19,
+        "ptr": "0x00000484F53D1400",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 1.19,
+        "ptr": "0x00000484EBBC5000",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 1.5,
+        "ptr": "0x00000484EB946C00",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 1.5,
+        "ptr": "0x00000484F5261C00",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.49,
+        "ptr": "0x00000484F4ABA000",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.49,
+        "ptr": "0x00000484F53C9C00",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.99,
+        "ptr": "0x00000484F53DA400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.99,
+        "ptr": "0x00000484F53DD400",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 1.19,
+        "ptr": "0x00000484F53D1400",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 1.19,
+        "ptr": "0x00000484EBBC5000",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 1.5,
+        "ptr": "0x00000484EB946C00",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 1.5,
+        "ptr": "0x00000484F5261C00",
+        "num_active": 3
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484F53D6800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484F53DEC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000484F4AB7000",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000484F4AB1000",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484F53D6800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484F53DEC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000484F4AB7000",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000484F4AB1000",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484F53D6800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484F53DEC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000484F4AB7000",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x00000484F4AB1000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x00000484F5264000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.24,
+        "ptr": "0x00000484F53DA400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.24,
+        "ptr": "0x00000484F53D1400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x00000484F5264000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.24,
+        "ptr": "0x00000484F53DA400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.24,
+        "ptr": "0x00000484F53D1400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.04,
+        "ptr": "0x00000484F5264000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.24,
+        "ptr": "0x00000484F53DA400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.24,
+        "ptr": "0x00000484F53D1400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x00000484F53DEC00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x00000484F53D6800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.37,
+        "ptr": "0x00000484F53DE000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.37,
+        "ptr": "0x00000484EBBC5C00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x00000484F53DEC00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.17,
+        "ptr": "0x00000484F53D6800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.37,
+        "ptr": "0x00000484F53DE000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.37,
+        "ptr": "0x00000484EBBC5C00",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.49,
+        "ptr": "0x00000484F53C6000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.49,
+        "ptr": "0x00000484F53C6C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.49,
+        "ptr": "0x00000484F53C6000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.49,
+        "ptr": "0x00000484F53C6C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.49,
+        "ptr": "0x00000484F53C6000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.49,
+        "ptr": "0x00000484F53C6C00",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_smoke_continuous.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.11,
+        "ptr": "0x00000484F56FF000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.11,
+        "ptr": "0x00000484F56FF000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.11,
+        "ptr": "0x00000484F56FF000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.74,
+        "ptr": "0x00000484F56FF000",
+        "num_active": 22
+       },
+       {
+        "at": "s2",
+        "age": 0.74,
+        "ptr": "0x00000484F56FF000",
+        "num_active": 22
+       },
+       {
+        "at": "s2",
+        "age": 0.74,
+        "ptr": "0x00000484F56FF000",
+        "num_active": 22
+       },
+       {
+        "at": "s3",
+        "age": 1.56,
+        "ptr": "0x00000484F56FF000",
+        "num_active": 46
+       },
+       {
+        "at": "s3",
+        "age": 1.56,
+        "ptr": "0x00000484F56FF000",
+        "num_active": 46
+       },
+       {
+        "at": "s3",
+        "age": 1.56,
+        "ptr": "0x00000484F56FF000",
+        "num_active": 46
+       }
+      ],
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.11,
+        "ptr": "0x00000484F56FCC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.11,
+        "ptr": "0x00000484F56FCC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.11,
+        "ptr": "0x00000484F56FCC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.74,
+        "ptr": "0x00000484F56FCC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.74,
+        "ptr": "0x00000484F56FCC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.74,
+        "ptr": "0x00000484F56FCC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.56,
+        "ptr": "0x00000484F56FCC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.56,
+        "ptr": "0x00000484F56FCC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.56,
+        "ptr": "0x00000484F56FCC00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_smoke.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.11,
+        "ptr": "0x00000484F56FE400",
+        "num_active": 26
+       },
+       {
+        "at": "s1",
+        "age": 0.11,
+        "ptr": "0x00000484F56FE400",
+        "num_active": 26
+       },
+       {
+        "at": "s1",
+        "age": 0.11,
+        "ptr": "0x00000484F56FE400",
+        "num_active": 26
+       },
+       {
+        "at": "s2",
+        "age": 0.74,
+        "ptr": "0x00000484F56FE400",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 0.74,
+        "ptr": "0x00000484F56FE400",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 0.74,
+        "ptr": "0x00000484F56FE400",
+        "num_active": 60
+       },
+       {
+        "at": "s3",
+        "age": 1.56,
+        "ptr": "0x00000484F56FE400",
+        "num_active": 57
+       },
+       {
+        "at": "s3",
+        "age": 1.56,
+        "ptr": "0x00000484F56FE400",
+        "num_active": 57
+       },
+       {
+        "at": "s3",
+        "age": 1.56,
+        "ptr": "0x00000484F56FE400",
+        "num_active": 57
+       }
+      ],
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_ground_ice.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.11,
+        "ptr": "0x00000484F56F1800",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.11,
+        "ptr": "0x00000484F56F1800",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.11,
+        "ptr": "0x00000484F56F1800",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.74,
+        "ptr": "0x00000484F56F1800",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 0.74,
+        "ptr": "0x00000484F56F1800",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 0.74,
+        "ptr": "0x00000484F56F1800",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 1.56,
+        "ptr": "0x00000484F56F1800",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 1.56,
+        "ptr": "0x00000484F56F1800",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 1.56,
+        "ptr": "0x00000484F56F1800",
+        "num_active": 30
+       }
+      ],
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_shards_ice_blocks.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.11,
+        "ptr": "0x00000484F56F0000",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.11,
+        "ptr": "0x00000484F56F0000",
+        "num_active": 32
+       },
+       {
+        "at": "s1",
+        "age": 0.11,
+        "ptr": "0x00000484F56F0000",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 0.74,
+        "ptr": "0x00000484F56F0000",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 0.74,
+        "ptr": "0x00000484F56F0000",
+        "num_active": 32
+       },
+       {
+        "at": "s2",
+        "age": 0.74,
+        "ptr": "0x00000484F56F0000",
+        "num_active": 32
+       },
+       {
+        "at": "s3",
+        "age": 1.56,
+        "ptr": "0x00000484F56F0000",
+        "num_active": 32
+       },
+       {
+        "at": "s3",
+        "age": 1.56,
+        "ptr": "0x00000484F56F0000",
+        "num_active": 32
+       },
+       {
+        "at": "s3",
+        "age": 1.56,
+        "ptr": "0x00000484F56F0000",
+        "num_active": 32
+       }
+      ],
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_ground_debris.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.11,
+        "ptr": "0x00000484F56F0C00",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.11,
+        "ptr": "0x00000484F56F0C00",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.11,
+        "ptr": "0x00000484F56F0C00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.74,
+        "ptr": "0x00000484F56F0C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.74,
+        "ptr": "0x00000484F56F0C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.74,
+        "ptr": "0x00000484F56F0C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.56,
+        "ptr": "0x00000484F56F0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.56,
+        "ptr": "0x00000484F56F0C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.56,
+        "ptr": "0x00000484F56F0C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_ground.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.11,
+        "ptr": "0x00000484F56F9000",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.11,
+        "ptr": "0x00000484F56F9000",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.11,
+        "ptr": "0x00000484F56F9000",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.74,
+        "ptr": "0x00000484F56F9000",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 0.74,
+        "ptr": "0x00000484F56F9000",
+        "num_active": 30
+       },
+       {
+        "at": "s2",
+        "age": 0.74,
+        "ptr": "0x00000484F56F9000",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 1.56,
+        "ptr": "0x00000484F56F9000",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 1.56,
+        "ptr": "0x00000484F56F9000",
+        "num_active": 30
+       },
+       {
+        "at": "s3",
+        "age": 1.56,
+        "ptr": "0x00000484F56F9000",
+        "num_active": 30
+       }
+      ],
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_fleks.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.11,
+        "ptr": "0x00000484F56FA800",
+        "num_active": 43
+       },
+       {
+        "at": "s1",
+        "age": 0.11,
+        "ptr": "0x00000484F56FA800",
+        "num_active": 43
+       },
+       {
+        "at": "s1",
+        "age": 0.11,
+        "ptr": "0x00000484F56FA800",
+        "num_active": 43
+       },
+       {
+        "at": "s2",
+        "age": 0.74,
+        "ptr": "0x00000484F56FA800",
+        "num_active": 96
+       },
+       {
+        "at": "s2",
+        "age": 0.74,
+        "ptr": "0x00000484F56FA800",
+        "num_active": 96
+       },
+       {
+        "at": "s2",
+        "age": 0.74,
+        "ptr": "0x00000484F56FA800",
+        "num_active": 96
+       },
+       {
+        "at": "s3",
+        "age": 1.56,
+        "ptr": "0x00000484F56FA800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.56,
+        "ptr": "0x00000484F56FA800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.56,
+        "ptr": "0x00000484F56FA800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_ground_snow.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.11,
+        "ptr": "0x00000484F56F7800",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.11,
+        "ptr": "0x00000484F56F7800",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.11,
+        "ptr": "0x00000484F56F7800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.74,
+        "ptr": "0x00000484F56F7800",
+        "num_active": 31
+       },
+       {
+        "at": "s2",
+        "age": 0.74,
+        "ptr": "0x00000484F56F7800",
+        "num_active": 31
+       },
+       {
+        "at": "s2",
+        "age": 0.74,
+        "ptr": "0x00000484F56F7800",
+        "num_active": 31
+       },
+       {
+        "at": "s3",
+        "age": 1.56,
+        "ptr": "0x00000484F56F7800",
+        "num_active": 65
+       },
+       {
+        "at": "s3",
+        "age": 1.56,
+        "ptr": "0x00000484F56F7800",
+        "num_active": 65
+       },
+       {
+        "at": "s3",
+        "age": 1.56,
+        "ptr": "0x00000484F56F7800",
+        "num_active": 65
+       }
+      ],
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_energy.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.11,
+        "ptr": "0x00000484F56FC000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.11,
+        "ptr": "0x00000484F56FC000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.11,
+        "ptr": "0x00000484F56FC000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.74,
+        "ptr": "0x00000484F56FC000",
+        "num_active": 15
+       },
+       {
+        "at": "s2",
+        "age": 0.74,
+        "ptr": "0x00000484F56FC000",
+        "num_active": 15
+       },
+       {
+        "at": "s2",
+        "age": 0.74,
+        "ptr": "0x00000484F56FC000",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 1.56,
+        "ptr": "0x00000484F56FC000",
+        "num_active": 35
+       },
+       {
+        "at": "s3",
+        "age": 1.56,
+        "ptr": "0x00000484F56FC000",
+        "num_active": 35
+       },
+       {
+        "at": "s3",
+        "age": 1.56,
+        "ptr": "0x00000484F56FC000",
+        "num_active": 35
+       }
+      ],
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_ground_debris_rocks.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.11,
+        "ptr": "0x00000484F56F5400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.11,
+        "ptr": "0x00000484F56F5400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.11,
+        "ptr": "0x00000484F56F5400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.74,
+        "ptr": "0x00000484F56F5400",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 0.74,
+        "ptr": "0x00000484F56F5400",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 0.74,
+        "ptr": "0x00000484F56F5400",
+        "num_active": 18
+       },
+       {
+        "at": "s3",
+        "age": 1.56,
+        "ptr": "0x00000484F56F5400",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 1.56,
+        "ptr": "0x00000484F56F5400",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 1.56,
+        "ptr": "0x00000484F56F5400",
+        "num_active": 20
+       }
+      ],
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_ground_debris_water.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.11,
+        "ptr": "0x00000484F56F9C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.11,
+        "ptr": "0x00000484F56F9C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.11,
+        "ptr": "0x00000484F56F9C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.74,
+        "ptr": "0x00000484F56F9C00",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 0.74,
+        "ptr": "0x00000484F56F9C00",
+        "num_active": 18
+       },
+       {
+        "at": "s2",
+        "age": 0.74,
+        "ptr": "0x00000484F56F9C00",
+        "num_active": 18
+       },
+       {
+        "at": "s3",
+        "age": 1.56,
+        "ptr": "0x00000484F56F9C00",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 1.56,
+        "ptr": "0x00000484F56F9C00",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 1.56,
+        "ptr": "0x00000484F56F9C00",
+        "num_active": 20
+       }
+      ],
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_blobs.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.11,
+        "ptr": "0x00000484F56F6C00",
+        "num_active": 14
+       },
+       {
+        "at": "s1",
+        "age": 0.11,
+        "ptr": "0x00000484F56F6C00",
+        "num_active": 14
+       },
+       {
+        "at": "s1",
+        "age": 0.11,
+        "ptr": "0x00000484F56F6C00",
+        "num_active": 14
+       },
+       {
+        "at": "s2",
+        "age": 0.74,
+        "ptr": "0x00000484F56F6C00",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 0.74,
+        "ptr": "0x00000484F56F6C00",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 0.74,
+        "ptr": "0x00000484F56F6C00",
+        "num_active": 60
+       },
+       {
+        "at": "s3",
+        "age": 1.56,
+        "ptr": "0x00000484F56F6C00",
+        "num_active": 60
+       },
+       {
+        "at": "s3",
+        "age": 1.56,
+        "ptr": "0x00000484F56F6C00",
+        "num_active": 60
+       },
+       {
+        "at": "s3",
+        "age": 1.56,
+        "ptr": "0x00000484F56F6C00",
+        "num_active": 60
+       }
+      ],
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_shards_endcap_glow.vpcf": [
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x00000484F56F3000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x00000484F56F3000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": -0.0,
+        "ptr": "0x00000484F56F3000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000484F56F3000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": -0.0,
+        "ptr": "0x00000484F56F3000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x00000484F56F3000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x00000484F56F3000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": -0.0,
+        "ptr": "0x00000484F56F3000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_jakiro/jakiro_ice_path_smoke_cast.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.11,
+        "ptr": "0x00000484F56F2400",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.11,
+        "ptr": "0x00000484F56F2400",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.11,
+        "ptr": "0x00000484F56F2400",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.74,
+        "ptr": "0x00000484F56F2400",
+        "num_active": 20
+       },
+       {
+        "at": "s2",
+        "age": 0.74,
+        "ptr": "0x00000484F56F2400",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 1.56,
+        "ptr": "0x00000484F56F2400",
+        "num_active": 19
+       },
+       {
+        "at": "s3",
+        "age": 1.56,
+        "ptr": "0x00000484F56F2400",
+        "num_active": 19
+       }
+      ],
+      "particles/generic_gameplay/generic_stunned.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000484F5684000",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000484F568DC00",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000484F5684000",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000484F568DC00",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000484F5684000",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000484F568DC00",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F5684000",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F568DC00",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F5684000",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F568DC00",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F5684000",
+        "num_active": 24
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F568DC00",
+        "num_active": 24
+       }
+      ],
+      "particles/units/heroes/hero_jakiro/jakiro_icepath_debuff_b.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000484F4AB7C00",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000484F4AB7000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000484F568C400",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000484F5687C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000484F4AB7C00",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000484F4AB7000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000484F568C400",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000484F5687C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000484F4AB7C00",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000484F4AB7000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000484F568C400",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000484F5687C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F4AB7C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F4AB7000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F568C400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F5687C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F4AB7C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F4AB7000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F568C400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F5687C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F4AB7C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F4AB7000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F568C400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F5687C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_jakiro/jakiro_icepath_debuff_d.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000484F4AB4000",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000484F4AB0400",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000484F5684C00",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000484F568E800",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000484F4AB4000",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000484F4AB0400",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000484F5684C00",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000484F568E800",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000484F4AB4000",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000484F4AB0400",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000484F5684C00",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000484F568E800",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F4AB4000",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F4AB0400",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F5684C00",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F568E800",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F4AB4000",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F4AB0400",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F5684C00",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F568E800",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F4AB4000",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F4AB0400",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F5684C00",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F568E800",
+        "num_active": 64
+       }
+      ],
+      "particles/units/heroes/hero_jakiro/jakiro_icepath_debuff_e.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000484F4AB8800",
+        "num_active": 50
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000484F4AB3400",
+        "num_active": 50
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000484F5682800",
+        "num_active": 50
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000484F568F400",
+        "num_active": 50
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000484F4AB8800",
+        "num_active": 50
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000484F4AB3400",
+        "num_active": 50
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000484F5682800",
+        "num_active": 50
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000484F568F400",
+        "num_active": 50
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F4AB8800",
+        "num_active": 126
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F4AB3400",
+        "num_active": 128
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F5682800",
+        "num_active": 127
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F568F400",
+        "num_active": 128
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F4AB8800",
+        "num_active": 126
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F4AB3400",
+        "num_active": 128
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F5682800",
+        "num_active": 127
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F568F400",
+        "num_active": 128
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F4AB8800",
+        "num_active": 126
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F4AB3400",
+        "num_active": 128
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F5682800",
+        "num_active": 127
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F568F400",
+        "num_active": 128
+       }
+      ],
+      "particles/units/heroes/hero_jakiro/jakiro_icepath_debuff.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000484F4ABAC00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000484F4AB1000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000484F568D000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000484F5689400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000484F4ABAC00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000484F4AB1000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000484F568D000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.5,
+        "ptr": "0x00000484F5689400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F4ABAC00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F4AB1000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F568D000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F5689400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F4ABAC00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F4AB1000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F568D000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.32,
+        "ptr": "0x00000484F5689400",
+        "num_active": 1
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_174625.json"
+    }
+   },
+   "particles": [
+    "particles/generic_gameplay/generic_stunned.vpcf",
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/msg_fx/msg_spell.vpcf",
+    "particles/units/heroes/hero_jakiro/jakiro_ice_path.vpcf",
+    "particles/units/heroes/hero_jakiro/jakiro_ice_path_blobs.vpcf",
+    "particles/units/heroes/hero_jakiro/jakiro_ice_path_energy.vpcf",
+    "particles/units/heroes/hero_jakiro/jakiro_ice_path_fleks.vpcf",
+    "particles/units/heroes/hero_jakiro/jakiro_ice_path_ground.vpcf",
+    "particles/units/heroes/hero_jakiro/jakiro_ice_path_ground_debris.vpcf",
+    "particles/units/heroes/hero_jakiro/jakiro_ice_path_ground_debris_rocks.vpcf",
+    "particles/units/heroes/hero_jakiro/jakiro_ice_path_ground_debris_water.vpcf",
+    "particles/units/heroes/hero_jakiro/jakiro_ice_path_ground_ice.vpcf",
+    "particles/units/heroes/hero_jakiro/jakiro_ice_path_ground_snow.vpcf",
+    "particles/units/heroes/hero_jakiro/jakiro_ice_path_shards_endcap_glow.vpcf",
+    "particles/units/heroes/hero_jakiro/jakiro_ice_path_shards_ice_blocks.vpcf",
+    "particles/units/heroes/hero_jakiro/jakiro_ice_path_smoke.vpcf",
+    "particles/units/heroes/hero_jakiro/jakiro_ice_path_smoke_cast.vpcf",
+    "particles/units/heroes/hero_jakiro/jakiro_ice_path_smoke_continuous.vpcf",
+    "particles/units/heroes/hero_jakiro/jakiro_icepath_debuff.vpcf",
+    "particles/units/heroes/hero_jakiro/jakiro_icepath_debuff_b.vpcf",
+    "particles/units/heroes/hero_jakiro/jakiro_icepath_debuff_d.vpcf",
+    "particles/units/heroes/hero_jakiro/jakiro_icepath_debuff_e.vpcf"
+   ]
+  }
+ }
+}

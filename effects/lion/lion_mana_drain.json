@@ -1,0 +1,2793 @@
+{
+ "hero": "npc_dota_hero_lion",
+ "ability": "lion_mana_drain",
+ "generated_at": "2026-12-27T17:21:55",
+ "source_probes": [
+  "logs\\probe_20261227_172111.json"
+ ],
+ "particle_count": 14,
+ "particles": [
+  "particles/items_fx/black_king_bar_avatar.vpcf",
+  "particles/status_fx/status_effect_avatar.vpcf",
+  "particles/ui_mouseactions/hero_ring.vpcf",
+  "particles/ui_mouseactions/hero_ring_arrow.vpcf",
+  "particles/ui_mouseactions/hero_ring_arrowshadow.vpcf",
+  "particles/units/heroes/hero_lion/lion_spell_mana_drain.vpcf",
+  "particles/units/heroes/hero_lion/lion_spell_mana_drain_contact.vpcf",
+  "particles/units/heroes/hero_lion/lion_spell_mana_drain_core.vpcf",
+  "particles/units/heroes/hero_lion/lion_spell_mana_drain_hitbox.vpcf",
+  "particles/units/heroes/hero_lion/lion_spell_mana_drain_hitbox2.vpcf",
+  "particles/units/heroes/hero_lion/lion_spell_mana_drain_magic.vpcf",
+  "particles/units/heroes/hero_lion/lion_spell_mana_drain_rope.vpcf",
+  "particles/units/heroes/hero_lion/lion_spell_mana_drain_rope2.vpcf",
+  "particles/units/heroes/hero_lion/lion_spell_mana_drain_sparkle.vpcf"
+ ],
+ "modes": {
+  "base": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/units/heroes/hero_lion/lion_spell_mana_drain.vpcf",
+      "particles/units/heroes/hero_lion/lion_spell_mana_drain_contact.vpcf",
+      "particles/units/heroes/hero_lion/lion_spell_mana_drain_core.vpcf",
+      "particles/units/heroes/hero_lion/lion_spell_mana_drain_hitbox.vpcf",
+      "particles/units/heroes/hero_lion/lion_spell_mana_drain_hitbox2.vpcf",
+      "particles/units/heroes/hero_lion/lion_spell_mana_drain_magic.vpcf",
+      "particles/units/heroes/hero_lion/lion_spell_mana_drain_rope.vpcf",
+      "particles/units/heroes/hero_lion/lion_spell_mana_drain_rope2.vpcf",
+      "particles/units/heroes/hero_lion/lion_spell_mana_drain_sparkle.vpcf"
+     ],
+     "particle_count": 9,
+     "occurrences": {
+      "particles/units/heroes/hero_lion/lion_spell_mana_drain_core.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329A99C6000",
+        "num_active": 13
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329A99C6000",
+        "num_active": 13
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329A99C6000",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329A99C6000",
+        "num_active": 112
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329A99C6000",
+        "num_active": 112
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329A99C6000",
+        "num_active": 112
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329A99C6000",
+        "num_active": 112
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329A99C6000",
+        "num_active": 112
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329A99C6000",
+        "num_active": 112
+       },
+       {
+        "at": "s3",
+        "age": 2.02,
+        "ptr": "0x00000329A99C6000",
+        "num_active": 115
+       },
+       {
+        "at": "s3",
+        "age": 2.02,
+        "ptr": "0x00000329A99C6000",
+        "num_active": 115
+       },
+       {
+        "at": "s3",
+        "age": 2.02,
+        "ptr": "0x00000329A99C6000",
+        "num_active": 115
+       }
+      ],
+      "particles/units/heroes/hero_lion/lion_spell_mana_drain_rope.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329A99C3000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329A99C3000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329A99C3000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329A99C3000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329A99C3000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329A99C3000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329A99C3000",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329A99C3000",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329A99C3000",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 2.02,
+        "ptr": "0x00000329A99C3000",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 2.02,
+        "ptr": "0x00000329A99C3000",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 2.02,
+        "ptr": "0x00000329A99C3000",
+        "num_active": 6
+       }
+      ],
+      "particles/units/heroes/hero_lion/lion_spell_mana_drain_rope2.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329A99C5400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329A99C5400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329A99C5400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329A99C5400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329A99C5400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329A99C5400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329A99C5400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329A99C5400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329A99C5400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.02,
+        "ptr": "0x00000329A99C5400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.02,
+        "ptr": "0x00000329A99C5400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.02,
+        "ptr": "0x00000329A99C5400",
+        "num_active": 5
+       }
+      ],
+      "particles/units/heroes/hero_lion/lion_spell_mana_drain_magic.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329A99C6C00",
+        "num_active": 40
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329A99C6C00",
+        "num_active": 40
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329A99C6C00",
+        "num_active": 40
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329A99C6C00",
+        "num_active": 400
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329A99C6C00",
+        "num_active": 400
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329A99C6C00",
+        "num_active": 400
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329A99C6C00",
+        "num_active": 394
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329A99C6C00",
+        "num_active": 394
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329A99C6C00",
+        "num_active": 394
+       },
+       {
+        "at": "s3",
+        "age": 2.02,
+        "ptr": "0x00000329A99C6C00",
+        "num_active": 395
+       },
+       {
+        "at": "s3",
+        "age": 2.02,
+        "ptr": "0x00000329A99C6C00",
+        "num_active": 395
+       },
+       {
+        "at": "s3",
+        "age": 2.02,
+        "ptr": "0x00000329A99C6C00",
+        "num_active": 395
+       }
+      ],
+      "particles/units/heroes/hero_lion/lion_spell_mana_drain.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329A99C9C00",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329A99C9C00",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329A99C9C00",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329A99C9C00",
+        "num_active": 190
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329A99C9C00",
+        "num_active": 190
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329A99C9C00",
+        "num_active": 190
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329A99C9C00",
+        "num_active": 188
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329A99C9C00",
+        "num_active": 188
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329A99C9C00",
+        "num_active": 188
+       },
+       {
+        "at": "s3",
+        "age": 2.02,
+        "ptr": "0x00000329A99C9C00",
+        "num_active": 184
+       },
+       {
+        "at": "s3",
+        "age": 2.02,
+        "ptr": "0x00000329A99C9C00",
+        "num_active": 184
+       },
+       {
+        "at": "s3",
+        "age": 2.02,
+        "ptr": "0x00000329A99C9C00",
+        "num_active": 184
+       }
+      ],
+      "particles/units/heroes/hero_lion/lion_spell_mana_drain_hitbox2.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329A99C3C00",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329A99C3C00",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329A99C3C00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329A99C3C00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329A99C3C00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329A99C3C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329A99C3C00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329A99C3C00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329A99C3C00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 2.02,
+        "ptr": "0x00000329A99C3C00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.02,
+        "ptr": "0x00000329A99C3C00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.02,
+        "ptr": "0x00000329A99C3C00",
+        "num_active": 5
+       }
+      ],
+      "particles/units/heroes/hero_lion/lion_spell_mana_drain_sparkle.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329A99C4800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329A99C4800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329A99C4800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329A99C4800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329A99C4800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329A99C4800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329A99C4800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329A99C4800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329A99C4800",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.02,
+        "ptr": "0x00000329A99C4800",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 2.02,
+        "ptr": "0x00000329A99C4800",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 2.02,
+        "ptr": "0x00000329A99C4800",
+        "num_active": 15
+       }
+      ],
+      "particles/units/heroes/hero_lion/lion_spell_mana_drain_contact.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329A99CA800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329A99CA800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329A99CA800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329A99CA800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329A99CA800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329A99CA800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329A99CA800",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329A99CA800",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329A99CA800",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 2.02,
+        "ptr": "0x00000329A99CA800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.02,
+        "ptr": "0x00000329A99CA800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.02,
+        "ptr": "0x00000329A99CA800",
+        "num_active": 5
+       }
+      ],
+      "particles/units/heroes/hero_lion/lion_spell_mana_drain_hitbox.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329A99CB400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329A99CB400",
+        "num_active": 3
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329A99CB400",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329A99CB400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329A99CB400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.7,
+        "ptr": "0x00000329A99CB400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329A99CB400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329A99CB400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.34,
+        "ptr": "0x00000329A99CB400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.02,
+        "ptr": "0x00000329A99CB400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.02,
+        "ptr": "0x00000329A99CB400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 2.02,
+        "ptr": "0x00000329A99CB400",
+        "num_active": 5
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_172111.json"
+    }
+   },
+   "particles": [
+    "particles/units/heroes/hero_lion/lion_spell_mana_drain.vpcf",
+    "particles/units/heroes/hero_lion/lion_spell_mana_drain_contact.vpcf",
+    "particles/units/heroes/hero_lion/lion_spell_mana_drain_core.vpcf",
+    "particles/units/heroes/hero_lion/lion_spell_mana_drain_hitbox.vpcf",
+    "particles/units/heroes/hero_lion/lion_spell_mana_drain_hitbox2.vpcf",
+    "particles/units/heroes/hero_lion/lion_spell_mana_drain_magic.vpcf",
+    "particles/units/heroes/hero_lion/lion_spell_mana_drain_rope.vpcf",
+    "particles/units/heroes/hero_lion/lion_spell_mana_drain_rope2.vpcf",
+    "particles/units/heroes/hero_lion/lion_spell_mana_drain_sparkle.vpcf"
+   ]
+  },
+  "both": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/items_fx/black_king_bar_avatar.vpcf",
+      "particles/status_fx/status_effect_avatar.vpcf",
+      "particles/ui_mouseactions/hero_ring.vpcf",
+      "particles/ui_mouseactions/hero_ring_arrow.vpcf",
+      "particles/ui_mouseactions/hero_ring_arrowshadow.vpcf",
+      "particles/units/heroes/hero_lion/lion_spell_mana_drain.vpcf",
+      "particles/units/heroes/hero_lion/lion_spell_mana_drain_contact.vpcf",
+      "particles/units/heroes/hero_lion/lion_spell_mana_drain_core.vpcf",
+      "particles/units/heroes/hero_lion/lion_spell_mana_drain_hitbox.vpcf",
+      "particles/units/heroes/hero_lion/lion_spell_mana_drain_hitbox2.vpcf",
+      "particles/units/heroes/hero_lion/lion_spell_mana_drain_magic.vpcf",
+      "particles/units/heroes/hero_lion/lion_spell_mana_drain_rope.vpcf",
+      "particles/units/heroes/hero_lion/lion_spell_mana_drain_rope2.vpcf",
+      "particles/units/heroes/hero_lion/lion_spell_mana_drain_sparkle.vpcf"
+     ],
+     "particle_count": 14,
+     "occurrences": {
+      "particles/ui_mouseactions/hero_ring_arrow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.57,
+        "ptr": "0x00000329AB407800",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 0.57,
+        "ptr": "0x00000329892B6400",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 0.57,
+        "ptr": "0x00000329AB407800",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 0.57,
+        "ptr": "0x00000329892B6400",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 0.57,
+        "ptr": "0x00000329AB407800",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 0.57,
+        "ptr": "0x00000329892B6400",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.08,
+        "ptr": "0x00000329AB407800",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.08,
+        "ptr": "0x00000329892B6400",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.08,
+        "ptr": "0x00000329AB407800",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.08,
+        "ptr": "0x00000329892B6400",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.08,
+        "ptr": "0x00000329AB407800",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.08,
+        "ptr": "0x00000329892B6400",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 1.7,
+        "ptr": "0x00000329AB407800",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 1.7,
+        "ptr": "0x00000329892B6400",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 1.7,
+        "ptr": "0x00000329AB407800",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 1.7,
+        "ptr": "0x00000329892B6400",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 1.7,
+        "ptr": "0x00000329AB407800",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 1.7,
+        "ptr": "0x00000329892B6400",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 2.47,
+        "ptr": "0x00000329AB407800",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 2.47,
+        "ptr": "0x00000329892B6400",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 2.47,
+        "ptr": "0x00000329AB407800",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 2.47,
+        "ptr": "0x00000329892B6400",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 2.47,
+        "ptr": "0x00000329AB407800",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 2.47,
+        "ptr": "0x00000329892B6400",
+        "num_active": 72
+       }
+      ],
+      "particles/ui_mouseactions/hero_ring.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.57,
+        "ptr": "0x00000329AB404800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.57,
+        "ptr": "0x00000329892B0400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.57,
+        "ptr": "0x00000329AB404800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.57,
+        "ptr": "0x00000329892B0400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.57,
+        "ptr": "0x00000329AB404800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.57,
+        "ptr": "0x00000329892B0400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.08,
+        "ptr": "0x00000329AB404800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.08,
+        "ptr": "0x00000329892B0400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.08,
+        "ptr": "0x00000329AB404800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.08,
+        "ptr": "0x00000329892B0400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.08,
+        "ptr": "0x00000329AB404800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 1.08,
+        "ptr": "0x00000329892B0400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.7,
+        "ptr": "0x00000329AB404800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.7,
+        "ptr": "0x00000329892B0400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.7,
+        "ptr": "0x00000329AB404800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.7,
+        "ptr": "0x00000329892B0400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.7,
+        "ptr": "0x00000329AB404800",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.7,
+        "ptr": "0x00000329892B0400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.47,
+        "ptr": "0x00000329AB404800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.47,
+        "ptr": "0x00000329892B0400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.47,
+        "ptr": "0x00000329AB404800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.47,
+        "ptr": "0x00000329892B0400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.47,
+        "ptr": "0x00000329AB404800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.47,
+        "ptr": "0x00000329892B0400",
+        "num_active": 1
+       }
+      ],
+      "particles/ui_mouseactions/hero_ring_arrowshadow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.57,
+        "ptr": "0x00000329AB408400",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 0.57,
+        "ptr": "0x00000329892B3400",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 0.57,
+        "ptr": "0x00000329AB408400",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 0.57,
+        "ptr": "0x00000329892B3400",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 0.57,
+        "ptr": "0x00000329AB408400",
+        "num_active": 72
+       },
+       {
+        "at": "s0",
+        "age": 0.57,
+        "ptr": "0x00000329892B3400",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.08,
+        "ptr": "0x00000329AB408400",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.08,
+        "ptr": "0x00000329892B3400",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.08,
+        "ptr": "0x00000329AB408400",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.08,
+        "ptr": "0x00000329892B3400",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.08,
+        "ptr": "0x00000329AB408400",
+        "num_active": 72
+       },
+       {
+        "at": "s1",
+        "age": 1.08,
+        "ptr": "0x00000329892B3400",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 1.7,
+        "ptr": "0x00000329AB408400",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 1.7,
+        "ptr": "0x00000329892B3400",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 1.7,
+        "ptr": "0x00000329AB408400",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 1.7,
+        "ptr": "0x00000329892B3400",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 1.7,
+        "ptr": "0x00000329AB408400",
+        "num_active": 72
+       },
+       {
+        "at": "s2",
+        "age": 1.7,
+        "ptr": "0x00000329892B3400",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 2.47,
+        "ptr": "0x00000329AB408400",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 2.47,
+        "ptr": "0x00000329892B3400",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 2.47,
+        "ptr": "0x00000329AB408400",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 2.47,
+        "ptr": "0x00000329892B3400",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 2.47,
+        "ptr": "0x00000329AB408400",
+        "num_active": 72
+       },
+       {
+        "at": "s3",
+        "age": 2.47,
+        "ptr": "0x00000329892B3400",
+        "num_active": 72
+       }
+      ],
+      "particles/units/heroes/hero_lion/lion_spell_mana_drain_core.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329A9876C00",
+        "num_active": 95
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329AB2F8000",
+        "num_active": 93
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329A99C6000",
+        "num_active": 93
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329A9876C00",
+        "num_active": 95
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329AB2F8000",
+        "num_active": 93
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329A99C6000",
+        "num_active": 93
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329A9876C00",
+        "num_active": 95
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329AB2F8000",
+        "num_active": 93
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329A99C6000",
+        "num_active": 93
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329A9876C00",
+        "num_active": 110
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329AB2F8000",
+        "num_active": 106
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329A99C6000",
+        "num_active": 106
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329A9876C00",
+        "num_active": 110
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329AB2F8000",
+        "num_active": 106
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329A99C6000",
+        "num_active": 106
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329A9876C00",
+        "num_active": 110
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329AB2F8000",
+        "num_active": 106
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329A99C6000",
+        "num_active": 106
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329A9876C00",
+        "num_active": 111
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329AB2F8000",
+        "num_active": 109
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329A99C6000",
+        "num_active": 108
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329A9876C00",
+        "num_active": 111
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329AB2F8000",
+        "num_active": 109
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329A99C6000",
+        "num_active": 108
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329A9876C00",
+        "num_active": 111
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329AB2F8000",
+        "num_active": 109
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329A99C6000",
+        "num_active": 108
+       }
+      ],
+      "particles/units/heroes/hero_lion/lion_spell_mana_drain_rope.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329AB2F9800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329A99CB400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329AB40A800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329AB2F9800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329A99CB400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329AB40A800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329AB2F9800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329A99CB400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329AB40A800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329AB2F9800",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329A99CB400",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329AB40A800",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329AB2F9800",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329A99CB400",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329AB40A800",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329AB2F9800",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329A99CB400",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329AB40A800",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329AB2F9800",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329A99CB400",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329AB40A800",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329AB2F9800",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329A99CB400",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329AB40A800",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329AB2F9800",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329A99CB400",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329AB40A800",
+        "num_active": 6
+       }
+      ],
+      "particles/items_fx/black_king_bar_avatar.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329AB405400",
+        "num_active": 57
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329AB405400",
+        "num_active": 57
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329AB405400",
+        "num_active": 57
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329AB405400",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329AB405400",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329AB405400",
+        "num_active": 60
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329AB405400",
+        "num_active": 60
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329AB405400",
+        "num_active": 60
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329AB405400",
+        "num_active": 60
+       }
+      ],
+      "particles/units/heroes/hero_lion/lion_spell_mana_drain_rope2.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329A9878400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329E809C000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329AB40F000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329A9878400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329E809C000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329AB40F000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329A9878400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329E809C000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329AB40F000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329A9878400",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329E809C000",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329AB40F000",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329A9878400",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329E809C000",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329AB40F000",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329A9878400",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329E809C000",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329AB40F000",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329A9878400",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329E809C000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329AB40F000",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329A9878400",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329E809C000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329AB40F000",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329A9878400",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329E809C000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329AB40F000",
+        "num_active": 6
+       }
+      ],
+      "particles/units/heroes/hero_lion/lion_spell_mana_drain_magic.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329A9877800",
+        "num_active": 286
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329AB2F6800",
+        "num_active": 286
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329AB403C00",
+        "num_active": 286
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329A9877800",
+        "num_active": 286
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329AB2F6800",
+        "num_active": 286
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329AB403C00",
+        "num_active": 286
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329A9877800",
+        "num_active": 286
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329AB2F6800",
+        "num_active": 286
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329AB403C00",
+        "num_active": 286
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329A9877800",
+        "num_active": 394
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329AB2F6800",
+        "num_active": 394
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329AB403C00",
+        "num_active": 394
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329A9877800",
+        "num_active": 394
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329AB2F6800",
+        "num_active": 394
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329AB403C00",
+        "num_active": 394
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329A9877800",
+        "num_active": 394
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329AB2F6800",
+        "num_active": 394
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329AB403C00",
+        "num_active": 394
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329A9877800",
+        "num_active": 396
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329AB2F6800",
+        "num_active": 396
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329AB403C00",
+        "num_active": 396
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329A9877800",
+        "num_active": 396
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329AB2F6800",
+        "num_active": 396
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329AB403C00",
+        "num_active": 396
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329A9877800",
+        "num_active": 396
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329AB2F6800",
+        "num_active": 396
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329AB403C00",
+        "num_active": 396
+       }
+      ],
+      "particles/units/heroes/hero_lion/lion_spell_mana_drain.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329AB2F7400",
+        "num_active": 143
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329A99C6C00",
+        "num_active": 143
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329AB40CC00",
+        "num_active": 143
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329AB2F7400",
+        "num_active": 143
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329A99C6C00",
+        "num_active": 143
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329AB40CC00",
+        "num_active": 143
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329AB2F7400",
+        "num_active": 143
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329A99C6C00",
+        "num_active": 143
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329AB40CC00",
+        "num_active": 143
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329AB2F7400",
+        "num_active": 182
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329A99C6C00",
+        "num_active": 189
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329AB40CC00",
+        "num_active": 191
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329AB2F7400",
+        "num_active": 182
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329A99C6C00",
+        "num_active": 189
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329AB40CC00",
+        "num_active": 191
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329AB2F7400",
+        "num_active": 182
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329A99C6C00",
+        "num_active": 189
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329AB40CC00",
+        "num_active": 191
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329AB2F7400",
+        "num_active": 185
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329A99C6C00",
+        "num_active": 188
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329AB40CC00",
+        "num_active": 189
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329AB2F7400",
+        "num_active": 185
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329A99C6C00",
+        "num_active": 188
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329AB40CC00",
+        "num_active": 189
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329AB2F7400",
+        "num_active": 185
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329A99C6C00",
+        "num_active": 188
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329AB40CC00",
+        "num_active": 189
+       }
+      ],
+      "particles/units/heroes/hero_lion/lion_spell_mana_drain_hitbox2.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329A9875400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329E8096000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329AB401800",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329A9875400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329E8096000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329AB401800",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329A9875400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329E8096000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329AB401800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329A9875400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329E8096000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329AB401800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329A9875400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329E8096000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329AB401800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329A9875400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329E8096000",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329AB401800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329A9875400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329E8096000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329AB401800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329A9875400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329E8096000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329AB401800",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329A9875400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329E8096000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329AB401800",
+        "num_active": 5
+       }
+      ],
+      "particles/units/heroes/hero_lion/lion_spell_mana_drain_sparkle.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329A9874800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329A99C3C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329AB409C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329A9874800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329A99C3C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329AB409C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329A9874800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329A99C3C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329AB409C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329A9874800",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329A99C3C00",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329AB409C00",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329A9874800",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329A99C3C00",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329AB409C00",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329A9874800",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329A99C3C00",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329AB409C00",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329A9874800",
+        "num_active": 13
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329A99C3C00",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329AB409C00",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329A9874800",
+        "num_active": 13
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329A99C3C00",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329AB409C00",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329A9874800",
+        "num_active": 13
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329A99C3C00",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329AB409C00",
+        "num_active": 12
+       }
+      ],
+      "particles/status_fx/status_effect_avatar.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329AB409000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329AB409000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329AB409000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329AB409000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329AB409000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329AB409000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329AB409000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329AB409000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329AB409000",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_lion/lion_spell_mana_drain_contact.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329AB2F8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329A99C4800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329AB40C000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329AB2F8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329A99C4800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329AB40C000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329AB2F8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329A99C4800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329AB40C000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329AB2F8C00",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329A99C4800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329AB40C000",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329AB2F8C00",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329A99C4800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329AB40C000",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329AB2F8C00",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329A99C4800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329AB40C000",
+        "num_active": 6
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329AB2F8C00",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329A99C4800",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329AB40C000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329AB2F8C00",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329A99C4800",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329AB40C000",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329AB2F8C00",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329A99C4800",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329AB40C000",
+        "num_active": 5
+       }
+      ],
+      "particles/units/heroes/hero_lion/lion_spell_mana_drain_hitbox.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329AB2FA400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329A99C5400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329AB40B400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329AB2FA400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329A99C5400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329AB40B400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329AB2FA400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329A99C5400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.48,
+        "ptr": "0x00000329AB40B400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329AB2FA400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329A99C5400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329AB40B400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329AB2FA400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329A99C5400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329AB40B400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329AB2FA400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329A99C5400",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.1,
+        "ptr": "0x00000329AB40B400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329AB2FA400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329A99C5400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329AB40B400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329AB2FA400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329A99C5400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329AB40B400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329AB2FA400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329A99C5400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 1.87,
+        "ptr": "0x00000329AB40B400",
+        "num_active": 5
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_172111.json"
+    }
+   },
+   "particles": [
+    "particles/items_fx/black_king_bar_avatar.vpcf",
+    "particles/status_fx/status_effect_avatar.vpcf",
+    "particles/ui_mouseactions/hero_ring.vpcf",
+    "particles/ui_mouseactions/hero_ring_arrow.vpcf",
+    "particles/ui_mouseactions/hero_ring_arrowshadow.vpcf",
+    "particles/units/heroes/hero_lion/lion_spell_mana_drain.vpcf",
+    "particles/units/heroes/hero_lion/lion_spell_mana_drain_contact.vpcf",
+    "particles/units/heroes/hero_lion/lion_spell_mana_drain_core.vpcf",
+    "particles/units/heroes/hero_lion/lion_spell_mana_drain_hitbox.vpcf",
+    "particles/units/heroes/hero_lion/lion_spell_mana_drain_hitbox2.vpcf",
+    "particles/units/heroes/hero_lion/lion_spell_mana_drain_magic.vpcf",
+    "particles/units/heroes/hero_lion/lion_spell_mana_drain_rope.vpcf",
+    "particles/units/heroes/hero_lion/lion_spell_mana_drain_rope2.vpcf",
+    "particles/units/heroes/hero_lion/lion_spell_mana_drain_sparkle.vpcf"
+   ]
+  }
+ }
+}

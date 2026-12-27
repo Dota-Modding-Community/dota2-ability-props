@@ -1,0 +1,2327 @@
+{
+ "hero": "npc_dota_hero_silencer",
+ "ability": "silencer_curse_of_the_silent",
+ "generated_at": "2026-12-27T17:52:39",
+ "source_probes": [
+  "logs\\probe_20261227_175155.json"
+ ],
+ "particle_count": 14,
+ "particles": [
+  "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+  "particles/units/heroes/hero_silencer/silencer_curse.vpcf",
+  "particles/units/heroes/hero_silencer/silencer_curse_aoe.vpcf",
+  "particles/units/heroes/hero_silencer/silencer_curse_arcs.vpcf",
+  "particles/units/heroes/hero_silencer/silencer_curse_body_glow.vpcf",
+  "particles/units/heroes/hero_silencer/silencer_curse_cast.vpcf",
+  "particles/units/heroes/hero_silencer/silencer_curse_cast_energy.vpcf",
+  "particles/units/heroes/hero_silencer/silencer_curse_cast_flares.vpcf",
+  "particles/units/heroes/hero_silencer/silencer_curse_cast_flash.vpcf",
+  "particles/units/heroes/hero_silencer/silencer_curse_cast_ring_glow.vpcf",
+  "particles/units/heroes/hero_silencer/silencer_curse_cast_ring_glow_b.vpcf",
+  "particles/units/heroes/hero_silencer/silencer_curse_cast_ring_rope.vpcf",
+  "particles/units/heroes/hero_silencer/silencer_curse_flash.vpcf",
+  "particles/units/heroes/hero_silencer/silencer_curse_skull.vpcf"
+ ],
+ "modes": {
+  "base": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/units/heroes/hero_silencer/silencer_curse.vpcf",
+      "particles/units/heroes/hero_silencer/silencer_curse_aoe.vpcf",
+      "particles/units/heroes/hero_silencer/silencer_curse_arcs.vpcf",
+      "particles/units/heroes/hero_silencer/silencer_curse_body_glow.vpcf",
+      "particles/units/heroes/hero_silencer/silencer_curse_cast.vpcf",
+      "particles/units/heroes/hero_silencer/silencer_curse_cast_energy.vpcf",
+      "particles/units/heroes/hero_silencer/silencer_curse_cast_flares.vpcf",
+      "particles/units/heroes/hero_silencer/silencer_curse_cast_flash.vpcf",
+      "particles/units/heroes/hero_silencer/silencer_curse_cast_ring_glow.vpcf",
+      "particles/units/heroes/hero_silencer/silencer_curse_cast_ring_glow_b.vpcf",
+      "particles/units/heroes/hero_silencer/silencer_curse_cast_ring_rope.vpcf",
+      "particles/units/heroes/hero_silencer/silencer_curse_flash.vpcf",
+      "particles/units/heroes/hero_silencer/silencer_curse_skull.vpcf"
+     ],
+     "particle_count": 14,
+     "occurrences": {
+      "particles/units/heroes/hero_silencer/silencer_curse_cast_energy.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAEB400",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAEB400",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAEB400",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAEB400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAEB400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAEB400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_silencer/silencer_curse.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAE6C00",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAE3000",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAE6C00",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAE3000",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAE6C00",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAE3000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAE6C00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAE3000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAE6C00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAE3000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAE6C00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAE3000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x000004849BAE6C00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x000004849BAE3000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x000004849BAE6C00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x000004849BAE3000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x000004849BAE6C00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x000004849BAE3000",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.56,
+        "ptr": "0x000004849BAE6C00",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.56,
+        "ptr": "0x000004849BAE3000",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.56,
+        "ptr": "0x000004849BAE6C00",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.56,
+        "ptr": "0x000004849BAE3000",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.56,
+        "ptr": "0x000004849BAE6C00",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.56,
+        "ptr": "0x000004849BAE3000",
+        "num_active": 8
+       }
+      ],
+      "particles/units/heroes/hero_silencer/silencer_curse_cast_ring_rope.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAEE400",
+        "num_active": 25
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAEE400",
+        "num_active": 25
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAEE400",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAEE400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAEE400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAEE400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_silencer/silencer_curse_cast_ring_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAEF000",
+        "num_active": 36
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAEF000",
+        "num_active": 36
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAEF000",
+        "num_active": 36
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAEF000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAEF000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAEF000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_silencer/silencer_curse_cast_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAEC000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAEC000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAEC000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAEC000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAEC000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAEC000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_silencer/silencer_curse_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAE8400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAE4800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAE8400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAE4800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAE8400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAE4800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAE8400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAE4800",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAE8400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAE4800",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAE8400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAE4800",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x000004849BAE8400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x000004849BAE4800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x000004849BAE8400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x000004849BAE4800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x000004849BAE8400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x000004849BAE4800",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.56,
+        "ptr": "0x000004849BAE8400",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.56,
+        "ptr": "0x000004849BAE4800",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.56,
+        "ptr": "0x000004849BAE8400",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.56,
+        "ptr": "0x000004849BAE4800",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.56,
+        "ptr": "0x000004849BAE8400",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.56,
+        "ptr": "0x000004849BAE4800",
+        "num_active": 8
+       }
+      ],
+      "particles/units/heroes/hero_silencer/silencer_curse_skull.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAE9C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAE6000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAE9C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAE6000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAE9C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAE6000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAE9C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAE6000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAE9C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAE6000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAE9C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAE6000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x000004849BAE9C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x000004849BAE6000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x000004849BAE9C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x000004849BAE6000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x000004849BAE9C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x000004849BAE6000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.56,
+        "ptr": "0x000004849BAE9C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.56,
+        "ptr": "0x000004849BAE6000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.56,
+        "ptr": "0x000004849BAE9C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.56,
+        "ptr": "0x000004849BAE6000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.56,
+        "ptr": "0x000004849BAE9C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.56,
+        "ptr": "0x000004849BAE6000",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_silencer/silencer_curse_cast.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAEA800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAEA800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAEA800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAEA800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAEA800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAEA800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_silencer/silencer_curse_body_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAE9000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAE5400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAE9000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAE5400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAE9000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAE5400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAE9000",
+        "num_active": 96
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAE5400",
+        "num_active": 93
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAE9000",
+        "num_active": 96
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAE5400",
+        "num_active": 93
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAE9000",
+        "num_active": 96
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAE5400",
+        "num_active": 93
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x000004849BAE9000",
+        "num_active": 95
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x000004849BAE5400",
+        "num_active": 94
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x000004849BAE9000",
+        "num_active": 95
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x000004849BAE5400",
+        "num_active": 94
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x000004849BAE9000",
+        "num_active": 95
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x000004849BAE5400",
+        "num_active": 94
+       },
+       {
+        "at": "s3",
+        "age": 2.56,
+        "ptr": "0x000004849BAE9000",
+        "num_active": 94
+       },
+       {
+        "at": "s3",
+        "age": 2.56,
+        "ptr": "0x000004849BAE5400",
+        "num_active": 93
+       },
+       {
+        "at": "s3",
+        "age": 2.56,
+        "ptr": "0x000004849BAE9000",
+        "num_active": 94
+       },
+       {
+        "at": "s3",
+        "age": 2.56,
+        "ptr": "0x000004849BAE5400",
+        "num_active": 93
+       },
+       {
+        "at": "s3",
+        "age": 2.56,
+        "ptr": "0x000004849BAE9000",
+        "num_active": 94
+       },
+       {
+        "at": "s3",
+        "age": 2.56,
+        "ptr": "0x000004849BAE5400",
+        "num_active": 93
+       }
+      ],
+      "particles/units/heroes/hero_silencer/silencer_curse_arcs.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAE7800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAE3C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAE7800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAE3C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAE7800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAE3C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAE7800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAE3C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAE7800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAE3C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAE7800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAE3C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x000004849BAE7800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x000004849BAE3C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x000004849BAE7800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x000004849BAE3C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x000004849BAE7800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.51,
+        "ptr": "0x000004849BAE3C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.56,
+        "ptr": "0x000004849BAE7800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.56,
+        "ptr": "0x000004849BAE3C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.56,
+        "ptr": "0x000004849BAE7800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.56,
+        "ptr": "0x000004849BAE3C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.56,
+        "ptr": "0x000004849BAE7800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.56,
+        "ptr": "0x000004849BAE3C00",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_silencer/silencer_curse_cast_flares.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAECC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAECC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAECC00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAECC00",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAECC00",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAECC00",
+        "num_active": 25
+       }
+      ],
+      "particles/units/heroes/hero_silencer/silencer_curse_aoe.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAED800",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAED800",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAED800",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAED800",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAED800",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x000004849BAED800",
+        "num_active": 20
+       }
+      ],
+      "particles/units/heroes/hero_silencer/silencer_curse_cast_ring_glow_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x0000048493689000",
+        "num_active": 36
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x0000048493689000",
+        "num_active": 36
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x0000048493689000",
+        "num_active": 36
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x0000048493689000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x0000048493689000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.71,
+        "ptr": "0x0000048493689000",
+        "num_active": 0
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAE2400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAE1800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAE2400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAE1800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAE2400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.01,
+        "ptr": "0x000004849BAE1800",
+        "num_active": 2
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_175155.json"
+    }
+   },
+   "particles": [
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/units/heroes/hero_silencer/silencer_curse.vpcf",
+    "particles/units/heroes/hero_silencer/silencer_curse_aoe.vpcf",
+    "particles/units/heroes/hero_silencer/silencer_curse_arcs.vpcf",
+    "particles/units/heroes/hero_silencer/silencer_curse_body_glow.vpcf",
+    "particles/units/heroes/hero_silencer/silencer_curse_cast.vpcf",
+    "particles/units/heroes/hero_silencer/silencer_curse_cast_energy.vpcf",
+    "particles/units/heroes/hero_silencer/silencer_curse_cast_flares.vpcf",
+    "particles/units/heroes/hero_silencer/silencer_curse_cast_flash.vpcf",
+    "particles/units/heroes/hero_silencer/silencer_curse_cast_ring_glow.vpcf",
+    "particles/units/heroes/hero_silencer/silencer_curse_cast_ring_glow_b.vpcf",
+    "particles/units/heroes/hero_silencer/silencer_curse_cast_ring_rope.vpcf",
+    "particles/units/heroes/hero_silencer/silencer_curse_flash.vpcf",
+    "particles/units/heroes/hero_silencer/silencer_curse_skull.vpcf"
+   ]
+  },
+  "both": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/units/heroes/hero_silencer/silencer_curse.vpcf",
+      "particles/units/heroes/hero_silencer/silencer_curse_aoe.vpcf",
+      "particles/units/heroes/hero_silencer/silencer_curse_arcs.vpcf",
+      "particles/units/heroes/hero_silencer/silencer_curse_body_glow.vpcf",
+      "particles/units/heroes/hero_silencer/silencer_curse_cast.vpcf",
+      "particles/units/heroes/hero_silencer/silencer_curse_cast_energy.vpcf",
+      "particles/units/heroes/hero_silencer/silencer_curse_cast_flares.vpcf",
+      "particles/units/heroes/hero_silencer/silencer_curse_cast_flash.vpcf",
+      "particles/units/heroes/hero_silencer/silencer_curse_cast_ring_glow.vpcf",
+      "particles/units/heroes/hero_silencer/silencer_curse_cast_ring_glow_b.vpcf",
+      "particles/units/heroes/hero_silencer/silencer_curse_cast_ring_rope.vpcf",
+      "particles/units/heroes/hero_silencer/silencer_curse_flash.vpcf",
+      "particles/units/heroes/hero_silencer/silencer_curse_skull.vpcf"
+     ],
+     "particle_count": 14,
+     "occurrences": {
+      "particles/units/heroes/hero_silencer/silencer_curse_cast_energy.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484B21EE800",
+        "num_active": 17
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484B21EE800",
+        "num_active": 17
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484B21EE800",
+        "num_active": 17
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484B21EE800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484B21EE800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484B21EE800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_silencer/silencer_curse.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484B21EA000",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484B21E6400",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484B21EA000",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484B21E6400",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484B21EA000",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484B21E6400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484B21EA000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484B21E6400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484B21EA000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484B21E6400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484B21EA000",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484B21E6400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484B21EA000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484B21E6400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484B21EA000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484B21E6400",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484B21EA000",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484B21E6400",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000484B21EA000",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000484B21E6400",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000484B21EA000",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000484B21E6400",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000484B21EA000",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000484B21E6400",
+        "num_active": 8
+       }
+      ],
+      "particles/units/heroes/hero_silencer/silencer_curse_cast_ring_rope.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000004849BAE7800",
+        "num_active": 25
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000004849BAE7800",
+        "num_active": 25
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000004849BAE7800",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x000004849BAE7800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x000004849BAE7800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x000004849BAE7800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_silencer/silencer_curse_cast_ring_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484955C4000",
+        "num_active": 36
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484955C4000",
+        "num_active": 36
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484955C4000",
+        "num_active": 36
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484955C4000",
+        "num_active": 36
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484955C4000",
+        "num_active": 36
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484955C4000",
+        "num_active": 36
+       }
+      ],
+      "particles/units/heroes/hero_silencer/silencer_curse_cast_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484B21EF400",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484B21EF400",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484B21EF400",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484B21EF400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484B21EF400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484B21EF400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_silencer/silencer_curse_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484B21EB800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484B21E7C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484B21EB800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484B21E7C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484B21EB800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484B21E7C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484B21EB800",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484B21E7C00",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484B21EB800",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484B21E7C00",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484B21EB800",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484B21E7C00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484B21EB800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484B21E7C00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484B21EB800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484B21E7C00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484B21EB800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484B21E7C00",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000484B21EB800",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000484B21E7C00",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000484B21EB800",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000484B21E7C00",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000484B21EB800",
+        "num_active": 8
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000484B21E7C00",
+        "num_active": 8
+       }
+      ],
+      "particles/units/heroes/hero_silencer/silencer_curse_skull.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484B21ED000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484B21E9400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484B21ED000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484B21E9400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484B21ED000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484B21E9400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484B21ED000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484B21E9400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484B21ED000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484B21E9400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484B21ED000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484B21E9400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484B21ED000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484B21E9400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484B21ED000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484B21E9400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484B21ED000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484B21E9400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000484B21ED000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000484B21E9400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000484B21ED000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000484B21E9400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000484B21ED000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000484B21E9400",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_silencer/silencer_curse_cast.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484B21EDC00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484B21EDC00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484B21EDC00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484B21EDC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484B21EDC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484B21EDC00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_silencer/silencer_curse_body_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484B21EC400",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484B21E8800",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484B21EC400",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484B21E8800",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484B21EC400",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484B21E8800",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484B21EC400",
+        "num_active": 82
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484B21E8800",
+        "num_active": 82
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484B21EC400",
+        "num_active": 82
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484B21E8800",
+        "num_active": 82
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484B21EC400",
+        "num_active": 82
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484B21E8800",
+        "num_active": 82
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484B21EC400",
+        "num_active": 92
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484B21E8800",
+        "num_active": 95
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484B21EC400",
+        "num_active": 92
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484B21E8800",
+        "num_active": 95
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484B21EC400",
+        "num_active": 92
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484B21E8800",
+        "num_active": 95
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000484B21EC400",
+        "num_active": 98
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000484B21E8800",
+        "num_active": 92
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000484B21EC400",
+        "num_active": 98
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000484B21E8800",
+        "num_active": 92
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000484B21EC400",
+        "num_active": 98
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000484B21E8800",
+        "num_active": 92
+       }
+      ],
+      "particles/units/heroes/hero_silencer/silencer_curse_arcs.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484B21EAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484B21E7000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484B21EAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484B21E7000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484B21EAC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484B21E7000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484B21EAC00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484B21E7000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484B21EAC00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484B21E7000",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484B21EAC00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484B21E7000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484B21EAC00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484B21E7000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484B21EAC00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484B21E7000",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484B21EAC00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 1.21,
+        "ptr": "0x00000484B21E7000",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000484B21EAC00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000484B21E7000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000484B21EAC00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000484B21E7000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000484B21EAC00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.05,
+        "ptr": "0x00000484B21E7000",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_silencer/silencer_curse_cast_flares.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x0000048493686C00",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x0000048493686C00",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x0000048493686C00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x0000048493686C00",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x0000048493686C00",
+        "num_active": 25
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x0000048493686C00",
+        "num_active": 25
+       }
+      ],
+      "particles/units/heroes/hero_silencer/silencer_curse_aoe.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000004849BAE6C00",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000004849BAE6C00",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x000004849BAE6C00",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x000004849BAE6C00",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x000004849BAE6C00",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x000004849BAE6C00",
+        "num_active": 20
+       }
+      ],
+      "particles/units/heroes/hero_silencer/silencer_curse_cast_ring_glow_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484955C1C00",
+        "num_active": 36
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484955C1C00",
+        "num_active": 36
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484955C1C00",
+        "num_active": 36
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484955C1C00",
+        "num_active": 36
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484955C1C00",
+        "num_active": 36
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000484955C1C00",
+        "num_active": 36
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484B21E5800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484B21E4C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484B21E5800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484B21E4C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484B21E5800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000484B21E4C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.2,
+        "ptr": "0x000004849BBA8400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.2,
+        "ptr": "0x000004849366EC00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.2,
+        "ptr": "0x000004849BBA8400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.2,
+        "ptr": "0x000004849366EC00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.2,
+        "ptr": "0x000004849BBA8400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.2,
+        "ptr": "0x000004849366EC00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.04,
+        "ptr": "0x000004849BBA7800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.04,
+        "ptr": "0x000004849BBA9C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.04,
+        "ptr": "0x000004849BBA7800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.04,
+        "ptr": "0x000004849BBA9C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.04,
+        "ptr": "0x000004849BBA7800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.04,
+        "ptr": "0x000004849BBA9C00",
+        "num_active": 2
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_175155.json"
+    }
+   },
+   "particles": [
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/units/heroes/hero_silencer/silencer_curse.vpcf",
+    "particles/units/heroes/hero_silencer/silencer_curse_aoe.vpcf",
+    "particles/units/heroes/hero_silencer/silencer_curse_arcs.vpcf",
+    "particles/units/heroes/hero_silencer/silencer_curse_body_glow.vpcf",
+    "particles/units/heroes/hero_silencer/silencer_curse_cast.vpcf",
+    "particles/units/heroes/hero_silencer/silencer_curse_cast_energy.vpcf",
+    "particles/units/heroes/hero_silencer/silencer_curse_cast_flares.vpcf",
+    "particles/units/heroes/hero_silencer/silencer_curse_cast_flash.vpcf",
+    "particles/units/heroes/hero_silencer/silencer_curse_cast_ring_glow.vpcf",
+    "particles/units/heroes/hero_silencer/silencer_curse_cast_ring_glow_b.vpcf",
+    "particles/units/heroes/hero_silencer/silencer_curse_cast_ring_rope.vpcf",
+    "particles/units/heroes/hero_silencer/silencer_curse_flash.vpcf",
+    "particles/units/heroes/hero_silencer/silencer_curse_skull.vpcf"
+   ]
+  }
+ }
+}

@@ -1,0 +1,979 @@
+{
+ "hero": "npc_dota_hero_kunkka",
+ "ability": "kunkka_tidal_wave",
+ "generated_at": "2026-12-27T17:38:33",
+ "source_probes": [
+  "logs\\probe_20261227_173744.json"
+ ],
+ "particle_count": 14,
+ "particles": [
+  "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+  "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+  "particles/ui/hud/aghs_status_shard_start.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_shard_tidal_wave.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_shard_tidal_wave_aqua.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_shard_tidal_wave_d.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_shard_tidal_wave_e.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_shard_tidal_wave_puddle.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_shard_tidal_wave_rings.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_shard_tidal_wave_spray.vpcf",
+  "particles/units/heroes/hero_kunkka/kunkka_shard_tidal_wave_whitewater.vpcf"
+ ],
+ "modes": {
+  "both": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+      "particles/ui/hud/aghs_status_shard_start.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_shard_tidal_wave.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_shard_tidal_wave_aqua.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_shard_tidal_wave_d.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_shard_tidal_wave_e.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_shard_tidal_wave_puddle.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_shard_tidal_wave_rings.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_shard_tidal_wave_spray.vpcf",
+      "particles/units/heroes/hero_kunkka/kunkka_shard_tidal_wave_whitewater.vpcf"
+     ],
+     "particle_count": 14,
+     "occurrences": {
+      "particles/ui/hud/aghs_status_shard_start.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.08,
+        "ptr": "0x00000329D038A000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 1.08,
+        "ptr": "0x00000329D038A000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 1.08,
+        "ptr": "0x00000329D038A000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.63,
+        "ptr": "0x00000329D038A000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.63,
+        "ptr": "0x00000329D038A000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.63,
+        "ptr": "0x00000329D038A000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.34,
+        "ptr": "0x00000329D038A000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.34,
+        "ptr": "0x00000329D038A000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.34,
+        "ptr": "0x00000329D038A000",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.08,
+        "ptr": "0x00000329D0381000",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.08,
+        "ptr": "0x00000329D0381000",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.08,
+        "ptr": "0x00000329D0381000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.63,
+        "ptr": "0x00000329D0381000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.63,
+        "ptr": "0x00000329D0381000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.63,
+        "ptr": "0x00000329D0381000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.34,
+        "ptr": "0x00000329D0381000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.34,
+        "ptr": "0x00000329D0381000",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.34,
+        "ptr": "0x00000329D0381000",
+        "num_active": 16
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.08,
+        "ptr": "0x00000329D0382800",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.08,
+        "ptr": "0x00000329D0382800",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.08,
+        "ptr": "0x00000329D0382800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.63,
+        "ptr": "0x00000329D0382800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.63,
+        "ptr": "0x00000329D0382800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.63,
+        "ptr": "0x00000329D0382800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.34,
+        "ptr": "0x00000329D0382800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.34,
+        "ptr": "0x00000329D0382800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.34,
+        "ptr": "0x00000329D0382800",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_shard_tidal_wave_whitewater.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.12,
+        "ptr": "0x00000329D0384C00",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.12,
+        "ptr": "0x00000329D0384C00",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.12,
+        "ptr": "0x00000329D0384C00",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.66,
+        "ptr": "0x00000329D0384C00",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.66,
+        "ptr": "0x00000329D0384C00",
+        "num_active": 24
+       },
+       {
+        "at": "s1",
+        "age": 0.66,
+        "ptr": "0x00000329D0384C00",
+        "num_active": 24
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x00000329D0384C00",
+        "num_active": 27
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x00000329D0384C00",
+        "num_active": 27
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x00000329D0384C00",
+        "num_active": 27
+       },
+       {
+        "at": "s3",
+        "age": 2.4,
+        "ptr": "0x00000329D0384C00",
+        "num_active": 29
+       },
+       {
+        "at": "s3",
+        "age": 2.4,
+        "ptr": "0x00000329D0384C00",
+        "num_active": 29
+       },
+       {
+        "at": "s3",
+        "age": 2.4,
+        "ptr": "0x00000329D0384C00",
+        "num_active": 29
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_acquired.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.08,
+        "ptr": "0x00000329D0381C00",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 1.08,
+        "ptr": "0x00000329D0381C00",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 1.08,
+        "ptr": "0x00000329D0381C00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.63,
+        "ptr": "0x00000329D0381C00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.63,
+        "ptr": "0x00000329D0381C00",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.63,
+        "ptr": "0x00000329D0381C00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 2.34,
+        "ptr": "0x00000329D0381C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 2.34,
+        "ptr": "0x00000329D0381C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 2.34,
+        "ptr": "0x00000329D0381C00",
+        "num_active": 5
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_shard_tidal_wave_spray.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.12,
+        "ptr": "0x00000329D038AC00",
+        "num_active": 41
+       },
+       {
+        "at": "s0",
+        "age": 0.12,
+        "ptr": "0x00000329D038AC00",
+        "num_active": 41
+       },
+       {
+        "at": "s0",
+        "age": 0.12,
+        "ptr": "0x00000329D038AC00",
+        "num_active": 41
+       },
+       {
+        "at": "s1",
+        "age": 0.66,
+        "ptr": "0x00000329D038AC00",
+        "num_active": 132
+       },
+       {
+        "at": "s1",
+        "age": 0.66,
+        "ptr": "0x00000329D038AC00",
+        "num_active": 132
+       },
+       {
+        "at": "s1",
+        "age": 0.66,
+        "ptr": "0x00000329D038AC00",
+        "num_active": 132
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x00000329D038AC00",
+        "num_active": 124
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x00000329D038AC00",
+        "num_active": 124
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x00000329D038AC00",
+        "num_active": 124
+       },
+       {
+        "at": "s3",
+        "age": 2.4,
+        "ptr": "0x00000329D038AC00",
+        "num_active": 134
+       },
+       {
+        "at": "s3",
+        "age": 2.4,
+        "ptr": "0x00000329D038AC00",
+        "num_active": 134
+       },
+       {
+        "at": "s3",
+        "age": 2.4,
+        "ptr": "0x00000329D038AC00",
+        "num_active": 134
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_shard_tidal_wave_aqua.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.12,
+        "ptr": "0x00000329D0380400",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.12,
+        "ptr": "0x00000329D0380400",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.12,
+        "ptr": "0x00000329D0380400",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.66,
+        "ptr": "0x00000329D0380400",
+        "num_active": 38
+       },
+       {
+        "at": "s1",
+        "age": 0.66,
+        "ptr": "0x00000329D0380400",
+        "num_active": 38
+       },
+       {
+        "at": "s1",
+        "age": 0.66,
+        "ptr": "0x00000329D0380400",
+        "num_active": 38
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x00000329D0380400",
+        "num_active": 48
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x00000329D0380400",
+        "num_active": 48
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x00000329D0380400",
+        "num_active": 48
+       },
+       {
+        "at": "s3",
+        "age": 2.4,
+        "ptr": "0x00000329D0380400",
+        "num_active": 47
+       },
+       {
+        "at": "s3",
+        "age": 2.4,
+        "ptr": "0x00000329D0380400",
+        "num_active": 47
+       },
+       {
+        "at": "s3",
+        "age": 2.4,
+        "ptr": "0x00000329D0380400",
+        "num_active": 47
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf": [
+       {
+        "at": "s0",
+        "age": 1.08,
+        "ptr": "0x00000329D0383400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.08,
+        "ptr": "0x00000329D0383400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 1.08,
+        "ptr": "0x00000329D0383400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.63,
+        "ptr": "0x00000329D0383400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.63,
+        "ptr": "0x00000329D0383400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.63,
+        "ptr": "0x00000329D0383400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.34,
+        "ptr": "0x00000329D0383400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.34,
+        "ptr": "0x00000329D0383400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.34,
+        "ptr": "0x00000329D0383400",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_shard_tidal_wave_e.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.12,
+        "ptr": "0x00000329D038DC00",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.12,
+        "ptr": "0x00000329D038DC00",
+        "num_active": 4
+       },
+       {
+        "at": "s0",
+        "age": 0.12,
+        "ptr": "0x00000329D038DC00",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.66,
+        "ptr": "0x00000329D038DC00",
+        "num_active": 19
+       },
+       {
+        "at": "s1",
+        "age": 0.66,
+        "ptr": "0x00000329D038DC00",
+        "num_active": 19
+       },
+       {
+        "at": "s1",
+        "age": 0.66,
+        "ptr": "0x00000329D038DC00",
+        "num_active": 19
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x00000329D038DC00",
+        "num_active": 19
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x00000329D038DC00",
+        "num_active": 19
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x00000329D038DC00",
+        "num_active": 19
+       },
+       {
+        "at": "s3",
+        "age": 2.4,
+        "ptr": "0x00000329D038DC00",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 2.4,
+        "ptr": "0x00000329D038DC00",
+        "num_active": 20
+       },
+       {
+        "at": "s3",
+        "age": 2.4,
+        "ptr": "0x00000329D038DC00",
+        "num_active": 20
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_shard_tidal_wave_d.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.12,
+        "ptr": "0x00000329D038D000",
+        "num_active": 17
+       },
+       {
+        "at": "s0",
+        "age": 0.12,
+        "ptr": "0x00000329D038D000",
+        "num_active": 17
+       },
+       {
+        "at": "s0",
+        "age": 0.12,
+        "ptr": "0x00000329D038D000",
+        "num_active": 17
+       },
+       {
+        "at": "s1",
+        "age": 0.66,
+        "ptr": "0x00000329D038D000",
+        "num_active": 96
+       },
+       {
+        "at": "s1",
+        "age": 0.66,
+        "ptr": "0x00000329D038D000",
+        "num_active": 96
+       },
+       {
+        "at": "s1",
+        "age": 0.66,
+        "ptr": "0x00000329D038D000",
+        "num_active": 96
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x00000329D038D000",
+        "num_active": 155
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x00000329D038D000",
+        "num_active": 155
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x00000329D038D000",
+        "num_active": 155
+       },
+       {
+        "at": "s3",
+        "age": 2.4,
+        "ptr": "0x00000329D038D000",
+        "num_active": 137
+       },
+       {
+        "at": "s3",
+        "age": 2.4,
+        "ptr": "0x00000329D038D000",
+        "num_active": 137
+       },
+       {
+        "at": "s3",
+        "age": 2.4,
+        "ptr": "0x00000329D038D000",
+        "num_active": 137
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_shard_tidal_wave.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.12,
+        "ptr": "0x00000329D0386400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.12,
+        "ptr": "0x00000329D0386400",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.12,
+        "ptr": "0x00000329D0386400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.66,
+        "ptr": "0x00000329D0386400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.66,
+        "ptr": "0x00000329D0386400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.66,
+        "ptr": "0x00000329D0386400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x00000329D0386400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x00000329D0386400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x00000329D0386400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.4,
+        "ptr": "0x00000329D0386400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.4,
+        "ptr": "0x00000329D0386400",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 2.4,
+        "ptr": "0x00000329D0386400",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_shard_tidal_wave_puddle.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.12,
+        "ptr": "0x00000329D038B800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.12,
+        "ptr": "0x00000329D038B800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.12,
+        "ptr": "0x00000329D038B800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.66,
+        "ptr": "0x00000329D038B800",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.66,
+        "ptr": "0x00000329D038B800",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.66,
+        "ptr": "0x00000329D038B800",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x00000329D038B800",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x00000329D038B800",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x00000329D038B800",
+        "num_active": 13
+       },
+       {
+        "at": "s3",
+        "age": 2.4,
+        "ptr": "0x00000329D038B800",
+        "num_active": 19
+       },
+       {
+        "at": "s3",
+        "age": 2.4,
+        "ptr": "0x00000329D038B800",
+        "num_active": 19
+       },
+       {
+        "at": "s3",
+        "age": 2.4,
+        "ptr": "0x00000329D038B800",
+        "num_active": 19
+       }
+      ],
+      "particles/units/heroes/hero_kunkka/kunkka_shard_tidal_wave_rings.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.12,
+        "ptr": "0x00000329D038C400",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.12,
+        "ptr": "0x00000329D038C400",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.12,
+        "ptr": "0x00000329D038C400",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 0.66,
+        "ptr": "0x00000329D038C400",
+        "num_active": 42
+       },
+       {
+        "at": "s1",
+        "age": 0.66,
+        "ptr": "0x00000329D038C400",
+        "num_active": 42
+       },
+       {
+        "at": "s1",
+        "age": 0.66,
+        "ptr": "0x00000329D038C400",
+        "num_active": 42
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x00000329D038C400",
+        "num_active": 46
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x00000329D038C400",
+        "num_active": 46
+       },
+       {
+        "at": "s2",
+        "age": 1.37,
+        "ptr": "0x00000329D038C400",
+        "num_active": 46
+       },
+       {
+        "at": "s3",
+        "age": 2.4,
+        "ptr": "0x00000329D038C400",
+        "num_active": 45
+       },
+       {
+        "at": "s3",
+        "age": 2.4,
+        "ptr": "0x00000329D038C400",
+        "num_active": 45
+       },
+       {
+        "at": "s3",
+        "age": 2.4,
+        "ptr": "0x00000329D038C400",
+        "num_active": 45
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x0000032923CE3C00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x0000032923CE2400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x0000032923CE3C00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x0000032923CE2400",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x0000032923CE3C00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 0.28,
+        "ptr": "0x0000032923CE2400",
+        "num_active": 3
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_173744.json"
+    }
+   },
+   "particles": [
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+    "particles/ui/hud/aghs_status_shard_start.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_shard_tidal_wave.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_shard_tidal_wave_aqua.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_shard_tidal_wave_d.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_shard_tidal_wave_e.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_shard_tidal_wave_puddle.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_shard_tidal_wave_rings.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_shard_tidal_wave_spray.vpcf",
+    "particles/units/heroes/hero_kunkka/kunkka_shard_tidal_wave_whitewater.vpcf"
+   ]
+  }
+ }
+}

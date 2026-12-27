@@ -1,0 +1,4511 @@
+{
+ "hero": "npc_dota_hero_juggernaut",
+ "ability": "juggernaut_healing_ward",
+ "generated_at": "2026-12-27T17:19:19",
+ "source_probes": [
+  "logs\\probe_20261227_171842.json"
+ ],
+ "particle_count": 32,
+ "particles": [
+  "particles/generic_gameplay/damage_flash.vpcf",
+  "particles/generic_gameplay/generic_hit_blood.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+  "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+  "particles/msg_fx/msg_block.vpcf",
+  "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+  "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+  "particles/ui/hud/aghs_status_shard_start.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+  "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+  "particles/units/heroes/hero_juggernaut/juggernaut_blade_fury_attacks.vpcf",
+  "particles/units/heroes/hero_juggernaut/juggernaut_blade_fury_attacks_arc.vpcf",
+  "particles/units/heroes/hero_juggernaut/juggernaut_blade_fury_attacks_hit.vpcf",
+  "particles/units/heroes/hero_juggernaut/juggernaut_blade_fury_attacks_hit_burst.vpcf",
+  "particles/units/heroes/hero_juggernaut/juggernaut_blade_fury_attacks_model.vpcf",
+  "particles/units/heroes/hero_juggernaut/juggernaut_blade_fury_attacks_model_glow.vpcf",
+  "particles/units/heroes/hero_juggernaut/juggernaut_blade_fury_attacks_trail.vpcf",
+  "particles/units/heroes/hero_juggernaut/juggernaut_blade_fury_tgt.vpcf",
+  "particles/units/heroes/hero_juggernaut/juggernaut_blade_fury_tgt_flash.vpcf",
+  "particles/units/heroes/hero_juggernaut/juggernaut_blade_fury_tgt_rope.vpcf",
+  "particles/units/heroes/hero_juggernaut/juggernaut_healing_ward.vpcf",
+  "particles/units/heroes/hero_juggernaut/juggernaut_healing_ward_a.vpcf",
+  "particles/units/heroes/hero_juggernaut/juggernaut_healing_ward_b.vpcf",
+  "particles/units/heroes/hero_juggernaut/juggernaut_healing_ward_base.vpcf",
+  "particles/units/heroes/hero_juggernaut/juggernaut_healing_ward_c.vpcf",
+  "particles/units/heroes/hero_juggernaut/juggernaut_healing_ward_d.vpcf",
+  "particles/units/heroes/hero_juggernaut/juggernaut_healingward_flame.vpcf",
+  "particles/units/heroes/hero_juggernaut/juggernaut_healingward_flame_a.vpcf",
+  "particles/units/heroes/hero_juggernaut/juggernaut_healingward_flame_b.vpcf",
+  "particles/units/heroes/hero_juggernaut/juggernaut_healingward_flame_c.vpcf"
+ ],
+ "modes": {
+  "base": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/units/heroes/hero_juggernaut/juggernaut_blade_fury_tgt.vpcf",
+      "particles/units/heroes/hero_juggernaut/juggernaut_blade_fury_tgt_flash.vpcf",
+      "particles/units/heroes/hero_juggernaut/juggernaut_blade_fury_tgt_rope.vpcf",
+      "particles/units/heroes/hero_juggernaut/juggernaut_healing_ward.vpcf",
+      "particles/units/heroes/hero_juggernaut/juggernaut_healing_ward_a.vpcf",
+      "particles/units/heroes/hero_juggernaut/juggernaut_healing_ward_b.vpcf",
+      "particles/units/heroes/hero_juggernaut/juggernaut_healing_ward_base.vpcf",
+      "particles/units/heroes/hero_juggernaut/juggernaut_healing_ward_c.vpcf",
+      "particles/units/heroes/hero_juggernaut/juggernaut_healing_ward_d.vpcf",
+      "particles/units/heroes/hero_juggernaut/juggernaut_healingward_flame.vpcf",
+      "particles/units/heroes/hero_juggernaut/juggernaut_healingward_flame_a.vpcf",
+      "particles/units/heroes/hero_juggernaut/juggernaut_healingward_flame_b.vpcf",
+      "particles/units/heroes/hero_juggernaut/juggernaut_healingward_flame_c.vpcf"
+     ],
+     "particle_count": 14,
+     "occurrences": {
+      "particles/units/heroes/hero_juggernaut/juggernaut_healingward_flame.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329D0666C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329D0666C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329D0666C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D0666C00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D0666C00",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D0666C00",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.56,
+        "ptr": "0x00000329D0666C00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.56,
+        "ptr": "0x00000329D0666C00",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.56,
+        "ptr": "0x00000329D0666C00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329D0666C00",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329D0666C00",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329D0666C00",
+        "num_active": 3
+       }
+      ],
+      "particles/units/heroes/hero_juggernaut/juggernaut_healing_ward_c.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329D049E000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329D049E000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329D049E000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D049E000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D049E000",
+        "num_active": 4
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D049E000",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.56,
+        "ptr": "0x00000329D049E000",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 1.56,
+        "ptr": "0x00000329D049E000",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 1.56,
+        "ptr": "0x00000329D049E000",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329D049E000",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329D049E000",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329D049E000",
+        "num_active": 7
+       }
+      ],
+      "particles/units/heroes/hero_juggernaut/juggernaut_healing_ward.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329D0498000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329D0498000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329D0498000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D0498000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D0498000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D0498000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.56,
+        "ptr": "0x00000329D0498000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.56,
+        "ptr": "0x00000329D0498000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.56,
+        "ptr": "0x00000329D0498000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329D0498000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329D0498000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329D0498000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_juggernaut/juggernaut_healing_ward_d.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329D0666000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329D0666000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329D0666000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D0666000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D0666000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D0666000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.56,
+        "ptr": "0x00000329D0666000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.56,
+        "ptr": "0x00000329D0666000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.56,
+        "ptr": "0x00000329D0666000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329D0666000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329D0666000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329D0666000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_juggernaut/juggernaut_healingward_flame_a.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329D0660000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329D0660000",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329D0660000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D0660000",
+        "num_active": 11
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D0660000",
+        "num_active": 11
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D0660000",
+        "num_active": 11
+       },
+       {
+        "at": "s2",
+        "age": 1.56,
+        "ptr": "0x00000329D0660000",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 1.56,
+        "ptr": "0x00000329D0660000",
+        "num_active": 12
+       },
+       {
+        "at": "s2",
+        "age": 1.56,
+        "ptr": "0x00000329D0660000",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329D0660000",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329D0660000",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329D0660000",
+        "num_active": 12
+       }
+      ],
+      "particles/units/heroes/hero_juggernaut/juggernaut_healing_ward_base.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329D0498C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329D0498C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329D0498C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D0498C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D0498C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D0498C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.56,
+        "ptr": "0x00000329D0498C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.56,
+        "ptr": "0x00000329D0498C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.56,
+        "ptr": "0x00000329D0498C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329D0498C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329D0498C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329D0498C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_juggernaut/juggernaut_healingward_flame_c.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329D0661800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329D0661800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329D0661800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D0661800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D0661800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D0661800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.56,
+        "ptr": "0x00000329D0661800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.56,
+        "ptr": "0x00000329D0661800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.56,
+        "ptr": "0x00000329D0661800",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329D0661800",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329D0661800",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329D0661800",
+        "num_active": 12
+       }
+      ],
+      "particles/units/heroes/hero_juggernaut/juggernaut_healing_ward_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329D0490800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329D0490800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329D0490800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D0490800",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D0490800",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D0490800",
+        "num_active": 6
+       },
+       {
+        "at": "s2",
+        "age": 1.56,
+        "ptr": "0x00000329D0490800",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 1.56,
+        "ptr": "0x00000329D0490800",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 1.56,
+        "ptr": "0x00000329D0490800",
+        "num_active": 9
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329D0490800",
+        "num_active": 9
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329D0490800",
+        "num_active": 9
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329D0490800",
+        "num_active": 9
+       }
+      ],
+      "particles/units/heroes/hero_juggernaut/juggernaut_blade_fury_tgt_rope.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.12,
+        "ptr": "0x00000329D02DC000",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.31,
+        "ptr": "0x00000329D03A5C00",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.31,
+        "ptr": "0x00000329D03A2000",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000329D066F000",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000329D066CC00",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.68,
+        "ptr": "0x00000329D0669000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.68,
+        "ptr": "0x00000329D0493800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.91,
+        "ptr": "0x00000329D03AEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.12,
+        "ptr": "0x00000329D02DC000",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.31,
+        "ptr": "0x00000329D03A5C00",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.31,
+        "ptr": "0x00000329D03A2000",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000329D066F000",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000329D066CC00",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.68,
+        "ptr": "0x00000329D0669000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.68,
+        "ptr": "0x00000329D0493800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.91,
+        "ptr": "0x00000329D03AEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.12,
+        "ptr": "0x00000329D02DC000",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.31,
+        "ptr": "0x00000329D03A5C00",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.31,
+        "ptr": "0x00000329D03A2000",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000329D066F000",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000329D066CC00",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.68,
+        "ptr": "0x00000329D0669000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.68,
+        "ptr": "0x00000329D0493800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.91,
+        "ptr": "0x00000329D03AEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x0000032A07393800",
+        "num_active": 60
+       },
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x00000329D066B400",
+        "num_active": 60
+       },
+       {
+        "at": "s1",
+        "age": 0.79,
+        "ptr": "0x00000329D02DC000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.98,
+        "ptr": "0x00000329D03A5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.98,
+        "ptr": "0x00000329D03A2000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x0000032A07393800",
+        "num_active": 60
+       },
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x00000329D066B400",
+        "num_active": 60
+       },
+       {
+        "at": "s1",
+        "age": 0.79,
+        "ptr": "0x00000329D02DC000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.98,
+        "ptr": "0x00000329D03A5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.98,
+        "ptr": "0x00000329D03A2000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x0000032A07393800",
+        "num_active": 60
+       },
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x00000329D066B400",
+        "num_active": 60
+       },
+       {
+        "at": "s1",
+        "age": 0.79,
+        "ptr": "0x00000329D02DC000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.98,
+        "ptr": "0x00000329D03A5C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.98,
+        "ptr": "0x00000329D03A2000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_juggernaut/juggernaut_blade_fury_tgt_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.12,
+        "ptr": "0x00000329D049C800",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.31,
+        "ptr": "0x00000329D03A6800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.31,
+        "ptr": "0x00000329D03A2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000329D03AB000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000329D066D800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.68,
+        "ptr": "0x00000329D0669C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.68,
+        "ptr": "0x00000329D0496800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.12,
+        "ptr": "0x00000329D049C800",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.31,
+        "ptr": "0x00000329D03A6800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.31,
+        "ptr": "0x00000329D03A2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000329D03AB000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000329D066D800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.68,
+        "ptr": "0x00000329D0669C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.68,
+        "ptr": "0x00000329D0496800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.12,
+        "ptr": "0x00000329D049C800",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.31,
+        "ptr": "0x00000329D03A6800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.31,
+        "ptr": "0x00000329D03A2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000329D03AB000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000329D066D800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.68,
+        "ptr": "0x00000329D0669C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.68,
+        "ptr": "0x00000329D0496800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x00000329D0491400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x00000329ED649C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.79,
+        "ptr": "0x00000329D049C800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.98,
+        "ptr": "0x00000329D03A6800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.98,
+        "ptr": "0x00000329D03A2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x00000329D0491400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x00000329ED649C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.79,
+        "ptr": "0x00000329D049C800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.98,
+        "ptr": "0x00000329D03A6800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.98,
+        "ptr": "0x00000329D03A2C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x00000329D0491400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x00000329ED649C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.79,
+        "ptr": "0x00000329D049C800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.98,
+        "ptr": "0x00000329D03A6800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.98,
+        "ptr": "0x00000329D03A2C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_juggernaut/juggernaut_healing_ward_a.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329D0495C00",
+        "num_active": 47
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329D0495C00",
+        "num_active": 47
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329D0495C00",
+        "num_active": 47
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D0495C00",
+        "num_active": 76
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D0495C00",
+        "num_active": 76
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D0495C00",
+        "num_active": 76
+       },
+       {
+        "at": "s2",
+        "age": 1.56,
+        "ptr": "0x00000329D0495C00",
+        "num_active": 191
+       },
+       {
+        "at": "s2",
+        "age": 1.56,
+        "ptr": "0x00000329D0495C00",
+        "num_active": 191
+       },
+       {
+        "at": "s2",
+        "age": 1.56,
+        "ptr": "0x00000329D0495C00",
+        "num_active": 191
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329D0495C00",
+        "num_active": 164
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329D0495C00",
+        "num_active": 164
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329D0495C00",
+        "num_active": 164
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.12,
+        "ptr": "0x00000329D03A8000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.12,
+        "ptr": "0x00000329D03A7400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.31,
+        "ptr": "0x00000329D03AC800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.31,
+        "ptr": "0x00000329D03ABC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000329D066B400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000329D066A800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.12,
+        "ptr": "0x00000329D03A8000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.12,
+        "ptr": "0x00000329D03A7400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.31,
+        "ptr": "0x00000329D03AC800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.31,
+        "ptr": "0x00000329D03ABC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000329D066B400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000329D066A800",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_juggernaut/juggernaut_healingward_flame_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329D0660C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.05,
+        "ptr": "0x00000329D0660C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D0660C00",
+        "num_active": 15
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D0660C00",
+        "num_active": 15
+       },
+       {
+        "at": "s1",
+        "age": 0.72,
+        "ptr": "0x00000329D0660C00",
+        "num_active": 15
+       },
+       {
+        "at": "s2",
+        "age": 1.56,
+        "ptr": "0x00000329D0660C00",
+        "num_active": 15
+       },
+       {
+        "at": "s2",
+        "age": 1.56,
+        "ptr": "0x00000329D0660C00",
+        "num_active": 15
+       },
+       {
+        "at": "s2",
+        "age": 1.56,
+        "ptr": "0x00000329D0660C00",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329D0660C00",
+        "num_active": 13
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329D0660C00",
+        "num_active": 13
+       },
+       {
+        "at": "s3",
+        "age": 2.59,
+        "ptr": "0x00000329D0660C00",
+        "num_active": 13
+       }
+      ],
+      "particles/units/heroes/hero_juggernaut/juggernaut_blade_fury_tgt.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.12,
+        "ptr": "0x00000329D02DB400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.12,
+        "ptr": "0x00000329D03A8C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.31,
+        "ptr": "0x00000329D03A5000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000329D066E400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000329D066C000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.68,
+        "ptr": "0x00000329D0497400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.68,
+        "ptr": "0x00000329D0492C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.91,
+        "ptr": "0x00000329D03AE000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.12,
+        "ptr": "0x00000329D02DB400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.12,
+        "ptr": "0x00000329D03A8C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.31,
+        "ptr": "0x00000329D03A5000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000329D066E400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.48,
+        "ptr": "0x00000329D066C000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.68,
+        "ptr": "0x00000329D0497400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.68,
+        "ptr": "0x00000329D0492C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.91,
+        "ptr": "0x00000329D03AE000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x00000329ED64E400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x00000329D066A800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.79,
+        "ptr": "0x00000329D02DB400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.79,
+        "ptr": "0x00000329D03A8C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.98,
+        "ptr": "0x00000329D03A5000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x00000329ED64E400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x00000329D066A800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.79,
+        "ptr": "0x00000329D02DB400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.79,
+        "ptr": "0x00000329D03A8C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.98,
+        "ptr": "0x00000329D03A5000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x00000329ED64E400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.59,
+        "ptr": "0x00000329D066A800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.79,
+        "ptr": "0x00000329D02DB400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.79,
+        "ptr": "0x00000329D03A8C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.98,
+        "ptr": "0x00000329D03A5000",
+        "num_active": 2
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_171842.json"
+    }
+   },
+   "particles": [
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/units/heroes/hero_juggernaut/juggernaut_blade_fury_tgt.vpcf",
+    "particles/units/heroes/hero_juggernaut/juggernaut_blade_fury_tgt_flash.vpcf",
+    "particles/units/heroes/hero_juggernaut/juggernaut_blade_fury_tgt_rope.vpcf",
+    "particles/units/heroes/hero_juggernaut/juggernaut_healing_ward.vpcf",
+    "particles/units/heroes/hero_juggernaut/juggernaut_healing_ward_a.vpcf",
+    "particles/units/heroes/hero_juggernaut/juggernaut_healing_ward_b.vpcf",
+    "particles/units/heroes/hero_juggernaut/juggernaut_healing_ward_base.vpcf",
+    "particles/units/heroes/hero_juggernaut/juggernaut_healing_ward_c.vpcf",
+    "particles/units/heroes/hero_juggernaut/juggernaut_healing_ward_d.vpcf",
+    "particles/units/heroes/hero_juggernaut/juggernaut_healingward_flame.vpcf",
+    "particles/units/heroes/hero_juggernaut/juggernaut_healingward_flame_a.vpcf",
+    "particles/units/heroes/hero_juggernaut/juggernaut_healingward_flame_b.vpcf",
+    "particles/units/heroes/hero_juggernaut/juggernaut_healingward_flame_c.vpcf"
+   ]
+  },
+  "both": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/generic_gameplay/damage_flash.vpcf",
+      "particles/generic_gameplay/generic_hit_blood.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+      "particles/msg_fx/msg_block.vpcf",
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+      "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+      "particles/ui/hud/aghs_status_shard_start.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+      "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+      "particles/units/heroes/hero_juggernaut/juggernaut_blade_fury_attacks.vpcf",
+      "particles/units/heroes/hero_juggernaut/juggernaut_blade_fury_attacks_arc.vpcf",
+      "particles/units/heroes/hero_juggernaut/juggernaut_blade_fury_attacks_hit.vpcf",
+      "particles/units/heroes/hero_juggernaut/juggernaut_blade_fury_attacks_hit_burst.vpcf",
+      "particles/units/heroes/hero_juggernaut/juggernaut_blade_fury_attacks_model.vpcf",
+      "particles/units/heroes/hero_juggernaut/juggernaut_blade_fury_attacks_model_glow.vpcf",
+      "particles/units/heroes/hero_juggernaut/juggernaut_blade_fury_attacks_trail.vpcf",
+      "particles/units/heroes/hero_juggernaut/juggernaut_blade_fury_tgt.vpcf",
+      "particles/units/heroes/hero_juggernaut/juggernaut_blade_fury_tgt_flash.vpcf",
+      "particles/units/heroes/hero_juggernaut/juggernaut_blade_fury_tgt_rope.vpcf",
+      "particles/units/heroes/hero_juggernaut/juggernaut_healing_ward.vpcf",
+      "particles/units/heroes/hero_juggernaut/juggernaut_healing_ward_a.vpcf",
+      "particles/units/heroes/hero_juggernaut/juggernaut_healing_ward_b.vpcf",
+      "particles/units/heroes/hero_juggernaut/juggernaut_healing_ward_base.vpcf",
+      "particles/units/heroes/hero_juggernaut/juggernaut_healing_ward_c.vpcf",
+      "particles/units/heroes/hero_juggernaut/juggernaut_healing_ward_d.vpcf",
+      "particles/units/heroes/hero_juggernaut/juggernaut_healingward_flame.vpcf",
+      "particles/units/heroes/hero_juggernaut/juggernaut_healingward_flame_a.vpcf",
+      "particles/units/heroes/hero_juggernaut/juggernaut_healingward_flame_b.vpcf",
+      "particles/units/heroes/hero_juggernaut/juggernaut_healingward_flame_c.vpcf"
+     ],
+     "particle_count": 32,
+     "occurrences": {
+      "particles/ui/hud/aghs_status_shard_start.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.97,
+        "ptr": "0x0000032922366000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.97,
+        "ptr": "0x0000032922366000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.55,
+        "ptr": "0x0000032922366000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.55,
+        "ptr": "0x0000032922366000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 1.55,
+        "ptr": "0x0000032922366000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.21,
+        "ptr": "0x0000032922366000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 2.21,
+        "ptr": "0x0000032922366000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.96,
+        "ptr": "0x0000032922366000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.96,
+        "ptr": "0x0000032922366000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.96,
+        "ptr": "0x0000032922366000",
+        "num_active": 0
+       }
+      ],
+      "particles/msg_fx/msg_block.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.34,
+        "ptr": "0x00000329D09C8400",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.8,
+        "ptr": "0x000003292232DC00",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.34,
+        "ptr": "0x00000329D09C8400",
+        "num_active": 5
+       },
+       {
+        "at": "s0",
+        "age": 0.8,
+        "ptr": "0x000003292232DC00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.92,
+        "ptr": "0x00000329D09C8400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.92,
+        "ptr": "0x00000329D09C8400",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.92,
+        "ptr": "0x00000329D09C8400",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.33,
+        "ptr": "0x000003292232AC00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.33,
+        "ptr": "0x000003292232AC00",
+        "num_active": 5
+       },
+       {
+        "at": "s3",
+        "age": 0.33,
+        "ptr": "0x000003292232AC00",
+        "num_active": 5
+       }
+      ],
+      "particles/units/heroes/hero_juggernaut/juggernaut_blade_fury_attacks_model_glow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x0000032922323400",
+        "num_active": 28
+       },
+       {
+        "at": "s0",
+        "age": 0.79,
+        "ptr": "0x000003292206C000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x0000032922323400",
+        "num_active": 28
+       },
+       {
+        "at": "s0",
+        "age": 0.79,
+        "ptr": "0x000003292206C000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x0000032922323400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x0000032922323400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x0000032922323400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x0000032922327C00",
+        "num_active": 40
+       },
+       {
+        "at": "s2",
+        "age": 0.47,
+        "ptr": "0x000003292243D400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x0000032922327C00",
+        "num_active": 40
+       },
+       {
+        "at": "s2",
+        "age": 0.47,
+        "ptr": "0x000003292243D400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.76,
+        "ptr": "0x0000032922327C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.22,
+        "ptr": "0x000003292243D400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.76,
+        "ptr": "0x0000032922327C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.22,
+        "ptr": "0x000003292243D400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.76,
+        "ptr": "0x0000032922327C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.22,
+        "ptr": "0x000003292243D400",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.97,
+        "ptr": "0x00000329ED649C00",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.97,
+        "ptr": "0x00000329ED649C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.55,
+        "ptr": "0x00000329ED649C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.55,
+        "ptr": "0x00000329ED649C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.55,
+        "ptr": "0x00000329ED649C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.21,
+        "ptr": "0x00000329ED649C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.21,
+        "ptr": "0x00000329ED649C00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.96,
+        "ptr": "0x00000329ED649C00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.96,
+        "ptr": "0x00000329ED649C00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.96,
+        "ptr": "0x00000329ED649C00",
+        "num_active": 16
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.34,
+        "ptr": "0x00000329D09C0000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.34,
+        "ptr": "0x00000329D09C0000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x0000032922361800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329D099D800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x0000032922361800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329D099D800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.33,
+        "ptr": "0x0000032922324000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.33,
+        "ptr": "0x0000032922324000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.33,
+        "ptr": "0x0000032922324000",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.97,
+        "ptr": "0x000003292206E400",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.97,
+        "ptr": "0x000003292206E400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.55,
+        "ptr": "0x000003292206E400",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.55,
+        "ptr": "0x000003292206E400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.21,
+        "ptr": "0x000003292206E400",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.21,
+        "ptr": "0x000003292206E400",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.96,
+        "ptr": "0x000003292206E400",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.96,
+        "ptr": "0x000003292206E400",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_juggernaut/juggernaut_blade_fury_attacks_hit_burst.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x0000032922324C00",
+        "num_active": 71
+       },
+       {
+        "at": "s0",
+        "age": 0.79,
+        "ptr": "0x0000032922430800",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x0000032922324C00",
+        "num_active": 71
+       },
+       {
+        "at": "s0",
+        "age": 0.79,
+        "ptr": "0x0000032922430800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x0000032922324C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x0000032922324C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.01,
+        "ptr": "0x0000032922321000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.47,
+        "ptr": "0x0000032922430800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.01,
+        "ptr": "0x0000032922321000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.47,
+        "ptr": "0x0000032922430800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.76,
+        "ptr": "0x0000032922321000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.22,
+        "ptr": "0x0000032922430800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.76,
+        "ptr": "0x0000032922321000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.22,
+        "ptr": "0x0000032922430800",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.34,
+        "ptr": "0x00000329D0995400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.34,
+        "ptr": "0x00000329D0995400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x000003292236CC00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329D0998400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x000003292236CC00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329D0998400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.33,
+        "ptr": "0x0000032922324C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.33,
+        "ptr": "0x0000032922324C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_juggernaut/juggernaut_blade_fury_attacks_model.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.34,
+        "ptr": "0x000003292232AC00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.8,
+        "ptr": "0x000003292236F000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.34,
+        "ptr": "0x000003292232AC00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.8,
+        "ptr": "0x000003292236F000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.92,
+        "ptr": "0x000003292232AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.92,
+        "ptr": "0x000003292232AC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x0000032922360000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x000003292243B000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x0000032922360000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x000003292243B000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.77,
+        "ptr": "0x0000032922360000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.23,
+        "ptr": "0x000003292243B000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.77,
+        "ptr": "0x0000032922360000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.23,
+        "ptr": "0x000003292243B000",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.34,
+        "ptr": "0x00000329D09C0C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.34,
+        "ptr": "0x00000329D09C0C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x00000329D09CF000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329D0990C00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x00000329D09CF000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329D0990C00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.33,
+        "ptr": "0x0000032922325800",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.33,
+        "ptr": "0x0000032922325800",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_juggernaut/juggernaut_blade_fury_attacks_hit.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x0000032922324000",
+        "num_active": 19
+       },
+       {
+        "at": "s0",
+        "age": 0.79,
+        "ptr": "0x0000032922065400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x0000032922324000",
+        "num_active": 19
+       },
+       {
+        "at": "s0",
+        "age": 0.79,
+        "ptr": "0x0000032922065400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x0000032922324000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x0000032922324000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x0000032922321C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.47,
+        "ptr": "0x0000032922431400",
+        "num_active": 10
+       },
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x0000032922321C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.47,
+        "ptr": "0x0000032922431400",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 0.76,
+        "ptr": "0x0000032922321C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.22,
+        "ptr": "0x0000032922431400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.76,
+        "ptr": "0x0000032922321C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.22,
+        "ptr": "0x0000032922431400",
+        "num_active": 0
+       }
+      ],
+      "particles/generic_gameplay/generic_hit_blood_droplets.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.34,
+        "ptr": "0x00000329D0999C00",
+        "num_active": 8
+       },
+       {
+        "at": "s0",
+        "age": 0.34,
+        "ptr": "0x00000329D0999C00",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x000003292236B400",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329D0993000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x000003292236B400",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329D0993000",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 0.33,
+        "ptr": "0x0000032922323400",
+        "num_active": 14
+       },
+       {
+        "at": "s3",
+        "age": 0.33,
+        "ptr": "0x0000032922323400",
+        "num_active": 14
+       }
+      ],
+      "particles/units/heroes/hero_juggernaut/juggernaut_blade_fury_tgt_rope.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x000003292236CC00",
+        "num_active": 53
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329D0ABCC00",
+        "num_active": 53
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x0000032922061800",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x0000032A06D41000",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.44,
+        "ptr": "0x000003292243C800",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.44,
+        "ptr": "0x000003292243A400",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.63,
+        "ptr": "0x0000032922436800",
+        "num_active": 35
+       },
+       {
+        "at": "s0",
+        "age": 0.63,
+        "ptr": "0x0000032922432000",
+        "num_active": 35
+       },
+       {
+        "at": "s0",
+        "age": 0.83,
+        "ptr": "0x0000032922321C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.83,
+        "ptr": "0x0000032A06D0EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x000003292236CC00",
+        "num_active": 53
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329D0ABCC00",
+        "num_active": 53
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x0000032922061800",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x0000032A06D41000",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.44,
+        "ptr": "0x000003292243C800",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.44,
+        "ptr": "0x000003292243A400",
+        "num_active": 60
+       },
+       {
+        "at": "s0",
+        "age": 0.63,
+        "ptr": "0x0000032922436800",
+        "num_active": 35
+       },
+       {
+        "at": "s0",
+        "age": 0.63,
+        "ptr": "0x0000032922432000",
+        "num_active": 35
+       },
+       {
+        "at": "s0",
+        "age": 0.83,
+        "ptr": "0x0000032922321C00",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.83,
+        "ptr": "0x0000032A06D0EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.02,
+        "ptr": "0x00000329D0996C00",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.02,
+        "ptr": "0x00000329D0995400",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.22,
+        "ptr": "0x0000032A06D44C00",
+        "num_active": 60
+       },
+       {
+        "at": "s1",
+        "age": 0.22,
+        "ptr": "0x00000329D066B400",
+        "num_active": 60
+       },
+       {
+        "at": "s1",
+        "age": 0.42,
+        "ptr": "0x0000032922321000",
+        "num_active": 60
+       },
+       {
+        "at": "s1",
+        "age": 0.42,
+        "ptr": "0x0000032922327000",
+        "num_active": 60
+       },
+       {
+        "at": "s1",
+        "age": 0.65,
+        "ptr": "0x000003292236CC00",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.65,
+        "ptr": "0x00000329D0ABCC00",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.82,
+        "ptr": "0x0000032922061800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.82,
+        "ptr": "0x0000032A06D41000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.02,
+        "ptr": "0x00000329D0996C00",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.02,
+        "ptr": "0x00000329D0995400",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.22,
+        "ptr": "0x0000032A06D44C00",
+        "num_active": 60
+       },
+       {
+        "at": "s1",
+        "age": 0.22,
+        "ptr": "0x00000329D066B400",
+        "num_active": 60
+       },
+       {
+        "at": "s1",
+        "age": 0.42,
+        "ptr": "0x0000032922321000",
+        "num_active": 60
+       },
+       {
+        "at": "s1",
+        "age": 0.42,
+        "ptr": "0x0000032922327000",
+        "num_active": 60
+       },
+       {
+        "at": "s1",
+        "age": 0.65,
+        "ptr": "0x000003292236CC00",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.65,
+        "ptr": "0x00000329D0ABCC00",
+        "num_active": 18
+       },
+       {
+        "at": "s1",
+        "age": 0.82,
+        "ptr": "0x0000032922061800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.82,
+        "ptr": "0x0000032A06D41000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.08,
+        "ptr": "0x000003292206CC00",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 0.31,
+        "ptr": "0x0000032922061800",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x0000032922438000",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x0000032922435C00",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 0.68,
+        "ptr": "0x00000329D0996C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.68,
+        "ptr": "0x00000329D0995400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x0000032A06D44C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x00000329D066B400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.08,
+        "ptr": "0x000003292206CC00",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 0.31,
+        "ptr": "0x0000032922061800",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x0000032922438000",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x0000032922435C00",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 0.68,
+        "ptr": "0x00000329D0996C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.68,
+        "ptr": "0x00000329D0995400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x0000032A06D44C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x00000329D066B400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.83,
+        "ptr": "0x000003292206CC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.83,
+        "ptr": "0x000003292206CC00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_juggernaut/juggernaut_blade_fury_attacks_trail.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x0000032922325800",
+        "num_active": 33
+       },
+       {
+        "at": "s0",
+        "age": 0.79,
+        "ptr": "0x0000032922431400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x0000032922325800",
+        "num_active": 33
+       },
+       {
+        "at": "s0",
+        "age": 0.79,
+        "ptr": "0x0000032922431400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x0000032922325800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x0000032922325800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x000003292232C400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.47,
+        "ptr": "0x0000032922434400",
+        "num_active": 33
+       },
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x000003292232C400",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.47,
+        "ptr": "0x0000032922434400",
+        "num_active": 33
+       },
+       {
+        "at": "s3",
+        "age": 0.76,
+        "ptr": "0x000003292232C400",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 1.22,
+        "ptr": "0x0000032922434400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.76,
+        "ptr": "0x000003292232C400",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 1.22,
+        "ptr": "0x0000032922434400",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_acquired.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.97,
+        "ptr": "0x000003292236D800",
+        "num_active": 7
+       },
+       {
+        "at": "s0",
+        "age": 0.97,
+        "ptr": "0x000003292236D800",
+        "num_active": 7
+       },
+       {
+        "at": "s1",
+        "age": 1.55,
+        "ptr": "0x000003292236D800",
+        "num_active": 8
+       },
+       {
+        "at": "s1",
+        "age": 1.55,
+        "ptr": "0x000003292236D800",
+        "num_active": 8
+       },
+       {
+        "at": "s2",
+        "age": 2.21,
+        "ptr": "0x000003292236D800",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 2.21,
+        "ptr": "0x000003292236D800",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 2.96,
+        "ptr": "0x000003292236D800",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 2.96,
+        "ptr": "0x000003292236D800",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_juggernaut/juggernaut_blade_fury_tgt_flash.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x000003292236B400",
+        "num_active": 53
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329D0ABB400",
+        "num_active": 53
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x0000032922063000",
+        "num_active": 33
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x000003292206D800",
+        "num_active": 33
+       },
+       {
+        "at": "s0",
+        "age": 0.44,
+        "ptr": "0x000003292243D400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.44,
+        "ptr": "0x000003292243B000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.63,
+        "ptr": "0x0000032922437400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.63,
+        "ptr": "0x0000032922435000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.83,
+        "ptr": "0x0000032922321000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.83,
+        "ptr": "0x0000032922327000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x000003292236B400",
+        "num_active": 53
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x00000329D0ABB400",
+        "num_active": 53
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x0000032922063000",
+        "num_active": 33
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x000003292206D800",
+        "num_active": 33
+       },
+       {
+        "at": "s0",
+        "age": 0.44,
+        "ptr": "0x000003292243D400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.44,
+        "ptr": "0x000003292243B000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.63,
+        "ptr": "0x0000032922437400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.63,
+        "ptr": "0x0000032922435000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.83,
+        "ptr": "0x0000032922321000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.83,
+        "ptr": "0x0000032922327000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.02,
+        "ptr": "0x00000329D0991800",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.02,
+        "ptr": "0x00000329D0997800",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.22,
+        "ptr": "0x0000032A06D43400",
+        "num_active": 47
+       },
+       {
+        "at": "s1",
+        "age": 0.22,
+        "ptr": "0x00000329D0669C00",
+        "num_active": 47
+       },
+       {
+        "at": "s1",
+        "age": 0.42,
+        "ptr": "0x000003292232C400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.42,
+        "ptr": "0x0000032922327C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.65,
+        "ptr": "0x000003292236B400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.65,
+        "ptr": "0x00000329D0ABB400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.82,
+        "ptr": "0x0000032922063000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.82,
+        "ptr": "0x000003292206D800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.02,
+        "ptr": "0x00000329D0991800",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.02,
+        "ptr": "0x00000329D0997800",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.22,
+        "ptr": "0x0000032A06D43400",
+        "num_active": 47
+       },
+       {
+        "at": "s1",
+        "age": 0.22,
+        "ptr": "0x00000329D0669C00",
+        "num_active": 47
+       },
+       {
+        "at": "s1",
+        "age": 0.42,
+        "ptr": "0x000003292232C400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.42,
+        "ptr": "0x0000032922327C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.65,
+        "ptr": "0x000003292236B400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.65,
+        "ptr": "0x00000329D0ABB400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.82,
+        "ptr": "0x0000032922063000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.82,
+        "ptr": "0x000003292206D800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.08,
+        "ptr": "0x0000032A06D0EC00",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 0.31,
+        "ptr": "0x000003292206A800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.31,
+        "ptr": "0x0000032922063000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x0000032922438C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x0000032922436800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.68,
+        "ptr": "0x00000329D0991800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.68,
+        "ptr": "0x00000329D0997800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x0000032A06D43400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x00000329D0669C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.08,
+        "ptr": "0x0000032A06D0EC00",
+        "num_active": 60
+       },
+       {
+        "at": "s2",
+        "age": 0.31,
+        "ptr": "0x000003292206A800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.31,
+        "ptr": "0x0000032922063000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x0000032922438C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x0000032922436800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.68,
+        "ptr": "0x00000329D0991800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.68,
+        "ptr": "0x00000329D0997800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x0000032A06D43400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x00000329D0669C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.83,
+        "ptr": "0x0000032A06D0EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.83,
+        "ptr": "0x0000032A06D0EC00",
+        "num_active": 0
+       }
+      ],
+      "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.97,
+        "ptr": "0x0000032922366C00",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.97,
+        "ptr": "0x0000032922366C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.55,
+        "ptr": "0x0000032922366C00",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 1.55,
+        "ptr": "0x0000032922366C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.21,
+        "ptr": "0x0000032922366C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 2.21,
+        "ptr": "0x0000032922366C00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.96,
+        "ptr": "0x0000032922366C00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 2.96,
+        "ptr": "0x0000032922366C00",
+        "num_active": 16
+       }
+      ],
+      "particles/units/heroes/hero_juggernaut/juggernaut_blade_fury_attacks_arc.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x0000032922328800",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.79,
+        "ptr": "0x0000032922360000",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.33,
+        "ptr": "0x0000032922328800",
+        "num_active": 16
+       },
+       {
+        "at": "s0",
+        "age": 0.79,
+        "ptr": "0x0000032922360000",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x0000032922328800",
+        "num_active": 16
+       },
+       {
+        "at": "s1",
+        "age": 0.91,
+        "ptr": "0x0000032922328800",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x0000032922326400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.47,
+        "ptr": "0x000003292243BC00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x0000032922326400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.47,
+        "ptr": "0x000003292243BC00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 0.76,
+        "ptr": "0x0000032922326400",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 1.22,
+        "ptr": "0x000003292243BC00",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 0.76,
+        "ptr": "0x0000032922326400",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 1.22,
+        "ptr": "0x000003292243BC00",
+        "num_active": 4
+       }
+      ],
+      "particles/msg_fx/msg_damage_numbers_outgoing.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x0000032922062400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x0000032922064800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x0000032A06D43400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x0000032A06D44C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.44,
+        "ptr": "0x0000032922438C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.44,
+        "ptr": "0x0000032922438000",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x0000032922062400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x0000032922064800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x0000032A06D43400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x0000032A06D44C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.44,
+        "ptr": "0x0000032922438C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.44,
+        "ptr": "0x0000032922438000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.02,
+        "ptr": "0x0000032A06D4A000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.02,
+        "ptr": "0x0000032A06D42800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.22,
+        "ptr": "0x0000032922320400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.22,
+        "ptr": "0x000003292232E800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.42,
+        "ptr": "0x000003292232A000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.42,
+        "ptr": "0x000003292232F400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.02,
+        "ptr": "0x0000032A06D4A000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.02,
+        "ptr": "0x0000032A06D42800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.22,
+        "ptr": "0x0000032922320400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.22,
+        "ptr": "0x000003292232E800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.42,
+        "ptr": "0x000003292232A000",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.42,
+        "ptr": "0x000003292232F400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x000003292236E400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.08,
+        "ptr": "0x0000032922062400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.08,
+        "ptr": "0x0000032922064800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.31,
+        "ptr": "0x0000032922063C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x0000032922439800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329D0994800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329D0993C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x000003292236E400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.08,
+        "ptr": "0x0000032922062400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.08,
+        "ptr": "0x0000032922064800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.31,
+        "ptr": "0x0000032922063C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x0000032922439800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329D0994800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x00000329D0993C00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.33,
+        "ptr": "0x0000032922328800",
+        "num_active": 3
+       },
+       {
+        "at": "s3",
+        "age": 0.33,
+        "ptr": "0x0000032922328800",
+        "num_active": 3
+       }
+      ],
+      "particles/units/heroes/hero_juggernaut/juggernaut_blade_fury_tgt.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x0000032922063C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x000003292206B400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x0000032A06D40400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.44,
+        "ptr": "0x000003292243BC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.44,
+        "ptr": "0x0000032922439800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.63,
+        "ptr": "0x0000032922435C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.63,
+        "ptr": "0x0000032922434400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.83,
+        "ptr": "0x0000032922327C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.83,
+        "ptr": "0x0000032A06D42800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.07,
+        "ptr": "0x0000032922063C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x000003292206B400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.23,
+        "ptr": "0x0000032A06D40400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.44,
+        "ptr": "0x000003292243BC00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.44,
+        "ptr": "0x0000032922439800",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.63,
+        "ptr": "0x0000032922435C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.63,
+        "ptr": "0x0000032922434400",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.83,
+        "ptr": "0x0000032922327C00",
+        "num_active": 2
+       },
+       {
+        "at": "s0",
+        "age": 0.83,
+        "ptr": "0x0000032A06D42800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.02,
+        "ptr": "0x00000329D099A800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.02,
+        "ptr": "0x00000329D0999C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.22,
+        "ptr": "0x00000329D0662400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.22,
+        "ptr": "0x000003292232DC00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.42,
+        "ptr": "0x0000032922321C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.42,
+        "ptr": "0x0000032922326400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.65,
+        "ptr": "0x0000032922063C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.82,
+        "ptr": "0x000003292206B400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.82,
+        "ptr": "0x0000032A06D40400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.02,
+        "ptr": "0x00000329D099A800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.02,
+        "ptr": "0x00000329D0999C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.22,
+        "ptr": "0x00000329D0662400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.22,
+        "ptr": "0x000003292232DC00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.42,
+        "ptr": "0x0000032922321C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.42,
+        "ptr": "0x0000032922326400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.65,
+        "ptr": "0x0000032922063C00",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.82,
+        "ptr": "0x000003292206B400",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.82,
+        "ptr": "0x0000032A06D40400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.08,
+        "ptr": "0x00000329D09C8400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.08,
+        "ptr": "0x0000032922068400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.31,
+        "ptr": "0x0000032922065400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.31,
+        "ptr": "0x000003292206B400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x0000032922437400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x0000032922435000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.68,
+        "ptr": "0x00000329D099A800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.68,
+        "ptr": "0x00000329D0999C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x00000329D0662400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x000003292232DC00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.08,
+        "ptr": "0x00000329D09C8400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.08,
+        "ptr": "0x0000032922068400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.31,
+        "ptr": "0x0000032922065400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.31,
+        "ptr": "0x000003292206B400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x0000032922437400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x0000032922435000",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.68,
+        "ptr": "0x00000329D099A800",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.68,
+        "ptr": "0x00000329D0999C00",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x00000329D0662400",
+        "num_active": 2
+       },
+       {
+        "at": "s2",
+        "age": 0.88,
+        "ptr": "0x000003292232DC00",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.83,
+        "ptr": "0x00000329D09C8400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.83,
+        "ptr": "0x0000032922068400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.83,
+        "ptr": "0x00000329D09C8400",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 0.83,
+        "ptr": "0x0000032922068400",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_juggernaut/juggernaut_blade_fury_attacks.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.34,
+        "ptr": "0x000003292232D000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.8,
+        "ptr": "0x000003292236E400",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.34,
+        "ptr": "0x000003292232D000",
+        "num_active": 0
+       },
+       {
+        "at": "s0",
+        "age": 0.8,
+        "ptr": "0x000003292236E400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.92,
+        "ptr": "0x000003292232D000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.92,
+        "ptr": "0x000003292232D000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x000003292236F000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x000003292243A400",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x000003292236F000",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 0.48,
+        "ptr": "0x000003292243A400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.77,
+        "ptr": "0x000003292236F000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.23,
+        "ptr": "0x000003292243A400",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 0.77,
+        "ptr": "0x000003292236F000",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.23,
+        "ptr": "0x000003292243A400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_juggernaut/juggernaut_healingward_flame.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000329D09CA800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000329D09CA800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000329D09CA800",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329D09CA800",
+        "num_active": 4
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329D09CA800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 1.96,
+        "ptr": "0x00000329D09CA800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 1.96,
+        "ptr": "0x00000329D09CA800",
+        "num_active": 4
+       },
+       {
+        "at": "s3",
+        "age": 1.96,
+        "ptr": "0x00000329D09CA800",
+        "num_active": 4
+       }
+      ],
+      "particles/units/heroes/hero_juggernaut/juggernaut_healing_ward_c.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x0000032922433800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x0000032922433800",
+        "num_active": 3
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x0000032922433800",
+        "num_active": 3
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x0000032922433800",
+        "num_active": 7
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x0000032922433800",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 1.96,
+        "ptr": "0x0000032922433800",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 1.96,
+        "ptr": "0x0000032922433800",
+        "num_active": 7
+       },
+       {
+        "at": "s3",
+        "age": 1.96,
+        "ptr": "0x0000032922433800",
+        "num_active": 7
+       }
+      ],
+      "particles/units/heroes/hero_juggernaut/juggernaut_healing_ward.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x0000032922369C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x0000032922369C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x0000032922369C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x0000032922369C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.96,
+        "ptr": "0x0000032922369C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.96,
+        "ptr": "0x0000032922369C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_juggernaut/juggernaut_healing_ward_d.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x000003292243EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x000003292243EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003292243EC00",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003292243EC00",
+        "num_active": 1
+       },
+       {
+        "at": "s3",
+        "age": 1.96,
+        "ptr": "0x000003292243EC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.96,
+        "ptr": "0x000003292243EC00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_juggernaut/juggernaut_healingward_flame_a.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000329D09C6000",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000329D09C6000",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329D09C6000",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329D09C6000",
+        "num_active": 13
+       },
+       {
+        "at": "s3",
+        "age": 1.96,
+        "ptr": "0x00000329D09C6000",
+        "num_active": 12
+       },
+       {
+        "at": "s3",
+        "age": 1.96,
+        "ptr": "0x00000329D09C6000",
+        "num_active": 12
+       }
+      ],
+      "particles/units/heroes/hero_juggernaut/juggernaut_healing_ward_base.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x0000032922360C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x0000032922360C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x0000032922360C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x0000032922360C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.96,
+        "ptr": "0x0000032922360C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.96,
+        "ptr": "0x0000032922360C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_juggernaut/juggernaut_healingward_flame_c.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000329D09C9C00",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000329D09C9C00",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329D09C9C00",
+        "num_active": 16
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329D09C9C00",
+        "num_active": 16
+       },
+       {
+        "at": "s3",
+        "age": 1.96,
+        "ptr": "0x00000329D09C9C00",
+        "num_active": 14
+       },
+       {
+        "at": "s3",
+        "age": 1.96,
+        "ptr": "0x00000329D09C9C00",
+        "num_active": 14
+       }
+      ],
+      "particles/units/heroes/hero_juggernaut/juggernaut_healing_ward_b.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x0000032922432C00",
+        "num_active": 5
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x0000032922432C00",
+        "num_active": 5
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x0000032922432C00",
+        "num_active": 9
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x0000032922432C00",
+        "num_active": 9
+       },
+       {
+        "at": "s3",
+        "age": 1.96,
+        "ptr": "0x0000032922432C00",
+        "num_active": 10
+       },
+       {
+        "at": "s3",
+        "age": 1.96,
+        "ptr": "0x0000032922432C00",
+        "num_active": 10
+       }
+      ],
+      "particles/units/heroes/hero_juggernaut/juggernaut_healing_ward_a.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x000003292243E000",
+        "num_active": 197
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x000003292243E000",
+        "num_active": 197
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003292243E000",
+        "num_active": 171
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x000003292243E000",
+        "num_active": 171
+       },
+       {
+        "at": "s3",
+        "age": 1.96,
+        "ptr": "0x000003292243E000",
+        "num_active": 2
+       },
+       {
+        "at": "s3",
+        "age": 1.96,
+        "ptr": "0x000003292243E000",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_juggernaut/juggernaut_healingward_flame_b.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000329D09C3C00",
+        "num_active": 13
+       },
+       {
+        "at": "s1",
+        "age": 0.55,
+        "ptr": "0x00000329D09C3C00",
+        "num_active": 13
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329D09C3C00",
+        "num_active": 14
+       },
+       {
+        "at": "s2",
+        "age": 1.22,
+        "ptr": "0x00000329D09C3C00",
+        "num_active": 14
+       },
+       {
+        "at": "s3",
+        "age": 1.96,
+        "ptr": "0x00000329D09C3C00",
+        "num_active": 15
+       },
+       {
+        "at": "s3",
+        "age": 1.96,
+        "ptr": "0x00000329D09C3C00",
+        "num_active": 15
+       }
+      ],
+      "particles/generic_gameplay/damage_flash.vpcf": [
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x000003292232D000",
+        "num_active": 1
+       },
+       {
+        "at": "s2",
+        "age": 0.02,
+        "ptr": "0x000003292232D000",
+        "num_active": 1
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_171842.json"
+    }
+   },
+   "particles": [
+    "particles/generic_gameplay/damage_flash.vpcf",
+    "particles/generic_gameplay/generic_hit_blood.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_droplets.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash.vpcf",
+    "particles/generic_gameplay/generic_hit_blood_flash_b.vpcf",
+    "particles/msg_fx/msg_block.vpcf",
+    "particles/msg_fx/msg_damage_numbers_outgoing.vpcf",
+    "particles/ui/hud/aghs_status_shard_acquired.vpcf",
+    "particles/ui/hud/aghs_status_shard_start.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core_l.vpcf",
+    "particles/ui/hud/aghs_status_shard_start_slow_core_r.vpcf",
+    "particles/units/heroes/hero_juggernaut/juggernaut_blade_fury_attacks.vpcf",
+    "particles/units/heroes/hero_juggernaut/juggernaut_blade_fury_attacks_arc.vpcf",
+    "particles/units/heroes/hero_juggernaut/juggernaut_blade_fury_attacks_hit.vpcf",
+    "particles/units/heroes/hero_juggernaut/juggernaut_blade_fury_attacks_hit_burst.vpcf",
+    "particles/units/heroes/hero_juggernaut/juggernaut_blade_fury_attacks_model.vpcf",
+    "particles/units/heroes/hero_juggernaut/juggernaut_blade_fury_attacks_model_glow.vpcf",
+    "particles/units/heroes/hero_juggernaut/juggernaut_blade_fury_attacks_trail.vpcf",
+    "particles/units/heroes/hero_juggernaut/juggernaut_blade_fury_tgt.vpcf",
+    "particles/units/heroes/hero_juggernaut/juggernaut_blade_fury_tgt_flash.vpcf",
+    "particles/units/heroes/hero_juggernaut/juggernaut_blade_fury_tgt_rope.vpcf",
+    "particles/units/heroes/hero_juggernaut/juggernaut_healing_ward.vpcf",
+    "particles/units/heroes/hero_juggernaut/juggernaut_healing_ward_a.vpcf",
+    "particles/units/heroes/hero_juggernaut/juggernaut_healing_ward_b.vpcf",
+    "particles/units/heroes/hero_juggernaut/juggernaut_healing_ward_base.vpcf",
+    "particles/units/heroes/hero_juggernaut/juggernaut_healing_ward_c.vpcf",
+    "particles/units/heroes/hero_juggernaut/juggernaut_healing_ward_d.vpcf",
+    "particles/units/heroes/hero_juggernaut/juggernaut_healingward_flame.vpcf",
+    "particles/units/heroes/hero_juggernaut/juggernaut_healingward_flame_a.vpcf",
+    "particles/units/heroes/hero_juggernaut/juggernaut_healingward_flame_b.vpcf",
+    "particles/units/heroes/hero_juggernaut/juggernaut_healingward_flame_c.vpcf"
+   ]
+  }
+ }
+}

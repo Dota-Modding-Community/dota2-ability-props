@@ -1,0 +1,1616 @@
+{
+ "hero": "npc_dota_hero_queenofpain",
+ "ability": "queenofpain_blink",
+ "generated_at": "2026-12-27T17:40:04",
+ "source_probes": [
+  "logs\\probe_20261227_173920.json"
+ ],
+ "particle_count": 19,
+ "particles": [
+  "particles/units/heroes/hero_queenofpain/queen_blink_end.vpcf",
+  "particles/units/heroes/hero_queenofpain/queen_blink_end_distort.vpcf",
+  "particles/units/heroes/hero_queenofpain/queen_blink_end_sparks.vpcf",
+  "particles/units/heroes/hero_queenofpain/queen_blink_end_sparks_trail.vpcf",
+  "particles/units/heroes/hero_queenofpain/queen_blink_end_wisp.vpcf",
+  "particles/units/heroes/hero_queenofpain/queen_blink_shard_contract_fast.vpcf",
+  "particles/units/heroes/hero_queenofpain/queen_blink_shard_contract_rope.vpcf",
+  "particles/units/heroes/hero_queenofpain/queen_blink_shard_end.vpcf",
+  "particles/units/heroes/hero_queenofpain/queen_blink_shard_expand.vpcf",
+  "particles/units/heroes/hero_queenofpain/queen_blink_shard_expand_fast.vpcf",
+  "particles/units/heroes/hero_queenofpain/queen_blink_shard_expand_rope.vpcf",
+  "particles/units/heroes/hero_queenofpain/queen_blink_shard_ground.vpcf",
+  "particles/units/heroes/hero_queenofpain/queen_blink_shard_ground_dark.vpcf",
+  "particles/units/heroes/hero_queenofpain/queen_blink_shard_start.vpcf",
+  "particles/units/heroes/hero_queenofpain/queen_blink_start.vpcf",
+  "particles/units/heroes/hero_queenofpain/queen_blink_start_smoke.vpcf",
+  "particles/units/heroes/hero_queenofpain/queen_blink_start_sparks.vpcf",
+  "particles/units/heroes/hero_queenofpain/queen_blink_start_sparks_follow.vpcf",
+  "particles/units/heroes/hero_queenofpain/queen_blink_start_wisp.vpcf"
+ ],
+ "modes": {
+  "base": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/units/heroes/hero_queenofpain/queen_blink_end.vpcf",
+      "particles/units/heroes/hero_queenofpain/queen_blink_end_distort.vpcf",
+      "particles/units/heroes/hero_queenofpain/queen_blink_end_sparks.vpcf",
+      "particles/units/heroes/hero_queenofpain/queen_blink_end_sparks_trail.vpcf",
+      "particles/units/heroes/hero_queenofpain/queen_blink_end_wisp.vpcf",
+      "particles/units/heroes/hero_queenofpain/queen_blink_start.vpcf",
+      "particles/units/heroes/hero_queenofpain/queen_blink_start_smoke.vpcf",
+      "particles/units/heroes/hero_queenofpain/queen_blink_start_sparks.vpcf",
+      "particles/units/heroes/hero_queenofpain/queen_blink_start_sparks_follow.vpcf",
+      "particles/units/heroes/hero_queenofpain/queen_blink_start_wisp.vpcf"
+     ],
+     "particle_count": 10,
+     "occurrences": {
+      "particles/units/heroes/hero_queenofpain/queen_blink_end_distort.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x0000032991D80C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x0000032991D80C00",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x0000032991D80C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x0000032991D80C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x0000032991D80C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x0000032991D80C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.5,
+        "ptr": "0x0000032991D80C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.5,
+        "ptr": "0x0000032991D80C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.5,
+        "ptr": "0x0000032991D80C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.55,
+        "ptr": "0x0000032991D80C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.55,
+        "ptr": "0x0000032991D80C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.55,
+        "ptr": "0x0000032991D80C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_queenofpain/queen_blink_end_wisp.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x0000032991D80000",
+        "num_active": 64
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x0000032991D80000",
+        "num_active": 64
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x0000032991D80000",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x0000032991D80000",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x0000032991D80000",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x0000032991D80000",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.5,
+        "ptr": "0x0000032991D80000",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.5,
+        "ptr": "0x0000032991D80000",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.5,
+        "ptr": "0x0000032991D80000",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 2.55,
+        "ptr": "0x0000032991D80000",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 2.55,
+        "ptr": "0x0000032991D80000",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 2.55,
+        "ptr": "0x0000032991D80000",
+        "num_active": 64
+       }
+      ],
+      "particles/units/heroes/hero_queenofpain/queen_blink_start_wisp.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000329E80DD400",
+        "num_active": 40
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000329E80DD400",
+        "num_active": 40
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000329E80DD400",
+        "num_active": 40
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E80DD400",
+        "num_active": 40
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E80DD400",
+        "num_active": 40
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E80DD400",
+        "num_active": 40
+       },
+       {
+        "at": "s2",
+        "age": 1.5,
+        "ptr": "0x00000329E80DD400",
+        "num_active": 40
+       },
+       {
+        "at": "s2",
+        "age": 1.5,
+        "ptr": "0x00000329E80DD400",
+        "num_active": 40
+       },
+       {
+        "at": "s2",
+        "age": 1.5,
+        "ptr": "0x00000329E80DD400",
+        "num_active": 40
+       },
+       {
+        "at": "s3",
+        "age": 2.55,
+        "ptr": "0x00000329E80DD400",
+        "num_active": 40
+       },
+       {
+        "at": "s3",
+        "age": 2.55,
+        "ptr": "0x00000329E80DD400",
+        "num_active": 40
+       },
+       {
+        "at": "s3",
+        "age": 2.55,
+        "ptr": "0x00000329E80DD400",
+        "num_active": 40
+       }
+      ],
+      "particles/units/heroes/hero_queenofpain/queen_blink_end_sparks.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000329CBB8AC00",
+        "num_active": 30
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000329CBB8AC00",
+        "num_active": 30
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000329CBB8AC00",
+        "num_active": 30
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329CBB8AC00",
+        "num_active": 135
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329CBB8AC00",
+        "num_active": 135
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329CBB8AC00",
+        "num_active": 135
+       },
+       {
+        "at": "s2",
+        "age": 1.5,
+        "ptr": "0x00000329CBB8AC00",
+        "num_active": 135
+       },
+       {
+        "at": "s2",
+        "age": 1.5,
+        "ptr": "0x00000329CBB8AC00",
+        "num_active": 135
+       },
+       {
+        "at": "s2",
+        "age": 1.5,
+        "ptr": "0x00000329CBB8AC00",
+        "num_active": 135
+       },
+       {
+        "at": "s3",
+        "age": 2.55,
+        "ptr": "0x00000329CBB8AC00",
+        "num_active": 135
+       },
+       {
+        "at": "s3",
+        "age": 2.55,
+        "ptr": "0x00000329CBB8AC00",
+        "num_active": 135
+       },
+       {
+        "at": "s3",
+        "age": 2.55,
+        "ptr": "0x00000329CBB8AC00",
+        "num_active": 135
+       }
+      ],
+      "particles/units/heroes/hero_queenofpain/queen_blink_start_sparks.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000329E80DC800",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000329E80DC800",
+        "num_active": 10
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000329E80DC800",
+        "num_active": 10
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E80DC800",
+        "num_active": 54
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E80DC800",
+        "num_active": 54
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E80DC800",
+        "num_active": 54
+       },
+       {
+        "at": "s2",
+        "age": 1.5,
+        "ptr": "0x00000329E80DC800",
+        "num_active": 54
+       },
+       {
+        "at": "s2",
+        "age": 1.5,
+        "ptr": "0x00000329E80DC800",
+        "num_active": 54
+       },
+       {
+        "at": "s2",
+        "age": 1.5,
+        "ptr": "0x00000329E80DC800",
+        "num_active": 54
+       },
+       {
+        "at": "s3",
+        "age": 2.55,
+        "ptr": "0x00000329E80DC800",
+        "num_active": 54
+       },
+       {
+        "at": "s3",
+        "age": 2.55,
+        "ptr": "0x00000329E80DC800",
+        "num_active": 54
+       },
+       {
+        "at": "s3",
+        "age": 2.55,
+        "ptr": "0x00000329E80DC800",
+        "num_active": 54
+       }
+      ],
+      "particles/units/heroes/hero_queenofpain/queen_blink_start_smoke.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000329E80D8C00",
+        "num_active": 40
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000329E80D8C00",
+        "num_active": 40
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000329E80D8C00",
+        "num_active": 40
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E80D8C00",
+        "num_active": 40
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E80D8C00",
+        "num_active": 40
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E80D8C00",
+        "num_active": 40
+       },
+       {
+        "at": "s2",
+        "age": 1.5,
+        "ptr": "0x00000329E80D8C00",
+        "num_active": 40
+       },
+       {
+        "at": "s2",
+        "age": 1.5,
+        "ptr": "0x00000329E80D8C00",
+        "num_active": 40
+       },
+       {
+        "at": "s2",
+        "age": 1.5,
+        "ptr": "0x00000329E80D8C00",
+        "num_active": 40
+       },
+       {
+        "at": "s3",
+        "age": 2.55,
+        "ptr": "0x00000329E80D8C00",
+        "num_active": 40
+       },
+       {
+        "at": "s3",
+        "age": 2.55,
+        "ptr": "0x00000329E80D8C00",
+        "num_active": 40
+       },
+       {
+        "at": "s3",
+        "age": 2.55,
+        "ptr": "0x00000329E80D8C00",
+        "num_active": 40
+       }
+      ],
+      "particles/units/heroes/hero_queenofpain/queen_blink_start_sparks_follow.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000329E80DE000",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000329E80DE000",
+        "num_active": 20
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000329E80DE000",
+        "num_active": 20
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E80DE000",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E80DE000",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E80DE000",
+        "num_active": 100
+       },
+       {
+        "at": "s2",
+        "age": 1.5,
+        "ptr": "0x00000329E80DE000",
+        "num_active": 100
+       },
+       {
+        "at": "s2",
+        "age": 1.5,
+        "ptr": "0x00000329E80DE000",
+        "num_active": 100
+       },
+       {
+        "at": "s2",
+        "age": 1.5,
+        "ptr": "0x00000329E80DE000",
+        "num_active": 100
+       },
+       {
+        "at": "s3",
+        "age": 2.55,
+        "ptr": "0x00000329E80DE000",
+        "num_active": 100
+       },
+       {
+        "at": "s3",
+        "age": 2.55,
+        "ptr": "0x00000329E80DE000",
+        "num_active": 100
+       },
+       {
+        "at": "s3",
+        "age": 2.55,
+        "ptr": "0x00000329E80DE000",
+        "num_active": 100
+       }
+      ],
+      "particles/units/heroes/hero_queenofpain/queen_blink_start.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000329E80D9800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000329E80D9800",
+        "num_active": 1
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000329E80D9800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E80D9800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E80D9800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E80D9800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.5,
+        "ptr": "0x00000329E80D9800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.5,
+        "ptr": "0x00000329E80D9800",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.5,
+        "ptr": "0x00000329E80D9800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.55,
+        "ptr": "0x00000329E80D9800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.55,
+        "ptr": "0x00000329E80D9800",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.55,
+        "ptr": "0x00000329E80D9800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_queenofpain/queen_blink_end.vpcf": [
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000329E80DEC00",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000329E80DEC00",
+        "num_active": 6
+       },
+       {
+        "at": "s0",
+        "age": 0.03,
+        "ptr": "0x00000329E80DEC00",
+        "num_active": 6
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E80DEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E80DEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.73,
+        "ptr": "0x00000329E80DEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.5,
+        "ptr": "0x00000329E80DEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.5,
+        "ptr": "0x00000329E80DEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.5,
+        "ptr": "0x00000329E80DEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.55,
+        "ptr": "0x00000329E80DEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.55,
+        "ptr": "0x00000329E80DEC00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 2.55,
+        "ptr": "0x00000329E80DEC00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_queenofpain/queen_blink_end_sparks_trail.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329CBB89400",
+        "num_active": 96
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329CBB89400",
+        "num_active": 96
+       },
+       {
+        "at": "s1",
+        "age": 0.68,
+        "ptr": "0x00000329CBB89400",
+        "num_active": 96
+       },
+       {
+        "at": "s2",
+        "age": 1.45,
+        "ptr": "0x00000329CBB89400",
+        "num_active": 96
+       },
+       {
+        "at": "s2",
+        "age": 1.45,
+        "ptr": "0x00000329CBB89400",
+        "num_active": 96
+       },
+       {
+        "at": "s2",
+        "age": 1.45,
+        "ptr": "0x00000329CBB89400",
+        "num_active": 96
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000329CBB89400",
+        "num_active": 96
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000329CBB89400",
+        "num_active": 96
+       },
+       {
+        "at": "s3",
+        "age": 2.5,
+        "ptr": "0x00000329CBB89400",
+        "num_active": 96
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_173920.json"
+    }
+   },
+   "particles": [
+    "particles/units/heroes/hero_queenofpain/queen_blink_end.vpcf",
+    "particles/units/heroes/hero_queenofpain/queen_blink_end_distort.vpcf",
+    "particles/units/heroes/hero_queenofpain/queen_blink_end_sparks.vpcf",
+    "particles/units/heroes/hero_queenofpain/queen_blink_end_sparks_trail.vpcf",
+    "particles/units/heroes/hero_queenofpain/queen_blink_end_wisp.vpcf",
+    "particles/units/heroes/hero_queenofpain/queen_blink_start.vpcf",
+    "particles/units/heroes/hero_queenofpain/queen_blink_start_smoke.vpcf",
+    "particles/units/heroes/hero_queenofpain/queen_blink_start_sparks.vpcf",
+    "particles/units/heroes/hero_queenofpain/queen_blink_start_sparks_follow.vpcf",
+    "particles/units/heroes/hero_queenofpain/queen_blink_start_wisp.vpcf"
+   ]
+  },
+  "both": {
+   "scenarios": {
+    "default": {
+     "particles": [
+      "particles/units/heroes/hero_queenofpain/queen_blink_end.vpcf",
+      "particles/units/heroes/hero_queenofpain/queen_blink_end_distort.vpcf",
+      "particles/units/heroes/hero_queenofpain/queen_blink_end_sparks.vpcf",
+      "particles/units/heroes/hero_queenofpain/queen_blink_end_sparks_trail.vpcf",
+      "particles/units/heroes/hero_queenofpain/queen_blink_end_wisp.vpcf",
+      "particles/units/heroes/hero_queenofpain/queen_blink_shard_contract_fast.vpcf",
+      "particles/units/heroes/hero_queenofpain/queen_blink_shard_contract_rope.vpcf",
+      "particles/units/heroes/hero_queenofpain/queen_blink_shard_end.vpcf",
+      "particles/units/heroes/hero_queenofpain/queen_blink_shard_expand.vpcf",
+      "particles/units/heroes/hero_queenofpain/queen_blink_shard_expand_fast.vpcf",
+      "particles/units/heroes/hero_queenofpain/queen_blink_shard_expand_rope.vpcf",
+      "particles/units/heroes/hero_queenofpain/queen_blink_shard_ground.vpcf",
+      "particles/units/heroes/hero_queenofpain/queen_blink_shard_ground_dark.vpcf",
+      "particles/units/heroes/hero_queenofpain/queen_blink_shard_start.vpcf",
+      "particles/units/heroes/hero_queenofpain/queen_blink_start.vpcf",
+      "particles/units/heroes/hero_queenofpain/queen_blink_start_smoke.vpcf",
+      "particles/units/heroes/hero_queenofpain/queen_blink_start_sparks.vpcf",
+      "particles/units/heroes/hero_queenofpain/queen_blink_start_sparks_follow.vpcf",
+      "particles/units/heroes/hero_queenofpain/queen_blink_start_wisp.vpcf"
+     ],
+     "particle_count": 19,
+     "occurrences": {
+      "particles/units/heroes/hero_queenofpain/queen_blink_end_distort.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x0000032991D86C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x0000032991D86C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x0000032991D86C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x0000032991D86C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x0000032991D86C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x0000032991D86C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.93,
+        "ptr": "0x0000032991D86C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.93,
+        "ptr": "0x0000032991D86C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.93,
+        "ptr": "0x0000032991D86C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_queenofpain/queen_blink_end_sparks_trail.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x0000032991D85400",
+        "num_active": 96
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x0000032991D85400",
+        "num_active": 96
+       },
+       {
+        "at": "s1",
+        "age": 0.47,
+        "ptr": "0x0000032991D85400",
+        "num_active": 96
+       },
+       {
+        "at": "s2",
+        "age": 1.11,
+        "ptr": "0x0000032991D85400",
+        "num_active": 96
+       },
+       {
+        "at": "s2",
+        "age": 1.11,
+        "ptr": "0x0000032991D85400",
+        "num_active": 96
+       },
+       {
+        "at": "s2",
+        "age": 1.11,
+        "ptr": "0x0000032991D85400",
+        "num_active": 96
+       },
+       {
+        "at": "s3",
+        "age": 1.88,
+        "ptr": "0x0000032991D85400",
+        "num_active": 96
+       },
+       {
+        "at": "s3",
+        "age": 1.88,
+        "ptr": "0x0000032991D85400",
+        "num_active": 96
+       },
+       {
+        "at": "s3",
+        "age": 1.88,
+        "ptr": "0x0000032991D85400",
+        "num_active": 96
+       }
+      ],
+      "particles/units/heroes/hero_queenofpain/queen_blink_end_wisp.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x0000032991D86000",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x0000032991D86000",
+        "num_active": 64
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x0000032991D86000",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x0000032991D86000",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x0000032991D86000",
+        "num_active": 64
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x0000032991D86000",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 1.93,
+        "ptr": "0x0000032991D86000",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 1.93,
+        "ptr": "0x0000032991D86000",
+        "num_active": 64
+       },
+       {
+        "at": "s3",
+        "age": 1.93,
+        "ptr": "0x0000032991D86000",
+        "num_active": 64
+       }
+      ],
+      "particles/units/heroes/hero_queenofpain/queen_blink_start_wisp.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000329E80DC800",
+        "num_active": 40
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000329E80DC800",
+        "num_active": 40
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000329E80DC800",
+        "num_active": 40
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E80DC800",
+        "num_active": 40
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E80DC800",
+        "num_active": 40
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E80DC800",
+        "num_active": 40
+       },
+       {
+        "at": "s3",
+        "age": 1.93,
+        "ptr": "0x00000329E80DC800",
+        "num_active": 40
+       },
+       {
+        "at": "s3",
+        "age": 1.93,
+        "ptr": "0x00000329E80DC800",
+        "num_active": 40
+       },
+       {
+        "at": "s3",
+        "age": 1.93,
+        "ptr": "0x00000329E80DC800",
+        "num_active": 40
+       }
+      ],
+      "particles/units/heroes/hero_queenofpain/queen_blink_shard_contract_fast.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x0000032991D82400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x0000032991D82400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x0000032991D82400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_queenofpain/queen_blink_end_sparks.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x0000032991D84800",
+        "num_active": 135
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x0000032991D84800",
+        "num_active": 135
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x0000032991D84800",
+        "num_active": 135
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x0000032991D84800",
+        "num_active": 135
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x0000032991D84800",
+        "num_active": 135
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x0000032991D84800",
+        "num_active": 135
+       },
+       {
+        "at": "s3",
+        "age": 1.93,
+        "ptr": "0x0000032991D84800",
+        "num_active": 135
+       },
+       {
+        "at": "s3",
+        "age": 1.93,
+        "ptr": "0x0000032991D84800",
+        "num_active": 135
+       },
+       {
+        "at": "s3",
+        "age": 1.93,
+        "ptr": "0x0000032991D84800",
+        "num_active": 135
+       }
+      ],
+      "particles/units/heroes/hero_queenofpain/queen_blink_start_sparks.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000329E80DD400",
+        "num_active": 54
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000329E80DD400",
+        "num_active": 54
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000329E80DD400",
+        "num_active": 54
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E80DD400",
+        "num_active": 54
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E80DD400",
+        "num_active": 54
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E80DD400",
+        "num_active": 54
+       },
+       {
+        "at": "s3",
+        "age": 1.93,
+        "ptr": "0x00000329E80DD400",
+        "num_active": 54
+       },
+       {
+        "at": "s3",
+        "age": 1.93,
+        "ptr": "0x00000329E80DD400",
+        "num_active": 54
+       },
+       {
+        "at": "s3",
+        "age": 1.93,
+        "ptr": "0x00000329E80DD400",
+        "num_active": 54
+       }
+      ],
+      "particles/units/heroes/hero_queenofpain/queen_blink_start_smoke.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000329E80D9800",
+        "num_active": 40
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000329E80D9800",
+        "num_active": 40
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000329E80D9800",
+        "num_active": 40
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E80D9800",
+        "num_active": 40
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E80D9800",
+        "num_active": 40
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E80D9800",
+        "num_active": 40
+       },
+       {
+        "at": "s3",
+        "age": 1.93,
+        "ptr": "0x00000329E80D9800",
+        "num_active": 40
+       },
+       {
+        "at": "s3",
+        "age": 1.93,
+        "ptr": "0x00000329E80D9800",
+        "num_active": 40
+       },
+       {
+        "at": "s3",
+        "age": 1.93,
+        "ptr": "0x00000329E80D9800",
+        "num_active": 40
+       }
+      ],
+      "particles/units/heroes/hero_queenofpain/queen_blink_shard_ground.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x0000032991D8B400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x0000032991D83000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x0000032991D8B400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x0000032991D83000",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x0000032991D8B400",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x0000032991D83000",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_queenofpain/queen_blink_shard_expand_rope.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x0000032991D89C00",
+        "num_active": 33
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x0000032991D89C00",
+        "num_active": 33
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x0000032991D89C00",
+        "num_active": 33
+       }
+      ],
+      "particles/units/heroes/hero_queenofpain/queen_blink_shard_expand.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x0000032991D88400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x0000032991D88400",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x0000032991D88400",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_queenofpain/queen_blink_shard_ground_dark.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x0000032991D8A800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x0000032991D80C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x0000032991D8A800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x0000032991D80C00",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x0000032991D8A800",
+        "num_active": 1
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x0000032991D80C00",
+        "num_active": 1
+       }
+      ],
+      "particles/units/heroes/hero_queenofpain/queen_blink_start_sparks_follow.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000329E80DE000",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000329E80DE000",
+        "num_active": 100
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000329E80DE000",
+        "num_active": 100
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E80DE000",
+        "num_active": 100
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E80DE000",
+        "num_active": 100
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E80DE000",
+        "num_active": 100
+       },
+       {
+        "at": "s3",
+        "age": 1.93,
+        "ptr": "0x00000329E80DE000",
+        "num_active": 100
+       },
+       {
+        "at": "s3",
+        "age": 1.93,
+        "ptr": "0x00000329E80DE000",
+        "num_active": 100
+       },
+       {
+        "at": "s3",
+        "age": 1.93,
+        "ptr": "0x00000329E80DE000",
+        "num_active": 100
+       }
+      ],
+      "particles/units/heroes/hero_queenofpain/queen_blink_shard_start.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x0000032991D80000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x0000032991D80000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x0000032991D80000",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_queenofpain/queen_blink_shard_end.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x0000032991D87800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x0000032991D87800",
+        "num_active": 2
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x0000032991D87800",
+        "num_active": 2
+       }
+      ],
+      "particles/units/heroes/hero_queenofpain/queen_blink_shard_contract_rope.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x0000032991D81800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x0000032991D81800",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x0000032991D81800",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_queenofpain/queen_blink_start.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000329E80D8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000329E80D8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x00000329E80D8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E80D8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E80D8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x00000329E80D8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.93,
+        "ptr": "0x00000329E80D8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.93,
+        "ptr": "0x00000329E80D8C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.93,
+        "ptr": "0x00000329E80D8C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_queenofpain/queen_blink_end.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x0000032991D83C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x0000032991D83C00",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x0000032991D83C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x0000032991D83C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x0000032991D83C00",
+        "num_active": 0
+       },
+       {
+        "at": "s2",
+        "age": 1.16,
+        "ptr": "0x0000032991D83C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.93,
+        "ptr": "0x0000032991D83C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.93,
+        "ptr": "0x0000032991D83C00",
+        "num_active": 0
+       },
+       {
+        "at": "s3",
+        "age": 1.93,
+        "ptr": "0x0000032991D83C00",
+        "num_active": 0
+       }
+      ],
+      "particles/units/heroes/hero_queenofpain/queen_blink_shard_expand_fast.vpcf": [
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x0000032991D89000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x0000032991D89000",
+        "num_active": 0
+       },
+       {
+        "at": "s1",
+        "age": 0.52,
+        "ptr": "0x0000032991D89000",
+        "num_active": 0
+       }
+      ]
+     },
+     "source_probe": "logs\\probe_20261227_173920.json"
+    }
+   },
+   "particles": [
+    "particles/units/heroes/hero_queenofpain/queen_blink_end.vpcf",
+    "particles/units/heroes/hero_queenofpain/queen_blink_end_distort.vpcf",
+    "particles/units/heroes/hero_queenofpain/queen_blink_end_sparks.vpcf",
+    "particles/units/heroes/hero_queenofpain/queen_blink_end_sparks_trail.vpcf",
+    "particles/units/heroes/hero_queenofpain/queen_blink_end_wisp.vpcf",
+    "particles/units/heroes/hero_queenofpain/queen_blink_shard_contract_fast.vpcf",
+    "particles/units/heroes/hero_queenofpain/queen_blink_shard_contract_rope.vpcf",
+    "particles/units/heroes/hero_queenofpain/queen_blink_shard_end.vpcf",
+    "particles/units/heroes/hero_queenofpain/queen_blink_shard_expand.vpcf",
+    "particles/units/heroes/hero_queenofpain/queen_blink_shard_expand_fast.vpcf",
+    "particles/units/heroes/hero_queenofpain/queen_blink_shard_expand_rope.vpcf",
+    "particles/units/heroes/hero_queenofpain/queen_blink_shard_ground.vpcf",
+    "particles/units/heroes/hero_queenofpain/queen_blink_shard_ground_dark.vpcf",
+    "particles/units/heroes/hero_queenofpain/queen_blink_shard_start.vpcf",
+    "particles/units/heroes/hero_queenofpain/queen_blink_start.vpcf",
+    "particles/units/heroes/hero_queenofpain/queen_blink_start_smoke.vpcf",
+    "particles/units/heroes/hero_queenofpain/queen_blink_start_sparks.vpcf",
+    "particles/units/heroes/hero_queenofpain/queen_blink_start_sparks_follow.vpcf",
+    "particles/units/heroes/hero_queenofpain/queen_blink_start_wisp.vpcf"
+   ]
+  }
+ }
+}
